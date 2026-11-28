@@ -61,15 +61,15 @@ type Related = { href: string; title: string; excerpt: string; imageUrl: string;
 // Per-season wording. Black Friday keeps the original copy and dates.
 const SEASONS = {
   "black-friday": {
-    label: "Black Friday 2026",
+    label: "Black Friday and Cyber Monday 2026",
     checked: BF_PRICES_CHECKED,
     checkedIso: BF_PRICES_CHECKED_ISO,
     disclaimer: `*Product links go to Amazon, where we earn a small commission on qualifying purchases at no extra cost to you. Prices are Amazon's prices on ${BF_PRICES_CHECKED}. Items marked Black Friday Deal are part of Amazon's Black Friday event, which runs through ${BF_DEALS_END}; prices can change at any time, so check the price on Amazon before you buy.`,
     dates: [{ label: "Black Friday", value: BF_DATES.blackFriday }, { label: "Amazon deals end", value: BF_DEALS_END }],
     listLabel: "Deals and prices at a glance",
     cta: "See deal →",
-    tipsHeading: "How to tell a real Black Friday deal",
-    relatedHeading: "More Black Friday 2026 guides",
+    tipsHeading: "How to tell a real Black Friday or Cyber Monday deal",
+    relatedHeading: "More Black Friday and Cyber Monday 2026 guides",
     related: BF_GUIDES as Related[],
     cardDate: "November 2026",
     section: "Deals",

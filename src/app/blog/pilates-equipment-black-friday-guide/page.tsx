@@ -13,11 +13,11 @@ import { jsonLdHtml, productItemList } from "@/lib/schema";
 import { BF_GUIDES } from "@/lib/blackFriday";
 
 export const metadata: Metadata = {
-  title: "Pilates Equipment Black Friday Guide (2026): Sale Picks",
+  title: "Pilates Equipment Black Friday and Cyber Monday Guide (2026): Sale Picks",
   description: "Which Pilates equipment actually moves on price in November, which never does, and the list prices to measure any Black Friday claim against.",
   keywords: ["pilates black friday", "pilates equipment black friday", "pilates reformer black friday", "black friday pilates deals 2026", "cyber monday pilates", "pilates reformer sale", "when to buy a pilates reformer", "pilates equipment discount"],
   openGraph: {
-    title: "Pilates Equipment Black Friday Guide (2026)",
+    title: "Pilates Equipment Black Friday and Cyber Monday Guide (2026)",
     description: "Black Friday 2026: which Pilates equipment discounts, what never does, and the list prices to judge any deal against.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-equipment-black-friday-guide",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Equipment Black Friday Guide (2026)",
+    title: "Pilates Equipment Black Friday and Cyber Monday Guide (2026)",
     description: "Black Friday 2026: what Pilates equipment actually discounts, and the prices to measure a deal against.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png"],
   },
@@ -38,7 +38,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates Equipment Black Friday Guide (2026): What Really Discounts",
+      "headline": "Pilates Equipment Black Friday and Cyber Monday Guide (2026): What Really Discounts",
       "description": "A buyer's guide to Pilates equipment in the Black Friday window: which categories discount and which do not, how to judge a claimed saving, and the published list prices to measure against.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-equipment-black-friday-guide",
       "datePublished": "2026-09-16",
@@ -53,7 +53,7 @@ const jsonLd = {
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://pilatescollectiveclub.com" },
         { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pilatescollectiveclub.com/blog" },
-        { "@type": "ListItem", "position": 3, "name": "Pilates Equipment Black Friday Guide", "item": "https://pilatescollectiveclub.com/blog/pilates-equipment-black-friday-guide" },
+        { "@type": "ListItem", "position": 3, "name": "Pilates Equipment Black Friday and Cyber Monday Guide", "item": "https://pilatescollectiveclub.com/blog/pilates-equipment-black-friday-guide" },
       ],
     },
     {
@@ -136,7 +136,7 @@ function BaselineTable({ rows }: { rows: { item: string; tier: string; price: st
 
 const QP_NOTES = ["Black Friday Deal · recovery gear that discounts reliably", "Black Friday Deal · grip socks required by most studios"];
 
-const ITEM_LIST = productItemList("Quick picks: Pilates Equipment Black Friday Guide (2026): Sale Picks", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Pilates Equipment Black Friday and Cyber Monday Guide (2026): Sale Picks", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function PilatesEquipmentBlackFridayGuidePage() {
   return (
@@ -153,7 +153,7 @@ export default function PilatesEquipmentBlackFridayGuidePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Buying</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Pilates Equipment<br /><span style={{ color: "#a98a5f" }}>Black Friday Guide</span>
+              Pilates Equipment<br /><span style={{ color: "#a98a5f" }}>Black Friday and Cyber Monday Guide</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated November 19, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

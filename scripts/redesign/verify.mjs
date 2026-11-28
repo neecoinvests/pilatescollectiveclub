@@ -70,7 +70,12 @@ for (const p of PROTECTED) if (DEDUPED.has(p)) throw new Error(`${p} is a partne
 //     The same applies to three guides that gained or swapped a Creator
 //     Connections product (November 24). New link destinations are allowed
 //     only for the campaign products listed here.
-const CAMPAIGN_PAGES = ["/blog/best-pilates-reformer-accessories", "/blog/lagree-for-men", "/blog/best-lagree-grip-socks"];
+const CAMPAIGN_PAGES = ["/blog/best-pilates-reformer-accessories", "/blog/lagree-for-men", "/blog/best-lagree-grip-socks", "/blog/pilates-equipment-black-friday-guide"];
+//  8. Titles and headings on the Black Friday pages now read "Black Friday and
+//     Cyber Monday" (owner request, November 28). URLs are unchanged. On the
+//     /blog index the card titles for those pages change the same way, so that
+//     page is compared with the added words taken out.
+const BFCM = (t) => t.replaceAll("BlackFridayandCyberMonday", "BlackFriday");
 const CAMPAIGN_ASINS = ["B07TDPQZWN", "B09VGPRVCJ", "B074GSLQ3V", "B07CQM36X3", "B0DRTKSLN8"];
 const PRICE_REFRESHED = (p) => /^\/blog\/(black-friday-|cyber-monday-)/.test(p) || CAMPAIGN_PAGES.includes(p);
 const isSubsequence = (small, big) => {
@@ -230,6 +235,10 @@ function compare(pathname, base, branch) {
       if (!ok) fails.push(`new link destination ${l}`);
     }
     return fails;
+  }
+  if (pathname === "/blog") {
+    const spaced = (t) => t.replaceAll("Black Friday and Cyber Monday", "Black Friday");
+    branch = { ...branch, text: BFCM(branch.text), headings: branch.headings.map(BFCM), alts: branch.alts.map(spaced).sort(), jsonld: branch.jsonld.map(spaced).sort() };
   }
   if (pathname === "/") {
     const h12 = (r) => r.headings.filter((h) => /^h[12]:/.test(h));

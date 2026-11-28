@@ -5,11 +5,11 @@ const PAGE_URL = "https://pilatescollectiveclub.com/blog/black-friday-pilates-cl
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png";
 
 export const metadata: Metadata = {
-  title: "Pilates Clothing Black Friday Deals 2026",
+  title: "Pilates Clothing Black Friday and Cyber Monday Deals 2026",
   description: "Pilates clothing Black Friday 2026: leggings, bras and grip socks from CRZ YOGA, TAVI and Tucketts, all on a deal.",
   keywords: ["pilates clothing black friday", "black friday leggings deals", "pilates leggings black friday", "grip socks black friday", "activewear black friday 2026", "varley black friday", "cyber monday activewear"],
   openGraph: {
-    title: "Pilates Clothing Black Friday Deals 2026: Leggings, Bras & Socks",
+    title: "Pilates Clothing Black Friday and Cyber Monday Deals 2026: Leggings, Bras & Socks",
     description: "Pilates clothing Black Friday 2026: leggings, bras and grip socks from CRZ YOGA, TAVI and Tucketts, all on a deal.",
     type: "article",
     url: PAGE_URL,
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Clothing Black Friday Deals 2026",
+    title: "Pilates Clothing Black Friday and Cyber Monday Deals 2026",
     description: "Pilates clothing Black Friday 2026: leggings, bras and grip socks from CRZ YOGA, TAVI and Tucketts, all on a deal.",
     images: [HERO_IMAGE],
   },
@@ -28,11 +28,11 @@ export const metadata: Metadata = {
 // Prices are filled from live Amazon listings by the Black Friday generator.
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-pilates-clothing-deals",
-  "title": "Pilates Clothing Black Friday Deals 2026: Leggings, Bras & Socks",
+  "title": "Pilates Clothing Black Friday and Cyber Monday Deals 2026: Leggings, Bras & Socks",
   "description": "Pilates clothing Black Friday 2026: leggings, bras and grip socks from CRZ YOGA, TAVI and Tucketts, all on a deal.",
-  "breadcrumb": "Pilates Clothing Black Friday Deals",
+  "breadcrumb": "Pilates Clothing Black Friday and Cyber Monday Deals",
   "eyebrow": "Clothing",
-  "h1": "Pilates Clothing Black Friday",
+  "h1": "Pilates Clothing Black Friday and Cyber Monday",
   "h1Accent": "Deals 2026: Leggings, Bras & Socks",
   "readTime": "7 min read",
   "heroImage": "/pictures/stitch-retail-activewear.png",

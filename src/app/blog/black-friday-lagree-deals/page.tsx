@@ -5,11 +5,11 @@ const PAGE_URL = "https://pilatescollectiveclub.com/blog/black-friday-lagree-dea
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-reformer-spring-detail.png";
 
 export const metadata: Metadata = {
-  title: "Lagree Black Friday Deals 2026: Micro & Setup",
+  title: "Lagree Black Friday and Cyber Monday Deals 2026: Micro & Setup",
   description: "Lagree Black Friday 2026: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with live Amazon prices.",
   keywords: ["lagree black friday", "lagree micro black friday", "lagree micro sale", "lagree fitness black friday", "megaformer black friday", "lagree deals 2026", "lagree cyber monday", "lagree at home deal"],
   openGraph: {
-    title: "Lagree Black Friday Deals 2026: The Micro & Home Setup",
+    title: "Lagree Black Friday and Cyber Monday Deals 2026: The Micro & Home Setup",
     description: "Lagree Black Friday 2026: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with live Amazon prices.",
     type: "article",
     url: PAGE_URL,
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Black Friday Deals 2026: Micro & Setup",
+    title: "Lagree Black Friday and Cyber Monday Deals 2026: Micro & Setup",
     description: "Lagree Black Friday 2026: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with live Amazon prices.",
     images: [HERO_IMAGE],
   },
@@ -28,11 +28,11 @@ export const metadata: Metadata = {
 // Prices are filled from live Amazon listings by the Black Friday generator.
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-lagree-deals",
-  "title": "Lagree Black Friday Deals 2026: The Micro & Home Setup",
+  "title": "Lagree Black Friday and Cyber Monday Deals 2026: The Micro & Home Setup",
   "description": "Lagree Black Friday 2026: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with live Amazon prices.",
-  "breadcrumb": "Lagree Black Friday Deals",
+  "breadcrumb": "Lagree Black Friday and Cyber Monday Deals",
   "eyebrow": "Lagree",
-  "h1": "Lagree Black Friday Deals",
+  "h1": "Lagree Black Friday and Cyber Monday Deals",
   "h1Accent": "2026: The Micro & Home Setup",
   "readTime": "6 min read",
   "heroImage": "/pictures/stitch-reformer-spring-detail.png",

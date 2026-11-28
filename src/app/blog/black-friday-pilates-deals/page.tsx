@@ -5,11 +5,11 @@ const PAGE_URL = "https://pilatescollectiveclub.com/blog/black-friday-pilates-de
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-luxury-studio-wide.png";
 
 export const metadata: Metadata = {
-  title: "Pilates Black Friday Deals 2026: Live Amazon Deals",
+  title: "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals",
   description: "Pilates Black Friday 2026 deals live on Amazon: reformers, clothing, grip socks and gifts, with each item's current price and Amazon's deal savings.",
   keywords: ["pilates black friday", "pilates black friday deals", "black friday pilates deals 2026", "pilates cyber monday", "reformer black friday", "pilates sale", "black friday lagree", "pilates deals"],
   openGraph: {
-    title: "Pilates Black Friday Deals 2026: Live Amazon Deals",
+    title: "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals",
     description: "Pilates Black Friday 2026 deals live on Amazon: reformers, clothing, grip socks and gifts, with each item's current price and Amazon's deal savings.",
     type: "article",
     url: PAGE_URL,
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Black Friday Deals 2026: Live Amazon Deals",
+    title: "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals",
     description: "Pilates Black Friday 2026 deals live on Amazon: reformers, clothing, grip socks and gifts, with each item's current price and Amazon's deal savings.",
     images: [HERO_IMAGE],
   },
@@ -28,11 +28,11 @@ export const metadata: Metadata = {
 // Prices are filled from live Amazon listings by the Black Friday generator.
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-pilates-deals",
-  "title": "Pilates Black Friday Deals 2026: Live Amazon Deals",
+  "title": "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals",
   "description": "Pilates Black Friday 2026 deals live on Amazon: reformers, clothing, grip socks and gifts, with each item's current price and Amazon's deal savings.",
-  "breadcrumb": "Pilates Black Friday Deals",
+  "breadcrumb": "Pilates Black Friday and Cyber Monday Deals",
   "eyebrow": "Deals Hub",
-  "h1": "Pilates Black Friday Deals",
+  "h1": "Pilates Black Friday and Cyber Monday Deals",
   "h1Accent": "2026: Live Amazon Deals",
   "readTime": "7 min read",
   "heroImage": "/pictures/stitch-luxury-studio-wide.png",

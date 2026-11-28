@@ -5,11 +5,11 @@ const PAGE_URL = "https://pilatescollectiveclub.com/blog/black-friday-pilates-re
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-reformer-sunlit-minimal.png";
 
 export const metadata: Metadata = {
-  title: "Pilates Reformer Black Friday Deals 2026",
+  title: "Pilates Reformer Black Friday and Cyber Monday Deals 2026",
   description: "Pilates reformer Black Friday 2026: five home reformers from PAETA and DELAVIN on an Amazon Black Friday Deal, up to 26% off, with live prices.",
   keywords: ["pilates reformer black friday", "reformer black friday deal", "black friday pilates reformer 2026", "pilates machine black friday", "cyber monday pilates reformer", "pilates reformer sale", "aeropilates black friday", "balanced body black friday"],
   openGraph: {
-    title: "Pilates Reformer Black Friday Deals 2026: Live Deals",
+    title: "Pilates Reformer Black Friday and Cyber Monday Deals 2026: Live Deals",
     description: "Pilates reformer Black Friday 2026: five home reformers from PAETA and DELAVIN on an Amazon Black Friday Deal, up to 26% off, with live prices.",
     type: "article",
     url: PAGE_URL,
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Reformer Black Friday Deals 2026",
+    title: "Pilates Reformer Black Friday and Cyber Monday Deals 2026",
     description: "Pilates reformer Black Friday 2026: five home reformers from PAETA and DELAVIN on an Amazon Black Friday Deal, up to 26% off, with live prices.",
     images: [HERO_IMAGE],
   },
@@ -28,11 +28,11 @@ export const metadata: Metadata = {
 // Prices are filled from live Amazon listings by the Black Friday generator.
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-pilates-reformer-deals",
-  "title": "Pilates Reformer Black Friday Deals 2026: Live Deals",
+  "title": "Pilates Reformer Black Friday and Cyber Monday Deals 2026: Live Deals",
   "description": "Pilates reformer Black Friday 2026: five home reformers from PAETA and DELAVIN on an Amazon Black Friday Deal, up to 26% off, with live prices.",
-  "breadcrumb": "Reformer Black Friday Deals",
+  "breadcrumb": "Reformer Black Friday and Cyber Monday Deals",
   "eyebrow": "Reformers",
-  "h1": "Pilates Reformer Black Friday",
+  "h1": "Pilates Reformer Black Friday and Cyber Monday",
   "h1Accent": "Deals 2026: Live Deals",
   "readTime": "8 min read",
   "heroImage": "/pictures/stitch-reformer-sunlit-minimal.png",

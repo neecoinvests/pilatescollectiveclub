@@ -5,11 +5,11 @@ const PAGE_URL = "https://pilatescollectiveclub.com/blog/black-friday-pilates-gi
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-props-cork-ring.png";
 
 export const metadata: Metadata = {
-  title: "Pilates Gifts Under $50: Black Friday 2026",
+  title: "Pilates Gifts Under $50: Black Friday and Cyber Monday 2026",
   description: "Five Pilates gifts under $50 on an Amazon Black Friday Deal: a Pilates ring, bands, grip socks, a foam roller, and a gym tote, up to 44% off.",
   keywords: ["pilates gifts under 50", "black friday pilates gifts", "pilates gift ideas", "gifts for pilates lovers", "pilates stocking stuffers", "pilates christmas gifts", "cheap pilates gifts", "pilates gift guide 2026"],
   openGraph: {
-    title: "Pilates Gifts Under $50: Black Friday 2026 Picks",
+    title: "Pilates Gifts Under $50: Black Friday and Cyber Monday 2026 Picks",
     description: "Five Pilates gifts under $50 on an Amazon Black Friday Deal: a Pilates ring, bands, grip socks, a foam roller, and a gym tote, up to 44% off.",
     type: "article",
     url: PAGE_URL,
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Gifts Under $50: Black Friday 2026",
+    title: "Pilates Gifts Under $50: Black Friday and Cyber Monday 2026",
     description: "Five Pilates gifts under $50 on an Amazon Black Friday Deal: a Pilates ring, bands, grip socks, a foam roller, and a gym tote, up to 44% off.",
     images: [HERO_IMAGE],
   },
@@ -28,12 +28,12 @@ export const metadata: Metadata = {
 // Prices are filled from live Amazon listings by the Black Friday generator.
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-pilates-gifts-under-50",
-  "title": "Pilates Gifts Under $50: Black Friday 2026 Picks",
+  "title": "Pilates Gifts Under $50: Black Friday and Cyber Monday 2026 Picks",
   "description": "Five Pilates gifts under $50 on an Amazon Black Friday Deal: a Pilates ring, bands, grip socks, a foam roller, and a gym tote, up to 44% off.",
   "breadcrumb": "Pilates Gifts Under $50",
   "eyebrow": "Gifts",
   "h1": "Pilates Gifts Under $50",
-  "h1Accent": "Black Friday 2026 Picks",
+  "h1Accent": "Black Friday and Cyber Monday 2026 Picks",
   "readTime": "6 min read",
   "heroImage": "/pictures/stitch-props-cork-ring.png",
   "heroAlt": "Pilates props including a ring: Pilates gifts under $50",

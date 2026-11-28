@@ -5,11 +5,11 @@ const PAGE_URL = "https://pilatescollectiveclub.com/blog/black-friday-lagree-clo
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-grip-socks-footbar.png";
 
 export const metadata: Metadata = {
-  title: "Lagree Clothing & Gear Black Friday Deals 2026",
+  title: "Lagree Clothing & Gear Black Friday and Cyber Monday Deals 2026",
   description: "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Black Friday Deal.",
   keywords: ["lagree black friday", "lagree clothing deals", "lagree socks black friday", "lagree gifts black friday", "lagree outfit deals", "lagree merch", "lagree gear sale", "black friday lagree gifts"],
   openGraph: {
-    title: "Lagree Clothing & Gear Black Friday Deals 2026",
+    title: "Lagree Clothing & Gear Black Friday and Cyber Monday Deals 2026",
     description: "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Black Friday Deal.",
     type: "article",
     url: PAGE_URL,
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Clothing & Gear Black Friday Deals 2026",
+    title: "Lagree Clothing & Gear Black Friday and Cyber Monday Deals 2026",
     description: "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Black Friday Deal.",
     images: [HERO_IMAGE],
   },
@@ -28,12 +28,12 @@ export const metadata: Metadata = {
 // Prices are filled from live Amazon listings by the Black Friday generator.
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-lagree-clothing-gear",
-  "title": "Lagree Clothing & Gear Black Friday Deals 2026",
+  "title": "Lagree Clothing & Gear Black Friday and Cyber Monday Deals 2026",
   "description": "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Black Friday Deal.",
-  "breadcrumb": "Lagree Clothing & Gear Black Friday",
+  "breadcrumb": "Lagree Clothing & Gear Black Friday and Cyber Monday",
   "eyebrow": "Lagree",
   "h1": "Lagree Clothing & Gear",
-  "h1Accent": "Black Friday Deals 2026",
+  "h1Accent": "Black Friday and Cyber Monday Deals 2026",
   "readTime": "7 min read",
   "heroImage": "/pictures/stitch-grip-socks-footbar.png",
   "heroAlt": "Grip socks on a machine: Lagree clothing and gear Black Friday deals",

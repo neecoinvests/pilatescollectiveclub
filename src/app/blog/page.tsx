@@ -215,7 +215,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png",
   },
   {
-    title: "Pilates Black Friday Deals 2026: Live Amazon Deals",
+    title: "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals",
     excerpt: "Amazon's Black Friday deals are live: the biggest Pilates, Lagree and spin discounts, with current prices.",
     href: "/blog/black-friday-pilates-deals",
     category: "Guide",
@@ -223,7 +223,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-luxury-studio-wide.png",
   },
   {
-    title: "Pilates Reformer Black Friday Deals 2026",
+    title: "Pilates Reformer Black Friday and Cyber Monday Deals 2026",
     excerpt: "Four PAETA and DELAVIN home reformers on an Amazon Black Friday Deal, up to 26% off.",
     href: "/blog/black-friday-pilates-reformer-deals",
     category: "Guide",
@@ -231,7 +231,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png",
   },
   {
-    title: "Pilates Clothing Black Friday Deals 2026",
+    title: "Pilates Clothing Black Friday and Cyber Monday Deals 2026",
     excerpt: "Nine leggings, bras, grip socks and layers from CRZ YOGA, toesox, TAVI and Tucketts, all on a deal.",
     href: "/blog/black-friday-pilates-clothing-deals",
     category: "Guide",
@@ -239,7 +239,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-retail-activewear.png",
   },
   {
-    title: "Pilates Gifts Under $50: Black Friday 2026 Picks",
+    title: "Pilates Gifts Under $50: Black Friday and Cyber Monday 2026 Picks",
     excerpt: "Seven Pilates gifts under $50 on an Amazon Black Friday Deal, up to 44% off.",
     href: "/blog/black-friday-pilates-gifts-under-50",
     category: "Guide",
@@ -247,7 +247,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-props-cork-ring.png",
   },
   {
-    title: "Lagree Black Friday Deals 2026: The Micro & Home Setup",
+    title: "Lagree Black Friday and Cyber Monday Deals 2026: The Micro & Home Setup",
     excerpt: "The Lagree Micro, its three add-ons and the home-setup gear around it, with current prices.",
     href: "/blog/black-friday-lagree-deals",
     category: "Guide",
@@ -255,7 +255,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-reformer-spring-detail.png",
   },
   {
-    title: "Lagree Clothing & Gear Black Friday Deals 2026",
+    title: "Lagree Clothing & Gear Black Friday and Cyber Monday Deals 2026",
     excerpt: "Grip socks, fitted kit and a gym bag for Lagree regulars, all on an Amazon Black Friday Deal.",
     href: "/blog/black-friday-lagree-clothing-gear",
     category: "Guide",
@@ -263,7 +263,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-grip-socks-footbar.png",
   },
   {
-    title: "Spin Bike & Indoor Cycling Black Friday Deals 2026",
+    title: "Spin Bike & Indoor Cycling Black Friday and Cyber Monday Deals 2026",
     excerpt: "Two Sunny smart bikes up to 35% off, plus COOSPO cadence and heart rate sensors, all on a deal.",
     href: "/blog/black-friday-spin-deals",
     category: "Guide",
@@ -567,7 +567,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png",
   },
   {
-    title: "Pilates Equipment Black Friday Guide (2026)",
+    title: "Pilates Equipment Black Friday and Cyber Monday Guide (2026)",
     excerpt: "What genuinely discounts in November, what never does, and the list prices to measure any claim against.",
     href: "/blog/pilates-equipment-black-friday-guide",
     category: "Guide",
