@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   }
 };
 
-// Prices are the live Amazon prices checked on November 26, 2026 (Creators API), with Amazon's deal badges.
+// Prices are the live Amazon prices checked on November 28, 2026 (Creators API), with Amazon's deal badges.
 const GUIDE: DealsGuideProps = {
   "slug": "cyber-monday-pilates-clothing-deals",
   "title": "Cyber Monday Pilates Clothing Deals 2026",
@@ -58,7 +58,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "8 min read",
   "heroImage": "/pictures/stitch-retail-activewear.png",
   "heroAlt": "Activewear on a rail in a studio shop",
-  "intro": "Activewear is a popular Cyber Monday category. For Pilates, the essentials are fitted leggings, a supportive bra or tank, a warm layer and, for reformer classes, grip socks. Here is the best of each at every budget, with Amazon's current price; ten are on an Amazon Black Friday Deal, which runs through Cyber Monday.",
+  "intro": "Activewear is a popular Cyber Monday category. For Pilates, the essentials are fitted leggings, a supportive bra or tank, a warm layer and, for reformer classes, grip socks. Here is the best of each at every budget, with Amazon's current price; ten are on an Amazon Cyber Monday Deal, which runs through Cyber Monday.",
   "sections": [
     {
       "id": "leggings",
@@ -98,11 +98,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
           "badge": "Best high-waisted",
           "note": "Beyond Yoga's high-waisted midi leggings.",
-          "price": "$51.97",
+          "price": "$66.33",
           "wasPrice": "$99.00",
           "wasLabel": "List",
-          "pctOff": 48,
-          "amazonDeal": true
+          "pctOff": 33
         }
       ]
     },
@@ -187,7 +186,11 @@ const GUIDE: DealsGuideProps = {
           "name": "toesox Low Rise Grip Socks (2-Pack)",
           "badge": "Best full-toe",
           "note": "toesox's full-toe grip socks, 2-pack.",
-          "price": "$30.00",
+          "price": "$25.50",
+          "wasPrice": "$30.00",
+          "wasLabel": "List",
+          "pctOff": 15,
+          "amazonDeal": true,
           "lowStock": true
         },
         {
@@ -239,7 +242,7 @@ const GUIDE: DealsGuideProps = {
   "watchFor": [
     {
       "h": "Check what the saving is measured against.",
-      "b": "Each product shows its Amazon price on November 26, 2026, plus the List or Was price Amazon compares it with. 'Was' is Amazon's recent selling price; 'List' is set by the seller and can be higher than the item usually sells for."
+      "b": "Each product shows its Amazon price on November 28, 2026, plus the List or Was price Amazon compares it with. 'Was' is Amazon's recent selling price; 'List' is set by the seller and can be higher than the item usually sells for."
     },
     {
       "h": "Black Friday and Cyber Monday often overlap.",
@@ -265,7 +268,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "Are these Cyber Monday prices?",
-      "a": "Partly. Amazon's Black Friday and Cyber Monday event started on November 19 and runs through November 30, 2026. Items marked Black Friday Deal show Amazon's event price on November 26; the others show their regular Amazon price that day. Prices can change at any time, so check the listing before you buy."
+      "a": "Partly. Amazon's Black Friday and Cyber Monday event started on November 19 and runs through November 30, 2026. Items marked Cyber Monday Deal show Amazon's event price on November 28; the others show their regular Amazon price that day. Prices can change at any time, so check the listing before you buy."
     },
     {
       "q": "What should I wear to a Pilates class?",

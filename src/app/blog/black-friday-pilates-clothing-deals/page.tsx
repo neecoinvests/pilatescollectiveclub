@@ -37,7 +37,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "7 min read",
   "heroImage": "/pictures/stitch-retail-activewear.png",
   "heroAlt": "Activewear on a rail: Pilates clothing Black Friday deals",
-  "intro": "Activewear is where Black Friday discounts are deepest and most frequent. Here are the seven Pilates pieces on an Amazon Black Friday Deal on November 26, 2026 (leggings, bras and tops, and grip socks), each with the saving Amazon reports.",
+  "intro": "Activewear is where Black Friday discounts are deepest and most frequent. Here are the seven Pilates pieces on an Amazon Cyber Monday Deal on November 28, 2026 (leggings, bras and tops, and grip socks), each with the saving Amazon reports.",
   "sections": [
     {
       "id": "leggings",

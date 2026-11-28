@@ -51,7 +51,7 @@ const GUIDE: EquipmentGuideProps = {
       kind: "table",
       eyebrow: "At a glance",
       heading: "Every studio reformer, by price",
-      intro: `None of these was on an Amazon Black Friday Deal on ${BF_PRICES_CHECKED}. A later deal is only a deal if it beats these numbers.`,
+      intro: `None of these was on an Amazon Cyber Monday Deal on ${BF_PRICES_CHECKED}. A later deal is only a deal if it beats these numbers.`,
       columns: ["Reformer", "Price now", "Availability"],
       rows: [
         ["Balanced Body Metro IQ", "$2,524.00", "Low stock"],
@@ -119,11 +119,11 @@ const GUIDE: EquipmentGuideProps = {
   faqs: [
     { q: "Does Balanced Body have Black Friday deals?", a: `Not on Amazon so far. On ${BF_PRICES_CHECKED}, none of the Balanced Body reformers listed here was part of Amazon's Black Friday deals, which run through ${BF_DEALS_END}. Studio brands discount less often than budget reformer brands; use the prices in our table to judge any offer.` },
     { q: "When are Black Friday and Cyber Monday 2026?", a: "Black Friday is Friday, November 27, 2026 and Cyber Monday is Monday, November 30, 2026. Amazon's Black Friday deals started on November 19 and run through November 30." },
-    { q: "What is the best studio-grade reformer to buy on Black Friday?", a: "For value, the Align-Pilates C8-PRO ($2,750 on November 26, 2026) uses the same springs as Align's professional reformers. For the classic studio machine, the Balanced Body Studio Reformer ($4,700). For a reformer with a tower, the Balanced Body Rialto with Tower ($4,230)." },
+    { q: "What is the best studio-grade reformer to buy on Black Friday?", a: "For value, the Align-Pilates C8-PRO ($2,750 on November 28, 2026) uses the same springs as Align's professional reformers. For the classic studio machine, the Balanced Body Studio Reformer ($4,700). For a reformer with a tower, the Balanced Body Rialto with Tower ($4,230)." },
     { q: "Will a studio reformer arrive before Christmas?", a: "In-stock machines usually can, but most Balanced Body reformers are made to order and ship after a lead time. Check the delivery estimate on the listing." },
   ],
   related: [
-    { title: "Black Friday Reformer Deals", excerpt: "Five home reformers on a Black Friday Deal, up to 26% off.", href: "/blog/black-friday-pilates-reformer-deals", imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png", category: "Deals", readTime: "Deals" },
+    { title: "Black Friday Reformer Deals", excerpt: "Five home reformers on a Cyber Monday Deal, up to 26% off.", href: "/blog/black-friday-pilates-reformer-deals", imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png", category: "Deals", readTime: "Deals" },
     { title: "Cyber Monday Reformer Deals", excerpt: "Every budget, from foldable to studio-grade.", href: "/blog/cyber-monday-pilates-reformer-deals", imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png", category: "Deals", readTime: "Deals" },
     { title: "Best Pilates Reformer Under $5,000", excerpt: "Studio machines compared in depth.", href: "/blog/best-pilates-reformer-under-5000", imageUrl: "/pictures/stitch-reformer-row-studio.png", category: "Equipment", readTime: "15 min read" },
     { title: "Black Friday & Cyber Monday Recovery Deals", excerpt: "Normatec, JetBoots and Theragun: up to 21% off now.", href: "/blog/black-friday-cyber-monday-recovery-deals", imageUrl: "/pictures/stitch-studio-bench-towels.png", category: "Deals", readTime: "Deals" },

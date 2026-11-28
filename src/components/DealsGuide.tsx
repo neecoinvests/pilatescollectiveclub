@@ -24,7 +24,7 @@ export type DealItem = {
   wasLabel?: "List" | "Was";
   /** Percent off the comparison price, as Amazon reports it. */
   pctOff?: number;
-  /** True when Amazon badges the listing "Black Friday Deal". */
+  /** True when Amazon badges the listing as an event deal ("Black Friday Deal" until November 27, "Cyber Monday Deal" after). */
   amazonDeal?: boolean;
 };
 
@@ -64,7 +64,7 @@ const SEASONS = {
     label: "Black Friday and Cyber Monday 2026",
     checked: BF_PRICES_CHECKED,
     checkedIso: BF_PRICES_CHECKED_ISO,
-    disclaimer: `*Product links go to Amazon, where we earn a small commission on qualifying purchases at no extra cost to you. Prices are Amazon's prices on ${BF_PRICES_CHECKED}. Items marked Black Friday Deal are part of Amazon's Black Friday event, which runs through ${BF_DEALS_END}; prices can change at any time, so check the price on Amazon before you buy.`,
+    disclaimer: `*Product links go to Amazon, where we earn a small commission on qualifying purchases at no extra cost to you. Prices are Amazon's prices on ${BF_PRICES_CHECKED}. Items marked Cyber Monday Deal are part of Amazon's Black Friday and Cyber Monday event, which runs through ${BF_DEALS_END}; prices can change at any time, so check the price on Amazon before you buy.`,
     dates: [{ label: "Black Friday", value: BF_DATES.blackFriday }, { label: "Amazon deals end", value: BF_DEALS_END }],
     listLabel: "Deals and prices at a glance",
     cta: "See deal →",
@@ -78,7 +78,7 @@ const SEASONS = {
     label: "Cyber Monday 2026",
     checked: CM_PRICES_CHECKED,
     checkedIso: CM_PRICES_CHECKED_ISO,
-    disclaimer: `*Product links go to Amazon, where we earn a small commission on qualifying purchases at no extra cost to you. Prices are Amazon's prices on ${CM_PRICES_CHECKED}. Items marked Black Friday Deal are part of Amazon's Black Friday and Cyber Monday event, which runs through ${BF_DEALS_END}; prices can change at any time, so check the price on Amazon before you buy.`,
+    disclaimer: `*Product links go to Amazon, where we earn a small commission on qualifying purchases at no extra cost to you. Prices are Amazon's prices on ${CM_PRICES_CHECKED}. Items marked Cyber Monday Deal are part of Amazon's Black Friday and Cyber Monday event, which runs through ${BF_DEALS_END}; prices can change at any time, so check the price on Amazon before you buy.`,
     dates: [{ label: "Black Friday", value: BF_DATES.blackFriday }, { label: "Cyber Monday", value: CM_DATE }],
     listLabel: "Deals and prices at a glance",
     cta: "See deal →",
@@ -112,7 +112,7 @@ const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescoll
 const priceLabel = (p: DealItem) => (p.wasPrice ? `${p.price} (${p.wasLabel ?? "List"} ${p.wasPrice})` : p.price);
 // Amazon's deal badge and the saving, as Amazon reports them; null when the item is not discounted.
 const dealLabel = (p: DealItem) =>
-  p.amazonDeal ? `Black Friday Deal${p.pctOff ? ` · ${p.pctOff}% off` : ""}` : p.pctOff && p.pctOff >= 10 ? `${p.pctOff}% off ${p.wasLabel === "Was" ? "recent price" : "list price"}` : null;
+  p.amazonDeal ? `Cyber Monday Deal${p.pctOff ? ` · ${p.pctOff}% off` : ""}` : p.pctOff && p.pctOff >= 10 ? `${p.pctOff}% off ${p.wasLabel === "Was" ? "recent price" : "list price"}` : null;
 
 const eyebrowStyle = { color: "#0a0a0a" };
 const bodyStyle = { color: "#3a3530" };

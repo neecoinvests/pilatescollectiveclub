@@ -6,11 +6,11 @@ const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-grip-socks
 
 export const metadata: Metadata = {
   title: "Lagree Clothing & Gear Black Friday and Cyber Monday Deals 2026",
-  description: "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Black Friday Deal.",
+  description: "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Cyber Monday Deal.",
   keywords: ["lagree black friday", "lagree clothing deals", "lagree socks black friday", "lagree gifts black friday", "lagree outfit deals", "lagree merch", "lagree gear sale", "black friday lagree gifts"],
   openGraph: {
     title: "Lagree Clothing & Gear Black Friday and Cyber Monday Deals 2026",
-    description: "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Black Friday Deal.",
+    description: "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Cyber Monday Deal.",
     type: "article",
     url: PAGE_URL,
     images: [{ url: HERO_IMAGE, width: 1200, height: 630, alt: "Grip socks on a machine: Lagree clothing and gear Black Friday deals" }],
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Lagree Clothing & Gear Black Friday and Cyber Monday Deals 2026",
-    description: "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Black Friday Deal.",
+    description: "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Cyber Monday Deal.",
     images: [HERO_IMAGE],
   },
   alternates: { canonical: PAGE_URL },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-lagree-clothing-gear",
   "title": "Lagree Clothing & Gear Black Friday and Cyber Monday Deals 2026",
-  "description": "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Black Friday Deal.",
+  "description": "Lagree Black Friday 2026: grip socks, fitted leggings, shorts and a gym bag for Megaformer regulars, all on an Amazon Cyber Monday Deal.",
   "breadcrumb": "Lagree Clothing & Gear Black Friday and Cyber Monday",
   "eyebrow": "Lagree",
   "h1": "Lagree Clothing & Gear",
@@ -37,7 +37,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "7 min read",
   "heroImage": "/pictures/stitch-grip-socks-footbar.png",
   "heroAlt": "Grip socks on a machine: Lagree clothing and gear Black Friday deals",
-  "intro": "Lagree eats through grip socks, towels and fitted kit faster than almost any class, which makes Black Friday the time to stock up. Here are the six pieces for Megaformer regulars, men and women, on an Amazon Black Friday Deal on November 26, 2026, each with the saving Amazon reports.",
+  "intro": "Lagree eats through grip socks, towels and fitted kit faster than almost any class, which makes Black Friday the time to stock up. Here are the six pieces for Megaformer regulars, men and women, on an Amazon Cyber Monday Deal on November 28, 2026, each with the saving Amazon reports.",
   "sections": [
     {
       "id": "socks-hands",

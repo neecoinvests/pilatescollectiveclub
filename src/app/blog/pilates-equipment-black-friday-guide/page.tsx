@@ -71,8 +71,8 @@ const jsonLd = {
 const REFORMER_BASELINE = [
   { item: "WINDFOOT Foldable Reformer w/ Jump Board", tier: "Budget spring (generic brand)", price: "$295.99", now: "$289.99" },
   { item: "DWKWE Foldable Reformer, 88\"", tier: "Budget spring (generic brand)", price: "$284.99", now: "$339.99" },
-  { item: "PAETA 86\" Foldable Reformer (piano-wire springs)", tier: "Budget spring (generic brand)", price: "$439.99", now: "$398.99 · Black Friday Deal, 20% off" },
-  { item: "PAETA Wooden Foldable Reformer w/ Sitting Box", tier: "Budget spring (generic brand)", price: "$699.98", now: "$664.98 · Black Friday Deal, 26% off" },
+  { item: "PAETA 86\" Foldable Reformer (piano-wire springs)", tier: "Budget spring (generic brand)", price: "$439.99", now: "$398.99 · Cyber Monday Deal, 20% off" },
+  { item: "PAETA Wooden Foldable Reformer w/ Sitting Box", tier: "Budget spring (generic brand)", price: "$699.98", now: "$664.98 · Cyber Monday Deal, 26% off" },
   { item: "AeroPilates Pro XP 557", tier: "Consumer (cord-based)", price: "$1,329.99", now: "$1,329.99" },
   { item: "Balanced Body Metro IQ", tier: "Studio standard", price: "$2,330", now: "$2,524" },
   { item: "PersonalHour Janet La Force Plus", tier: "Studio standard", price: "$2,555", now: "$2,555" },
@@ -134,7 +134,7 @@ function BaselineTable({ rows }: { rows: { item: string; tier: string; price: st
   );
 }
 
-const QP_NOTES = ["Black Friday Deal · recovery gear that discounts reliably", "Black Friday Deal · grip socks required by most studios"];
+const QP_NOTES = ["Cyber Monday Deal · recovery gear that discounts reliably", "Cyber Monday Deal · grip socks required by most studios"];
 
 const ITEM_LIST = productItemList("Quick picks: Pilates Equipment Black Friday and Cyber Monday Guide (2026): Sale Picks", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
@@ -299,7 +299,7 @@ export default function PilatesEquipmentBlackFridayGuidePage() {
 
             <div className="mt-16 pt-12" style={{ borderTop: "1px solid #ddd6cc" }}>
               <p className="text-[12.5px] font-bold mb-2" style={{ color: "#0a0a0a" }}>Reformers</p>
-              <h2 className="mb-4 r-d r-h2">The reformer on a Black Friday Deal</h2>
+              <h2 className="mb-4 r-d r-h2">The reformer on a Cyber Monday Deal</h2>
               <p className="text-base leading-relaxed mb-8" style={{ color: "#3a3530" }}>
                 Of the reformers in the table above, this is the one on an Amazon Black Friday Deal on November 19, 2026 that we recommend (the PAETA wooden model is in our reformer deals guide). Check the warranty covers your intended use before ordering, and confirm the machine fits the room and the route into it.
               </p>
@@ -313,7 +313,7 @@ export default function PilatesEquipmentBlackFridayGuidePage() {
             {/* Equipment */}
             <div className="mt-16 pt-12" style={{ borderTop: "1px solid #ddd6cc" }}>
               <p className="text-[12.5px] font-bold mb-2" style={{ color: "#0a0a0a" }}>Equipment</p>
-              <h2 className="mb-4 r-d r-h2">Equipment on a Black Friday Deal</h2>
+              <h2 className="mb-4 r-d r-h2">Equipment on a Cyber Monday Deal</h2>
               <p className="text-base leading-relaxed mb-8" style={{ color: "#3a3530" }}>
                 Recovery gear and grip socks are categories that genuinely move on price, and these two are on an Amazon Black Friday Deal through November 30. Prices shown are Amazon&apos;s on November 19, 2026, with the saving Amazon reports.
               </p>

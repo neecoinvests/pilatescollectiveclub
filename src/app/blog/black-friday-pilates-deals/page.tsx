@@ -37,12 +37,12 @@ const GUIDE: DealsGuideProps = {
   "readTime": "7 min read",
   "heroImage": "/pictures/stitch-luxury-studio-wide.png",
   "heroAlt": "A bright Pilates studio: Pilates Black Friday deals 2026",
-  "intro": "Amazon's Black Friday event is live: it started on November 19 and runs through November 30, 2026, with Black Friday on Friday, November 27 and Cyber Monday on November 30. This hub lists only the Pilates, Lagree and spin buys Amazon has put on a Black Friday Deal, with their current price and saving. Start with the biggest discounts below, or pick a category guide for more.",
+  "intro": "Amazon's Black Friday event is live: it started on November 19 and runs through November 30, 2026, with Black Friday on Friday, November 27 and Cyber Monday on November 30. This hub lists only the Pilates, Lagree and spin buys Amazon has put on a Cyber Monday Deal, with their current price and saving. Start with the biggest discounts below, or pick a category guide for more.",
   "sections": [
     {
       "id": "best-deals",
       "title": "Biggest deals right now",
-      "intro": "Seven of the bigger savings Amazon is showing on the gear we track, checked on November 26, 2026, all badged Black Friday Deal and running through November 30. Each saving is Amazon's own figure, measured against the list or recent price shown.",
+      "intro": "Seven of the bigger savings Amazon is showing on the gear we track, checked on November 28, 2026, all badged Cyber Monday Deal and running through November 30. Each saving is Amazon's own figure, measured against the list or recent price shown.",
       "items": [
         {
           "asin": "B086HNGNFZ",
@@ -167,11 +167,11 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "Do Pilates reformers go on sale for Black Friday?",
-      "a": "Budget and mid-range home reformers do: on November 26, 2026, five PAETA and DELAVIN machines were on an Amazon Black Friday Deal. Premium studio brands discount less often, and none was on a deal that day. Our reformer deals guide lists the four."
+      "a": "Budget and mid-range home reformers do: on November 28, 2026, five PAETA and DELAVIN machines were on an Amazon Cyber Monday Deal. Premium studio brands discount less often, and none was on a deal that day. Our reformer deals guide lists the four."
     },
     {
       "q": "Are the prices on this page Black Friday prices?",
-      "a": "Yes. Every item here is on an Amazon Black Friday Deal, at Amazon's price on November 26, 2026; the event runs through November 30. Prices can change at any time, so check the listing before you buy."
+      "a": "Yes. Every item here is on an Amazon Cyber Monday Deal, at Amazon's price on November 28, 2026; the event runs through November 30. Prices can change at any time, so check the listing before you buy."
     },
     {
       "q": "What Pilates gear is most likely to be discounted?",

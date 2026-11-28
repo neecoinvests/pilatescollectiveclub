@@ -10,8 +10,8 @@ export const SEASONAL_PRICES_CHECKED = "October 20, 2026";
 export const SEASONAL_PRICES_CHECKED_ISO = "2026-10-20";
 
 // Cyber Monday pages were re-checked separately, once Amazon's Black Friday deals went live.
-export const CM_PRICES_CHECKED = "November 19, 2026";
-export const CM_PRICES_CHECKED_ISO = "2026-11-19";
+export const CM_PRICES_CHECKED = "November 28, 2026";
+export const CM_PRICES_CHECKED_ISO = "2026-11-28";
 
 export type SeasonalGuide = {
   href: string;

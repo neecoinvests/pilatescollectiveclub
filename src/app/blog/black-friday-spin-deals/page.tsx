@@ -6,11 +6,11 @@ const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-studio-mod
 
 export const metadata: Metadata = {
   title: "Spin Bike & Indoor Cycling Black Friday and Cyber Monday Deals 2026",
-  description: "Spin bike Black Friday 2026: a Sunny smart bike 33% off, plus COOSPO cadence and heart rate sensors, all on Amazon Black Friday Deals.",
+  description: "Spin bike Black Friday 2026: a Sunny smart bike 33% off, plus COOSPO cadence and heart rate sensors, all on Amazon Cyber Monday Deals.",
   keywords: ["spin bike black friday", "indoor cycling bike black friday", "exercise bike black friday 2026", "schwinn ic4 black friday", "cycling shoes black friday", "peloton alternative black friday", "spin class gear deals", "cyber monday exercise bike"],
   openGraph: {
     title: "Spin Bike & Indoor Cycling Black Friday and Cyber Monday Deals 2026",
-    description: "Spin bike Black Friday 2026: a Sunny smart bike 33% off, plus COOSPO cadence and heart rate sensors, all on Amazon Black Friday Deals.",
+    description: "Spin bike Black Friday 2026: a Sunny smart bike 33% off, plus COOSPO cadence and heart rate sensors, all on Amazon Cyber Monday Deals.",
     type: "article",
     url: PAGE_URL,
     images: [{ url: HERO_IMAGE, width: 1200, height: 630, alt: "A modern studio: spin and indoor cycling Black Friday deals" }],
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Spin Bike & Indoor Cycling Black Friday and Cyber Monday Deals 2026",
-    description: "Spin bike Black Friday 2026: a Sunny smart bike 33% off, plus COOSPO cadence and heart rate sensors, all on Amazon Black Friday Deals.",
+    description: "Spin bike Black Friday 2026: a Sunny smart bike 33% off, plus COOSPO cadence and heart rate sensors, all on Amazon Cyber Monday Deals.",
     images: [HERO_IMAGE],
   },
   alternates: { canonical: PAGE_URL },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-spin-deals",
   "title": "Spin Bike & Indoor Cycling Black Friday and Cyber Monday Deals 2026",
-  "description": "Spin bike Black Friday 2026: a Sunny smart bike 33% off, plus COOSPO cadence and heart rate sensors, all on Amazon Black Friday Deals.",
+  "description": "Spin bike Black Friday 2026: a Sunny smart bike 33% off, plus COOSPO cadence and heart rate sensors, all on Amazon Cyber Monday Deals.",
   "breadcrumb": "Spin Black Friday and Cyber Monday Deals",
   "eyebrow": "Spin",
   "h1": "Spin & Indoor Cycling",
@@ -37,7 +37,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "7 min read",
   "heroImage": "/pictures/stitch-studio-modern-row.png",
   "heroAlt": "A modern studio: spin and indoor cycling Black Friday deals",
-  "intro": "Exercise bikes are one of Black Friday's most discounted fitness categories. Here are the indoor cycling buys on an Amazon Black Friday Deal on November 26, 2026: a Sunny smart bike at 33% off, plus two COOSPO sensors. Amazon's event runs through November 30.",
+  "intro": "Exercise bikes are one of Black Friday's most discounted fitness categories. Here are the indoor cycling buys on an Amazon Cyber Monday Deal on November 28, 2026: a Sunny smart bike at 33% off, plus two COOSPO sensors. Amazon's event runs through November 30.",
   "sections": [
     {
       "id": "bikes",
