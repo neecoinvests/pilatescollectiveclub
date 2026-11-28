@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useSyncExternalStore } from "react";
 
-// Site-wide Black Friday bar, shown at the top of the header on every page.
+// Site-wide Black Friday and Cyber Monday bar, shown at the top of the header on every page.
 // It hides itself once Amazon's Black Friday deals end, and stays hidden for
 // a visitor who closes it.
 const DEALS_END = Date.parse("2026-12-01T07:59:59Z"); // November 30, 11:59 PM Pacific
@@ -49,8 +49,10 @@ export default function DealBanner() {
     <div className="pcc-deal-banner r-deal">
       <div className="r-wrap r-deal-in">
         <Link href={HREF}>
-          <b>Black Friday deals are live<span className="pcc-deal-banner-extra"> on Amazon</span></b>
-          <span className="pcc-deal-banner-extra"> through November 30</span>
+          {/* Wide screens: the full line. Phones: a short line that still gives the end date. */}
+          <b className="pcc-deal-banner-extra">Black Friday and Cyber Monday deals are live on Amazon</b>
+          <span className="pcc-deal-banner-extra"> through Cyber Monday, November 30</span>
+          <b className="pcc-deal-banner-short">Deals run through Cyber Monday, Nov 30</b>
           <u>See the deals →</u>
         </Link>
         <button type="button" onClick={close} aria-label="Close the Black Friday banner">

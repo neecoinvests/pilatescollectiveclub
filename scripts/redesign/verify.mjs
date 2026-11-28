@@ -165,10 +165,13 @@ function analyse(html, side, pathname) {
     }
     if (name === "link" && a.rel === "canonical") res.head.canonical = a.href;
     const skip = /\br-skip\b/.test(a.class ?? "");
+    // The site-wide deals bar: its wording changed on November 28 to say the deals run
+    // through Cyber Monday. Its text is left out of the comparison; its link is still checked.
+    const banner = /\bpcc-deal-banner\b/.test(a.class ?? "");
     const isFeatured =
       featured ||
       (pathname === "/" && (side === "base" ? FEATURED.base.test(a.class ?? "") : FEATURED.branchAttr in a));
-    const isHidden = hidden || skip || a["aria-hidden"] === "true";
+    const isHidden = hidden || skip || banner || a["aria-hidden"] === "true";
     const isFooter = footer || name === "footer";
     const isPartner = partner || "data-partner-entry" in a;
     const bucket = isFooter ? res.footer : isPartner ? res.partner : isFeatured ? res.featured : res;

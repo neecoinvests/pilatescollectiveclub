@@ -634,11 +634,15 @@ main .overflow-hidden:has(> table) { overflow-x: auto; }
 .pcc-grid-cities   { grid-template-columns: repeat(5, 1fr); }
 .pcc-grid-products { grid-template-columns: repeat(4, 1fr); }
 
+/* Short banner line: phones only (see the mobile block below) */
+.pcc-deal-banner-short { display: none; }
+
 /* ─── Mobile (≤ 768px) ─────────────────────────────────────────────────────── */
 @media (max-width: 768px) {
 
   /* Black Friday bar: short copy on phones; the mobile menu leaves room for it */
   .pcc-deal-banner-extra { display: none; }
+  .pcc-deal-banner-short { display: inline; }
 
   /* Mobile nav drawer. It renders inside the position:fixed header, so any
      content past the viewport bottom cannot be reached by page scroll:
