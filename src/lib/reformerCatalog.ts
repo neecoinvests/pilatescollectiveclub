@@ -19,7 +19,7 @@ export const CATALOG = {
     body: "Align-Pilates' home reformer uses the same springs as the brand's professional machines and an 8-wheel PU carriage that Align describes as its quietest, lowest-maintenance ride. It stacks for storage, and optional leg extensions lift it to a standard studio bed height.",
   },
   metroIQ: {
-    id: "balanced-body-metro-iq", name: "Balanced Body Metro IQ Reformer (Wheelbarrow Wheels)", brand: "Balanced Body", price: "$2,330.00", url: amz("B09HNCMTZL"),
+    id: "balanced-body-metro-iq", name: "Balanced Body Metro IQ Reformer (Wheelbarrow Wheels)", brand: "Balanced Body", price: "$2,524.00", url: amz("B09HNCMTZL"),
     availability: "low-stock", soldBy: "Balanced Body",
     specs: ["Patented telescoping frame: 98\" in use, 62\" for storage", "8-wheel carriage system", "5 Balanced Body Signature Springs", "4-position footbar with 9\" of adjustment", "3-position headrest; 5.5\" non-slip standing platform", "85 lb"],
     body: "Balanced Body's answer to small homes. The patented telescoping frame shortens from 98 inches to 62 inches so the machine slides under a bed, yet it keeps the brand's five Signature Springs and an 8-wheel carriage.",
@@ -43,13 +43,13 @@ export const CATALOG = {
     body: "PersonalHour's entry wood reformer: a hand-finished wooden frame, PU wheels for a quiet ride, and an adjustable footbar, at roughly half the price of the brand's flagship machines.",
   },
   delavinTower: {
-    id: "delavin-wood-reformer-tower", name: "DELAVIN Solid Wood Reformer with Tower", brand: "DELAVIN", price: "$1,219.99", url: amz("B0D2ZT4Z5H"),
+    id: "delavin-wood-reformer-tower", name: "DELAVIN Solid Wood Reformer with Tower", brand: "DELAVIN", price: "$1,377.49", url: amz("B0D2ZT4Z5H"),
     availability: "in-stock", soldBy: "Neohome",
     specs: ["One-piece solid wood frame, about 90% pre-assembled", "Stainless steel tower", "7-level adjustable footbar", "5-position pulley tower; push-through and roll-down bars", "Max user weight 440 lb", "90.5\" L × 29.1\" W × 76.4\" H; 287 lb"],
     body: "A reformer and tower in one, with a solid wood frame and a stainless steel tower. It arrives mostly assembled, so you attach the tower and start. A newer brand than the established names, so check warranty terms.",
   },
   paetaTower: {
-    id: "paeta-wood-reformer-tower", name: "PAETA Wooden Reformer with Tower & Mat", brand: "PAETA", price: "$1,299.99", url: amz("B0DRTKSLN8"),
+    id: "paeta-wood-reformer-tower", name: "PAETA Wooden Reformer with Tower & Mat", brand: "PAETA", price: "$1,399.99", url: amz("B0DRTKSLN8"),
     availability: "in-stock", soldBy: "PAETA US",
     specs: ["Oak frame with reinforced steel tubing and iron legs", "Piano-wire springs, tested for 50,000 uses per the listing", "Tower with spring hooks inside and outside", "Converter mat for tower work", "Sitting box and jumpboard included", "Ships in three boxes"],
     body: "An oak reformer with an integrated tower and converter mat, so you get most of the Cadillac repertoire in one footprint. Sold by PAETA, a newer brand without the track record of the studio names.",
@@ -116,7 +116,7 @@ export const CATALOG = {
   },
   v2MaxPlus: {
     id: "merrithew-rehab-v2-max-plus", name: "Merrithew Rehab V2 Max Plus Reformer", brand: "Merrithew", price: "$8,199.00", url: amz("B002ABYKFI"),
-    availability: "made-to-order", soldBy: "Merrithew",
+    availability: "unavailable", soldBy: "Merrithew",
     specs: ["Raised frame for clinical and rehab work", "Vertical Frame for tower-style exercises", "Adjustable for a wide range of client needs", "97\" L × 30\" W × 77\" H", "224 lb"],
     body: "The V2 Max-family machine Merrithew sells on Amazon: a raised frame built for clinics and rehab, with the Vertical Frame for tower-style work.",
   },

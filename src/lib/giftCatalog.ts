@@ -5,8 +5,8 @@ import type { GuideItem } from "@/components/EquipmentGuide";
 // badge/body/pros/cons for their own context. Reformers and studio apparatus
 // live in reformerCatalog.ts.
 
-export const GIFTS_CHECKED = "October 20, 2026";
-export const GIFTS_CHECKED_ISO = "2026-10-20";
+export const GIFTS_CHECKED = "November 28, 2026";
+export const GIFTS_CHECKED_ISO = "2026-11-28";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -33,7 +33,7 @@ export const GIFTS = {
   },
   normatecElite: {
     id: "hyperice-normatec-elite", name: "Hyperice Normatec Elite (Wireless Boots)", brand: "Hyperice", price: "$1,099.00", url: amz("B0D4876TX4"),
-    availability: "in-stock", soldBy: "Hyperice",
+    availability: "unavailable", soldBy: "Hyperice",
     specs: ["Fully wireless, hose-free compression boots", "7 compression levels with adjustable treatment time", "HyperSync keeps both legs synchronized", "Hyperice app via Bluetooth"],
     body: "Normatec without the hoses or the control box: the compression is built into the boots, so they are quicker to use and easier to store.",
   },
@@ -57,7 +57,7 @@ export const GIFTS = {
   },
   higherdose: {
     id: "higherdose-infrared-sauna-blanket", name: "HigherDOSE Infrared Sauna Blanket", brand: "HigherDOSE", price: "$699.00", url: amz("B09M8YQ4KB"),
-    availability: "low-stock", soldBy: "FRONT ROW",
+    availability: "unavailable", soldBy: "FRONT ROW",
     specs: ["Portable infrared sauna blanket for home", "9 temperature levels with a handheld controller", "Low-EMF design", "Lined with amethyst, tourmaline, charcoal and clay, per the listing"],
     body: "A sauna session at home, no installation needed. The wellness gift that pairs naturally with a Pilates habit.",
   },
@@ -69,7 +69,7 @@ export const GIFTS = {
   },
   theragunPro: {
     id: "therabody-theragun-pro", name: "Therabody Theragun PRO (5th Gen)", brand: "Therabody", price: "$529.99", url: amz("B0B6RL7NQJ"),
-    availability: "back-order", soldBy: "TheraGun",
+    availability: "unavailable", soldBy: "TheraGun",
     specs: ["Professional-grade deep-tissue massage gun", "6 attachments", "Built-in routines: Sleep, Warm Up, Post Workout Recovery and Theragun Break", "Patented triangle handle; Bluetooth app"],
     body: "The classic professional Theragun, with six attachments and built-in routines for warm-up and recovery.",
   },
@@ -134,19 +134,19 @@ export const GIFTS = {
     body: "A connected indoor bike with a big rotating screen, for anyone who likes to mix Pilates with cardio classes at home.",
   },
   schwinnIC4: {
-    id: "schwinn-ic4", name: "Schwinn IC4 Indoor Cycling Bike", brand: "Schwinn", price: "$899.00", url: amz("B07WZXSDKW"),
+    id: "schwinn-ic4", name: "Schwinn IC4 Indoor Cycling Bike", brand: "Schwinn", price: "$799.00", url: amz("B07WZXSDKW"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Works with apps such as Peloton and Zwift (separate subscriptions)", "2-month JRNY mobile-only membership trial", "Sold and shipped by Amazon.com"],
     body: "A well-regarded indoor bike that works with the apps people already use, at a lower price than screen-equipped bikes.",
   },
   paetaWoodFold: {
-    id: "paeta-wooden-foldable-reformer", name: "PAETA Wooden Foldable Reformer with Sitting Box", brand: "PAETA", price: "$699.98", url: amz("B0D7M7JNFV"),
+    id: "paeta-wooden-foldable-reformer", name: "PAETA Wooden Foldable Reformer with Sitting Box", brand: "PAETA", price: "$899.99", url: amz("B0D7M7JNFV"),
     availability: "in-stock", soldBy: "PAETA US",
     specs: ["Solid oak frame supporting up to 500 lb, per the listing", "Foldable", "Platform, carriage, adjustable headrest and shoulder pads included", "Sitting box included"],
     body: "A wooden, foldable home reformer with a sitting box, at the gateway price for a real reformer gift.",
   },
   appleWatch12: {
-    id: "apple-watch-series-12", name: "Apple Watch Series 12 (GPS, 42mm)", brand: "Apple", price: "$389.99", url: amz("B0HJ9ZXCSD"),
+    id: "apple-watch-series-12", name: "Apple Watch Series 12 (GPS, 42mm)", brand: "Apple", price: "$399.00", url: amz("B0HJ9ZXCSD"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Measures HRV as often as every five minutes, per the listing", "Overnight health metrics in the Vitals app", "Readiness score for the day", "Heart Rate Zones and workout metrics"],
     body: "Apple's main smartwatch: health, sleep and workout tracking that suits someone who mixes Pilates with walking, running or strength work. The link opens the 42mm Light Gold; other sizes and colors are on the listing.",
@@ -158,7 +158,7 @@ export const GIFTS = {
     body: "Apple's toughest, longest-lasting watch, with cellular built in. The luxury pick for someone who trains every day.",
   },
   appleWatchSE3: {
-    id: "apple-watch-se-3", name: "Apple Watch SE 3 (GPS, 40mm)", brand: "Apple", price: "$239.99", url: amz("B0HJ9ZNRKT"),
+    id: "apple-watch-se-3", name: "Apple Watch SE 3 (GPS, 40mm)", brand: "Apple", price: "$249.00", url: amz("B0HJ9ZNRKT"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Temperature sensing with Vitals and Cycle Tracking apps", "Workout and step tracking", "Fall and crash detection", "18-hour battery; charges up to twice as fast as SE 2"],
     body: "The most affordable current Apple Watch, with the essentials for tracking workouts and sleep.",
@@ -176,7 +176,7 @@ export const GIFTS = {
     body: "Garmin's premium running and triathlon watch, for the Pilates lover who also trains for races.",
   },
   galaxyWatch8: {
-    id: "samsung-galaxy-watch-8", name: "Samsung Galaxy Watch 8 (44mm)", brand: "Samsung", price: "$318.99", url: amz("B0F7PZNZQD"),
+    id: "samsung-galaxy-watch-8", name: "Samsung Galaxy Watch 8 (44mm)", brand: "Samsung", price: "$329.99", url: amz("B0F7PZNZQD"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Advanced sleep coaching", "Running Coach with real-time feedback", "Rotating bezel and Quick Button", "Lighter, thinner design than before, per the listing"],
     body: "The best smartwatch for Android phone users, with sleep coaching and an energy score.",
@@ -194,13 +194,13 @@ export const GIFTS = {
     body: "WHOOP's top tier, adding ECG and heart health features to sleep and recovery tracking.",
   },
   airpodsPro3: {
-    id: "apple-airpods-pro-3", name: "Apple AirPods Pro 3", brand: "Apple", price: "$199.00", url: amz("B0FQFB8FMG"),
+    id: "apple-airpods-pro-3", name: "Apple AirPods Pro 3", brand: "Apple", price: "$249.00", url: amz("B0FQFB8FMG"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Active noise cancellation, up to 2x more than AirPods Pro 2, per the listing", "Built-in heart rate sensing for 50 workout types", "Live Translation with Apple Intelligence"],
     body: "Apple's best earbuds, now with heart rate sensing for workouts.",
   },
   powerbeatsPro2: {
-    id: "beats-powerbeats-pro-2", name: "Beats Powerbeats Pro 2", brand: "Beats", price: "$249.00", url: amz("B0DT2344N3"),
+    id: "beats-powerbeats-pro-2", name: "Beats Powerbeats Pro 2", brand: "Beats", price: "$249.99", url: amz("B0DT2344N3"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Secure-fit earhooks", "Active noise canceling", "Heart rate sensors in the earbuds", "Up to 45 hours with the charging case"],
     body: "Workout earbuds with earhooks that stay put through planks, jumps and rolling work.",
@@ -218,7 +218,7 @@ export const GIFTS = {
     body: "Hyperice's professional massage gun, now with a heated attachment.",
   },
   marcyMat: {
-    id: "marcy-equipment-floor-mat", name: "Marcy Equipment Mat & Floor Protector (78\" x 36\")", brand: "Marcy", price: "$42.29", url: amz("B0041GQH3S"),
+    id: "marcy-equipment-floor-mat", name: "Marcy Equipment Mat & Floor Protector (78\" x 36\")", brand: "Marcy", price: "$29.99", url: amz("B0041GQH3S"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["78\" \u00d7 36\" \u00d7 0.25\" EVA foam", "Absorbs impact and protects floors", "Non-slip surface to stabilize machines"],
     body: "A floor protector to put under a home machine. Measure the machine first: the Micro with its rear platform is 81.5 inches long, per Lagree Fitness.",

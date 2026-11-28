@@ -72,14 +72,14 @@ const GUIDE: DealsGuideProps = {
           "name": "Muezna Pilates Grip Socks (6 Pairs)",
           "badge": "Best value",
           "note": "Six pairs for the price of one premium pair.",
-          "price": "$7.59"
+          "price": "$7.99"
         },
         {
           "asin": "B072F6QR84",
           "name": "Tucketts Toeless Grip Socks",
           "badge": "Best toeless",
           "note": "Toeless grip socks with a dance-inspired look.",
-          "price": "$18.99"
+          "price": "$17.99"
         },
         {
           "asin": "B07QHNDHW3",
@@ -93,7 +93,7 @@ const GUIDE: DealsGuideProps = {
           "name": "CoolMate Men's Grip Socks (4 Pairs)",
           "badge": "Best for him",
           "note": "Four pairs of men's grip socks.",
-          "price": "$14.99"
+          "price": "$17.99"
         }
       ]
     },
@@ -114,7 +114,7 @@ const GUIDE: DealsGuideProps = {
           "name": "THERABAND Resistance Bands Set (Beginner Kit)",
           "badge": "Best bands",
           "note": "Three resistance levels in one set.",
-          "price": "$11.99"
+          "price": "$13.71"
         },
         {
           "asin": "B01GVS9EQK",
@@ -128,7 +128,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Core Sliding Discs (Set of 2)",
           "badge": "Best sliders",
           "note": "Dual-sided sliding discs for any floor.",
-          "price": "$16.99"
+          "price": "$10.99"
         },
         {
           "asin": "B0GSJHPSQT",
@@ -142,7 +142,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Pilates Ring (15\")",
           "badge": "Best ring",
           "note": "A 15-inch Pilates ring.",
-          "price": "$24.99"
+          "price": "$19.99"
         }
       ]
     },
@@ -156,14 +156,14 @@ const GUIDE: DealsGuideProps = {
           "name": "Kitsch Large Claw Clips",
           "badge": "Best for long hair",
           "note": "Large claw clips that stay put during mat work.",
-          "price": "$11.87"
+          "price": "$11.99"
         },
         {
           "asin": "B001VROVEM",
           "name": "Gaiam Grippy Yoga Gloves",
           "badge": "Best grip gloves",
           "note": "Grippy gloves for planks and holds.",
-          "price": "$7.65"
+          "price": "$15.21"
         },
         {
           "asin": "B01K1TX77W",
@@ -177,7 +177,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Dr Teal's Relax & Relief Epsom Salt Soak",
           "badge": "Best treat",
           "note": "A eucalyptus and spearmint Epsom salt soak for after a hard class.",
-          "price": "$5.87"
+          "price": "$6.99"
         },
         {
           "asin": "B0BZYCJK89",

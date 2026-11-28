@@ -100,7 +100,7 @@ const GUIDE: DealsGuideProps = {
           "name": "CRZ YOGA Butterluxe Jacket",
           "badge": "Best layer",
           "note": "A soft jacket for the walk to and from class.",
-          "price": "$48.00"
+          "price": "$40.80"
         }
       ]
     },
@@ -114,7 +114,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Pilates Ring Fitness Circle (15\")",
           "badge": "Best ring",
           "note": "A 15-inch Pilates ring with foam-padded handles, sold by Amazon.com.",
-          "price": "$18.24"
+          "price": "$19.99"
         },
         {
           "asin": "B002YR1YJ8",
@@ -128,7 +128,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Core Sliding Discs (Set of 2)",
           "badge": "Best for reformer-style moves",
           "note": "Sliders that mimic the carriage for lunges and planks.",
-          "price": "$16.99"
+          "price": "$10.99"
         },
         {
           "asin": "B0BQCJRL6Q",
@@ -184,21 +184,21 @@ const GUIDE: DealsGuideProps = {
           "name": "WINDFOOT Foldable Pilates Reformer with Jump Board",
           "badge": "Best budget reformer",
           "note": "A foldable home reformer with a jump board.",
-          "price": "$295.99"
+          "price": "$289.99"
         },
         {
           "asin": "B0D7M7JNFV",
           "name": "PAETA Wooden Foldable Reformer with Sitting Box",
           "badge": "Best wood reformer under $1,000",
           "note": "A wooden foldable reformer with a sitting box.",
-          "price": "$719.99"
+          "price": "$899.99"
         },
         {
           "asin": "B09HNCMTZL",
           "name": "Balanced Body Metro IQ Reformer",
           "badge": "Best for small spaces",
           "note": "Balanced Body's telescoping reformer.",
-          "price": "$2,330.00",
+          "price": "$2,524.00",
           "lowStock": true
         },
         {

@@ -82,10 +82,10 @@ const GUIDE: DealsGuideProps = {
           "price": "$32.00"
         },
         {
-          "asin": "B085DVHQ57",
-          "name": "Owala FreeSip Water Bottle (32 oz)",
+          "asin": "B0BZYCJK89",
+          "name": "Owala FreeSip Water Bottle (24 oz)",
           "badge": "Best bottle",
-          "note": "A big insulated bottle with a sip spout.",
+          "note": "An insulated bottle with a sip spout that fits a bag pocket.",
           "price": "$29.99"
         },
         {
@@ -100,7 +100,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Pilates Ring Fitness Circle (15\")",
           "badge": "Best prop",
           "note": "A 15-inch Pilates ring with foam-padded handles, sold by Amazon.com.",
-          "price": "$18.24"
+          "price": "$19.99"
         }
       ]
     },
@@ -149,7 +149,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Manduka PRO Yoga Mat (6mm)",
           "badge": "Best mat",
           "note": "Manduka's dense PRO mat.",
-          "price": "$143.99",
+          "price": "$144.00",
           "lowStock": true
         },
         {
@@ -157,7 +157,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Liforme Original Yoga Mat",
           "badge": "Best alignment mat",
           "note": "Liforme's mat with alignment markers and a bag.",
-          "price": "$165.00"
+          "price": "$164.95"
         },
         {
           "asin": "B0CNS894RH",
@@ -199,7 +199,7 @@ const GUIDE: DealsGuideProps = {
           "name": "AeroPilates Premier 701 Reformer",
           "badge": "Best home reformer",
           "note": "AeroPilates' Premier 701 for reformer workouts at home.",
-          "price": "$555.99"
+          "price": "$550.99"
         },
         {
           "asin": "B099ZJ4C25",

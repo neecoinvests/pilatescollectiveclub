@@ -22,7 +22,7 @@ export type GuideItem = {
   price: string;
   url: string;
   // "in-stock" | "low-stock" | "made-to-order" | "back-order" | "direct"
-  availability: "in-stock" | "low-stock" | "made-to-order" | "back-order" | "direct";
+  availability: "in-stock" | "low-stock" | "made-to-order" | "back-order" | "direct" | "unavailable";
   soldBy?: string;
   specs: string[];
   body: string;
@@ -83,6 +83,7 @@ const AVAILABILITY: Record<GuideItem["availability"], { label: string; schema: s
   "made-to-order": { label: "Made to order, ships after a lead time", schema: "https://schema.org/BackOrder" },
   "back-order": { label: "Back-ordered, ships at a later date", schema: "https://schema.org/BackOrder" },
   direct: { label: "Sold direct by the brand or its dealers", schema: "https://schema.org/InStock" },
+  unavailable: { label: "Currently unavailable on Amazon", schema: "https://schema.org/OutOfStock" },
 };
 
 // "$11.13 (List $19.99)" when Amazon reports a comparison price.

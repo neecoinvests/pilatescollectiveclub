@@ -79,7 +79,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Pilates Ring (15\")",
           "badge": "Best classic prop",
           "note": "A 15-inch Pilates ring.",
-          "price": "$24.99"
+          "price": "$19.99"
         },
         {
           "asin": "B010TJC4IM",
@@ -93,7 +93,7 @@ const GUIDE: DealsGuideProps = {
           "name": "THERABAND Resistance Bands Set (Beginner Kit)",
           "badge": "Best bands",
           "note": "A three-band beginner set.",
-          "price": "$11.99"
+          "price": "$13.71"
         },
         {
           "asin": "B0BZYCJK89",
@@ -107,7 +107,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Amazon Basics High-Density Foam Roller (18\")",
           "badge": "Best roller",
           "note": "A firm, compact 18-inch foam roller for post-class release that is easy to store.",
-          "price": "$17.84"
+          "price": "$15.29"
         }
       ]
     },
@@ -121,14 +121,14 @@ const GUIDE: DealsGuideProps = {
           "name": "Muezna Pilates Grip Socks (6 Pairs)",
           "badge": "Best socks",
           "note": "Six pairs of grip socks.",
-          "price": "$7.59"
+          "price": "$7.99"
         },
         {
           "asin": "B072F6QR84",
           "name": "Tucketts Toeless Grip Socks",
           "badge": "Best stylish socks",
           "note": "Toeless grip socks with a ballet look.",
-          "price": "$18.99"
+          "price": "$17.99"
         },
         {
           "asin": "B011IU43WG",
@@ -149,7 +149,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Impulse Yoga Knee Pad Cushion (1\")",
           "badge": "Best for kneeling",
           "note": "A thick cushion for kneeling work.",
-          "price": "$20.49"
+          "price": "$19.99"
         }
       ]
     },
@@ -163,21 +163,21 @@ const GUIDE: DealsGuideProps = {
           "name": "Kitsch Large Claw Clips",
           "badge": "Best quick gift",
           "note": "Large claw clips that keep hair off the neck in class.",
-          "price": "$11.87"
+          "price": "$11.99"
         },
         {
           "asin": "B0092MG5JW",
           "name": "Dr Teal's Relax & Relief Epsom Salt Soak",
           "badge": "Best treat",
           "note": "A eucalyptus and spearmint Epsom salt soak for after class.",
-          "price": "$5.87"
+          "price": "$6.99"
         },
         {
           "asin": "B0964G1N18",
           "name": "Gaiam Core Sliding Discs (Set of 2)",
           "badge": "Best for home",
           "note": "Sliding discs for core work on any floor.",
-          "price": "$16.99"
+          "price": "$10.99"
         }
       ]
     }
