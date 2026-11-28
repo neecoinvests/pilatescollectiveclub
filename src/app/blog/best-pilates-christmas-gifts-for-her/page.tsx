@@ -124,10 +124,10 @@ const GUIDE: DealsGuideProps = {
           "price": "$66.00"
         },
         {
-          "asin": "B0FXN378H8",
-          "name": "Varley Freesoft Piped Full Leggings",
+          "asin": "B08M8ZTKJS",
+          "name": "Lululemon Align High-Rise Pant 25\"",
           "badge": "Best premium leggings",
-          "note": "Varley's Freesoft full-length leggings.",
+          "note": "High-rise leggings with a flat waistband, a reformer-studio favorite. Sold on Amazon by a reseller, not by Lululemon.",
           "price": "$98.00"
         },
         {
