@@ -366,6 +366,27 @@ export const XMAS_ITEMS = {
     body: "A roomy 40-liter duffel with a vented pocket for wet kit. A top-two seller in its category when we checked.",
     pros: ["Vented pocket", "40 liters"], cons: ["Plain looks"],
   },
+  ultraFitCircle: {
+    id: "balanced-body-ultra-fit-circle", name: "Balanced Body Ultra-Fit Circle, 15 inch", brand: "Balanced Body", price: "$35.00", url: amz("B002YQW3IU"),
+    availability: "in-stock", soldBy: "Balanced Body Inc.",
+    specs: ["15 inch Pilates ring", "Soft rubberized shell over a flexible plastic circle", "Padded handles inside and outside the ring", "Use on the mat or on a reformer"],
+    body: "The Pilates ring from the brand that builds studio reformers. It adds resistance to inner-thigh, arm and core work, and it is the prop most mat classes use.",
+    pros: ["From a studio equipment brand", "Works for beginners and regulars"], cons: ["Lighter resistance than a steel ring"],
+  },
+  proBodyBall: {
+    id: "probody-pilates-ball", name: "ProBody Pilates Ball, 9 inch", brand: "ProBody Pilates", price: "$13.95", url: amz("B010TJC4IM"),
+    availability: "in-stock", soldBy: "ProBody Pilates",
+    specs: ["9 inch small exercise ball", "Anti-burst, latex-free PVC", "Used between the knees, behind the back or under the feet"],
+    body: "The small squishy ball from mat and reformer classes. It makes core work harder for very little money.",
+    pros: ["Tiny price", "Packs flat when deflated"], cons: ["Needs inflating"],
+  },
+  optpRoller: {
+    id: "optp-pro-roller-36", name: "OPTP PRO-Roller Standard Density Foam Roller, 36 inch", brand: "OPTP", price: "$62.99", url: amz("B002C9EX14"),
+    availability: "in-stock", soldBy: "OPTP",
+    specs: ["36 x 6 inches", "Closed-cell, heat-molded EVA foam", "Standard density", "For massage as well as Pilates balance and stability exercises"],
+    body: "The full-length roller Pilates studios use. Long enough to lie on lengthwise, which a short travel roller is not.",
+    pros: ["Full length for spine work", "Built for heavy use"], cons: ["Takes up space"],
+  },
 } satisfies Record<string, Base>;
 
 export type XmasKey = keyof typeof XMAS_ITEMS;

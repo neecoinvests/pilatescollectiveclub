@@ -27,17 +27,17 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Christmas 2026",
   eyebrowAccent: "Fitness Gifts",
   h1: "Best Christmas Gifts",
-  h1Accent: "for Fitness Lovers (2026): 16 Picks",
+  h1Accent: "for Fitness Lovers (2026): 19 Picks",
   readTime: "12 min read",
   updatedLabel: `Prices checked ${GIFTS_CHECKED}`,
   datePublished: GIFTS_CHECKED_ISO,
   dateModified: GIFTS_CHECKED_ISO,
   heroImage: HERO,
   heroAlt: "A modern studio with a row of reformers",
-  heroCaption: "Recovery · Training gear · Tech · Hydration",
+  heroCaption: "Recovery · Training gear · Tech · Hydration · Pilates",
   intro: [
     "Fitness people are easy to buy for once you stop guessing at clothes sizes. The gifts that land are the ones that get used every week: something that helps them recover, something that makes training at home easier, or a better version of a thing they already carry to class.",
-    "Below are 16 gifts from $14.95 to $549.99, from Therabody, BowFlex, Bala, Fitbit, Apple, Shokz, Stanley and Owala. Every one was in stock on Amazon when we checked, and we favored the best sellers in each category.",
+    "Below are 19 gifts from $13.95 to $549.99, from Therabody, BowFlex, Bala, Fitbit, Apple, Shokz, Stanley and Owala, with a section of Pilates gifts for the reformer and mat regulars. Every one was in stock on Amazon when we checked, and we favored the best sellers in each category.",
   ],
   quickPicks: [
     { label: "Best overall gift", itemId: "theragun-relief" },
@@ -114,6 +114,18 @@ const GUIDE: EquipmentGuideProps = {
         xmas("blenderBottleSteel", "Best Shaker"),
       ],
     },
+    {
+      kind: "products",
+      id: "pilates",
+      eyebrow: "For the Pilates fan",
+      heading: "Gifts for the Pilates fan",
+      intro: "Pilates kit is small, useful and easy to wrap. If they have a reformer or mat class in their week, start here.",
+      items: [
+        xmas("ultraFitCircle", "Best Pilates Prop"),
+        gift("taviSocks", { badge: "Best Grip Socks" }),
+        xmas("proBodyBall", "Best Pilates Stocking Stuffer"),
+      ],
+    },
   ],
   faqs: [
     { q: "What is a good Christmas gift for someone who loves fitness?", a: `A recovery tool is the safest choice. The Theragun Relief (regular price $159.99) suits almost anyone, and a TriggerPoint Grid foam roller does a similar job for under $40. For a bigger gift, BowFlex 552 adjustable dumbbells replace 15 pairs of weights.` },
@@ -124,7 +136,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Are these prices final?", a: `They are the regular Amazon prices we checked on ${GIFTS_CHECKED}. Many of these gifts are discounted through Cyber Monday (November 30), so you may see a lower price on Amazon. Prices change often, so check the listing before you buy.` },
   ],
   related: [
-    { title: "Fitness Christmas Gifts Under $50", excerpt: "21 useful gifts from $8 to $50.", href: "/blog/best-fitness-christmas-gifts-under-50", imageUrl: "/pictures/stitch-studio-shelf-props.png", category: "Gifts", readTime: "10 min read" },
+    { title: "Fitness Christmas Gifts Under $50", excerpt: "24 useful gifts from $8 to $50.", href: "/blog/best-fitness-christmas-gifts-under-50", imageUrl: "/pictures/stitch-studio-shelf-props.png", category: "Gifts", readTime: "10 min read" },
     { title: "Christmas Gifts for Runners", excerpt: "Watches, belts, socks and recovery gear.", href: "/blog/best-christmas-gifts-for-runners", imageUrl: "/pictures/stitch-water-towel-bench.png", category: "Gifts", readTime: "10 min read" },
     { title: "Fitness Tech Christmas Gifts", excerpt: "Apple Watch, Garmin, Oura, WHOOP and earbuds compared.", href: "/blog/fitness-tech-christmas-gifts-for-pilates-lovers", imageUrl: "/pictures/stitch-pilates-essentials-logbook.png", category: "Gifts", readTime: "10 min read" },
     { title: "Luxury Recovery Christmas Gifts", excerpt: "Normatec, JetBoots, Theragun and more.", href: "/blog/luxury-recovery-christmas-gifts-for-pilates", imageUrl: "/pictures/stitch-studio-bench-towels.png", category: "Gifts", readTime: "10 min read" },

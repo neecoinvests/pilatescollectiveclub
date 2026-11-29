@@ -128,7 +128,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
   },
   {
     title: "Best Fitness Christmas Gifts Under $50 (2026)",
-    excerpt: "21 practical gifts from $8 to $50 for stockings and Secret Santa.",
+    excerpt: "24 practical gifts from $8 to $50 for stockings and Secret Santa.",
     href: "/blog/best-fitness-christmas-gifts-under-50",
     category: "Guide",
     readTime: "11 min",
