@@ -52,8 +52,11 @@ export default function DealBanner() {
           {/* Wide screens: the full line. Phones: a short line that still gives the end date. */}
           <b className="pcc-deal-banner-extra">Black Friday and Cyber Monday deals are live on Amazon</b>
           <span className="pcc-deal-banner-extra"> through Cyber Monday, November 30</span>
-          <b className="pcc-deal-banner-short">Deals run through Cyber Monday, Nov 30</b>
-          <u>See the deals →</u>
+          <b className="pcc-deal-banner-short">Deals end Cyber Monday, Nov 30</b>
+          <u>
+            <span className="pcc-deal-banner-extra">See the deals →</span>
+            <span className="pcc-deal-banner-short">Shop →</span>
+          </u>
         </Link>
         <button type="button" onClick={close} aria-label="Close the Black Friday banner">
           ×

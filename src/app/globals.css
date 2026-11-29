@@ -211,10 +211,13 @@
   .r-deal a b { font-weight: 700; }
   .r-deal a u { text-underline-offset: 3px; margin-left: 8px; white-space: nowrap; color: var(--gold); }
   @media (max-width: 760px) {
-    .r-deal-in { min-height: 44px; }
-    .r-deal a { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; min-height: 44px; padding: 0; }
-    .r-deal button { min-width: 44px; min-height: 44px; }
+    /* Phones: one line, text on the left, close button on the right edge. */
+    .r-deal-in { min-height: 44px; justify-content: space-between; gap: 4px; padding-right: 4px; }
+    .r-deal a { display: flex; align-items: center; justify-content: flex-start; gap: 10px; min-height: 44px; min-width: 0; padding: 0; white-space: nowrap; font-size: 12.5px; letter-spacing: 0.01em; }
+    .r-deal a u { margin-left: 0; text-decoration: none; font-weight: 700; }
+    .r-deal button { min-width: 44px; min-height: 44px; opacity: 0.7; }
   }
+  @media (max-width: 350px) { .r-deal a { font-size: 11.5px; gap: 8px; } }
   .r-deal button { background: none; border: 0; color: var(--off-white); cursor: pointer; font-size: 18px; line-height: 1; padding: 8px 10px; flex-shrink: 0; }
 
   /* Hero */
