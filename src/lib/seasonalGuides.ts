@@ -44,4 +44,9 @@ export const XMAS_GUIDES: SeasonalGuide[] = [
   { href: "/blog/pilates-secret-santa-christmas-gifts", title: "Pilates Secret Santa Christmas Gifts", excerpt: "Crowd-pleasing Pilates gifts under $30 for office and studio swaps.", imageUrl: "/pictures/stitch-studio-shelf-props.png", group: "Christmas" },
   { href: "/blog/best-pilates-christmas-gifts-for-her", title: "Pilates Christmas Gifts for Her", excerpt: "Thoughtful gifts for the woman who lives in her grip socks.", imageUrl: "/pictures/stitch-retail-activewear.png", group: "Christmas" },
   { href: "/blog/reformer-pilates-christmas-gifts", title: "Reformer Pilates Christmas Gifts", excerpt: "From grip socks to a home reformer, gifts for reformer regulars.", imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png", group: "Christmas" },
+  { href: "/blog/best-christmas-gifts-for-fitness-lovers", title: "Christmas Gifts for Fitness Lovers", excerpt: "Massage guns, dumbbells, trackers and bottles they will use.", imageUrl: "/pictures/stitch-studio-modern-row.png", group: "Christmas" },
+  { href: "/blog/best-christmas-gifts-for-yoga-lovers", title: "Christmas Gifts for Yoga Lovers", excerpt: "Mats, props and wind-down gifts from $10 to $399.", imageUrl: "/pictures/stitch-mat-setup-beige.png", group: "Christmas" },
+  { href: "/blog/best-christmas-gifts-for-runners", title: "Christmas Gifts for Runners", excerpt: "Watches, belts, socks and recovery gear.", imageUrl: "/pictures/stitch-water-towel-bench.png", group: "Christmas" },
+  { href: "/blog/best-self-care-christmas-gifts", title: "Self-Care Christmas Gifts", excerpt: "Sleep, bath and massage gifts for a slower December.", imageUrl: "/pictures/stitch-studio-bench-towels.png", group: "Christmas" },
+  { href: "/blog/best-fitness-christmas-gifts-under-50", title: "Fitness Christmas Gifts Under $50", excerpt: "21 useful gifts from $8 to $50.", imageUrl: "/pictures/stitch-studio-shelf-props.png", group: "Christmas" },
 ];

@@ -255,6 +255,11 @@ export const SHOP_CATEGORIES: MenuTab[] = [
           { label: "Home Machine Gifts", href: "/blog/best-home-workout-machine-christmas-gift" },
           { label: "Lagree Micro Gift", href: "/blog/lagree-micro-christmas-gift" },
           { label: "Gifts Over $500", href: "/blog/pilates-christmas-gifts-over-500" },
+          { label: "Gifts for Fitness Lovers", href: "/blog/best-christmas-gifts-for-fitness-lovers" },
+          { label: "Gifts for Yoga Lovers", href: "/blog/best-christmas-gifts-for-yoga-lovers" },
+          { label: "Gifts for Runners", href: "/blog/best-christmas-gifts-for-runners" },
+          { label: "Self-Care Gifts", href: "/blog/best-self-care-christmas-gifts" },
+          { label: "Fitness Gifts Under $50", href: "/blog/best-fitness-christmas-gifts-under-50" },
         ],
       },
       {
