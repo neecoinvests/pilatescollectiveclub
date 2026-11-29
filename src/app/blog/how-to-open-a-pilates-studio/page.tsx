@@ -243,6 +243,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Is a Pilates studio profitable?", a: "It can be, and the math is transparent. Revenue is capped by stations, class slots and price, so profit turns on occupancy and on rent as a share of revenue. The two common failures are a lease too big for the client base you can build in year one, and introductory offers so cheap that clients never convert to full price." },
   ],
   related: [
+    { title: "Pilates Studio Equipment List", excerpt: "Everything a new studio needs, from reformers to cleaning supplies.", href: "/blog/pilates-studio-equipment-list", imageUrl: "/pictures/stitch-reformer-row-studio.png", category: "Guide", readTime: "16 min read" },
     { title: "Pilates Studio Equipment Cost Breakdown", excerpt: "Itemized budgets for small, medium and large studios.", href: "/blog/pilates-studio-equipment-cost-breakdown", imageUrl: "/pictures/stitch-reformers-aerial-row.png", category: "Guide", readTime: "12 min read" },
     { title: "Commercial vs Home Pilates Reformer", excerpt: "What the commercial tier actually buys you.", href: "/blog/commercial-vs-home-pilates-reformer", imageUrl: "/pictures/stitch-reformer-spring-detail.png", category: "Equipment", readTime: "11 min read" },
     { title: "Best Pilates Reformer Under $5,000", excerpt: "Studio Reformer, Rialto, Allegro Stretch and SPX compared.", href: "/blog/best-pilates-reformer-under-5000", imageUrl: "/pictures/stitch-reformer-row-studio.png", category: "Equipment", readTime: "15 min read" },

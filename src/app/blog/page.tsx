@@ -575,6 +575,22 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-reformer-spring-detail.png",
   },
   {
+    title: "Pilates Studio Equipment List (2026): Everything You Need to Open",
+    excerpt: "Reformers, apparatus, props, sound, mirrors, front desk, lockers and cleaning supplies for a new studio, with Amazon prices.",
+    href: "/blog/pilates-studio-equipment-list",
+    category: "Guide",
+    readTime: "16 min",
+    imageUrl: "/pictures/stitch-reformer-row-studio.png",
+  },
+  {
+    title: "Lagree Studio Equipment List (2026): Everything You Need to Open",
+    excerpt: "How Lagree machines are bought, plus the sound, timers, props, front desk and cleaning kit a new studio needs.",
+    href: "/blog/lagree-studio-equipment-list",
+    category: "Guide",
+    readTime: "14 min",
+    imageUrl: "/pictures/stitch-studio-modern-row.png",
+  },
+  {
     title: "How to Open a Pilates Studio (2026)",
     excerpt: "A studio is a property business with an equipment problem attached. Premises, licensing, insurance and the numbers that decide it.",
     href: "/blog/how-to-open-a-pilates-studio",

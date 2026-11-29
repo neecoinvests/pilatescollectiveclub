@@ -461,6 +461,8 @@ const JOURNAL_TABS: MenuTab[] = [
           { label: "Become an Instructor", href: b("how-to-become-a-pilates-instructor") },
           { label: "Open a Pilates Studio", href: b("how-to-open-a-pilates-studio") },
           { label: "Studio Equipment Costs", href: b("pilates-studio-equipment-cost-breakdown") },
+          { label: "Pilates Studio Equipment List", href: b("pilates-studio-equipment-list") },
+          { label: "Lagree Studio Equipment List", href: b("lagree-studio-equipment-list") },
           { label: "Home Studio Setup", href: b("home-pilates-studio-setup") },
         ],
       },
