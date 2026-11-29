@@ -53,7 +53,10 @@ for (const m of blogIndex.matchAll(/\{\s*title:[\s\S]*?href:\s*"([^"]+)"[\s\S]*?
 const items = [];
 for (const rel of walk(APP)) {
   if (SKIP.some((re) => re.test(rel))) continue;
-  const src = fs.readFileSync(path.join(APP, rel, "page.tsx"), "utf8");
+  let src = fs.readFileSync(path.join(APP, rel, "page.tsx"), "utf8");
+  // A page may re-export metadata from a sibling file (`import X, { metadata as m } from "./content"`): read it there.
+  const sibling = src.match(/metadata\s+as\s+\w+\s*\}\s*from\s*"\.\/([\w-]+)"/);
+  if (sibling) src = fs.readFileSync(path.join(APP, rel, `${sibling[1]}.tsx`), "utf8");
   const block = metadataBlock(src);
   if (!block) continue;
   if (/robots\s*:\s*\{[^}]*index\s*:\s*false/.test(block)) continue;
