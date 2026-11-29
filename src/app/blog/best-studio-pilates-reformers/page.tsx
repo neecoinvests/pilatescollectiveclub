@@ -9,6 +9,7 @@ import ProductCard from "@/components/ProductCard";
 import ArticleCard from "@/components/ArticleCard";
 import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
+import PartnerBrandEntry from "@/components/PartnerBrandEntry";
 
 export const metadata: Metadata = {
   title: "Best Studio Pilates Reformers (2026): Commercial Grade Guide",
@@ -239,6 +240,37 @@ const jsonLd = {
 
 const QP_NOTES = ["Align's professional spring system, sold on Amazon", "Best for small spaces and city apartments", "Best wood-frame foldable studio-grade reformer", "Best for serious multi-machine home studios", "The most complete apparatus in this guide"];
 
+const PARTNER_ENTRY = (
+  <div id="the-core-collab" className="scroll-mt-28">
+    <PartnerBrandEntry
+      variant="machine"
+      brandName="The Core Collab Queen Studio Pilates Reformer"
+      sponsorName="The Core Collab"
+      logoSrc="/pictures/partners/the-core-collab-logo.png"
+      imageSrc="/pictures/partners/the-core-collab-queen-studio.webp"
+      imageAlt="The Core Collab Queen Studio Pilates Reformer with white frame and black upholstery"
+      imagePosition="center 80%"
+      details={[
+        { label: "Machine", value: "The Core Collab Queen Studio Pilates Reformer" },
+        { label: "Best for", value: "Studios running back-to-back classes" },
+        { label: "Sold", value: "Direct from The Core Collab" },
+        { label: "Price", value: "$2,999 per bed, with payment plans available" },
+      ]}
+      description="The Core Collab Queen Studio Pilates Reformer is the brand's commercial reformer, built for back-to-back studio classes. It has six springs and an aluminum frame, and it is sold direct by The Core Collab through its US store."
+      pointsHeading="Key product features"
+      points={[
+        "Six springs and an aluminum frame, built for back-to-back studio classes",
+        "10-year commercial frame warranty and 2-year warranty on moving parts, according to the brand",
+        "Servicing nationwide, according to the brand",
+        "Payment plans available",
+      ]}
+      ctaLabel="Visit The Core Collab →"
+      ctaHref="https://thecorecollabusa.com/collections/commercial-pilates-reformer?utm_source=pilatescollectiveclub&utm_medium=referral&utm_campaign=best-studio-reformers"
+      sourceNote="Details from The Core Collab."
+    />
+  </div>
+);
+
 export default function BestStudioReformersPage() {
   return (
     <>
@@ -291,6 +323,8 @@ export default function BestStudioReformersPage() {
                 </p>
               </div>
             </div>
+
+            <div className="mb-16" data-partner-entry>{PARTNER_ENTRY}</div>
 
             {/* What makes these machines different */}
             <div className="mb-16">

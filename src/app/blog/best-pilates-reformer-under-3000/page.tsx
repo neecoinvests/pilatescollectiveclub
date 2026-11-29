@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import EquipmentGuide, { type EquipmentGuideProps } from "@/components/EquipmentGuide";
 import { item, PRICES_CHECKED, PRICES_CHECKED_ISO } from "@/lib/reformerCatalog";
+import PartnerBrandEntry from "@/components/PartnerBrandEntry";
 
 const SLUG = "best-pilates-reformer-under-3000";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
@@ -17,6 +18,34 @@ export const metadata: Metadata = {
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
+
+const PARTNER_ENTRY = (
+  <div id="the-core-collab" className="scroll-mt-28">
+    <PartnerBrandEntry
+      variant="brand"
+      brandName="The Core Collab"
+      logoSrc="/pictures/partners/the-core-collab-logo.png"
+      imageSrc="/pictures/partners/the-core-collab-queen-studio.webp"
+      imageAlt="The Core Collab Queen Studio Pilates Reformer with white frame and black upholstery"
+      imagePosition="center 80%"
+      details={[
+        { label: "Under $3,000", value: "The Core Collab Eco Foldable Pilates Reformer ($2,399) and The Core Collab Queen Studio Pilates Reformer ($2,999)" },
+        { label: "Best for", value: "Home practitioners who want a spring reformer bought direct from the maker" },
+        { label: "Sold", value: "Direct from The Core Collab" },
+      ]}
+      description="The Core Collab sells two reformers under $3,000 through its own US store. The Core Collab Eco Foldable Pilates Reformer is built from FSC solid oak and folds for storage. The Core Collab Queen Studio Pilates Reformer is the brand's studio-grade machine, with six springs."
+      pointsHeading="Key selling points"
+      points={[
+        "The Core Collab Eco Foldable Pilates Reformer: $2,399, FSC solid oak, folds for storage",
+        "The Core Collab Queen Studio Pilates Reformer: $2,999, studio-grade, six springs",
+        "Every Core Collab reformer carries a 10-year frame warranty, according to the brand",
+      ]}
+      ctaLabel="Visit The Core Collab →"
+      ctaHref="https://thecorecollabusa.com/collections/pilates-reformers?utm_source=pilatescollectiveclub&utm_medium=referral&utm_campaign=best-reformer-under-3000"
+      sourceNote="Details from The Core Collab."
+    />
+  </div>
+);
 
 const GUIDE: EquipmentGuideProps = {
   slug: SLUG,
@@ -176,5 +205,5 @@ const GUIDE: EquipmentGuideProps = {
 };
 
 export default function Page() {
-  return <EquipmentGuide {...GUIDE} />;
+  return <EquipmentGuide {...GUIDE} partnerEntry={PARTNER_ENTRY} />;
 }

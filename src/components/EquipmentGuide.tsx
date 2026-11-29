@@ -70,6 +70,8 @@ export type EquipmentGuideProps = {
   sources?: { label: string; url: string }[];
   ctaTitle?: string;
   ctaSubtitle?: string;
+  /** Paid partner card, shown after the quick picks and before the first section. */
+  partnerEntry?: React.ReactNode;
 };
 
 const SITE = "https://pilatescollectiveclub.com";
@@ -268,6 +270,8 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
               <QuickPicks className="mb-6 mt-4" picks={sortedPicks.map((x) => ({ name: x.it.name, price: x.it.price, url: x.it.url, note: dealLabel(x.it) ? `${dealLabel(x.it)} · ${x.label}` : x.label }))} />
             )}
             <AffiliateNote className={picks.length > 0 ? "mb-16" : "mb-10 mt-4"}>Some links on this page are affiliate links: we earn a small commission on qualifying purchases at no extra cost to you. Specifications are taken from each product&apos;s listing or the manufacturer, not from our own testing. Prices were checked live on Amazon on the date above and change often.</AffiliateNote>
+
+            {props.partnerEntry && <div className="mb-16" data-partner-entry>{props.partnerEntry}</div>}
 
             {props.blocks.map((b, bi) => {
               switch (b.kind) {
