@@ -263,6 +263,7 @@ const PARTNER_ENTRY = (
         "10-year commercial frame warranty and 2-year warranty on moving parts, according to the brand",
         "Servicing nationwide, according to the brand",
         "Payment plans available",
+        "Also makes The Core Collab Sculptformer ($8,499), its Lagree-style studio machine, with white-glove delivery and installation included.",
       ]}
       ctaLabel="Visit The Core Collab →"
       ctaHref="https://thecorecollabusa.com/collections/commercial-pilates-reformer?utm_source=pilatescollectiveclub&utm_medium=referral&utm_campaign=best-studio-reformers"

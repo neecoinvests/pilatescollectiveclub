@@ -25,9 +25,9 @@ export const PARTNER_ENTRY = (
       variant="brand"
       brandName="The Core Collab"
       logoSrc="/pictures/partners/the-core-collab-logo.png"
-      imageSrc="/pictures/partners/the-core-collab-queen-studio.webp"
-      imageAlt="The Core Collab Queen Studio Pilates Reformer with white frame and black upholstery"
-      imagePosition="center 80%"
+      imageSrc="/pictures/partners/the-core-collab-eco-foldable.webp"
+      imageAlt="The Core Collab Eco Foldable Pilates Reformer in solid oak with cream upholstery, shown with its sitting box and jumpboard"
+      imagePosition="center 62%"
       details={[
         { label: "Under $3,000", value: "The Core Collab Eco Foldable Pilates Reformer ($2,399) and The Core Collab Queen Studio Pilates Reformer ($2,999)" },
         { label: "Best for", value: "Home practitioners who want a spring reformer bought direct from the maker" },
