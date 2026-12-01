@@ -454,7 +454,8 @@ export default function Home() {
         </section>
 
         {/* Featured Story */}
-        <FeaturedRotator items={FEATURED_ITEMS} lead={<p>Featured</p>} />
+        {/* Twelve cards at most: a longer pinned row takes too much scrolling to get past. */}
+        <FeaturedRotator items={FEATURED_ITEMS.slice(0, 12)} lead={<p>Featured</p>} />
 
         {/* Equipment */}
         <section id="equipment" className="r-s r-s-flush">

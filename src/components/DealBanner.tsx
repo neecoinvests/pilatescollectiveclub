@@ -27,9 +27,12 @@ const isOpen = () => {
     return true; // storage blocked (private mode): show the bar
   }
 };
-// Static HTML is built before the end date, so the bar is in the page; the
-// browser then applies the expiry and the visitor's choice.
-const isOpenOnServer = () => Date.now() < DEALS_END;
+// The value React uses while hydrating must match the built HTML, which always contains the
+// bar (pages are built before the end date). Returning the clock here would differ from that
+// HTML once the end date passes, and the resulting hydration error makes React rebuild the
+// whole document and drop the classes on <html>. So: always open at hydration, then the
+// browser applies the expiry and the visitor's choice straight after.
+const isOpenOnServer = () => true;
 
 function close() {
   closedThisVisit = true;
