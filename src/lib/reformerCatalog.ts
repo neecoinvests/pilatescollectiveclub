@@ -19,8 +19,8 @@ export const CATALOG = {
     body: "Align-Pilates' home reformer uses the same springs as the brand's professional machines and an 8-wheel PU carriage that Align describes as its quietest, lowest-maintenance ride. It stacks for storage, and optional leg extensions lift it to a standard studio bed height.",
   },
   metroIQ: {
-    id: "balanced-body-metro-iq", name: "Balanced Body Metro IQ Reformer (Wheelbarrow Wheels)", brand: "Balanced Body", price: "$2,524.00", url: amz("B09HNCMTZL"),
-    availability: "low-stock", soldBy: "Balanced Body",
+    id: "balanced-body-metro-iq", name: "Balanced Body Metro IQ Reformer (Wheelbarrow Wheels)", brand: "Balanced Body", price: "$2,330.00", url: amz("B09HNCMTZL"),
+    availability: "made-to-order", soldBy: "Balanced Body",
     specs: ["Patented telescoping frame: 98\" in use, 62\" for storage", "8-wheel carriage system", "5 Balanced Body Signature Springs", "4-position footbar with 9\" of adjustment", "3-position headrest; 5.5\" non-slip standing platform", "85 lb"],
     body: "Balanced Body's answer to small homes. The patented telescoping frame shortens from 98 inches to 62 inches so the machine slides under a bed, yet it keeps the brand's five Signature Springs and an 8-wheel carriage.",
   },

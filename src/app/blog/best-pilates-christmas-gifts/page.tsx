@@ -10,6 +10,7 @@ import ArticleCard from "@/components/ArticleCard";
 import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
+import ChristmasHub from "@/components/ChristmasHub";
 export const metadata: Metadata = {
   title: "Best Pilates Christmas Gifts (2026)",
   description: "The best pilates Christmas gifts for 2026, from Lululemon and Alo to Manduka and Theragun. Curated picks at every budget for the pilates lover on your list.",
@@ -210,6 +211,8 @@ export default function Page() {
           {/* Quick picks table */}
           <QuickPicks className="mb-6" picks={PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))} />
           <AffiliateNote className="mb-14" />
+
+          <ChristmasHub currentSlug="best-pilates-christmas-gifts" intro="This page covers gifts for Pilates lovers. For a tighter budget, a particular person or a bigger present, start with one of these." />
 
           <div style={{ display: "flex", flexDirection: "column", gap: "52px" }}>
             {PRODUCTS.map((p) => (

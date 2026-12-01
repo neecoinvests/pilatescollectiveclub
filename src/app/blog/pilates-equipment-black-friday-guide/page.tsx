@@ -42,7 +42,7 @@ const jsonLd = {
       "description": "A buyer's guide to Pilates equipment in the Black Friday window: which categories discount and which do not, how to judge a claimed saving, and the published list prices to measure against.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-equipment-black-friday-guide",
       "datePublished": "2026-09-16",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-01",
       "image": { "@type": "ImageObject", "url": "https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png", "width": 1200, "height": 630 },
       "author": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" },
       "publisher": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" },
@@ -71,8 +71,8 @@ const jsonLd = {
 const REFORMER_BASELINE = [
   { item: "WINDFOOT Foldable Reformer w/ Jump Board", tier: "Budget spring (generic brand)", price: "$295.99", now: "$289.99" },
   { item: "DWKWE Foldable Reformer, 88\"", tier: "Budget spring (generic brand)", price: "$284.99", now: "$339.99" },
-  { item: "PAETA 86\" Foldable Reformer (piano-wire springs)", tier: "Budget spring (generic brand)", price: "$439.99", now: "$398.99 · Cyber Monday Deal, 20% off" },
-  { item: "PAETA Wooden Foldable Reformer w/ Sitting Box", tier: "Budget spring (generic brand)", price: "$699.98", now: "$664.98 · Cyber Monday Deal, 26% off" },
+  { item: "PAETA 86\" Foldable Reformer (piano-wire springs)", tier: "Budget spring (generic brand)", price: "$439.99", now: "$398.99 (event deal, 20% off)" },
+  { item: "PAETA Wooden Foldable Reformer w/ Sitting Box", tier: "Budget spring (generic brand)", price: "$699.98", now: "$664.98 (event deal, 26% off)" },
   { item: "AeroPilates Pro XP 557", tier: "Consumer (cord-based)", price: "$1,329.99", now: "$1,329.99" },
   { item: "Balanced Body Metro IQ", tier: "Studio standard", price: "$2,330", now: "$2,524" },
   { item: "PersonalHour Janet La Force Plus", tier: "Studio standard", price: "$2,555", now: "$2,555" },
@@ -97,12 +97,12 @@ const APPARATUS_BASELINE = [
 ];
 
 const REFORMERS = [
-  { name: "PAETA 86\" Foldable Reformer (Piano Wire Springs)", description: "Genuine piano-wire spring resistance, a 500 lb weight capacity, and folds for storage: a real spring reformer under $500. Like the other budget entries here, PAETA is a generic brand without an established reputation among instructors, so treat the low price as buying real springs plus brand-risk, not as a discount on an established machine.", price: "$398.99 (List $499.99)", affiliateUrl: "https://www.amazon.com/dp/B0DFXQX3XV?tag=pilatescollective-20" },
+  { name: "PAETA 86\" Foldable Reformer (Piano Wire Springs)", description: "Genuine piano-wire spring resistance, a 500 lb weight capacity, and folds for storage: a real spring reformer under $500. Like the other budget entries here, PAETA is a generic brand without an established reputation among instructors, so treat the low price as buying real springs plus brand-risk, not as a discount on an established machine.", price: "$419.99 (List $499.99)", affiliateUrl: "https://www.amazon.com/dp/B0DFXQX3XV?tag=pilatescollective-20" },
 ];
 
 const PRODUCTS = [
-  { name: "TriggerPoint GRID 2.0 Foam Roller", description: "Recovery gear discounts reliably because it is a crowded marketplace category with little brand loyalty. A dense roller covers most of what a recovery routine needs and never wears out. This listing is the roller only: massage balls are sold separately if you want both.", price: "$63.74 (List $74.99)", affiliateUrl: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20" },
-  { name: "Muezna Pilates Grip Socks, 6-Pair", description: "Required by most studios, easily forgotten, and a category where a multipack in a sale is straightforwardly better value than buying pairs through the year. Sizing runs small on many brands, so read the chart rather than ordering your shoe size.", price: "$6.79 (List $7.99)", affiliateUrl: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20" },
+  { name: "TriggerPoint GRID 2.0 Foam Roller", description: "Recovery gear discounts reliably because it is a crowded marketplace category with little brand loyalty. A dense roller covers most of what a recovery routine needs and never wears out. This listing is the roller only: massage balls are sold separately if you want both.", price: "$74.99", affiliateUrl: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20" },
+  { name: "Muezna Pilates Grip Socks, 6-Pair", description: "Required by most studios, easily forgotten, and a category where a multipack in a sale is straightforwardly better value than buying pairs through the year. Sizing runs small on many brands, so read the chart rather than ordering your shoe size.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20" },
 ];
 
 function BaselineTable({ rows }: { rows: { item: string; tier: string; price: string; now: string }[] }) {
@@ -115,7 +115,7 @@ function BaselineTable({ rows }: { rows: { item: string; tier: string; price: st
               <th style={{ textAlign: "left", padding: "12px 16px", fontWeight: 600, color: "#0a0a0a", whiteSpace: "nowrap" }}>Model</th>
               <th style={{ textAlign: "left", padding: "12px 12px", fontWeight: 600, color: "#0a0a0a", whiteSpace: "nowrap" }}>Tier</th>
               <th style={{ textAlign: "right", padding: "12px 12px", fontWeight: 600, color: "#0a0a0a", whiteSpace: "nowrap" }}>September</th>
-              <th style={{ textAlign: "right", padding: "12px 16px", fontWeight: 600, color: "#0a0a0a", whiteSpace: "nowrap" }}>November 19</th>
+              <th style={{ textAlign: "right", padding: "12px 16px", fontWeight: 600, color: "#0a0a0a", whiteSpace: "nowrap" }}>During the sale</th>
             </tr>
           </thead>
           <tbody>
@@ -124,7 +124,7 @@ function BaselineTable({ rows }: { rows: { item: string; tier: string; price: st
                 <td style={{ padding: "12px 16px", color: "#3a3530" }}>{r.item}</td>
                 <td style={{ padding: "12px 12px", color: "#6f6964", whiteSpace: "nowrap" }}>{r.tier}</td>
                 <td style={{ padding: "12px 12px", textAlign: "right", color: "#6f6964", whiteSpace: "nowrap" }}>{r.price}</td>
-                <td style={{ padding: "12px 16px", textAlign: "right", color: /Deal/.test(r.now) ? "#0a0a0a" : "#0a0a0a", fontWeight: /Deal/.test(r.now) ? 600 : 400 }}>{r.now}</td>
+                <td style={{ padding: "12px 16px", textAlign: "right", color: /deal/.test(r.now) ? "#0a0a0a" : "#0a0a0a", fontWeight: /deal/.test(r.now) ? 600 : 400 }}>{r.now}</td>
               </tr>
             ))}
           </tbody>
@@ -134,7 +134,7 @@ function BaselineTable({ rows }: { rows: { item: string; tier: string; price: st
   );
 }
 
-const QP_NOTES = ["Cyber Monday Deal · recovery gear that discounts reliably", "Cyber Monday Deal · grip socks required by most studios"];
+const QP_NOTES = ["Recovery gear that discounts reliably", "Grip socks required by most studios"];
 
 const ITEM_LIST = productItemList("Quick picks: Pilates Equipment Black Friday and Cyber Monday Guide (2026): Sale Picks", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
@@ -155,7 +155,7 @@ export default function PilatesEquipmentBlackFridayGuidePage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates Equipment<br /><span style={{ color: "#a98a5f" }}>Black Friday and Cyber Monday Guide</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated November 19, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated December 1, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -187,12 +187,12 @@ export default function PilatesEquipmentBlackFridayGuidePage() {
             </div>
 
             <div className="mb-14 mt-4 rounded-2xl p-7" style={{ backgroundColor: "#fff4f1", border: "1px solid #ddd6cc" }}>
-              <p className="text-[12.5px] font-bold mb-3" style={{ color: "#0a0a0a" }}>Live deal status</p>
+              <p className="text-[12.5px] font-bold mb-3" style={{ color: "#0a0a0a" }}>What happened in the 2026 sale</p>
               <p className="text-base leading-relaxed mb-3" style={{ color: "#3a3530" }}>
-                <strong>Update, November 19, 2026: Amazon&apos;s Black Friday deals are live, through November 30.</strong> We re-checked every Amazon listing on this page. What moved is exactly what this guide predicted: the prop kit, grip socks, foam roller and two budget PAETA reformers are discounted, the PAETA machines by 20% and 26% as official Black Friday Deals. What did not move: every studio-grade machine from Balanced Body, Merrithew, Align and PersonalHour. Two prices went up instead: the Balanced Body Metro IQ (from $2,330 to $2,524) and the DWKWE foldable (from $284.99 to $339.99).
+                <strong>Update, December 1, 2026: Amazon&apos;s Black Friday and Cyber Monday deals ended on November 30.</strong> We re-checked every Amazon listing on this page during the sale. What moved is exactly what this guide predicted: the prop kit, grip socks, foam roller and two budget PAETA reformers were discounted, the PAETA machines by 20% and 26% as official event deals. What did not move: every studio-grade machine from Balanced Body, Merrithew, Align and PersonalHour. Two prices went up during the sale instead: the Balanced Body Metro IQ (from $2,330 to $2,524; it was back at $2,330 on December 1) and the DWKWE foldable (from $284.99 to $339.99).
               </p>
               <p className="text-base leading-relaxed mb-0" style={{ color: "#3a3530" }}>
-                We still do not print predicted discounts. The tables below show the September price next to Amazon&apos;s price on November 19, so you can see in ten seconds whether a claimed saving is real. Savings quoted on this page are Amazon&apos;s own figures against the list or recent price it shows.
+                We still do not print predicted discounts. The tables below show the September price next to Amazon&apos;s price during the sale, so you can see in ten seconds whether a claimed saving was real, and what to expect next year. Savings quoted on this page are Amazon&apos;s own figures against the list or recent price it shows.
               </p>
             </div>
 
@@ -230,7 +230,7 @@ export default function PilatesEquipmentBlackFridayGuidePage() {
             <div className="mb-14">
               <h2 className="mb-3 r-d r-h2">Reformer baseline prices</h2>
               <p className="text-base leading-relaxed mb-6" style={{ color: "#3a3530" }}>
-                The September column is the list price we recorded before any sale; the November 19 column is Amazon&apos;s price that day, with any Black Friday Deal marked. Models marked Not on Amazon are sold direct or through dealers. This table is the actual tool on this page: screenshot it, or write down the two or three models you care about, and compare any November claim against these figures rather than against a retailer&apos;s crossed-out number. Prices vary by country and dealer and they move, so confirm before buying.
+                The September column is the list price we recorded before any sale; the second column is Amazon&apos;s price during the 2026 sale, with any event deal marked. Models marked Not on Amazon are sold direct or through dealers. This table is the actual tool on this page: screenshot it, or write down the two or three models you care about, and compare any November claim against these figures rather than against a retailer&apos;s crossed-out number. Prices vary by country and dealer and they move, so confirm before buying.
               </p>
               <BaselineTable rows={REFORMER_BASELINE} />
             </div>
@@ -299,9 +299,9 @@ export default function PilatesEquipmentBlackFridayGuidePage() {
 
             <div className="mt-16 pt-12" style={{ borderTop: "1px solid #ddd6cc" }}>
               <p className="text-[12.5px] font-bold mb-2" style={{ color: "#0a0a0a" }}>Reformers</p>
-              <h2 className="mb-4 r-d r-h2">The reformer on a Cyber Monday Deal</h2>
+              <h2 className="mb-4 r-d r-h2">The reformer that was on a deal</h2>
               <p className="text-base leading-relaxed mb-8" style={{ color: "#3a3530" }}>
-                Of the reformers in the table above, this is the one on an Amazon Black Friday Deal on November 19, 2026 that we recommend (the PAETA wooden model is in our reformer deals guide). Check the warranty covers your intended use before ordering, and confirm the machine fits the room and the route into it.
+                Of the reformers in the table above, this is the one that was on an Amazon event deal in the 2026 sale that we recommend (the PAETA wooden model is in our reformer deals guide). The price shown is Amazon&apos;s on December 1, 2026, after the sale. Check the warranty covers your intended use before ordering, and confirm the machine fits the room and the route into it.
               </p>
               <div className="space-y-8">
                 {REFORMERS.map((p) => (
@@ -313,9 +313,9 @@ export default function PilatesEquipmentBlackFridayGuidePage() {
             {/* Equipment */}
             <div className="mt-16 pt-12" style={{ borderTop: "1px solid #ddd6cc" }}>
               <p className="text-[12.5px] font-bold mb-2" style={{ color: "#0a0a0a" }}>Equipment</p>
-              <h2 className="mb-4 r-d r-h2">Equipment on a Cyber Monday Deal</h2>
+              <h2 className="mb-4 r-d r-h2">Equipment that was on a deal</h2>
               <p className="text-base leading-relaxed mb-8" style={{ color: "#3a3530" }}>
-                Recovery gear and grip socks are categories that genuinely move on price, and these two are on an Amazon Black Friday Deal through November 30. Prices shown are Amazon&apos;s on November 19, 2026, with the saving Amazon reports.
+                Recovery gear and grip socks are categories that genuinely move on price, and these two were on an Amazon event deal that ended on November 30. Prices shown are Amazon&apos;s regular prices on December 1, 2026.
               </p>
               <div className="space-y-8">
                 {PRODUCTS.map((p) => (

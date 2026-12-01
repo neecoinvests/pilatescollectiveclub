@@ -6,11 +6,11 @@ const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-reformer-s
 
 export const metadata: Metadata = {
   title: "Lagree Black Friday and Cyber Monday Deals 2026: Micro & Setup",
-  description: "Lagree Black Friday 2026: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with live Amazon prices.",
+  description: "Lagree Black Friday 2026 recap: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with regular Amazon prices.",
   keywords: ["lagree black friday", "lagree micro black friday", "lagree micro sale", "lagree fitness black friday", "megaformer black friday", "lagree deals 2026", "lagree cyber monday", "lagree at home deal"],
   openGraph: {
     title: "Lagree Black Friday and Cyber Monday Deals 2026: The Micro & Home Setup",
-    description: "Lagree Black Friday 2026: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with live Amazon prices.",
+    description: "Lagree Black Friday 2026 recap: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with regular Amazon prices.",
     type: "article",
     url: PAGE_URL,
     images: [{ url: HERO_IMAGE, width: 1200, height: 630, alt: "Springs on a carriage machine: Lagree Micro Black Friday deals" }],
@@ -18,18 +18,18 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Lagree Black Friday and Cyber Monday Deals 2026: Micro & Setup",
-    description: "Lagree Black Friday 2026: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with live Amazon prices.",
+    description: "Lagree Black Friday 2026 recap: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with regular Amazon prices.",
     images: [HERO_IMAGE],
   },
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
 
-// Prices are filled from live Amazon listings by the Black Friday generator.
+// Regular Amazon prices checked on December 1, 2026 (Creators API), after the sale; sale2026 records each item's event price on November 28.
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-lagree-deals",
   "title": "Lagree Black Friday and Cyber Monday Deals 2026: The Micro & Home Setup",
-  "description": "Lagree Black Friday 2026: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with live Amazon prices.",
+  "description": "Lagree Black Friday 2026 recap: the Lagree Micro, its rear platform, handlebars and cables, and the home setup around it, with regular Amazon prices.",
   "breadcrumb": "Lagree Black Friday and Cyber Monday Deals",
   "eyebrow": "Lagree",
   "h1": "Lagree Black Friday and Cyber Monday Deals",
@@ -37,7 +37,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "6 min read",
   "heroImage": "/pictures/stitch-reformer-spring-detail.png",
   "heroAlt": "Springs on a carriage machine: Lagree Micro Black Friday deals",
-  "intro": "The Micro is Lagree Fitness's own home machine, and it is sold by Lagree Fitness on Amazon along with its three add-ons. Whether the brand runs a Black Friday price is up to Lagree Fitness, so here is exactly what each piece cost on November 28, 2026, plus the home-setup gear around it that is far more likely to be discounted.",
+  "intro": "The Micro is Lagree Fitness's own home machine, and it is sold by Lagree Fitness on Amazon along with its three add-ons. Whether the brand runs a Black Friday price is up to Lagree Fitness, and in 2026 the Micro was not part of Amazon's event. Below is what each piece costs now, plus the home-setup gear around it, which is far more likely to be discounted. Where an item was on a deal, its 2026 sale price is shown beside the regular price.",
   "sections": [
     {
       "id": "micro",
@@ -49,7 +49,8 @@ const GUIDE: DealsGuideProps = {
           "name": "The Micro by Lagree Fitness",
           "badge": "The machine",
           "note": "Lagree Fitness's own compact home machine, sold by Lagree Fitness on Amazon. It measures 72\" x 20\" x 6\", weighs 60 lb and comes with four springs (heavy, medium, light and extra light). It fits users up to 6'8\" and stores under a bed, against a wall or on a bike rack.",
-          "price": "$990.00"
+          "price": "$990.00",
+          "lowStock": true
         },
         {
           "asin": "B0BKN2LSWD",
@@ -63,7 +64,8 @@ const GUIDE: DealsGuideProps = {
           "name": "Lagree Fitness Micro Handlebars (Pair)",
           "badge": "Add-on #2",
           "note": "A pair of handlebars that pin onto the front or back of the Micro in seconds, with no tools. They add the stability you need for Catfish, Twister, Spoon and Runner's Lunge. Using them at the back requires the rear platform, and you need two pairs for handles at both ends. Sold by Lagree Fitness.",
-          "price": "$190.00"
+          "price": "$190.00",
+          "lowStock": true
         },
         {
           "asin": "B0BYMD4S91",
@@ -86,10 +88,10 @@ const GUIDE: DealsGuideProps = {
           "badge": "Floor mat: Micro only",
           "note": "A 78\" x 36\" mat of 1/4\" EVA foam that goes under the Micro to protect your floor, cut vibration and noise, and stop the machine from creeping. At 78\" it covers the Micro on its own (72\"), but not with the rear platform fitted (81.5\"). Sold by Amazon.com.",
           "price": "$24.49",
-          "wasPrice": "$29.99",
-          "wasLabel": "List",
-          "pctOff": 18,
-          "amazonDeal": true
+          "sale2026": {
+            "price": "$24.49",
+            "pct": 18
+          }
         },
         {
           "asin": "B005SUKZJ8",
@@ -103,11 +105,11 @@ const GUIDE: DealsGuideProps = {
           "name": "Impulse Yoga Knee Pad Cushion (1\")",
           "badge": "Kneeling",
           "note": "A 24\" x 12\" cushion with a full inch of foam, for kneeling moves on the carriage or a hard floor. It now comes with a breathable mesh carry bag. Also handy for planks and push-ups if your wrists or knees complain.",
-          "price": "$15.99",
-          "wasPrice": "$19.99",
-          "wasLabel": "Was",
-          "pctOff": 20,
-          "amazonDeal": true
+          "price": "$21.99",
+          "sale2026": {
+            "price": "$15.99",
+            "pct": 20
+          }
         },
         {
           "asin": "B00CO8HO6O",

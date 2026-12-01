@@ -9,8 +9,9 @@ import CTASection from "@/components/CTASection";
 import QuickPicks from "@/components/QuickPicks";
 import TopPick from "@/components/TopPick";
 import { jsonLdHtml } from "@/lib/schema";
-import { BF_DATES, BF_DEALS_END, BF_DEALS_END_ISO, BF_GUIDES, BF_PRICES_CHECKED, BF_PRICES_CHECKED_ISO } from "@/lib/blackFriday";
-import { CM_DATE, CM_GUIDES, CM_PRICES_CHECKED, CM_PRICES_CHECKED_ISO, XMAS_DATE, XMAS_GUIDES, SEASONAL_PRICES_CHECKED, SEASONAL_PRICES_CHECKED_ISO } from "@/lib/seasonalGuides";
+import ChristmasHub, { isChristmasGuide } from "@/components/ChristmasHub";
+import { BF_DATES, BF_DEALS_END, BF_GUIDES, POST_SALE_CHECKED, POST_SALE_CHECKED_ISO } from "@/lib/blackFriday";
+import { CM_DATE, CM_GUIDES, XMAS_DATE, XMAS_GUIDES, SEASONAL_PRICES_CHECKED, SEASONAL_PRICES_CHECKED_ISO } from "@/lib/seasonalGuides";
 
 export type DealItem = {
   asin: string;
@@ -26,6 +27,10 @@ export type DealItem = {
   pctOff?: number;
   /** True when Amazon badges the listing as an event deal ("Black Friday Deal" until November 27, "Cyber Monday Deal" after). */
   amazonDeal?: boolean;
+  /** Record of the item's Amazon event price during the 2026 Black Friday and Cyber Monday sale (ended November 30). */
+  sale2026?: { price: string; pct?: number };
+  /** Amazon showed the listing as out of stock at the last check. */
+  unavailable?: boolean;
 };
 
 export type DealSection = {
@@ -62,12 +67,13 @@ type Related = { href: string; title: string; excerpt: string; imageUrl: string;
 const SEASONS = {
   "black-friday": {
     label: "Black Friday and Cyber Monday 2026",
-    checked: BF_PRICES_CHECKED,
-    checkedIso: BF_PRICES_CHECKED_ISO,
-    disclaimer: `*Product links go to Amazon, where we earn a small commission on qualifying purchases at no extra cost to you. Prices are Amazon's prices on ${BF_PRICES_CHECKED}. Items marked Cyber Monday Deal are part of Amazon's Black Friday and Cyber Monday event, which runs through ${BF_DEALS_END}; prices can change at any time, so check the price on Amazon before you buy.`,
-    dates: [{ label: "Black Friday", value: BF_DATES.blackFriday }, { label: "Amazon deals end", value: BF_DEALS_END }],
-    listLabel: "Deals and prices at a glance",
-    cta: "See deal →",
+    checked: POST_SALE_CHECKED,
+    checkedIso: POST_SALE_CHECKED_ISO,
+    disclaimer: `*Product links go to Amazon, where we earn a small commission on qualifying purchases at no extra cost to you. Prices are Amazon's regular prices on ${POST_SALE_CHECKED}, after the Black Friday and Cyber Monday sale ended. Where an item was on an Amazon event deal, its 2026 sale price is shown for reference and is no longer available.`,
+    dates: [{ label: "Black Friday", value: BF_DATES.blackFriday }, { label: "Sale ended", value: BF_DEALS_END }],
+    listLabel: "Prices at a glance",
+    cta: "Check price →",
+    ended: true,
     tipsHeading: "How to tell a real Black Friday or Cyber Monday deal",
     relatedHeading: "More Black Friday and Cyber Monday 2026 guides",
     related: BF_GUIDES as Related[],
@@ -76,12 +82,13 @@ const SEASONS = {
   },
   "cyber-monday": {
     label: "Cyber Monday 2026",
-    checked: CM_PRICES_CHECKED,
-    checkedIso: CM_PRICES_CHECKED_ISO,
-    disclaimer: `*Product links go to Amazon, where we earn a small commission on qualifying purchases at no extra cost to you. Prices are Amazon's prices on ${CM_PRICES_CHECKED}. Items marked Cyber Monday Deal are part of Amazon's Black Friday and Cyber Monday event, which runs through ${BF_DEALS_END}; prices can change at any time, so check the price on Amazon before you buy.`,
-    dates: [{ label: "Black Friday", value: BF_DATES.blackFriday }, { label: "Cyber Monday", value: CM_DATE }],
-    listLabel: "Deals and prices at a glance",
-    cta: "See deal →",
+    checked: POST_SALE_CHECKED,
+    checkedIso: POST_SALE_CHECKED_ISO,
+    disclaimer: `*Product links go to Amazon, where we earn a small commission on qualifying purchases at no extra cost to you. Prices are Amazon's regular prices on ${POST_SALE_CHECKED}, after the Black Friday and Cyber Monday sale ended. Where an item was on an Amazon event deal, its 2026 sale price is shown for reference and is no longer available.`,
+    dates: [{ label: "Black Friday", value: BF_DATES.blackFriday }, { label: "Sale ended", value: BF_DEALS_END }],
+    listLabel: "Prices at a glance",
+    cta: "Check price →",
+    ended: true,
     tipsHeading: "How to tell a real Cyber Monday deal",
     relatedHeading: "More Cyber Monday 2026 guides",
     related: [...CM_GUIDES, ...BF_GUIDES.slice(0, 2)] as Related[],
@@ -102,6 +109,7 @@ const SEASONS = {
     maxRelated: 6,
     cardDate: "December 2026",
     section: "Gift Guides",
+    ended: false,
   },
 } as const;
 
@@ -113,6 +121,10 @@ const priceLabel = (p: DealItem) => (p.wasPrice ? `${p.price} (${p.wasLabel ?? "
 // Amazon's deal badge and the saving, as Amazon reports them; null when the item is not discounted.
 const dealLabel = (p: DealItem) =>
   p.amazonDeal ? `Cyber Monday Deal${p.pctOff ? ` · ${p.pctOff}% off` : ""}` : p.pctOff && p.pctOff >= 10 ? `${p.pctOff}% off ${p.wasLabel === "Was" ? "recent price" : "list price"}` : null;
+// After the event: what the item cost during the 2026 sale, as a record.
+const saleRecord = (p: DealItem) => (p.sale2026 ? `2026 sale price: ${p.sale2026.price}${p.sale2026.pct ? ` (${p.sale2026.pct}% off)` : ""}` : null);
+const stockNote = (p: DealItem) => (p.unavailable ? "Out of stock on Amazon" : null);
+const itemNote = (p: DealItem) => [dealLabel(p), saleRecord(p), stockNote(p), p.badge].filter(Boolean).join(" · ");
 
 const eyebrowStyle = { color: "#0a0a0a" };
 const bodyStyle = { color: "#3a3530" };
@@ -163,7 +175,7 @@ export default function DealsGuide(props: DealsGuideProps) {
             "@type": "Product",
             "name": p.name,
             "description": p.note,
-            "offers": { "@type": "Offer", "priceCurrency": "USD", "price": p.price, "availability": p.lowStock ? "https://schema.org/LimitedAvailability" : "https://schema.org/InStock", "url": amz(p.asin), ...(p.amazonDeal ? { "priceValidUntil": BF_DEALS_END_ISO } : {}) },
+            "offers": { "@type": "Offer", "priceCurrency": "USD", "price": p.price, "availability": p.unavailable ? "https://schema.org/OutOfStock" : p.lowStock ? "https://schema.org/LimitedAvailability" : "https://schema.org/InStock", "url": amz(p.asin) },
           },
         })),
       },
@@ -199,9 +211,18 @@ export default function DealsGuide(props: DealsGuideProps) {
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked {season.checked} · {props.readTime}</p>
             {allItems[0] && (
-              <TopPick label="Top pick" name={allItems[0].name} price={priceLabel(allItems[0])} note={dealLabel(allItems[0]) ?? allItems[0].badge} url={amz(allItems[0].asin)} cta={season.cta} />
+              <TopPick label="Top pick" name={allItems[0].name} price={priceLabel(allItems[0])} note={itemNote(allItems[0])} url={amz(allItems[0].asin)} cta={season.cta} />
             )}
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
+            {season.ended && (
+              <div className="rounded-2xl p-5 mb-8" style={{ backgroundColor: "#0a0a0a" }} data-sale-ended>
+                <p className="text-[12.5px] font-bold mb-2" style={{ color: "#c5a882" }}>The 2026 sale has ended</p>
+                <p className="text-base leading-relaxed" style={{ color: "rgba(255,255,255,0.85)" }}>
+                  Amazon&apos;s Black Friday and Cyber Monday deals ended on {BF_DEALS_END}. Prices on this page are Amazon&apos;s regular prices, checked on {season.checked}. Where an item was on a deal, we show its 2026 sale price as a record of what a good price looks like. Shopping for the holidays? See our{" "}
+                  <Link href="/blog/best-pilates-christmas-gifts" style={{ color: "#ffffff", textDecoration: "underline" }}>Christmas gift guides</Link>.
+                </p>
+              </div>
+            )}
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>{props.intro}</p>
           </div>
         </section>
@@ -231,7 +252,7 @@ export default function DealsGuide(props: DealsGuideProps) {
             </div>
 
             {/* Watchlist */}
-            <QuickPicks className="mb-6" title={season.listLabel} picks={allItems.map((p) => ({ name: p.name, price: p.price, url: amz(p.asin), note: dealLabel(p) ? `${dealLabel(p)} · ${p.badge}` : p.badge, cta: season.cta }))} />
+            <QuickPicks className="mb-6" title={season.listLabel} picks={allItems.map((p) => ({ name: p.name, price: p.price, url: amz(p.asin), note: itemNote(p), cta: season.cta }))} />
             <AffiliateNote className="mb-16">{season.disclaimer.replace(/^\*/, "")}</AffiliateNote>
 
             {/* Sections */}
@@ -249,8 +270,10 @@ export default function DealsGuide(props: DealsGuideProps) {
                       <div className="flex flex-wrap items-center gap-2 mb-4">
                         <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={chipStyle}>{p.badge}</span>
                         {dealLabel(p) && <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={dealChipStyle}>{dealLabel(p)}</span>}
+                        {saleRecord(p) && <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={{ border: "1px solid #c9c0b4", color: "#3a3530" }}>{saleRecord(p)}</span>}
+                        {stockNote(p) && <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={{ border: "1px solid #c9c0b4", color: "#6f6964" }}>{stockNote(p)}</span>}
                       </div>
-                      <ProductCard name={p.name} description={p.note} price={priceLabel(p)} affiliateUrl={amz(p.asin)} ctaLabel={props.season && props.season !== "black-friday" ? "Shop Now →" : undefined} />
+                      <ProductCard name={p.name} description={p.note} price={priceLabel(p)} affiliateUrl={amz(p.asin)} ctaLabel={season.ended ? "Check price →" : "Shop Now →"} />
                     </div>
                   ))}
                 </div>
@@ -281,6 +304,8 @@ export default function DealsGuide(props: DealsGuideProps) {
                 </p>
               )}
             </div>
+
+            {isChristmasGuide(props.slug) && <ChristmasHub currentSlug={props.slug} heading="More Christmas gift guides" />}
 
             {/* FAQ */}
             <div className="mb-16">

@@ -12,36 +12,63 @@ export type Menu = { id: string; label: string; href?: string; tabs: MenuTab[] }
 
 export const SHOP_CATEGORIES: MenuTab[] = [
   {
-    label: "Deals",
+    label: "Christmas & Gifts",
     groups: [
       {
-        label: "Black Friday",
+        label: "Christmas",
         links: [
-          { label: "Black Friday Deals Hub", href: "/blog/black-friday-pilates-deals" },
-          { label: "Reformer Deals", href: "/blog/black-friday-pilates-reformer-deals" },
-          { label: "Studio Reformer Deals", href: "/blog/black-friday-cyber-monday-studio-reformer-deals" },
-          { label: "Recovery Deals", href: "/blog/black-friday-cyber-monday-recovery-deals" },
-          { label: "Pilates Clothing Deals", href: "/blog/black-friday-pilates-clothing-deals" },
-          { label: "Pilates Gifts Under $50", href: "/blog/black-friday-pilates-gifts-under-50" },
-          { label: "Equipment Price Guide", href: "/blog/pilates-equipment-black-friday-guide" },
-          { label: "Lagree Deals", href: "/blog/black-friday-lagree-deals" },
-          { label: "Lagree Clothing & Gear", href: "/blog/black-friday-lagree-clothing-gear" },
-          { label: "Spin & Cycling Deals", href: "/blog/black-friday-spin-deals" },
+          { label: "All Christmas Gift Guides", href: "/blog/best-pilates-christmas-gifts" },
+          { label: "Gifts for Her", href: "/blog/best-pilates-christmas-gifts-for-her" },
+          { label: "Stocking Stuffers", href: "/blog/pilates-christmas-stocking-stuffers" },
+          { label: "Secret Santa Gifts", href: "/blog/pilates-secret-santa-christmas-gifts" },
+          { label: "Fitness Gifts Under $50", href: "/blog/best-fitness-christmas-gifts-under-50" },
+          { label: "Gifts for Fitness Lovers", href: "/blog/best-christmas-gifts-for-fitness-lovers" },
+          { label: "Gifts for Yoga Lovers", href: "/blog/best-christmas-gifts-for-yoga-lovers" },
+          { label: "Gifts for Runners", href: "/blog/best-christmas-gifts-for-runners" },
+          { label: "Self-Care Gifts", href: "/blog/best-self-care-christmas-gifts" },
+          { label: "Reformer Pilates Gifts", href: "/blog/reformer-pilates-christmas-gifts" },
+          { label: "Luxury Recovery Gifts", href: "/blog/luxury-recovery-christmas-gifts-for-pilates" },
+          { label: "Fitness Tech Gifts", href: "/blog/fitness-tech-christmas-gifts-for-pilates-lovers" },
+          { label: "Luxury Gifts for Him", href: "/blog/luxury-fitness-christmas-gifts-for-him" },
+          { label: "Home Studio Gift", href: "/blog/home-pilates-studio-christmas-gift" },
+          { label: "Home Machine Gifts", href: "/blog/best-home-workout-machine-christmas-gift" },
+          { label: "Lagree Micro Gift", href: "/blog/lagree-micro-christmas-gift" },
+          { label: "Gifts Over $500", href: "/blog/pilates-christmas-gifts-over-500" },
         ],
       },
       {
-        label: "Cyber Monday",
+        label: "Advent",
         links: [
-          { label: "Cyber Monday Deals Hub", href: "/blog/cyber-monday-pilates-deals" },
-          { label: "Reformer Deals", href: "/blog/cyber-monday-pilates-reformer-deals" },
-          { label: "Equipment Deals", href: "/blog/cyber-monday-pilates-equipment-deals" },
-          { label: "Clothing Deals", href: "/blog/cyber-monday-pilates-clothing-deals" },
-          { label: "Gift Deals", href: "/blog/cyber-monday-pilates-gift-deals" },
+          { label: "Pilates & Yoga", href: "/blog/best-pilates-yoga-advent-calendars" },
+          { label: "Fitness & Gym", href: "/blog/best-fitness-gym-advent-calendars" },
+          { label: "Sports", href: "/blog/best-sports-advent-calendars" },
+          { label: "Wellness & Self-Care", href: "/blog/best-wellness-self-care-advent-calendars" },
+        ],
+      },
+      {
+        label: "For someone",
+        links: [
+          { label: "Gifts for Girlfriend", href: "/blog/best-pilates-gifts-for-girlfriend" },
+          { label: "Gifts for Him", href: "/blog/best-pilates-gifts-for-him" },
+          { label: "Gifts for Mom", href: "/blog/best-pilates-gifts-for-mom" },
+          { label: "Gifts for Instructor", href: "/blog/best-pilates-gifts-for-pilates-instructor" },
+          { label: "Gifts for Beginners", href: "/blog/best-pilates-gifts-for-beginners" },
+        ],
+      },
+      {
+        label: "By budget",
+        links: [
+          { label: "Gifts Under $50", href: "/blog/best-pilates-gifts-under-50" },
+          { label: "Gifts Under $100", href: "/blog/best-pilates-gifts-under-100" },
+          { label: "Gift Sets & Bundles", href: "/blog/best-pilates-gift-sets" },
+          { label: "Luxury Gifts", href: "/blog/best-luxury-pilates-gifts" },
+          { label: "Reformer as a Gift", href: "/blog/best-pilates-reformer-gift" },
+          { label: "Reformer Gift Under $500", href: "/blog/best-pilates-reformer-gift-under-500" },
         ],
       },
     ],
-    featured: { title: "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals", href: "/blog/black-friday-pilates-deals", image: "/pictures/stitch-luxury-studio-wide.png" },
-    all: { label: "Cyber Monday deals", href: "/blog/cyber-monday-pilates-deals" },
+    featured: { title: "Best Pilates Christmas Gifts (2026)", href: "/blog/best-pilates-christmas-gifts", image: "/pictures/stitch-studio-entryway.png" },
+    all: { label: "All Christmas gift guides", href: "/blog/best-pilates-christmas-gifts" },
   },
   {
     label: "Reformers",
@@ -238,64 +265,6 @@ export const SHOP_CATEGORIES: MenuTab[] = [
     all: { label: "All spinning", href: "/blog?category=Spinning" },
   },
   {
-    label: "Gift Guides",
-    groups: [
-      {
-        label: "Christmas",
-        links: [
-          { label: "Christmas Gifts", href: "/blog/best-pilates-christmas-gifts" },
-          { label: "Gifts for Her", href: "/blog/best-pilates-christmas-gifts-for-her" },
-          { label: "Reformer Pilates Gifts", href: "/blog/reformer-pilates-christmas-gifts" },
-          { label: "Stocking Stuffers", href: "/blog/pilates-christmas-stocking-stuffers" },
-          { label: "Secret Santa Gifts", href: "/blog/pilates-secret-santa-christmas-gifts" },
-          { label: "Luxury Recovery Gifts", href: "/blog/luxury-recovery-christmas-gifts-for-pilates" },
-          { label: "Fitness Tech Gifts", href: "/blog/fitness-tech-christmas-gifts-for-pilates-lovers" },
-          { label: "Luxury Gifts for Him", href: "/blog/luxury-fitness-christmas-gifts-for-him" },
-          { label: "Home Studio Gift", href: "/blog/home-pilates-studio-christmas-gift" },
-          { label: "Home Machine Gifts", href: "/blog/best-home-workout-machine-christmas-gift" },
-          { label: "Lagree Micro Gift", href: "/blog/lagree-micro-christmas-gift" },
-          { label: "Gifts Over $500", href: "/blog/pilates-christmas-gifts-over-500" },
-          { label: "Gifts for Fitness Lovers", href: "/blog/best-christmas-gifts-for-fitness-lovers" },
-          { label: "Gifts for Yoga Lovers", href: "/blog/best-christmas-gifts-for-yoga-lovers" },
-          { label: "Gifts for Runners", href: "/blog/best-christmas-gifts-for-runners" },
-          { label: "Self-Care Gifts", href: "/blog/best-self-care-christmas-gifts" },
-          { label: "Fitness Gifts Under $50", href: "/blog/best-fitness-christmas-gifts-under-50" },
-        ],
-      },
-      {
-        label: "Advent",
-        links: [
-          { label: "Pilates & Yoga", href: "/blog/best-pilates-yoga-advent-calendars" },
-          { label: "Fitness & Gym", href: "/blog/best-fitness-gym-advent-calendars" },
-          { label: "Sports", href: "/blog/best-sports-advent-calendars" },
-          { label: "Wellness & Self-Care", href: "/blog/best-wellness-self-care-advent-calendars" },
-        ],
-      },
-      {
-        label: "For someone",
-        links: [
-          { label: "Gifts for Girlfriend", href: "/blog/best-pilates-gifts-for-girlfriend" },
-          { label: "Gifts for Him", href: "/blog/best-pilates-gifts-for-him" },
-          { label: "Gifts for Mom", href: "/blog/best-pilates-gifts-for-mom" },
-          { label: "Gifts for Instructor", href: "/blog/best-pilates-gifts-for-pilates-instructor" },
-          { label: "Gifts for Beginners", href: "/blog/best-pilates-gifts-for-beginners" },
-        ],
-      },
-      {
-        label: "By budget",
-        links: [
-          { label: "Gifts Under $50", href: "/blog/best-pilates-gifts-under-50" },
-          { label: "Gifts Under $100", href: "/blog/best-pilates-gifts-under-100" },
-          { label: "Gift Sets & Bundles", href: "/blog/best-pilates-gift-sets" },
-          { label: "Luxury Gifts", href: "/blog/best-luxury-pilates-gifts" },
-          { label: "Reformer as a Gift", href: "/blog/best-pilates-reformer-gift" },
-          { label: "Reformer Gift Under $500", href: "/blog/best-pilates-reformer-gift-under-500" },
-        ],
-      },
-    ],
-    featured: { title: "Best Pilates Christmas Gifts (2026)", href: "/blog/best-pilates-christmas-gifts", image: "/pictures/stitch-studio-entryway.png" },
-  },
-  {
     label: "Tech & Recovery",
     groups: [
       {
@@ -318,6 +287,38 @@ export const SHOP_CATEGORIES: MenuTab[] = [
     ],
     featured: { title: "Best Smart Ring for Pilates (2026): Oura & Budget Picks", href: "/blog/best-smart-ring-for-pilates", image: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
     all: { label: "All tech & devices", href: "/blog?category=Tech+%26+Devices" },
+  },
+  {
+    label: "2026 Sale Recap",
+    groups: [
+      {
+        label: "Black Friday 2026",
+        links: [
+          { label: "Black Friday Recap", href: "/blog/black-friday-pilates-deals" },
+          { label: "Reformer Deals", href: "/blog/black-friday-pilates-reformer-deals" },
+          { label: "Studio Reformer Deals", href: "/blog/black-friday-cyber-monday-studio-reformer-deals" },
+          { label: "Recovery Deals", href: "/blog/black-friday-cyber-monday-recovery-deals" },
+          { label: "Pilates Clothing Deals", href: "/blog/black-friday-pilates-clothing-deals" },
+          { label: "Pilates Gifts Under $50", href: "/blog/black-friday-pilates-gifts-under-50" },
+          { label: "Equipment Price Guide", href: "/blog/pilates-equipment-black-friday-guide" },
+          { label: "Lagree Deals", href: "/blog/black-friday-lagree-deals" },
+          { label: "Lagree Clothing & Gear", href: "/blog/black-friday-lagree-clothing-gear" },
+          { label: "Spin & Cycling Deals", href: "/blog/black-friday-spin-deals" },
+        ],
+      },
+      {
+        label: "Cyber Monday 2026",
+        links: [
+          { label: "Cyber Monday Recap", href: "/blog/cyber-monday-pilates-deals" },
+          { label: "Reformer Deals", href: "/blog/cyber-monday-pilates-reformer-deals" },
+          { label: "Equipment Deals", href: "/blog/cyber-monday-pilates-equipment-deals" },
+          { label: "Clothing Deals", href: "/blog/cyber-monday-pilates-clothing-deals" },
+          { label: "Gift Deals", href: "/blog/cyber-monday-pilates-gift-deals" },
+        ],
+      },
+    ],
+    featured: { title: "Pilates Black Friday and Cyber Monday Deals 2026: What Was on Sale", href: "/blog/black-friday-pilates-deals", image: "/pictures/stitch-luxury-studio-wide.png" },
+    all: { label: "What was on sale in 2026", href: "/blog/black-friday-pilates-deals" },
   },
 ];
 

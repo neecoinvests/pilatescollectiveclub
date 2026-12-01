@@ -3,7 +3,7 @@ import DealsGuide, { type DealsGuideProps } from "@/components/DealsGuide";
 
 export const metadata: Metadata = {
   "title": "Cyber Monday Pilates Equipment Deals 2026: Home Setup",
-  "description": "Cyber Monday 2026 deals on Pilates equipment: mats, rings, balls, bands, foam rollers, ankle weights and massage guns, with today's Amazon price.",
+  "description": "Cyber Monday 2026 Pilates equipment recap: mats, rings, balls, bands, foam rollers, ankle weights and massage guns, with 2026 sale prices and regular Amazon prices.",
   "keywords": [
     "cyber monday pilates equipment",
     "pilates equipment deals",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   ],
   "openGraph": {
     "title": "Cyber Monday Pilates Equipment Deals 2026: Home Setup",
-    "description": "Cyber Monday 2026 deals on Pilates equipment: mats, rings, balls, bands, foam rollers, ankle weights and massage guns, with today's Amazon price.",
+    "description": "Cyber Monday 2026 Pilates equipment recap: mats, rings, balls, bands, foam rollers, ankle weights and massage guns, with 2026 sale prices and regular Amazon prices.",
     "type": "article",
     "url": "https://pilatescollectiveclub.com/blog/cyber-monday-pilates-equipment-deals",
     "images": [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   "twitter": {
     "card": "summary_large_image",
     "title": "Cyber Monday Pilates Equipment Deals 2026: Home Setup",
-    "description": "Cyber Monday 2026 deals on Pilates equipment: mats, rings, balls, bands, foam rollers, ankle weights and massage guns, with today's Amazon price.",
+    "description": "Cyber Monday 2026 Pilates equipment recap: mats, rings, balls, bands, foam rollers, ankle weights and massage guns, with 2026 sale prices and regular Amazon prices.",
     "images": [
       "https://pilatescollectiveclub.com/pictures/stitch-studio-shelf-props.png"
     ]
@@ -46,11 +46,11 @@ export const metadata: Metadata = {
   }
 };
 
-// Prices are the live Amazon prices checked on November 28, 2026 (Creators API), with Amazon's deal badges.
+// Regular Amazon prices checked on December 1, 2026 (Creators API), after the sale; sale2026 records each item's event price on November 28.
 const GUIDE: DealsGuideProps = {
   "slug": "cyber-monday-pilates-equipment-deals",
   "title": "Cyber Monday Pilates Equipment Deals 2026",
-  "description": "Cyber Monday 2026 deals on Pilates equipment: mats, rings, balls, bands, foam rollers, ankle weights and massage guns, with today's Amazon price.",
+  "description": "Cyber Monday 2026 Pilates equipment recap: mats, rings, balls, bands, foam rollers, ankle weights and massage guns, with 2026 sale prices and regular Amazon prices.",
   "breadcrumb": "Cyber Monday Equipment Deals",
   "eyebrow": "Equipment",
   "h1": "Cyber Monday Pilates Equipment Deals",
@@ -58,7 +58,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "8 min read",
   "heroImage": "/pictures/stitch-studio-shelf-props.png",
   "heroAlt": "Pilates props on a studio shelf",
-  "intro": "You do not need a reformer to practice Pilates well at home. A good mat, a ring, a ball, bands and a roller cover most of the repertoire, and these are exactly the products that go on sale on Cyber Monday. Here is the best of each with its current Amazon price; nine are on an Amazon Cyber Monday Deal, which runs through Cyber Monday.",
+  "intro": "You do not need a reformer to practice Pilates well at home. A good mat, a ring, a ball, bands and a roller cover most of the repertoire, and these are exactly the products that go on sale on Cyber Monday. Here is the best of each. Twelve were on an Amazon Cyber Monday Deal in 2026; the sale ended on November 30, so each item now shows its regular Amazon price, with the 2026 sale price beside it where there was one.",
   "sections": [
     {
       "id": "mats",
@@ -70,10 +70,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Premium Yoga Mat (6mm)",
           "badge": "Best budget mat",
           "note": "A 6mm printed mat that is thick enough for rolling work.",
-          "price": "$24.48",
-          "wasPrice": "$31.99",
-          "wasLabel": "List",
-          "pctOff": 23
+          "price": "$24.48"
         },
         {
           "asin": "B0000DZFXZ",
@@ -87,22 +84,22 @@ const GUIDE: DealsGuideProps = {
           "name": "Liforme Original Yoga Mat",
           "badge": "Best alignment mat",
           "note": "Liforme's mat with printed alignment markers; a bag is included.",
-          "price": "$140.00",
-          "wasPrice": "$164.95",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$165.00",
+          "sale2026": {
+            "price": "$140.00",
+            "pct": 15
+          }
         },
         {
           "asin": "B06WV6XVV9",
           "name": "Impulse Yoga Knee Pad Cushion (1\")",
           "badge": "Best add-on",
           "note": "A thick cushion for kneeling work on hard floors.",
-          "price": "$15.99",
-          "wasPrice": "$19.99",
-          "wasLabel": "Was",
-          "pctOff": 20,
-          "amazonDeal": true
+          "price": "$21.99",
+          "sale2026": {
+            "price": "$15.99",
+            "pct": 20
+          }
         }
       ]
     },
@@ -116,21 +113,19 @@ const GUIDE: DealsGuideProps = {
           "name": "Byrex Pilates Kit (Ring, Ball, Bands, Sliders)",
           "badge": "Best starter kit",
           "note": "Ring, ball, bands and sliders in one set.",
-          "price": "$9.99",
-          "wasPrice": "$19.99",
-          "wasLabel": "Was",
-          "pctOff": 50
+          "price": "$19.99",
+          "unavailable": true
         },
         {
           "asin": "B086HNGNFZ",
           "name": "Gaiam Pilates Ring (15\")",
           "badge": "Best ring",
           "note": "A 15-inch Pilates ring for inner thighs, arms and core.",
-          "price": "$11.13",
-          "wasPrice": "$19.99",
-          "wasLabel": "List",
-          "pctOff": 44,
-          "amazonDeal": true
+          "price": "$19.06",
+          "sale2026": {
+            "price": "$11.13",
+            "pct": 44
+          }
         },
         {
           "asin": "B002YQW3IU",
@@ -144,10 +139,7 @@ const GUIDE: DealsGuideProps = {
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Best small ball",
           "note": "A soft 9-inch ball for core and spine work.",
-          "price": "$9.95",
-          "wasPrice": "$13.95",
-          "wasLabel": "List",
-          "pctOff": 29
+          "price": "$9.95"
         },
         {
           "asin": "B01A58FHQ8",
@@ -155,61 +147,61 @@ const GUIDE: DealsGuideProps = {
           "badge": "Best bands",
           "note": "THERABAND's beginner set in three resistances.",
           "price": "$9.78",
-          "wasPrice": "$13.71",
-          "wasLabel": "List",
-          "pctOff": 29,
-          "amazonDeal": true
+          "sale2026": {
+            "price": "$9.78",
+            "pct": 29
+          }
         },
         {
           "asin": "B0BQCJRL6Q",
           "name": "Bala Bangles Wrist & Ankle Weights (1 lb pair)",
           "badge": "Best ankle weights",
           "note": "Bala's 1 lb bangles for wrists or ankles.",
-          "price": "$41.25",
-          "wasPrice": "$55.00",
-          "wasLabel": "List",
-          "pctOff": 25,
-          "amazonDeal": true
+          "price": "$55.00",
+          "sale2026": {
+            "price": "$41.25",
+            "pct": 25
+          }
         },
         {
           "asin": "B0964G1N18",
           "name": "Gaiam Core Sliding Discs (Set of 2)",
           "badge": "Best sliders",
           "note": "Dual-sided sliding discs for core and leg work on any floor.",
-          "price": "$9.34",
-          "wasPrice": "$10.99",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$10.99",
+          "sale2026": {
+            "price": "$9.34",
+            "pct": 15
+          }
         },
         {
           "asin": "B074GSLQ3V",
           "name": "RitFit Resistance Band with Handles and Door Anchor",
           "badge": "Best band with handles",
           "note": "A single natural-latex resistance tube with cushioned foam handles and a door anchor, per the listing, for arm and standing work when you want a handle rather than a loop. This is one band in one resistance level, so check which one you are choosing. Sold by H&L Direct.",
-          "price": "$7.98",
-          "wasPrice": "$9.98",
-          "wasLabel": "Was",
-          "pctOff": 20,
-          "amazonDeal": true
+          "price": "$8.78",
+          "sale2026": {
+            "price": "$7.98",
+            "pct": 20
+          }
         },
         {
           "asin": "B09VGPRVCJ",
           "name": "HPYGN Exercise Handles (Pair)",
           "badge": "Best replacement handles",
           "note": "Replacement handles for cable machines and reformer ropes: braided nylon straps with a wide rubber grip, rated by the brand to hold 260 kg. A cheap fix for worn or slippery handles. Check they suit your machine's clips before ordering. Sold by HPYGN Store.",
-          "price": "$9.47",
-          "wasPrice": "$14.97",
-          "wasLabel": "List",
-          "pctOff": 37,
-          "amazonDeal": true
+          "price": "$9.99",
+          "sale2026": {
+            "price": "$9.47",
+            "pct": 37
+          }
         }
       ]
     },
     {
       "id": "recovery",
       "title": "Rollers and recovery",
-      "intro": "Recovery tools make good gifts, and several are on a deal now.",
+      "intro": "Recovery tools make good gifts, and several were discounted in the 2026 sale.",
       "items": [
         {
           "asin": "B00XM2MRGI",
@@ -223,11 +215,11 @@ const GUIDE: DealsGuideProps = {
           "name": "TriggerPoint GRID 2.0 Foam Roller",
           "badge": "Best textured roller",
           "note": "TriggerPoint's firm GRID roller.",
-          "price": "$63.74",
-          "wasPrice": "$74.99",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$74.99",
+          "sale2026": {
+            "price": "$63.74",
+            "pct": 15
+          }
         },
         {
           "asin": "B08HW7GXSQ",
@@ -235,21 +227,22 @@ const GUIDE: DealsGuideProps = {
           "badge": "Best vibrating roller",
           "note": "Therabody's vibrating foam roller.",
           "price": "$149.99",
-          "wasPrice": "$179.99",
-          "wasLabel": "List",
-          "pctOff": 17,
-          "amazonDeal": true
+          "sale2026": {
+            "price": "$149.99",
+            "pct": 17
+          }
         },
         {
           "asin": "B0CNS894RH",
           "name": "Therabody TheraGun Relief Massage Gun",
           "badge": "Best entry massage gun",
           "note": "Therabody's simple three-speed massage gun.",
-          "price": "$99.99",
-          "wasPrice": "$159.99",
-          "wasLabel": "List",
-          "pctOff": 38,
-          "amazonDeal": true
+          "price": "$159.99",
+          "sale2026": {
+            "price": "$99.99",
+            "pct": 38
+          },
+          "unavailable": true
         },
         {
           "asin": "B0G82W9ZZK",
@@ -257,10 +250,10 @@ const GUIDE: DealsGuideProps = {
           "badge": "Best compact massage gun",
           "note": "Hyperice's lightweight Hypervolt Go 3, with a carry case.",
           "price": "$119.00",
-          "wasPrice": "$149.00",
-          "wasLabel": "List",
-          "pctOff": 20,
-          "amazonDeal": true
+          "sale2026": {
+            "price": "$119.00",
+            "pct": 20
+          }
         }
       ]
     }
@@ -290,7 +283,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "Are these Cyber Monday prices?",
-      "a": "Partly. Amazon's Black Friday and Cyber Monday event started on November 19 and runs through November 30, 2026. Items marked Cyber Monday Deal show Amazon's event price on November 28; the others show their regular Amazon price that day. Prices can change at any time, so check the listing before you buy."
+      "a": "Partly. Amazon's Black Friday and Cyber Monday event ran from November 19 through November 30, 2026. Prices on this page are Amazon's regular prices, checked after the sale; items that were on a Cyber Monday Deal also show their 2026 sale price. Prices can change at any time, so check the listing before you buy."
     },
     {
       "q": "What Pilates equipment do I need at home?",

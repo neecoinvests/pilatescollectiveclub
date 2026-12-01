@@ -9,6 +9,7 @@ import QuickPicks from "@/components/QuickPicks";
 import TopPick from "@/components/TopPick";
 import { jsonLdHtml } from "@/lib/schema";
 import ProductCard from "@/components/ProductCard";
+import ChristmasHub, { isChristmasGuide } from "@/components/ChristmasHub";
 
 // Long-form equipment buying guide / comparison template. Pages pass data;
 // this renders the layout plus Article, Product ItemList, Breadcrumb and FAQ
@@ -376,6 +377,8 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
             })}
 
             {props.partnerEntry && props.partnerPosition === "end" && <div className="mb-16" data-partner-entry>{props.partnerEntry}</div>}
+
+            {isChristmasGuide(props.slug) && <ChristmasHub currentSlug={props.slug} heading="More Christmas gift guides" />}
 
             <div className="mb-16">
               <h2 className="mb-8 r-d r-h2" style={h2Style}>Frequently asked questions</h2>

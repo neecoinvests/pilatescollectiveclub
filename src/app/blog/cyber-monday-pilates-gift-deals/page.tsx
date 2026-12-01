@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   }
 };
 
-// Prices are the live Amazon prices checked on November 28, 2026 (Creators API), with Amazon's deal badges.
+// Regular Amazon prices checked on December 1, 2026 (Creators API), after the sale; sale2026 records each item's event price on November 28.
 const GUIDE: DealsGuideProps = {
   "slug": "cyber-monday-pilates-gift-deals",
   "title": "Cyber Monday Pilates Gift Deals 2026",
@@ -58,7 +58,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "8 min read",
   "heroImage": "/pictures/stitch-props-cork-ring.png",
   "heroAlt": "Pilates props including a ring",
-  "intro": "Cyber Monday is the moment to tick off Christmas gifts for the Pilates lover in your life, early enough for delivery and at the best prices of the season. Here are gifts at every budget, each with its Amazon price on November 28, 2026; seven are on an Amazon Cyber Monday Deal.",
+  "intro": "Cyber Monday is the moment to tick off Christmas gifts for the Pilates lover in your life, early enough for delivery. Here are gifts at every budget. Seven were on an Amazon Cyber Monday Deal in 2026; the sale ended on November 30, so each gift now shows its regular Amazon price, with the 2026 sale price beside it where there was one.",
   "sections": [
     {
       "id": "under-25",
@@ -70,42 +70,37 @@ const GUIDE: DealsGuideProps = {
           "name": "Muezna Pilates Grip Socks (6 Pairs)",
           "badge": "Most useful",
           "note": "Six pairs of grip socks, the gift every reformer regular runs out of.",
-          "price": "$6.79",
-          "wasPrice": "$7.99",
-          "wasLabel": "Was",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$7.99",
+          "sale2026": {
+            "price": "$6.79",
+            "pct": 15
+          }
         },
         {
           "asin": "B010TJC4IM",
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Small prop",
           "note": "A soft 9-inch Pilates ball for core and spine work.",
-          "price": "$9.95",
-          "wasPrice": "$13.95",
-          "wasLabel": "List",
-          "pctOff": 29
+          "price": "$9.95"
         },
         {
           "asin": "B0GSJHPSQT",
           "name": "Byrex Pilates Kit (Ring, Ball, Bands, Sliders)",
           "badge": "Best set",
           "note": "A ring, ball, bands and sliders in one box.",
-          "price": "$9.99",
-          "wasPrice": "$19.99",
-          "wasLabel": "Was",
-          "pctOff": 50
+          "price": "$19.99",
+          "unavailable": true
         },
         {
           "asin": "B086HNGNFZ",
           "name": "Gaiam Pilates Ring (15\")",
           "badge": "Classic prop",
           "note": "A 15-inch Pilates ring.",
-          "price": "$11.13",
-          "wasPrice": "$19.99",
-          "wasLabel": "List",
-          "pctOff": 44,
-          "amazonDeal": true
+          "price": "$19.06",
+          "sale2026": {
+            "price": "$11.13",
+            "pct": 44
+          }
         }
       ]
     },
@@ -119,11 +114,11 @@ const GUIDE: DealsGuideProps = {
           "name": "toesox Low Rise Grip Socks (2-Pack)",
           "badge": "Best socks",
           "note": "toesox full-toe grip socks, 2-pack.",
-          "price": "$25.50",
-          "wasPrice": "$30.00",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true,
+          "price": "$30.00",
+          "sale2026": {
+            "price": "$25.50",
+            "pct": 15
+          },
           "lowStock": true
         },
         {
@@ -131,22 +126,22 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best bag",
           "note": "A roomy tote for a mat, shoes and a change of clothes.",
-          "price": "$25.06",
-          "wasPrice": "$37.99",
-          "wasLabel": "Was",
-          "pctOff": 34,
-          "amazonDeal": true
+          "price": "$30.39",
+          "sale2026": {
+            "price": "$25.06",
+            "pct": 34
+          }
         },
         {
           "asin": "B0BQCG9VMY",
           "name": "Bala Bangles Wrist & Ankle Weights (2 lb pair)",
           "badge": "Best weights",
           "note": "Bala's 2 lb bangles, a stylish small weight for wrists or ankles.",
-          "price": "$48.75",
-          "wasPrice": "$65.00",
-          "wasLabel": "List",
-          "pctOff": 25,
-          "amazonDeal": true
+          "price": "$65.00",
+          "sale2026": {
+            "price": "$48.75",
+            "pct": 25
+          }
         },
         {
           "asin": "B0D5ZR3R1M",
@@ -160,11 +155,11 @@ const GUIDE: DealsGuideProps = {
           "name": "TriggerPoint GRID 2.0 Foam Roller",
           "badge": "Best roller",
           "note": "TriggerPoint's GRID foam roller.",
-          "price": "$63.74",
-          "wasPrice": "$74.99",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$74.99",
+          "sale2026": {
+            "price": "$63.74",
+            "pct": 15
+          }
         }
       ]
     },
@@ -178,10 +173,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Hyperice Hypersphere Go Vibrating Massage Ball",
           "badge": "Best recovery ball",
           "note": "A vibrating massage ball for feet, hips and shoulders.",
-          "price": "$69.00",
-          "wasPrice": "$109.00",
-          "wasLabel": "List",
-          "pctOff": 37
+          "price": "$69.00"
         },
         {
           "asin": "B0000DZFXZ",
@@ -195,21 +187,18 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody TheraGun Mini (3rd Gen)",
           "badge": "Best massage gun",
           "note": "Therabody's pocket-size massage gun.",
-          "price": "$154.99",
-          "wasPrice": "$219.99",
-          "wasLabel": "List",
-          "pctOff": 30,
-          "amazonDeal": true
+          "price": "$142.99",
+          "sale2026": {
+            "price": "$154.99",
+            "pct": 30
+          }
         },
         {
           "asin": "B0D9WWB3WX",
           "name": "OURA Ring 4 Smart Ring",
           "badge": "Best tech",
           "note": "A smart ring that tracks sleep, activity and recovery.",
-          "price": "$249.00",
-          "wasPrice": "$349.00",
-          "wasLabel": "List",
-          "pctOff": 29
+          "price": "$249.00"
         },
         {
           "asin": "B0D31767J1",
@@ -246,7 +235,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "Are these Cyber Monday prices?",
-      "a": "Partly. Amazon's Black Friday and Cyber Monday event started on November 19 and runs through November 30, 2026. Items marked Cyber Monday Deal show Amazon's event price on November 28; the others show their regular Amazon price that day. Prices can change at any time, so check the listing before you buy."
+      "a": "Partly. Amazon's Black Friday and Cyber Monday event ran from November 19 through November 30, 2026. Prices on this page are Amazon's regular prices, checked after the sale; items that were on a Cyber Monday Deal also show their 2026 sale price. Prices can change at any time, so check the listing before you buy."
     },
     {
       "q": "What is a good Pilates gift?",

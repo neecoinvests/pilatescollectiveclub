@@ -3,12 +3,12 @@
 import Link from "next/link";
 import { useSyncExternalStore } from "react";
 
-// Site-wide Black Friday and Cyber Monday bar, shown at the top of the header on every page.
-// It hides itself once Amazon's Black Friday deals end, and stays hidden for
-// a visitor who closes it.
-const DEALS_END = Date.parse("2026-12-01T07:59:59Z"); // November 30, 11:59 PM Pacific
-const STORAGE_KEY = "pcc-bf-banner-2026-closed";
-const HREF = "/blog/black-friday-pilates-deals";
+// Site-wide seasonal bar, shown at the top of the header on every page. For December 2026 it
+// points to the Christmas gift guides. It hides itself after Christmas Day, and stays hidden
+// for a visitor who closes it.
+const DEALS_END = Date.parse("2026-12-26T07:59:59Z"); // December 25, 11:59 PM Pacific
+const STORAGE_KEY = "pcc-xmas-banner-2026-closed";
+const HREF = "/blog/best-pilates-christmas-gifts";
 
 // Tiny store: "is the bar open?" from the clock and the visitor's choice.
 const listeners = new Set<() => void>();
@@ -27,7 +27,7 @@ const isOpen = () => {
     return true; // storage blocked (private mode): show the bar
   }
 };
-// Static HTML is built before the deals end, so the bar is in the page; the
+// Static HTML is built before the end date, so the bar is in the page; the
 // browser then applies the expiry and the visitor's choice.
 const isOpenOnServer = () => Date.now() < DEALS_END;
 
@@ -50,15 +50,15 @@ export default function DealBanner() {
       <div className="r-wrap r-deal-in">
         <Link href={HREF}>
           {/* Wide screens: the full line. Phones: a short line that still gives the end date. */}
-          <b className="pcc-deal-banner-extra">Black Friday and Cyber Monday deals are live on Amazon</b>
-          <span className="pcc-deal-banner-extra"> through Cyber Monday, November 30</span>
-          <b className="pcc-deal-banner-short">Deals end Cyber Monday, Nov 30</b>
+          <b className="pcc-deal-banner-extra">Christmas gift guides are here</b>
+          <span className="pcc-deal-banner-extra">: Pilates and fitness gifts for every budget</span>
+          <b className="pcc-deal-banner-short">Christmas gift guides are here</b>
           <u>
-            <span className="pcc-deal-banner-extra">See the deals →</span>
-            <span className="pcc-deal-banner-short">Shop →</span>
+            <span className="pcc-deal-banner-extra">See the guides →</span>
+            <span className="pcc-deal-banner-short">See →</span>
           </u>
         </Link>
-        <button type="button" onClick={close} aria-label="Close the Black Friday banner">
+        <button type="button" onClick={close} aria-label="Close the Christmas banner">
           ×
         </button>
       </div>

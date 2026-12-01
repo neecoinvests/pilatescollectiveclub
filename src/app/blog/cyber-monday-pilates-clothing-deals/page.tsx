@@ -3,7 +3,7 @@ import DealsGuide, { type DealsGuideProps } from "@/components/DealsGuide";
 
 export const metadata: Metadata = {
   "title": "Cyber Monday Pilates Clothing Deals 2026: Leggings & Socks",
-  "description": "Cyber Monday 2026 Pilates clothing deals on Amazon: leggings, sports bras, tanks, layers, grip socks and bags from CRZ YOGA, Varley, Sweaty Betty and toesox.",
+  "description": "Cyber Monday 2026 Pilates clothing on Amazon: leggings, sports bras, tanks, layers, grip socks and bags from CRZ YOGA, Varley, Sweaty Betty and toesox, with sale and regular prices.",
   "keywords": [
     "cyber monday pilates clothing",
     "cyber monday leggings deals",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   ],
   "openGraph": {
     "title": "Cyber Monday Pilates Clothing Deals 2026: Leggings & Socks",
-    "description": "Cyber Monday 2026 Pilates clothing deals on Amazon: leggings, sports bras, tanks, layers, grip socks and bags from CRZ YOGA, Varley, Sweaty Betty and toesox.",
+    "description": "Cyber Monday 2026 Pilates clothing on Amazon: leggings, sports bras, tanks, layers, grip socks and bags from CRZ YOGA, Varley, Sweaty Betty and toesox, with sale and regular prices.",
     "type": "article",
     "url": "https://pilatescollectiveclub.com/blog/cyber-monday-pilates-clothing-deals",
     "images": [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   "twitter": {
     "card": "summary_large_image",
     "title": "Cyber Monday Pilates Clothing Deals 2026: Leggings & Socks",
-    "description": "Cyber Monday 2026 Pilates clothing deals on Amazon: leggings, sports bras, tanks, layers, grip socks and bags from CRZ YOGA, Varley, Sweaty Betty and toesox.",
+    "description": "Cyber Monday 2026 Pilates clothing on Amazon: leggings, sports bras, tanks, layers, grip socks and bags from CRZ YOGA, Varley, Sweaty Betty and toesox, with sale and regular prices.",
     "images": [
       "https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png"
     ]
@@ -46,11 +46,11 @@ export const metadata: Metadata = {
   }
 };
 
-// Prices are the live Amazon prices checked on November 28, 2026 (Creators API), with Amazon's deal badges.
+// Regular Amazon prices checked on December 1, 2026 (Creators API), after the sale; sale2026 records each item's event price on November 28.
 const GUIDE: DealsGuideProps = {
   "slug": "cyber-monday-pilates-clothing-deals",
   "title": "Cyber Monday Pilates Clothing Deals 2026",
-  "description": "Cyber Monday 2026 Pilates clothing deals on Amazon: leggings, sports bras, tanks, layers, grip socks and bags from CRZ YOGA, Varley, Sweaty Betty and toesox.",
+  "description": "Cyber Monday 2026 Pilates clothing on Amazon: leggings, sports bras, tanks, layers, grip socks and bags from CRZ YOGA, Varley, Sweaty Betty and toesox, with sale and regular prices.",
   "breadcrumb": "Cyber Monday Clothing Deals",
   "eyebrow": "Clothing",
   "h1": "Cyber Monday Pilates Clothing Deals",
@@ -58,7 +58,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "8 min read",
   "heroImage": "/pictures/stitch-retail-activewear.png",
   "heroAlt": "Activewear on a rail in a studio shop",
-  "intro": "Activewear is a popular Cyber Monday category. For Pilates, the essentials are fitted leggings, a supportive bra or tank, a warm layer and, for reformer classes, grip socks. Here is the best of each at every budget, with Amazon's current price; ten are on an Amazon Cyber Monday Deal, which runs through Cyber Monday.",
+  "intro": "Activewear is a popular Cyber Monday category. For Pilates, the essentials are fitted leggings, a supportive bra or tank, a warm layer and, for reformer classes, grip socks. Here is the best of each at every budget. Eight were on an Amazon Cyber Monday Deal in 2026; the sale ended on November 30, so each item now shows its regular Amazon price, with the 2026 sale price beside it where there was one.",
   "sections": [
     {
       "id": "leggings",
@@ -70,21 +70,18 @@ const GUIDE: DealsGuideProps = {
           "name": "HeyNuts Pure&Plain Workout Leggings 25\"",
           "badge": "Best budget",
           "note": "Simple 25-inch leggings at a low price.",
-          "price": "$19.99",
-          "wasPrice": "$32.00",
-          "wasLabel": "List",
-          "pctOff": 38
+          "price": "$19.99"
         },
         {
           "asin": "B09P1G2952",
           "name": "CRZ YOGA Butterluxe Leggings 25\"",
           "badge": "Best value",
           "note": "Buttery-soft leggings that many people buy in several colors.",
-          "price": "$27.20",
-          "wasPrice": "$32.00",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$32.00",
+          "sale2026": {
+            "price": "$27.20",
+            "pct": 15
+          }
         },
         {
           "asin": "B0B153HHKD",
@@ -98,10 +95,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
           "badge": "Best high-waisted",
           "note": "Beyond Yoga's high-waisted midi leggings.",
-          "price": "$66.33",
-          "wasPrice": "$99.00",
-          "wasLabel": "List",
-          "pctOff": 33
+          "price": "$66.33"
         }
       ]
     },
@@ -115,21 +109,18 @@ const GUIDE: DealsGuideProps = {
           "name": "CRZ YOGA Butterluxe U Back Sports Bra",
           "badge": "Best budget bra",
           "note": "A soft U-back sports bra.",
-          "price": "$23.80",
-          "wasPrice": "$28.00",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$28.00",
+          "sale2026": {
+            "price": "$23.80",
+            "pct": 15
+          }
         },
         {
           "asin": "B0BSB22J5P",
           "name": "Sweaty Betty Power Medium Racer Back Bra",
           "badge": "Best support",
           "note": "Sweaty Betty's medium-support racerback bra.",
-          "price": "$59.93",
-          "wasPrice": "$68.00",
-          "wasLabel": "List",
-          "pctOff": 12
+          "price": "$59.93"
         },
         {
           "asin": "B0FXN42JWR",
@@ -143,18 +134,18 @@ const GUIDE: DealsGuideProps = {
           "name": "CRZ YOGA Butterluxe Racerback Tank",
           "badge": "Best tank",
           "note": "A racerback tank with a built-in bra.",
-          "price": "$27.20",
-          "wasPrice": "$32.00",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$32.00",
+          "sale2026": {
+            "price": "$27.20",
+            "pct": 15
+          }
         },
         {
           "asin": "B0BJ2G3JNW",
           "name": "CRZ YOGA Butterluxe Jacket",
           "badge": "Best layer",
           "note": "A soft, waist-length jacket for the walk to class.",
-          "price": "$40.80"
+          "price": "$48.00"
         },
         {
           "asin": "B0DFZPBZDV",
@@ -175,22 +166,22 @@ const GUIDE: DealsGuideProps = {
           "name": "Muezna Pilates Grip Socks (6 Pairs)",
           "badge": "Best multipack",
           "note": "Six pairs of grip socks for regular classes.",
-          "price": "$6.79",
-          "wasPrice": "$7.99",
-          "wasLabel": "Was",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$7.99",
+          "sale2026": {
+            "price": "$6.79",
+            "pct": 15
+          }
         },
         {
           "asin": "B07QHNDHW3",
           "name": "toesox Low Rise Grip Socks (2-Pack)",
           "badge": "Best full-toe",
           "note": "toesox's full-toe grip socks, 2-pack.",
-          "price": "$25.50",
-          "wasPrice": "$30.00",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true,
+          "price": "$30.00",
+          "sale2026": {
+            "price": "$25.50",
+            "pct": 15
+          },
           "lowStock": true
         },
         {
@@ -198,43 +189,40 @@ const GUIDE: DealsGuideProps = {
           "name": "TAVI Stacy Slouch Pilates Socks (2-Pack)",
           "badge": "Best style",
           "note": "TAVI's slouch Pilates socks, 2-pack.",
-          "price": "$30.40",
-          "wasPrice": "$40.00",
-          "wasLabel": "List",
-          "pctOff": 24,
-          "amazonDeal": true
+          "price": "$40.00",
+          "sale2026": {
+            "price": "$30.40",
+            "pct": 24
+          }
         },
         {
           "asin": "B0F626LL9W",
           "name": "CoolMate Men's Grip Socks (4 Pairs)",
           "badge": "Best for men",
           "note": "Four pairs of men's grip socks.",
-          "price": "$12.10",
-          "wasPrice": "$17.99",
-          "wasLabel": "List",
-          "pctOff": 33,
-          "amazonDeal": true
+          "price": "$14.99",
+          "sale2026": {
+            "price": "$12.10",
+            "pct": 33
+          }
         },
         {
           "asin": "B0BZYCJK89",
           "name": "Owala FreeSip Water Bottle (24 oz)",
           "badge": "Best bottle",
           "note": "A leak-resistant insulated bottle that fits a bag pocket.",
-          "price": "$24.00",
-          "wasPrice": "$29.99",
-          "wasLabel": "List",
-          "pctOff": 20
+          "price": "$29.99"
         },
         {
           "asin": "B0B1VFNFL1",
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best bag",
           "note": "A tote with room for a mat, shoes and a change of clothes.",
-          "price": "$25.06",
-          "wasPrice": "$37.99",
-          "wasLabel": "Was",
-          "pctOff": 34,
-          "amazonDeal": true
+          "price": "$30.39",
+          "sale2026": {
+            "price": "$25.06",
+            "pct": 34
+          }
         }
       ]
     }
@@ -268,7 +256,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "Are these Cyber Monday prices?",
-      "a": "Partly. Amazon's Black Friday and Cyber Monday event started on November 19 and runs through November 30, 2026. Items marked Cyber Monday Deal show Amazon's event price on November 28; the others show their regular Amazon price that day. Prices can change at any time, so check the listing before you buy."
+      "a": "Partly. Amazon's Black Friday and Cyber Monday event ran from November 19 through November 30, 2026. Prices on this page are Amazon's regular prices, checked after the sale; items that were on a Cyber Monday Deal also show their 2026 sale price. Prices can change at any time, so check the listing before you buy."
     },
     {
       "q": "What should I wear to a Pilates class?",

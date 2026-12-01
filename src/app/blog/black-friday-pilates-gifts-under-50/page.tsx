@@ -6,11 +6,11 @@ const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-props-cork
 
 export const metadata: Metadata = {
   title: "Pilates Gifts Under $50: Black Friday and Cyber Monday 2026",
-  description: "Five Pilates gifts under $50 on an Amazon Cyber Monday Deal: a Pilates ring, bands, grip socks, a foam roller, and a gym tote, up to 44% off.",
+  description: "Five Pilates gifts under $50 that were on an Amazon Cyber Monday Deal in 2026: a Pilates ring, bands, grip socks, a foam roller and a gym tote, with sale and regular prices.",
   keywords: ["pilates gifts under 50", "black friday pilates gifts", "pilates gift ideas", "gifts for pilates lovers", "pilates stocking stuffers", "pilates christmas gifts", "cheap pilates gifts", "pilates gift guide 2026"],
   openGraph: {
     title: "Pilates Gifts Under $50: Black Friday and Cyber Monday 2026 Picks",
-    description: "Five Pilates gifts under $50 on an Amazon Cyber Monday Deal: a Pilates ring, bands, grip socks, a foam roller, and a gym tote, up to 44% off.",
+    description: "Five Pilates gifts under $50 that were on an Amazon Cyber Monday Deal in 2026: a Pilates ring, bands, grip socks, a foam roller and a gym tote, with sale and regular prices.",
     type: "article",
     url: PAGE_URL,
     images: [{ url: HERO_IMAGE, width: 1200, height: 630, alt: "Pilates props including a ring: Pilates gifts under $50" }],
@@ -18,18 +18,18 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Pilates Gifts Under $50: Black Friday and Cyber Monday 2026",
-    description: "Five Pilates gifts under $50 on an Amazon Cyber Monday Deal: a Pilates ring, bands, grip socks, a foam roller, and a gym tote, up to 44% off.",
+    description: "Five Pilates gifts under $50 that were on an Amazon Cyber Monday Deal in 2026: a Pilates ring, bands, grip socks, a foam roller and a gym tote, with sale and regular prices.",
     images: [HERO_IMAGE],
   },
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
 
-// Prices are filled from live Amazon listings by the Black Friday generator.
+// Regular Amazon prices checked on December 1, 2026 (Creators API), after the sale; sale2026 records each item's event price on November 28.
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-pilates-gifts-under-50",
   "title": "Pilates Gifts Under $50: Black Friday and Cyber Monday 2026 Picks",
-  "description": "Five Pilates gifts under $50 on an Amazon Cyber Monday Deal: a Pilates ring, bands, grip socks, a foam roller, and a gym tote, up to 44% off.",
+  "description": "Five Pilates gifts under $50 that were on an Amazon Cyber Monday Deal in 2026: a Pilates ring, bands, grip socks, a foam roller and a gym tote, with sale and regular prices.",
   "breadcrumb": "Pilates Gifts Under $50",
   "eyebrow": "Gifts",
   "h1": "Pilates Gifts Under $50",
@@ -37,7 +37,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "6 min read",
   "heroImage": "/pictures/stitch-props-cork-ring.png",
   "heroAlt": "Pilates props including a ring: Pilates gifts under $50",
-  "intro": "Black Friday is the best moment to cross Pilates gifts off the list: small props and accessories are exactly what goes on sale. Here are five useful gifts under $50 on an Amazon Cyber Monday Deal (prices checked November 28, 2026), grouped by budget. Buy early enough for delivery, and check each listing's holiday returns window.",
+  "intro": "Black Friday is the best moment to cross Pilates gifts off the list: small props and accessories are exactly what goes on sale. These five useful gifts under $50 were on an Amazon Cyber Monday Deal on November 28, 2026. The sale has ended: each one now shows its regular Amazon price, with the 2026 sale price beside it for reference. For current ideas, see our Christmas gift guides.",
   "sections": [
     {
       "id": "under-20",
@@ -49,11 +49,11 @@ const GUIDE: DealsGuideProps = {
           "name": "Muezna Pilates Grip Socks (6 Pairs)",
           "badge": "Stocking filler",
           "note": "Six pairs of closed-toe grip socks with silicone dots across the sole, in a breathable mid-weight cotton blend. Closed toes are quicker to pull on than toe socks. Medium fits women's US 5 to 8; Large fits women's 8.5 to 11 or men's 6 to 9. At about a dollar a pair, they are the cheapest way to cover a week of classes.",
-          "price": "$6.79",
-          "wasPrice": "$7.99",
-          "wasLabel": "Was",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$7.99",
+          "sale2026": {
+            "price": "$6.79",
+            "pct": 15
+          }
         },
         {
           "asin": "B01A58FHQ8",
@@ -61,21 +61,21 @@ const GUIDE: DealsGuideProps = {
           "badge": "Home workout",
           "note": "THERABAND's beginner kit: three 5 ft flat bands in yellow, red and green, rising from about 3 to 6.7 lb of resistance. They are non-latex, so safe for latex allergies, and they fold into a bag pocket. Good for Pilates arm series, rehab and travel workouts. Sold by Amazon.com.",
           "price": "$9.78",
-          "wasPrice": "$13.71",
-          "wasLabel": "List",
-          "pctOff": 29,
-          "amazonDeal": true
+          "sale2026": {
+            "price": "$9.78",
+            "pct": 29
+          }
         },
         {
           "asin": "B086HNGNFZ",
           "name": "Gaiam Pilates Ring (15\")",
           "badge": "Classic prop",
           "note": "A 15\" Pilates ring, the magic circle used in most mat classes, with foam-padded dual handles. It is light and flexible, so you squeeze it between your thighs or hands for inner thigh, arm and core work. Gaiam includes a downloadable exercise guide. Sold by Amazon.com.",
-          "price": "$11.13",
-          "wasPrice": "$19.99",
-          "wasLabel": "List",
-          "pctOff": 44,
-          "amazonDeal": true
+          "price": "$19.06",
+          "sale2026": {
+            "price": "$11.13",
+            "pct": 44
+          }
         }
       ]
     },
@@ -89,22 +89,22 @@ const GUIDE: DealsGuideProps = {
           "name": "TriggerPoint CORE Foam Roller (18\")",
           "badge": "Compact roller",
           "note": "An 18\" foam roller with TriggerPoint's multi-density grid surface over a solid core, which holds its shape far longer than cheap foam rollers that soften. The short length fits in a gym bag and covers calves, quads, hips and upper back. It comes with access to TriggerPoint's free video library. Sold by Amazon.com.",
-          "price": "$23.72",
-          "wasPrice": "$34.99",
-          "wasLabel": "List",
-          "pctOff": 32,
-          "amazonDeal": true
+          "price": "$34.99",
+          "sale2026": {
+            "price": "$23.72",
+            "pct": 32
+          }
         },
         {
           "asin": "B0B1VFNFL1",
           "name": "BAGSMART Gym Tote Bag 24L",
           "badge": "Studio bag",
           "note": "A lightweight 24L nylon tote (1.3 lb) with a built-in yoga mat strap, side pockets for a water bottle, and room for a 15.6\" laptop. It is big enough for a change of clothes and shoes, so it works as a work bag on class days. Sold by BAGSMART.",
-          "price": "$25.06",
-          "wasPrice": "$37.99",
-          "wasLabel": "Was",
-          "pctOff": 34,
-          "amazonDeal": true
+          "price": "$30.39",
+          "sale2026": {
+            "price": "$25.06",
+            "pct": 34
+          }
         }
       ]
     }
@@ -134,7 +134,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "Will these be cheaper on Black Friday?",
-      "a": "They already are: all five gifts here are on an Amazon Cyber Monday Deal, marked with the saving Amazon reports. The deals run through November 30."
+      "a": "In 2026 all five were on an Amazon Cyber Monday Deal, which ended on November 30. Each now shows its regular price, with the 2026 sale price beside it."
     }
   ],
   "guides": [

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import DealsGuide, { type DealsGuideProps } from "@/components/DealsGuide";
 
 export const metadata: Metadata = {
-  "title": "Cyber Monday Pilates Reformer Deals 2026: Live Prices",
-  "description": "Cyber Monday 2026 Pilates reformer deals, from foldable machines under $300 to Align, Balanced Body and Merrithew, with live Amazon prices and deals marked.",
+  "title": "Cyber Monday Pilates Reformer Deals 2026: Sale and Regular Prices",
+  "description": "Cyber Monday 2026 Pilates reformer recap, from foldable machines under $300 to Align, Balanced Body and Merrithew, with 2026 sale prices and regular Amazon prices.",
   "keywords": [
     "cyber monday pilates reformer",
     "pilates reformer cyber monday deal",
@@ -14,8 +14,8 @@ export const metadata: Metadata = {
     "balanced body cyber monday"
   ],
   "openGraph": {
-    "title": "Cyber Monday Pilates Reformer Deals 2026: Live Prices",
-    "description": "Cyber Monday 2026 Pilates reformer deals, from foldable machines under $300 to Align, Balanced Body and Merrithew, with live Amazon prices and deals marked.",
+    "title": "Cyber Monday Pilates Reformer Deals 2026: Sale and Regular Prices",
+    "description": "Cyber Monday 2026 Pilates reformer recap, from foldable machines under $300 to Align, Balanced Body and Merrithew, with 2026 sale prices and regular Amazon prices.",
     "type": "article",
     "url": "https://pilatescollectiveclub.com/blog/cyber-monday-pilates-reformer-deals",
     "images": [
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Cyber Monday Pilates Reformer Deals 2026: Live Prices",
-    "description": "Cyber Monday 2026 Pilates reformer deals, from foldable machines under $300 to Align, Balanced Body and Merrithew, with live Amazon prices and deals marked.",
+    "title": "Cyber Monday Pilates Reformer Deals 2026: Sale and Regular Prices",
+    "description": "Cyber Monday 2026 Pilates reformer recap, from foldable machines under $300 to Align, Balanced Body and Merrithew, with 2026 sale prices and regular Amazon prices.",
     "images": [
       "https://pilatescollectiveclub.com/pictures/stitch-reformer-sunlit-minimal.png"
     ]
@@ -46,19 +46,19 @@ export const metadata: Metadata = {
   }
 };
 
-// Prices are the live Amazon prices checked on November 28, 2026 (Creators API), with Amazon's deal badges.
+// Regular Amazon prices checked on December 1, 2026 (Creators API), after the sale; sale2026 records each item's event price on November 28.
 const GUIDE: DealsGuideProps = {
   "slug": "cyber-monday-pilates-reformer-deals",
-  "title": "Cyber Monday Pilates Reformer Deals 2026",
-  "description": "Cyber Monday 2026 Pilates reformer deals, from foldable machines under $300 to Align, Balanced Body and Merrithew, with live Amazon prices and deals marked.",
+  "title": "Cyber Monday Pilates Reformer Deals 2026: Sale and Regular Prices",
+  "description": "Cyber Monday 2026 Pilates reformer recap, from foldable machines under $300 to Align, Balanced Body and Merrithew, with 2026 sale prices and regular Amazon prices.",
   "breadcrumb": "Cyber Monday Reformer Deals",
   "eyebrow": "Reformers",
   "h1": "Cyber Monday Pilates Reformer Deals",
-  "h1Accent": "2026: Live Prices",
+  "h1Accent": "2026: Sale and Regular Prices",
   "readTime": "9 min read",
   "heroImage": "/pictures/stitch-reformer-sunlit-minimal.png",
   "heroAlt": "A Pilates reformer in a sunlit room",
-  "intro": "A reformer is the biggest Pilates purchase most people make, so a Cyber Monday discount on one is worth real money. Below are the home reformers we track, grouped by budget, each with its Amazon price on November 28, 2026. Four are on an Amazon Cyber Monday Deal, marked below.",
+  "intro": "A reformer is the biggest Pilates purchase most people make, so a Cyber Monday discount on one is worth real money. Below are the home reformers we track, grouped by budget. Four were on an Amazon Cyber Monday Deal in 2026; the sale ended on November 30, so each machine now shows its regular Amazon price, with the 2026 sale price beside it where there was one.",
   "sections": [
     {
       "id": "under-500",
@@ -70,11 +70,11 @@ const GUIDE: DealsGuideProps = {
           "name": "DWKWE Foldable Pilates Reformer 88\"",
           "badge": "Lowest price",
           "note": "A foldable metal-frame reformer with an adjustable footbar, at one of the lowest prices we track.",
-          "price": "$239.99",
-          "wasPrice": "$299.99",
-          "wasLabel": "Was",
-          "pctOff": 20,
-          "amazonDeal": true
+          "price": "$299.99",
+          "sale2026": {
+            "price": "$239.99",
+            "pct": 20
+          }
         },
         {
           "asin": "B0D31767J1",
@@ -95,11 +95,11 @@ const GUIDE: DealsGuideProps = {
           "name": "PAETA 86\" Foldable Pilates Reformer",
           "badge": "Best foldable springs",
           "note": "An 86-inch foldable reformer from PAETA.",
-          "price": "$398.99",
-          "wasPrice": "$499.99",
-          "wasLabel": "List",
-          "pctOff": 20,
-          "amazonDeal": true
+          "price": "$419.99",
+          "sale2026": {
+            "price": "$398.99",
+            "pct": 20
+          }
         }
       ]
     },
@@ -120,29 +120,31 @@ const GUIDE: DealsGuideProps = {
           "name": "PAETA Wooden Foldable Reformer with Sitting Box",
           "badge": "Best wood under $1,000",
           "note": "A wooden foldable reformer with a sitting box included.",
-          "price": "$664.98",
-          "wasPrice": "$899.99",
-          "wasLabel": "List",
-          "pctOff": 26,
-          "amazonDeal": true
+          "price": "$699.99",
+          "sale2026": {
+            "price": "$664.98",
+            "pct": 26
+          }
         },
         {
           "asin": "B0BBT7YV93",
           "name": "The Micro by Lagree Fitness",
           "badge": "Best Lagree-style option",
           "note": "Lagree Fitness' compact home machine, for Megaformer-style workouts at home.",
-          "price": "$990.00"
+          "price": "$990.00",
+          "lowStock": true
         },
         {
           "asin": "B0D2ZT4Z5H",
           "name": "DELAVIN Solid Wood Pilates Reformer",
           "badge": "Best solid-wood frame",
           "note": "A solid wood reformer for a home studio.",
-          "price": "$1,099.99",
-          "wasPrice": "$1,377.49",
-          "wasLabel": "List",
-          "pctOff": 20,
-          "amazonDeal": true
+          "price": "$1,179.99",
+          "sale2026": {
+            "price": "$1,099.99",
+            "pct": 20
+          },
+          "lowStock": true
         },
         {
           "asin": "B0012TJI8S",
@@ -163,8 +165,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Balanced Body Metro IQ Reformer",
           "badge": "Best for small spaces",
           "note": "Balanced Body's telescoping reformer that shortens for storage.",
-          "price": "$2,524.00",
-          "lowStock": true
+          "price": "$2,330.00"
         },
         {
           "asin": "B0GNDHZXZK",
@@ -237,7 +238,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "Are these Cyber Monday prices?",
-      "a": "Partly. Amazon's Black Friday and Cyber Monday event started on November 19 and runs through November 30, 2026. Items marked Cyber Monday Deal show Amazon's event price on November 28; the others show their regular Amazon price that day. Prices can change at any time, so check the listing before you buy."
+      "a": "Partly. Amazon's Black Friday and Cyber Monday event ran from November 19 through November 30, 2026. Prices on this page are Amazon's regular prices, checked after the sale; items that were on a Cyber Monday Deal also show their 2026 sale price. Prices can change at any time, so check the listing before you buy."
     },
     {
       "q": "Do Pilates reformers go on sale on Cyber Monday?",

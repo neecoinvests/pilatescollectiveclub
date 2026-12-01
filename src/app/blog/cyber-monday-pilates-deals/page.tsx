@@ -3,7 +3,7 @@ import DealsGuide, { type DealsGuideProps } from "@/components/DealsGuide";
 
 export const metadata: Metadata = {
   "title": "Cyber Monday Pilates Deals 2026: Reformers, Gear & Gifts",
-  "description": "The best Cyber Monday 2026 Pilates deals on Amazon: home reformers, mats, props, clothing, grip socks and gifts, with live prices and deal savings.",
+  "description": "Cyber Monday 2026 Pilates recap: home reformers, mats, props, clothing, grip socks and gifts on Amazon, with 2026 sale prices and regular prices.",
   "keywords": [
     "cyber monday pilates deals",
     "cyber monday pilates reformer",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   ],
   "openGraph": {
     "title": "Cyber Monday Pilates Deals 2026: Reformers, Gear & Gifts",
-    "description": "The best Cyber Monday 2026 Pilates deals on Amazon: home reformers, mats, props, clothing, grip socks and gifts, with live prices and deal savings.",
+    "description": "Cyber Monday 2026 Pilates recap: home reformers, mats, props, clothing, grip socks and gifts on Amazon, with 2026 sale prices and regular prices.",
     "type": "article",
     "url": "https://pilatescollectiveclub.com/blog/cyber-monday-pilates-deals",
     "images": [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   "twitter": {
     "card": "summary_large_image",
     "title": "Cyber Monday Pilates Deals 2026: Reformers, Gear & Gifts",
-    "description": "The best Cyber Monday 2026 Pilates deals on Amazon: home reformers, mats, props, clothing, grip socks and gifts, with live prices and deal savings.",
+    "description": "Cyber Monday 2026 Pilates recap: home reformers, mats, props, clothing, grip socks and gifts on Amazon, with 2026 sale prices and regular prices.",
     "images": [
       "https://pilatescollectiveclub.com/pictures/stitch-luxury-studio-wide.png"
     ]
@@ -46,11 +46,11 @@ export const metadata: Metadata = {
   }
 };
 
-// Prices are the live Amazon prices checked on November 28, 2026 (Creators API), with Amazon's deal badges.
+// Regular Amazon prices checked on December 1, 2026 (Creators API), after the sale; sale2026 records each item's event price on November 28.
 const GUIDE: DealsGuideProps = {
   "slug": "cyber-monday-pilates-deals",
   "title": "Cyber Monday Pilates Deals 2026: Reformers, Gear & Gifts",
-  "description": "The best Cyber Monday 2026 Pilates deals on Amazon: home reformers, mats, props, clothing, grip socks and gifts, with live prices and deal savings.",
+  "description": "Cyber Monday 2026 Pilates recap: home reformers, mats, props, clothing, grip socks and gifts on Amazon, with 2026 sale prices and regular prices.",
   "breadcrumb": "Cyber Monday Pilates Deals",
   "eyebrow": "Deals Hub",
   "h1": "Cyber Monday Pilates Deals",
@@ -58,7 +58,7 @@ const GUIDE: DealsGuideProps = {
   "readTime": "8 min read",
   "heroImage": "/pictures/stitch-luxury-studio-wide.png",
   "heroAlt": "A bright Pilates studio with reformers",
-  "intro": "Cyber Monday is the last big sale of the season and one of the best days to buy Pilates gear online. This hub collects the products most worth buying, from a home reformer to grip socks, with their Amazon price on November 28, 2026. Amazon's Black Friday and Cyber Monday deals are already live, and six of these are on one.",
+  "intro": "Cyber Monday is the last big sale of the season and one of the best days to buy Pilates gear online. This hub collects the products most worth buying, from a home reformer to grip socks. Six were on an Amazon Cyber Monday Deal in 2026; the sale ended on November 30, so each item now shows its regular Amazon price, with the 2026 sale price beside it where there was one.",
   "sections": [
     {
       "id": "reformers",
@@ -84,11 +84,11 @@ const GUIDE: DealsGuideProps = {
           "name": "PAETA Wooden Foldable Reformer with Sitting Box",
           "badge": "Best wood under $1,000",
           "note": "A wooden foldable reformer that comes with a sitting box.",
-          "price": "$664.98",
-          "wasPrice": "$899.99",
-          "wasLabel": "List",
-          "pctOff": 26,
-          "amazonDeal": true
+          "price": "$699.99",
+          "sale2026": {
+            "price": "$664.98",
+            "pct": 26
+          }
         },
         {
           "asin": "B099ZJ4C25",
@@ -109,10 +109,8 @@ const GUIDE: DealsGuideProps = {
           "name": "Byrex Pilates Kit (Ring, Ball, Bands, Sliders)",
           "badge": "Best starter kit",
           "note": "A ring, ball, resistance bands and sliders in one box for home Pilates.",
-          "price": "$9.99",
-          "wasPrice": "$19.99",
-          "wasLabel": "Was",
-          "pctOff": 50
+          "price": "$19.99",
+          "unavailable": true
         },
         {
           "asin": "B0000DZFXZ",
@@ -126,22 +124,23 @@ const GUIDE: DealsGuideProps = {
           "name": "TriggerPoint GRID 2.0 Foam Roller",
           "badge": "Best foam roller",
           "note": "A firm, textured roller for releasing tight legs and back after class.",
-          "price": "$63.74",
-          "wasPrice": "$74.99",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$74.99",
+          "sale2026": {
+            "price": "$63.74",
+            "pct": 15
+          }
         },
         {
           "asin": "B0CNS894RH",
           "name": "Therabody TheraGun Relief Massage Gun",
           "badge": "Best recovery gift",
           "note": "Therabody's entry massage gun, with three speeds.",
-          "price": "$99.99",
-          "wasPrice": "$159.99",
-          "wasLabel": "List",
-          "pctOff": 38,
-          "amazonDeal": true
+          "price": "$159.99",
+          "sale2026": {
+            "price": "$99.99",
+            "pct": 38
+          },
+          "unavailable": true
         }
       ]
     },
@@ -155,22 +154,22 @@ const GUIDE: DealsGuideProps = {
           "name": "CRZ YOGA Butterluxe Leggings 25\"",
           "badge": "Best-value leggings",
           "note": "Soft, buttery leggings at a price that makes buying two easy.",
-          "price": "$27.20",
-          "wasPrice": "$32.00",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$32.00",
+          "sale2026": {
+            "price": "$27.20",
+            "pct": 15
+          }
         },
         {
           "asin": "B07QHNDHW3",
           "name": "toesox Low Rise Grip Socks (2-Pack)",
           "badge": "Best grip socks",
           "note": "Full-toe grip socks from toesox, a studio staple, in a 2-pack.",
-          "price": "$25.50",
-          "wasPrice": "$30.00",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true,
+          "price": "$30.00",
+          "sale2026": {
+            "price": "$25.50",
+            "pct": 15
+          },
           "lowStock": true
         },
         {
@@ -178,11 +177,11 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best gym bag",
           "note": "A roomy tote with space for a mat, shoes and a change of clothes.",
-          "price": "$25.06",
-          "wasPrice": "$37.99",
-          "wasLabel": "Was",
-          "pctOff": 34,
-          "amazonDeal": true
+          "price": "$30.39",
+          "sale2026": {
+            "price": "$25.06",
+            "pct": 34
+          }
         }
       ]
     }
@@ -212,7 +211,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "Are these Cyber Monday prices?",
-      "a": "Partly. Amazon's Black Friday and Cyber Monday event started on November 19 and runs through November 30, 2026. Items marked Cyber Monday Deal show Amazon's event price on November 28; the others show their regular Amazon price that day. Prices can change at any time, so check the listing before you buy."
+      "a": "Partly. Amazon's Black Friday and Cyber Monday event ran from November 19 through November 30, 2026. Prices on this page are Amazon's regular prices, checked after the sale; items that were on a Cyber Monday Deal also show their 2026 sale price. Prices can change at any time, so check the listing before you buy."
     },
     {
       "q": "Is Cyber Monday better than Black Friday for Pilates gear?",

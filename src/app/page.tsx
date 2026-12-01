@@ -86,6 +86,47 @@ const CITIES = [
 ];
 
 const FEATURED_ITEMS: FeaturedItem[] = [
+  // Christmas 2026: the gift guides lead the track until the holidays.
+  {
+    title: "Best Pilates Christmas Gifts (2026)",
+    excerpt: "Our main Christmas guide: gifts for Pilates lovers at every budget, with links to every other gift guide.",
+    href: "/blog/best-pilates-christmas-gifts",
+    category: "Christmas 2026",
+    readTime: "9 min read",
+    imageUrl: "/pictures/stitch-props-cork-ring.png",
+  },
+  {
+    title: "Pilates Christmas Gifts for Her",
+    excerpt: "Thoughtful gifts for the woman who lives in her grip socks, from small treats to bigger presents.",
+    href: "/blog/best-pilates-christmas-gifts-for-her",
+    category: "Christmas 2026",
+    readTime: "9 min read",
+    imageUrl: "/pictures/stitch-retail-activewear.png",
+  },
+  {
+    title: "Pilates Christmas Stocking Stuffers",
+    excerpt: "Small, useful gifts under $35 that fit in a stocking.",
+    href: "/blog/pilates-christmas-stocking-stuffers",
+    category: "Christmas 2026",
+    readTime: "7 min read",
+    imageUrl: "/pictures/stitch-grip-socks-footbar.png",
+  },
+  {
+    title: "Best Fitness Christmas Gifts Under $50",
+    excerpt: "24 practical gifts from $8 to $50 for stockings and Secret Santa.",
+    href: "/blog/best-fitness-christmas-gifts-under-50",
+    category: "Christmas 2026",
+    readTime: "11 min read",
+    imageUrl: "/pictures/stitch-studio-shelf-props.png",
+  },
+  {
+    title: "Best Christmas Gifts for Fitness Lovers",
+    excerpt: "Massage guns, adjustable dumbbells, trackers, headphones and bottles they will use every week.",
+    href: "/blog/best-christmas-gifts-for-fitness-lovers",
+    category: "Christmas 2026",
+    readTime: "12 min read",
+    imageUrl: "/pictures/stitch-studio-modern-row.png",
+  },
   // 1, Product
   {
     title: "Best Pilates Reformer Under $1,000 (2026): Honest Reviews",
@@ -246,6 +287,9 @@ const FEATURED_ITEMS: FeaturedItem[] = [
 
 // Journal cards on the homepage: one from each part of the site rather than a run of city guides.
 const GUIDES = [
+  { title: "Best Pilates Christmas Gifts (2026)", excerpt: "Gifts for Pilates lovers at every budget, plus every other Christmas gift guide in one place.", href: "/blog/best-pilates-christmas-gifts", category: "Christmas", readTime: "9 min read" },
+  { title: "Best Self-Care Christmas Gifts (2026)", excerpt: "Sleep, massage and bath gifts for a slower December, from $14 to $399.", href: "/blog/best-self-care-christmas-gifts", category: "Christmas", readTime: "10 min read" },
+  { title: "Pilates Secret Santa Christmas Gifts", excerpt: "Crowd-pleasing Pilates gifts under $30 for office and studio swaps.", href: "/blog/pilates-secret-santa-christmas-gifts", category: "Christmas", readTime: "7 min read" },
   { title: "Pilates Essentials (2026): The Complete List", excerpt: "Every Pilates essential on one page: the best, budget and splurge pick for leggings, grip socks, mat, props, recovery and a home reformer.", href: "/blog/pilates-essentials", category: "Equipment", readTime: "14 min read" },
   { title: "The Beginner's Guide to Reformer Pilates", excerpt: "What to expect in your first reformer class, how to choose a studio, and how to progress with confidence.", href: "/blog/beginners-guide-to-reformer-pilates", category: "Beginner Guide", readTime: "8 min read" },
   { title: "Best Home Pilates Reformer (2026): Every Budget", excerpt: "A quality home reformer changes your practice permanently. We compared every price tier so you know exactly what you get.", href: "/blog/best-home-pilates-reformer", category: "Equipment", readTime: "11 min read" },
@@ -255,9 +299,6 @@ const GUIDES = [
   { title: "Lagree for Beginners (2026): Your First Class", excerpt: "What a first Lagree class really feels like, the mistakes everyone makes, and the short kit worth buying.", href: "/blog/lagree-for-beginners", category: "Lagree", readTime: "11 min read" },
   { title: "How Much Does a Pilates Reformer Cost? (2026): Every Price Tier Explained", excerpt: "Every price tier from $299 to $12,000+: what you actually get at each level and the real total cost of ownership.", href: "/blog/how-much-does-a-pilates-reformer-cost", category: "Guide", readTime: "10 min read" },
   { title: "Best Pilates Reformer Brands (2026): Compared Honestly", excerpt: "Gratz vs Balanced Body vs Merrithew vs Align-Pilates: an honest brand comparison for home users, studio owners, and serious practitioners.", href: "/blog/best-pilates-reformer-brands", category: "Brand Guide", readTime: "12 min read" },
-  { title: "The Best Pilates Studios in Zurich", excerpt: "From Seefeld reformer boutiques to lakeside private studios: our complete guide to Zurich's thriving Pilates scene.", href: "/cities/zurich", category: "City Guide", readTime: "8 min read" },
-  { title: "The Best Pilates Retreats in Europe", excerpt: "The finest Pilates immersion experiences across the continent, from Provence to Puglia.", href: "/blog/best-pilates-retreats-europe", category: "Travel", readTime: "8 min read" },
-  { title: "Pilates for Athletes", excerpt: "How elite sports professionals use Pilates to build functional strength, prevent injury, and extend their careers.", href: "/blog/pilates-for-athletes", category: "Performance", readTime: "7 min read" },
 ];
 
 // Homepage equipment picks: eight in one grid, ordered from everyday

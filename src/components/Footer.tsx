@@ -36,6 +36,9 @@ const SHOP: FooterLink[] = [
 ];
 
 const GUIDES: FooterLink[] = [
+  { label: "Christmas Gift Guides", href: "/blog/best-pilates-christmas-gifts" },
+  { label: "Christmas Gifts for Her", href: "/blog/best-pilates-christmas-gifts-for-her" },
+  { label: "Christmas Stocking Stuffers", href: "/blog/pilates-christmas-stocking-stuffers" },
   { label: "Pilates Essentials", href: "/blog/pilates-essentials" },
   { label: "Beginner's Guide to Reformer Pilates", href: "/blog/beginners-guide-to-reformer-pilates" },
   { label: "Is Reformer Pilates Worth It?", href: "/blog/is-reformer-pilates-worth-it" },

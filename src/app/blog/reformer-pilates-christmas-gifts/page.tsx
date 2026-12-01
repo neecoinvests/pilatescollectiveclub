@@ -198,7 +198,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Balanced Body Metro IQ Reformer",
           "badge": "Best for small spaces",
           "note": "Balanced Body's telescoping reformer.",
-          "price": "$2,524.00",
+          "price": "$2,330.00",
           "lowStock": true
         },
         {

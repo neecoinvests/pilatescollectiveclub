@@ -68,7 +68,7 @@ const GUIDE: EquipmentGuideProps = {
       items: [
         gift("paetaWoodFold", { badge: "Best Under $1,000", pros: ["Solid oak", "Folds away", "Sitting box included"], cons: ["Newer brand"] }),
         item("vevorMaple", { badge: "Best Value Maple", pros: ["Solid maple", "Sold by Amazon.com", "Box and jumpboard included"], cons: ["Newer brand than the studio names"] }),
-        item("metroIQ", { badge: "Best for Small Spaces", pros: ["Telescopes to 62\" for storage", "85 lb"], cons: ["Low stock"] }),
+        item("metroIQ", { badge: "Best for Small Spaces", pros: ["Telescopes to 62\" for storage", "85 lb"], cons: ["Ships after a lead time"] }),
         item("alignC8Pro", { badge: "Best Studio-Grade Reformer", pros: ["Professional springs", "Stackable"], cons: ["Low bed without leg extensions"] }),
         item("spxHome", { badge: "Best Complete Package", pros: ["Accessories included", "Sold by Amazon.com"], cons: ["Low frame height"] }),
       ],

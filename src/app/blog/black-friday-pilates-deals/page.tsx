@@ -5,110 +5,110 @@ const PAGE_URL = "https://pilatescollectiveclub.com/blog/black-friday-pilates-de
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-luxury-studio-wide.png";
 
 export const metadata: Metadata = {
-  title: "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals",
-  description: "Pilates Black Friday 2026 deals live on Amazon: reformers, clothing, grip socks and gifts, with each item's current price and Amazon's deal savings.",
+  title: "Pilates Black Friday and Cyber Monday Deals 2026: What Was on Sale",
+  description: "Pilates Black Friday and Cyber Monday 2026 recap: the reformers, clothing, grip socks and gifts Amazon discounted, with sale prices and regular prices.",
   keywords: ["pilates black friday", "pilates black friday deals", "black friday pilates deals 2026", "pilates cyber monday", "reformer black friday", "pilates sale", "black friday lagree", "pilates deals"],
   openGraph: {
-    title: "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals",
-    description: "Pilates Black Friday 2026 deals live on Amazon: reformers, clothing, grip socks and gifts, with each item's current price and Amazon's deal savings.",
+    title: "Pilates Black Friday and Cyber Monday Deals 2026: What Was on Sale",
+    description: "Pilates Black Friday and Cyber Monday 2026 recap: the reformers, clothing, grip socks and gifts Amazon discounted, with sale prices and regular prices.",
     type: "article",
     url: PAGE_URL,
     images: [{ url: HERO_IMAGE, width: 1200, height: 630, alt: "A bright Pilates studio: Pilates Black Friday deals 2026" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals",
-    description: "Pilates Black Friday 2026 deals live on Amazon: reformers, clothing, grip socks and gifts, with each item's current price and Amazon's deal savings.",
+    title: "Pilates Black Friday and Cyber Monday Deals 2026: What Was on Sale",
+    description: "Pilates Black Friday and Cyber Monday 2026 recap: the reformers, clothing, grip socks and gifts Amazon discounted, with sale prices and regular prices.",
     images: [HERO_IMAGE],
   },
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
 
-// Prices are filled from live Amazon listings by the Black Friday generator.
+// Regular Amazon prices checked on December 1, 2026 (Creators API), after the sale; sale2026 records each item's event price on November 28.
 const GUIDE: DealsGuideProps = {
   "slug": "black-friday-pilates-deals",
-  "title": "Pilates Black Friday and Cyber Monday Deals 2026: Live Amazon Deals",
-  "description": "Pilates Black Friday 2026 deals live on Amazon: reformers, clothing, grip socks and gifts, with each item's current price and Amazon's deal savings.",
+  "title": "Pilates Black Friday and Cyber Monday Deals 2026: What Was on Sale",
+  "description": "Pilates Black Friday and Cyber Monday 2026 recap: the reformers, clothing, grip socks and gifts Amazon discounted, with sale prices and regular prices.",
   "breadcrumb": "Pilates Black Friday and Cyber Monday Deals",
   "eyebrow": "Deals Hub",
   "h1": "Pilates Black Friday and Cyber Monday Deals",
-  "h1Accent": "2026: Live Amazon Deals",
+  "h1Accent": "2026: What Was on Sale",
   "readTime": "7 min read",
   "heroImage": "/pictures/stitch-luxury-studio-wide.png",
   "heroAlt": "A bright Pilates studio: Pilates Black Friday deals 2026",
-  "intro": "Amazon's Black Friday event is live: it started on November 19 and runs through November 30, 2026, with Black Friday on Friday, November 27 and Cyber Monday on November 30. This hub lists only the Pilates, Lagree and spin buys Amazon has put on a Cyber Monday Deal, with their current price and saving. Start with the biggest discounts below, or pick a category guide for more.",
+  "intro": "Amazon's 2026 Black Friday event ran from November 19 through November 30, with Black Friday on Friday, November 27 and Cyber Monday on November 30. This hub lists the Pilates, Lagree and spin buys Amazon put on a Cyber Monday Deal. The sale has ended: each item now shows its regular Amazon price, with the 2026 sale price beside it, so you know what a good price looks like next time.",
   "sections": [
     {
       "id": "best-deals",
-      "title": "Biggest deals right now",
-      "intro": "Seven of the bigger savings Amazon is showing on the gear we track, checked on November 28, 2026, all badged Cyber Monday Deal and running through November 30. Each saving is Amazon's own figure, measured against the list or recent price shown.",
+      "title": "Biggest deals of the 2026 sale",
+      "intro": "Seven of the bigger savings Amazon showed on the gear we track, checked on November 28, 2026, all badged Cyber Monday Deal. Each saving was Amazon's own figure, measured against the list or recent price shown at the time.",
       "items": [
         {
           "asin": "B086HNGNFZ",
           "name": "Gaiam Pilates Ring (15\")",
           "badge": "Biggest saving",
           "note": "A 15\" Pilates ring, the magic circle used in most mat classes, with foam-padded dual handles. It is light and flexible, so you squeeze it between your thighs or hands for inner thigh, arm and core work. Gaiam includes a downloadable exercise guide. Sold by Amazon.com.",
-          "price": "$11.13",
-          "wasPrice": "$19.99",
-          "wasLabel": "List",
-          "pctOff": 44,
-          "amazonDeal": true
+          "price": "$19.06",
+          "sale2026": {
+            "price": "$11.13",
+            "pct": 44
+          }
         },
         {
           "asin": "B0B1VFNFL1",
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best gym bag",
           "note": "A lightweight 24L nylon tote (1.3 lb) with a built-in yoga mat strap, side pockets for a water bottle, and room for a 15.6\" laptop. It is big enough for a change of clothes and shoes, so it works as a work bag on class days. Sold by BAGSMART.",
-          "price": "$25.06",
-          "wasPrice": "$37.99",
-          "wasLabel": "Was",
-          "pctOff": 34,
-          "amazonDeal": true
+          "price": "$30.39",
+          "sale2026": {
+            "price": "$25.06",
+            "pct": 34
+          }
         },
         {
           "asin": "B01BVACFAK",
           "name": "TriggerPoint CORE Foam Roller (18\")",
           "badge": "Compact roller",
           "note": "An 18\" foam roller with TriggerPoint's multi-density grid surface over a solid core, which holds its shape far longer than cheap foam rollers that soften. The short length fits in a gym bag and covers calves, quads, hips and upper back. It comes with access to TriggerPoint's free video library. Sold by Amazon.com.",
-          "price": "$23.72",
-          "wasPrice": "$34.99",
-          "wasLabel": "List",
-          "pctOff": 32,
-          "amazonDeal": true
+          "price": "$34.99",
+          "sale2026": {
+            "price": "$23.72",
+            "pct": 32
+          }
         },
         {
           "asin": "B0DV7JN7ZD",
           "name": "Therabody TheraGun Mini (3rd Gen)",
           "badge": "Best massage gun",
           "note": "The third-generation Theragun Mini is 30% smaller, lighter and quieter than the original, and fits in a tote. It has three speeds, one-button control and three attachments (Dampener, Standard Ball and Thumb), plus a travel lock. It connects to the Therabody app over Bluetooth for guided routines. Sold by TheraGun.",
-          "price": "$154.99",
-          "wasPrice": "$219.99",
-          "wasLabel": "List",
-          "pctOff": 30,
-          "amazonDeal": true
+          "price": "$142.99",
+          "sale2026": {
+            "price": "$154.99",
+            "pct": 30
+          }
         },
         {
           "asin": "B0D7M7JNFV",
           "name": "PAETA Wooden Foldable Reformer with Sitting Box",
           "badge": "Best wood under $1,000",
           "note": "A foldable reformer with a solid oak frame rated to 500 lb, an extended carriage and six wire springs. It includes a sitting box, jump board, adjustable headrest and shoulder pads, a seven-position footbar and six-position pulley risers, plus wheels to roll it under a bed. Sold by PAETA US. PAETA is a newer brand, so check the warranty terms before you buy.",
-          "price": "$664.98",
-          "wasPrice": "$899.99",
-          "wasLabel": "List",
-          "pctOff": 26,
-          "amazonDeal": true
+          "price": "$699.99",
+          "sale2026": {
+            "price": "$664.98",
+            "pct": 26
+          }
         },
         {
           "asin": "B0GFPGMWWS",
           "name": "TAVI Stacy Slouch Pilates Socks (2-Pack)",
           "badge": "Most stylish",
           "note": "TAVI's Stacy socks have a scrunchy slouch-sock look with a patented triangle grip sole designed with Pilates instructors. They are a closed-toe style in a certified organic cotton knit, with an arch band for support. TAVI says the grips do not peel off and the colors do not fade. Two pairs per pack, sold by The Active Footwear Store.",
-          "price": "$30.40",
-          "wasPrice": "$40.00",
-          "wasLabel": "List",
-          "pctOff": 24,
-          "amazonDeal": true
+          "price": "$40.00",
+          "sale2026": {
+            "price": "$30.40",
+            "pct": 24
+          }
         },
         {
           "asin": "B01A58FHQ8",
@@ -116,10 +116,10 @@ const GUIDE: DealsGuideProps = {
           "badge": "Best bands",
           "note": "THERABAND's beginner kit: three 5 ft flat bands in yellow, red and green, rising from about 3 to 6.7 lb of resistance. They are non-latex, so safe for latex allergies, and they fold into a bag pocket. Good for Pilates arm series, rehab and travel workouts. Sold by Amazon.com.",
           "price": "$9.78",
-          "wasPrice": "$13.71",
-          "wasLabel": "List",
-          "pctOff": 29,
-          "amazonDeal": true
+          "sale2026": {
+            "price": "$9.78",
+            "pct": 29
+          }
         }
       ]
     },
@@ -133,11 +133,11 @@ const GUIDE: DealsGuideProps = {
           "name": "CRZ YOGA Butterluxe Leggings 25\"",
           "badge": "Best-value leggings",
           "note": "CRZ YOGA's Butterluxe leggings are the brand's softest, stretchiest fabric, and the closest thing on Amazon to buttery studio leggings at a fraction of the price. They are high-rise with a seamless waistband, 7/8 length (a 25\" inseam that sits above the ankle) and squat-proof. Compression is very gentle, so they feel more like a second skin than a shapewear legging. Sold by CRZ YOGA.",
-          "price": "$27.20",
-          "wasPrice": "$32.00",
-          "wasLabel": "List",
-          "pctOff": 15,
-          "amazonDeal": true
+          "price": "$32.00",
+          "sale2026": {
+            "price": "$27.20",
+            "pct": 15
+          }
         }
       ]
     }
@@ -171,7 +171,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "Are the prices on this page Black Friday prices?",
-      "a": "Yes. Every item here is on an Amazon Cyber Monday Deal, at Amazon's price on November 28, 2026; the event runs through November 30. Prices can change at any time, so check the listing before you buy."
+      "a": "They were. Every item here was on an Amazon Cyber Monday Deal on November 28, 2026, and the event ended on November 30. The prices shown now are Amazon's regular prices. Prices can change at any time, so check the listing before you buy."
     },
     {
       "q": "What Pilates gear is most likely to be discounted?",
