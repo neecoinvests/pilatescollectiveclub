@@ -21,6 +21,10 @@ export type PartnerBrandEntryProps = {
   sourceNote: string;
   sponsorName?: string;
   logoSrc?: string;
+  /** Optional pill shown next to "Featured Partner", e.g. "Best Premium Grip Socks". */
+  label?: string;
+  /** Photo height in px; defaults to 260 (brand) or 230 (machine). */
+  imageHeight?: number;
 };
 
 
@@ -40,6 +44,14 @@ function PartnerChip() {
   );
 }
 
+function LabelChip({ text }: { text: string }) {
+  return (
+    <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={{ backgroundColor: "#0a0a0a", color: "#f7f4f0" }}>
+      {text}
+    </span>
+  );
+}
+
 export default function PartnerBrandEntry(props: PartnerBrandEntryProps) {
   const isBrand = props.variant === "brand";
   return (
@@ -55,27 +67,25 @@ export default function PartnerBrandEntry(props: PartnerBrandEntryProps) {
         style={{ backgroundColor: "#ede9e3", boxShadow: "0 2px 14px #ddd6cc" }}
       >
         {/* Image */}
-        <div className="relative w-full" style={{ height: isBrand ? "260px" : "230px" }}>
+        <div className="relative w-full" style={{ height: `${props.imageHeight ?? (isBrand ? 260 : 230)}px` }}>
           <Image src={props.imageSrc} alt={props.imageAlt} fill className="object-cover" style={{ objectPosition: props.imagePosition ?? "center" }} />
         </div>
 
         <div className="p-8">
           {/* Header row */}
           <div className="flex items-center gap-4 mb-5">
-            {props.logoSrc ? (
+            {props.logoSrc && (
               <div className="shrink-0 relative rounded-2xl overflow-hidden" style={{ width: 64, height: 64, backgroundColor: "#ede9e3" }}>
                 <Image src={props.logoSrc} alt={`${props.sponsorName ?? props.brandName} logo`} fill sizes="64px" className="object-contain p-1.5" />
               </div>
-            ) : (
-              <div
-                className="shrink-0 rounded-xl flex items-center justify-center text-center"
-                style={{ width: 64, height: 64, border: "1.5px dashed #c5a882", backgroundColor: "#f7f4f0", color: "#9a857d", fontSize: "9px", fontWeight: 600, lineHeight: 1.3 }}
-              >
-                LOGO<br />PLACE-<br />HOLDER
-              </div>
             )}
             <div>
-              {isBrand && <div className="mb-2"><PartnerChip /></div>}
+              {isBrand && (
+                <div className="mb-2 flex flex-wrap items-center gap-2">
+                  <PartnerChip />
+                  {props.label && <LabelChip text={props.label} />}
+                </div>
+              )}
               <h3 className="text-2xl r-hx" style={{ color: "#0a0a0a" }}>{props.brandName}</h3>
             </div>
           </div>
@@ -93,6 +103,7 @@ export default function PartnerBrandEntry(props: PartnerBrandEntryProps) {
           <p className="text-base leading-relaxed mb-6" style={{ color: "#3a3530" }}>{props.description}</p>
 
           {/* Selling points */}
+          {props.points.length > 0 && (
           <div className="rounded-xl p-4 mb-6" style={{ backgroundColor: "#ede9e3" }}>
             <p className="text-[12.5px] font-bold mb-2.5" style={{ color: "#3a3530" }}>{props.pointsHeading}</p>
             <ul className="space-y-1.5">
@@ -103,6 +114,7 @@ export default function PartnerBrandEntry(props: PartnerBrandEntryProps) {
               ))}
             </ul>
           </div>
+          )}
 
           {/* CTA row */}
           <div className="flex items-center gap-4 flex-wrap">

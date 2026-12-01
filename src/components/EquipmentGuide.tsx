@@ -72,6 +72,12 @@ export type EquipmentGuideProps = {
   ctaSubtitle?: string;
   /** Paid partner card, shown after the quick picks and before the first section. */
   partnerEntry?: React.ReactNode;
+  /** "top" (default): after the quick picks. "end": after the last section, before the FAQ. */
+  partnerPosition?: "top" | "end";
+  /** Replaces the standard affiliate note, e.g. a sponsorship disclosure. */
+  disclosure?: React.ReactNode;
+  /** CSS object-position for the hero photo. */
+  heroPosition?: string;
 };
 
 const SITE = "https://pilatescollectiveclub.com";
@@ -192,7 +198,7 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
         "articleSection": "Equipment",
         "inLanguage": "en-US",
       },
-      {
+      ...(allItems.length === 0 ? [] : [{
         "@type": "ItemList",
         "name": props.title,
         "numberOfItems": allItems.length,
@@ -207,7 +213,7 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
             "offers": { "@type": "Offer", "priceCurrency": "USD", "price": it.price, "availability": AVAILABILITY[it.availability].schema, "url": it.url, ...(it.amazonDeal ? { "priceValidUntil": it.amazonDeal.endsIso } : {}) },
           },
         })),
-      },
+      }]),
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
@@ -253,7 +259,7 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src={props.heroImage} alt={props.heroAlt} fill className="object-cover" priority />
+              <Image src={props.heroImage} alt={props.heroAlt} fill className="object-cover" style={props.heroPosition ? { objectPosition: props.heroPosition } : undefined} priority />
               {props.heroCaption && (
                 <div className="absolute inset-0 flex items-end p-8">
                   <p className="text-base font-light" style={{ color: "rgba(255,255,255,0.8)" }}>{props.heroCaption}</p>
@@ -269,9 +275,9 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
             {picks.length > 0 && (
               <QuickPicks className="mb-6 mt-4" picks={sortedPicks.map((x) => ({ name: x.it.name, price: x.it.price, url: x.it.url, note: dealLabel(x.it) ? `${dealLabel(x.it)} · ${x.label}` : x.label }))} />
             )}
-            <AffiliateNote className={picks.length > 0 ? "mb-16" : "mb-10 mt-4"}>Some links on this page are affiliate links: we earn a small commission on qualifying purchases at no extra cost to you. Specifications are taken from each product&apos;s listing or the manufacturer, not from our own testing. Prices were checked live on Amazon on the date above and change often.</AffiliateNote>
+            <AffiliateNote className={picks.length > 0 ? "mb-16" : "mb-10 mt-4"}>{props.disclosure ?? <>Some links on this page are affiliate links: we earn a small commission on qualifying purchases at no extra cost to you. Specifications are taken from each product&apos;s listing or the manufacturer, not from our own testing. Prices were checked live on Amazon on the date above and change often.</>}</AffiliateNote>
 
-            {props.partnerEntry && <div className="mb-16" data-partner-entry>{props.partnerEntry}</div>}
+            {props.partnerEntry && props.partnerPosition !== "end" && <div className="mb-16" data-partner-entry>{props.partnerEntry}</div>}
 
             {props.blocks.map((b, bi) => {
               switch (b.kind) {
@@ -368,6 +374,8 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
                   );
               }
             })}
+
+            {props.partnerEntry && props.partnerPosition === "end" && <div className="mb-16" data-partner-entry>{props.partnerEntry}</div>}
 
             <div className="mb-16">
               <h2 className="mb-8 r-d r-h2" style={h2Style}>Frequently asked questions</h2>
