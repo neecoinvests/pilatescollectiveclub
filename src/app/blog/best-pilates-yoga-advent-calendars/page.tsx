@@ -6,7 +6,7 @@ const SLUG = "best-pilates-yoga-advent-calendars";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-magic-circle-hand.png";
 const TITLE = "Best Pilates & Yoga Advent Calendars (2026)";
-const DESCRIPTION = "9 Pilates and yoga advent calendars on Amazon for 2026: MOVINPE, JAZOZT and pidouzim prop kits, a $19.99 budget pick, yoga countdown books and mindfulness cards.";
+const DESCRIPTION = "9 Pilates and yoga advent calendars on Amazon for 2026: MOVINPE, JAZOZT and pidouzim prop kits, a budget pick under $20, yoga countdown books and mindfulness cards.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -89,8 +89,8 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Is there a Pilates advent calendar?", a: "Yes. The MOVINPE Pilates Advent Calendar 2026 ($39.99) includes a Pilates ring, Pilates ball, grip socks, sliding discs and resistance bands across 24 days, and JAZOZT and pidouzim make similar Pilates and yoga calendars." },
     { q: "What is in a Pilates advent calendar?", a: "Usually small props: a mini Pilates ball, a Pilates ring, resistance and loop bands, grip socks, sliders, a stretching strap and a storage bag, one item a day for 24 days." },
     { q: "Are fitness advent calendars good quality?", a: "Most are made by newer Amazon brands and contain starter-level accessories. They are great for a fun countdown and a beginner home kit, but they are not a replacement for studio-grade equipment." },
-    { q: "When should I buy an advent calendar?", a: "Buy by late November so it arrives before December 1. Prices sometimes drop around Black Friday (November 27) and Cyber Monday (November 30), but popular calendars can sell out." },
-    { q: "What is a good advent calendar for someone who already has Pilates gear?", a: "A practice calendar, such as the Yoga Advent Calendar book with three poses a day, or the Embracing Mindfulness card calendar ($7.95)." },
+    { q: "When should I buy an advent calendar?", a: "Ideally by late November, so it arrives before December 1. In December, check the delivery date on the listing: starting a few days late just means opening several doors at once." },
+    { q: "What is a good advent calendar for someone who already has Pilates gear?", a: "A practice calendar, such as the Yoga Advent Calendar book with three poses a day, or the Embracing Mindfulness card calendar ($4.95)." },
   ],
   related: [
     { title: "Best Fitness & Gym Advent Calendars (2026)", excerpt: "Workout gear countdowns and daily challenge books.", href: "/blog/best-fitness-gym-advent-calendars", imageUrl: "/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg", category: "Gifts", readTime: "8 min read" },

@@ -90,7 +90,7 @@ const GUIDE: EquipmentGuideProps = {
       heading: "Recovery for Lagree regulars",
       items: [
         gift("hypervolt3Pro", { badge: "Best Massage Gun", pros: ["Heated head", "4-hour battery"], cons: ["2.5 lb"] }),
-        gift("normatecHips", { badge: "Best for Hips & Glutes", pros: ["Cordless", "Targets glutes, hips and lower back"], cons: ["$599"] }),
+        gift("normatecHips", { badge: "Best for Hips & Glutes", pros: ["Cordless", "Targets glutes, hips and lower back"], cons: ["$549"] }),
       ],
     },
     {

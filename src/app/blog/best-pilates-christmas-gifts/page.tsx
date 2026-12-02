@@ -13,7 +13,7 @@ import { jsonLdHtml, productItemList } from "@/lib/schema";
 import ChristmasHub from "@/components/ChristmasHub";
 export const metadata: Metadata = {
   title: "Best Pilates Christmas Gifts (2026)",
-  description: "The best pilates Christmas gifts for 2026, from Lululemon and Alo to Manduka and Theragun. Curated picks at every budget for the pilates lover on your list.",
+  description: "The best pilates Christmas gifts for 2026: Manduka, Oura, Theragun, ToeSox, Bala and a home reformer. Twelve in-stock picks at every budget, from $32 to $2,750.",
   keywords: [
     "best pilates Christmas gifts",
     "pilates Christmas gift ideas 2026",
@@ -44,89 +44,137 @@ export const metadata: Metadata = {
 const PRODUCTS = [
   {
     rank: "01",
-    name: "Lululemon Align High-Rise Legging 25\"",
-    price: "$98.00",
+    name: "Manduka PRO Yoga & Pilates Mat",
+    price: "$144.00",
     verdict: "Best Overall Christmas Gift",
-    description: "If there is one pilates Christmas gift that lands for virtually every woman who practices, it is the Lululemon Align. Made from Lululemon's proprietary Nulu fabric (cloud-soft, fully opaque, and so light it disappears during practice) the Align is the legging that defines reformer studio culture worldwide. The 25-inch inseam is the reformer-ideal length; the high waist stays put through every footbar press and long-stretch. Available in over 30 colors for the season, including limited holiday editions. If you're choosing one gift and nothing else, choose this.",
-    affiliateUrl: "https://www.amazon.com/dp/B08M8ZTKJS?tag=pilatescollective-20",
+    description: "A Manduka PRO under the tree is the gift practitioners know, want and rarely buy for themselves. It is the professional standard: 6 mm of dense cushioning, a closed-cell surface that does not absorb moisture, and a lifetime guarantee from Manduka. The standard size is 71 by 26 inches and it weighs 7.5 lb, so it suits a home practice more than a daily commute. Sold by Amazon.com.",
+    affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
   },
   {
     rank: "02",
-    name: "Theragun Elite (5th Gen)",
-    price: "$399.00",
+    name: "Oura Ring 5",
+    price: "$299.00 (List $399.00)",
     verdict: "Best Premium Christmas Gift",
-    description: "The Theragun Elite is the Christmas gift that serious practitioners quietly wish for and rarely buy themselves. It delivers percussive therapy at professional depth (16mm amplitude, five attachments for every muscle group, 120-minute battery) and is meaningfully quieter than previous Theragun models. For someone who trains seriously, this is the recovery upgrade that changes their post-class routine. Comes in a clean retail package that's as giftable as any tech product. The kind of gift that gets brought up long after Christmas.",
-    affiliateUrl: "https://www.amazon.com/dp/B0C42NTLYC?tag=pilatescollective-20",
+    description: "A discreet titanium ring that tracks sleep, activity and recovery, for the person who would rather not wear a watch to class. The link opens the silver size 9: choose the size on the listing after using Oura's sizing kit. A membership applies after the first month.",
+    affiliateUrl: "https://www.amazon.com/dp/B0GRJVBPH3?tag=pilatescollective-20",
   },
   {
     rank: "03",
-    name: "Manduka PRO Yoga & Pilates Mat",
-    price: "$144.00",
-    verdict: "Best Mat Gift",
-    description: "A Manduka PRO under the Christmas tree is a genuinely special gift: an item that practitioners know, want, and almost never buy themselves because there's always something else to spend that $144 on. It is the professional standard: 6mm thick, closed-cell PVC surface that never absorbs moisture, and a lifetime guarantee. It ships flat in a flat-pack box that presents beautifully. Choose from their expanded holiday color range, which includes earth tones and seasonal limited editions. She will know exactly what it is when she picks it up.",
-    affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    name: "Theragun Mini (3rd Gen)",
+    price: "$154.99 (List $219.99)",
+    verdict: "Best Recovery Gift",
+    description: "A pocket-size Theragun that lives in a gym bag or carry-on. Three speeds, three attachments and guided routines in the Therabody app make it an easy recovery habit after a hard week of classes.",
+    affiliateUrl: "https://www.amazon.com/dp/B0DV7JN7ZD?tag=pilatescollective-20",
   },
   {
     rank: "04",
     name: "ToeSox Half-Toe Grip Socks 3-Pack",
     price: "$44.00",
     verdict: "Best Stocking Stuffer",
-    description: "Grip socks are the perfect Christmas stocking stuffer for anyone who does reformer pilates: compact enough to physically fit in a stocking, practical enough to be immediately used, and from a brand (ToeSox) that practitioners consistently choose over cheaper alternatives. The half-toe design is the studio standard; the 3-pack in coordinated seasonal colors is a gift that arrives looking considered rather than hasty. At $42 for three pairs, it is also the most budget-friendly genuinely-appreciated pilates Christmas gift on this list.",
+    description: "Grip socks are the perfect stocking stuffer for anyone who does reformer Pilates: small enough to fit in a stocking and used at every class. ToeSox is the brand many studios sell at the front desk, and the half-toe design leaves the toes free to spread. Socks are sold by shoe size, so no clothing size is needed.",
     affiliateUrl: "https://www.amazon.com/dp/B07Q5JM1G5?tag=pilatescollective-20",
   },
   {
     rank: "05",
-    name: "Alo Yoga Airlift 7/8 Legging",
-    price: "$114",
-    verdict: "Best Luxury Christmas Legging",
-    description: "For the practitioner who already owns the Lululemon Align and is ready for the next level, the Alo Airlift is the Christmas gift. The Airlift fabric applies sculpting compression that the Align doesn't: a tighter, more structured feel that creates a visibly lifted silhouette. The wide waistband is entirely opaque and stays in place through dynamic movement. Available in Alo's beautiful holiday palette: seasonal colorways that sell out by mid-December. Order early. This is the gift that gets worn from New Year's Day onwards. Not sold on Amazon: this link goes to Alo Yoga's own site.",
-    affiliateUrl: "https://www.aloyoga.com",
+    name: "Bala Bangles Wrist and Ankle Weights (1 lb)",
+    price: "$55.00",
+    verdict: "Best Gift Under $60",
+    description: "The wearable weights that show up in Pilates classes everywhere. One pound per side is enough to change a mat class or a walk, and the silicone finish looks good enough to give unwrapped.",
+    affiliateUrl: "https://www.amazon.com/dp/B0BQCJRL6Q?tag=pilatescollective-20",
   },
   {
     rank: "06",
-    name: "Lululemon Everywhere Belt Bag Large 2L",
-    price: "$38",
-    verdict: "Best Under-$50 Christmas Gift",
-    description: "Lululemon releases seasonal colorways of the Everywhere Belt Bag every holiday period, and they sell out. The 2L large version is the pilates studio staple: worn crossbody or clipped to a larger bag, it fits a phone, keys, lip balm, and cards. Water-repellent ripstop fabric, quick-access zip, adjustable strap. At $48 it is the most reliably appreciated under-$50 Christmas gift in the pilates space: giftable, recognizable, and used every day. Grab the seasonal color before they're gone. Not sold on Amazon: this link goes to Lululemon's own site.",
-    affiliateUrl: "https://shop.lululemon.com",
+    name: "Apple Watch SE 3 (GPS, 40mm)",
+    price: "$199.00 (List $249.00)",
+    verdict: "Best Tech Gift",
+    description: "The most affordable current Apple Watch, with the essentials for tracking workouts and sleep. A safe choice for an iPhone user who wants to see what their Pilates and walking add up to.",
+    affiliateUrl: "https://www.amazon.com/dp/B0HJ9ZNRKT?tag=pilatescollective-20",
+  },
+  {
+    rank: "07",
+    name: "CRZ YOGA Butterluxe No Front Seam Leggings 25\"",
+    price: "$32.00",
+    verdict: "Best Leggings to Gift",
+    description: "High-rise 7/8 leggings in CRZ YOGA's very soft, stretchy Butterluxe fabric, with gentle compression and no front seam. They are among the best-selling leggings on Amazon and cost a third of the big studio brands. Check her size before you buy.",
+    affiliateUrl: "https://www.amazon.com/dp/B0FPFX54MX?tag=pilatescollective-20",
+  },
+  {
+    rank: "08",
+    name: "Balanced Body Ultra-Fit Circle (15 inch)",
+    price: "$35.00",
+    verdict: "Best Pilates Prop",
+    description: "The Pilates ring from the brand that builds studio reformers. It adds resistance to inner-thigh, arm and core work, and it is the prop most mat classes use.",
+    affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20",
+  },
+  {
+    rank: "09",
+    name: "TAVI Stacy Slouch Grip Socks (2-Pack)",
+    price: "$40.00",
+    verdict: "Best Grip Socks to Gift",
+    description: "Slouchy, good-looking grip socks from a studio favorite brand, in organic cotton with TAVI's triangle grip pattern. Two pairs in the pack.",
+    affiliateUrl: "https://www.amazon.com/dp/B0GFPGMWWS?tag=pilatescollective-20",
+  },
+  {
+    rank: "10",
+    name: "Theragun Elite (5th Gen)",
+    price: "$399.00",
+    verdict: "Best Massage Gun",
+    description: "The full-size Theragun for someone who trains seriously: deeper percussion than the Mini, five attachments and a quiet motor. The kind of gift that gets used the same evening.",
+    affiliateUrl: "https://www.amazon.com/dp/B0C42NTLYC?tag=pilatescollective-20",
+  },
+  {
+    rank: "11",
+    name: "Hyperice Normatec 3 Legs",
+    price: "$799.00 (List $899.00)",
+    verdict: "Best Luxury Gift",
+    description: "The compression boots you see in pro locker rooms and recovery studios. Air chambers inflate in sequence from the feet up for a massaging squeeze that leaves legs feeling fresh after a hard week of classes.",
+    affiliateUrl: "https://www.amazon.com/dp/B0B72QBWHC?tag=pilatescollective-20",
+  },
+  {
+    rank: "12",
+    name: "Align-Pilates C8-PRO Reformer",
+    price: "$2,750.00",
+    verdict: "The Showstopper",
+    description: "A studio-grade home reformer: the same springs as Align's professional machines, an 8-wheel carriage, and a frame that stacks for storage. In stock on Amazon when we checked, which most studio reformers are not.",
+    affiliateUrl: "https://www.amazon.com/dp/B099ZJ4C25?tag=pilatescollective-20",
   },
 ];
 
 const CRITERIA = [
   {
-    heading: "Order early: colors sell out",
-    body: "Lululemon Align leggings in limited holiday colorways, Alo Yoga seasonal pieces, and the Lululemon belt bag in holiday colors consistently sell out by mid-December. If you want a specific color for Christmas, shop in late November. Stock in neutral colors (black, bone, slate) stays available longer.",
+    heading: "Order early",
+    body: "Delivery dates vary by item and address, and made-to-order equipment can take weeks. Check the date Amazon shows at checkout, and order anything sold by a third-party seller with time to spare.",
   },
   {
     heading: "Know her practice level",
-    body: "A beginner needs fundamentals: grip socks and a mat. An experienced practitioner has those already and is ready for better leggings, a recovery tool, or a premium accessory. The right gift for a six-year practitioner is not the same as the right gift for someone three months in.",
+    body: "A beginner needs fundamentals: grip socks and a mat. An experienced practitioner has those already and is ready for a recovery tool, a tracker or a premium accessory. The right gift for a six-year practitioner is not the same as the right gift for someone three months in.",
   },
   {
     heading: "Budget by relationship",
-    body: "For a close partner or parent: the Lululemon Align ($98), Manduka PRO ($144), or Theragun Elite ($399) are appropriate. For a friend or colleague: Lululemon Belt Bag ($48) or ToeSox 3-pack ($42). Secret Santa under $30: ToeSox single pair ($18) is the universally safe choice.",
+    body: "For a close partner or parent: the Manduka PRO ($144), the Theragun Mini ($154.99) or the Oura Ring 5 ($299) are appropriate. For a friend or colleague: the Ultra-Fit Circle ($35) or TAVI grip socks ($40). For a truly big gift, compression boots or a home reformer.",
   },
   {
     heading: "Clothing needs correct sizing",
-    body: "Leggings and sports bras require her accurate size. If you don't know it confidently, choose accessories and equipment instead: mats, bags, socks (sold by shoe size), and rollers all work regardless of clothing size and feel equally thoughtful. Don't guess on a legging size.",
+    body: "Leggings need her accurate size. If you don't know it confidently, choose accessories and equipment instead: mats, socks (sold by shoe size), props and recovery tools all work regardless of clothing size and feel equally thoughtful.",
   },
 ];
 
 const FAQ = [
   {
     q: "What is the best pilates Christmas gift for 2026?",
-    a: "The best pilates Christmas gift for 2026 is the Lululemon Align High-Rise Legging ($98): the studio standard that nearly every practitioner wants and wears. For a premium Christmas gift, the Theragun Elite ($399) or Manduka PRO mat ($144) are outstanding investments she'll use every day. All three are available on Amazon with fast holiday shipping.",
+    a: "The Manduka PRO mat ($144) is our best overall pick: the professional standard, with a lifetime guarantee, and something most practitioners never buy for themselves. For a premium gift, the Oura Ring 5 ($299) or the Theragun Mini ($154.99) get used every day. All three were in stock on Amazon on December 2, 2026.",
   },
   {
     q: "What is a good pilates Secret Santa gift?",
-    a: "The best pilates Secret Santa gift is ToeSox Half-Toe Grip Socks ($18–42): compact, practical, required by studios, and from a brand practitioners genuinely prefer. For a $50 Secret Santa budget, the Lululemon Everywhere Belt Bag ($48) is a universally appreciated studio staple that works for any level of practitioner.",
+    a: "Grip socks. They are compact, practical and required by most reformer studios. Our Pilates Secret Santa guide has more ideas under $30.",
   },
   {
-    q: "What pilates gifts sell out at Christmas?",
-    a: "Lululemon Align leggings in limited holiday colorways, Alo Yoga seasonal pieces, and Lululemon belt bags in holiday colors typically sell out by mid-December. Order early, typically by late November, to guarantee your preferred color and size. Standard colors (black, midnight navy, bone) remain available longer but the seasonal editions are worth ordering first.",
+    q: "What is the best luxury pilates Christmas gift?",
+    a: "Hyperice Normatec 3 Legs compression boots ($799) for recovery, or a studio-grade home reformer such as the Align-Pilates C8-PRO ($2,750). Our guide to Pilates Christmas gifts over $500 covers more.",
   },
   {
     q: "What is the best budget pilates Christmas gift?",
-    a: "The best budget pilates Christmas gift is a single pair of ToeSox Half-Toe Grip Socks ($18): they are required at every reformer studio, used at every class, and from a brand practitioners recognize as the quality standard. A Theraband Resistance Band Set ($26) is the best under-$30 gift that addresses training rather than just accessories. Both ship fast and present well as stocking fillers.",
+    a: "The Balanced Body Ultra-Fit Circle ($35) or a pack of grip socks. Our stocking stuffers guide lists small gifts under $35.",
   },
 ];
 
@@ -148,12 +196,12 @@ const jsonLd = {
       "author": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" },
       "publisher": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" },
       "datePublished": "2026-07-30",
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-02",
     },
     {
       "@type": "ItemList",
       "name": "Best Pilates Christmas Gifts 2026",
-      "numberOfItems": 6,
+      "numberOfItems": 12,
       "itemListElement": PRODUCTS.map((p, i) => ({ "@type": "ListItem", "position": i + 1, "name": p.name, "url": p.affiliateUrl })),
     },
     {
@@ -171,7 +219,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best Overall Christmas Gift", "Best Premium Christmas Gift", "Best Mat Gift", "Best Stocking Stuffer", "Best Luxury Christmas Legging", "Best Under-$50 Christmas Gift"];
+const QP_NOTES = ["Best Overall Christmas Gift", "Best Premium Christmas Gift", "Best Recovery Gift", "Best Stocking Stuffer", "Best Gift Under $60", "Best Tech Gift", "Best Leggings to Gift", "Best Pilates Prop", "Best Grip Socks to Gift", "Best Massage Gun", "Best Luxury Gift", "The Showstopper"];
 
 const ITEM_LIST = productItemList("Best Pilates Christmas Gifts (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
@@ -190,11 +238,11 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Christmas Gifts
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 2, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-            Christmas is the one moment in the year when a pilates practitioner might actually receive the Lululemon leggings, the Manduka mat, or the Theragun she's been quietly wanting for months. This guide covers every price tier, from a $42 stocking stuffer to a $399 premium gift, with picks that land because they're exactly what practitioners want, chosen from the brands they actually trust. Order early: the best colorways sell out before December.
+            Christmas is the one moment in the year when a pilates practitioner might actually receive the Manduka mat, the Theragun or the smart ring she has been quietly wanting for months. This guide covers every price tier, from $32 leggings to a $2,750 home reformer, with twelve picks that were all in stock on Amazon when we checked. Order early: delivery dates stretch as Christmas gets closer.
           </p>
         </div>
       </section>

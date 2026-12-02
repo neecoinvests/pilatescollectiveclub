@@ -8,7 +8,7 @@ const SLUG = "best-fitness-christmas-gifts-under-50";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-shelf-props.png";
 const TITLE = "Best Fitness Christmas Gifts Under $50 (2026)";
-const DESCRIPTION = "Fitness Christmas gifts under $50: Stanley and Owala bottles, foam rollers, running socks, gym bags, bands and AirTag, with regular Amazon prices.";
+const DESCRIPTION = "Fitness Christmas gifts under $50: Hydro Flask and Owala bottles, foam rollers, running socks, gym bags, bands and AirTag, with current Amazon prices.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -60,13 +60,13 @@ export const GUIDE: EquipmentGuideProps = {
   heroCaption: "Under $15 · $15 to $30 · $30 to $50 · Pilates",
   intro: [
     "A fitness gift does not need to be expensive to be used every week. The best cheap gifts are the boring, practical ones: the bottle, the socks, the roller, the bag.",
-    "Below are 24 gifts from $7.99 to $50, grouped by budget, for Secret Santa, stockings and everything in between, with a section of Pilates gifts at the end. Prices are regular Amazon prices; every item was in stock when we checked and most are best sellers in their category.",
+    "Below are 24 gifts from $7.99 to $50, grouped by budget, for Secret Santa, stockings and everything in between, with a section of Pilates gifts at the end. Every item was in stock when we checked and most are best sellers in their category.",
   ],
   quickPicks: [
     { label: "Best under $10", itemId: "kieba-massage-balls" },
     { label: "Best under $20", itemId: "balega-hidden-comfort" },
     { label: "Best under $30", itemId: "owala-freesip-24-oz" },
-    { label: "Best under $50", itemId: "stanley-quencher-40-oz" },
+    { label: "Best under $50", itemId: "hydro-flask-32-oz-straw-lid" },
     { label: "Best recovery gift", itemId: "triggerpoint-grid-foam-roller" },
   ],
   blocks: [
@@ -74,16 +74,16 @@ export const GUIDE: EquipmentGuideProps = {
       kind: "table",
       eyebrow: "At a glance",
       heading: "Top picks by budget",
-      columns: ["Budget", "Gift", "Regular price"],
+      columns: ["Budget", "Gift", "Price"],
       rows: [
         ["Under $10", "Kieba Massage Lacrosse Balls, Set of 2", "$7.99"],
         ["Under $15", "Gymreapers Lifting Wrist Straps", "$14.95"],
         ["Under $20", "Balega Hidden Comfort Running Socks", "$17.00"],
         ["Under $30", "Owala FreeSip Stainless Steel Water Bottle, 24 oz", "$29.99"],
         ["Under $40", "TriggerPoint Grid Foam Roller, 13 inch", "$39.99"],
-        ["Under $50", "Stanley Quencher H2.0 FlowState Tumbler, 40 oz", "$45.00"],
+        ["Under $50", "Hydro Flask Wide Mouth with Flex Straw Cap, 32 oz", "$36.99"],
       ],
-      note: `Regular Amazon prices checked on ${GIFTS_CHECKED}. Many of these are discounted through Cyber Monday, so the price on Amazon may be lower today.`,
+      note: `Amazon prices checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.`,
     },
     {
       kind: "products",
@@ -126,8 +126,8 @@ export const GUIDE: EquipmentGuideProps = {
         xmas("triggerPointGrid", "Best Recovery Gift"),
         xmas("gaiamPremium", "Best Mat"),
         xmas("nathanZipster", "Best for Runners"),
-        xmas("stanleyQuencher", "Best Under $50"),
-        xmas("nikeBrasilia", "Best Gym Bag"),
+        xmas("hydroFlask32", "Best Under $50"),
+        xmas("uaUndeniable", "Best Gym Bag"),
         xmas("adidasDefender", "Best Seller"),
       ],
     },
@@ -145,12 +145,12 @@ export const GUIDE: EquipmentGuideProps = {
     },
   ],
   faqs: [
-    { q: "What is a good fitness gift under $50?", a: `The Stanley Quencher 40 oz tumbler ($45.00), the TriggerPoint Grid foam roller ($39.99) and a Nike Brasilia duffel ($45.00) are all useful, well-known gifts at or under $50.` },
+    { q: "What is a good fitness gift under $50?", a: `The Hydro Flask 32 oz bottle ($36.99), the TriggerPoint Grid foam roller ($39.99) and an Under Armour Undeniable duffel ($31.50) are all useful, well-known gifts at or under $50.` },
     { q: "What is a good fitness gift under $25?", a: `Running socks from Balega or Feetures, a Gaiam yoga block, fabric resistance bands, a Petzl headlamp or a foam roller.` },
     { q: "What is a good Secret Santa gift for a gym lover?", a: `Keep it under $15: massage balls, a speed rope, a BlenderBottle shaker or lifting straps. For Pilates fans, see our Pilates Secret Santa guide.` },
     { q: "What are good stocking stuffers for fitness lovers?", a: `Small and flat things: socks, toe spacers, massage balls, an AirTag for the gym bag and lifting straps.` },
     { q: "How did you choose these gifts?", a: `We searched Amazon for each kind of gift, kept products that were in stock on ${GIFTS_CHECKED}, and favored the ones with the strongest Amazon sales rank from brands people know. Specs come from each listing. We have not tested every product ourselves.` },
-    { q: "Are these prices final?", a: `They are the regular Amazon prices we checked on ${GIFTS_CHECKED}. Many of these gifts are discounted through Cyber Monday (November 30), so you may see a lower price on Amazon. Prices change often, so check the listing before you buy.` },
+    { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${GIFTS_CHECKED}. Where Amazon shows a list price, we show it next to the current price. Prices change often, so check the listing before you buy.` },
   ],
   related: [
     { title: "Christmas Gifts for Fitness Lovers", excerpt: "Massage guns, dumbbells, trackers and bottles they will use.", href: "/blog/best-christmas-gifts-for-fitness-lovers", imageUrl: "/pictures/stitch-studio-modern-row.png", category: "Gifts", readTime: "10 min read" },

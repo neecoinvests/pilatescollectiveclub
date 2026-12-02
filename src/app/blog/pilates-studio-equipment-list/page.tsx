@@ -52,7 +52,7 @@ const GUIDE: EquipmentGuideProps = {
     { kind: "prose", id: "start", eyebrow: "Before you buy", heading: "Three decisions that set the whole list", paragraphs: ["First, your format. A reformer group studio needs one identical machine per client and little else. A classical or fully equipped studio adds a Cadillac, chairs and barrels and teaches smaller groups. A mat studio needs almost no large equipment at all.", "Second, your class size. Six to twelve reformers is typical for a group room. Measure before you order: allow roughly 8 feet by 3 feet per reformer in use, plus space to walk between machines and for the instructor to reach every client.", "Third, how you buy. Amazon is useful for single machines, props and supplies, and several manufacturers sell there directly. If you are ordering six or more reformers, also ask the manufacturer for a studio quote, since bulk pricing, delivery and installation are often arranged direct."] },
     {
       kind: "table", id: "checklist", eyebrow: "Checklist", heading: "Equipment checklist for a six-reformer studio", intro: "A planning list for a small group studio. Scale the quantities to your class size.",
-      columns: ["Item", "Quantity", "Regular price each"],
+      columns: ["Item", "Quantity", "Price each"],
       rows: [
         ["Studio reformer", "6", "$2,750 to $4,850"],
         ["Sitting box", "6", "$150.00"],
@@ -69,7 +69,7 @@ const GUIDE: EquipmentGuideProps = {
         ["Disinfecting wipes, 3,200", "1 to start", "$103.34"],
         ["Towels, 24 pack", "2 to 3", "$46.99"],
       ],
-      note: `Regular Amazon prices checked on ${GIFTS_CHECKED}. Some items are discounted through Cyber Monday. Quantities are a starting point for planning, not a rule.`,
+      note: `Amazon prices checked on ${GIFTS_CHECKED}. Quantities are a starting point for planning, not a rule.`,
     },
     {
       kind: "products", id: "reformers", eyebrow: "Reformers", heading: "Studio reformers",
@@ -173,7 +173,7 @@ const GUIDE: EquipmentGuideProps = {
   faqs: [
     { q: "What equipment do you need to open a Pilates studio?", a: `For a reformer group studio: one reformer per client, a sitting box for each, small props (mats, magic circles, balls, light weights), a sound system, mirrors, storage for shoes and bags, a way to take payment, and cleaning supplies. A fully equipped studio adds a Cadillac, chairs and barrels.` },
     { q: "How many reformers do I need?", a: `Most group studios run six to twelve. Start from your room: allow roughly 8 feet by 3 feet per reformer in use, plus walkways. A smaller, fuller class is usually better than a large half-empty one.` },
-    { q: "How much does it cost to equip a Pilates studio?", a: `The reformers dominate. At the regular Amazon prices on this page, six reformers cost from about $16,500 (six Align-Pilates C8-PRO at $2,750) to about $28,200 (six Balanced Body Studio Reformers at $4,700), before boxes, props and the rest of the room. Our Pilates studio equipment cost breakdown goes line by line.` },
+    { q: "How much does it cost to equip a Pilates studio?", a: `The reformers dominate. At the Amazon prices on this page, six reformers cost from about $16,500 (six Align-Pilates C8-PRO at $2,750) to about $28,200 (six Balanced Body Studio Reformers at $4,700), before boxes, props and the rest of the room. Our Pilates studio equipment cost breakdown goes line by line.` },
     { q: "Can I buy commercial Pilates reformers on Amazon?", a: `Yes. Balanced Body sells its Studio Reformer, Allegro and apparatus on Amazon itself, and the Align-Pilates C8-PRO is sold there too. Balanced Body machines are built to order and ship after a lead time, so check the delivery estimate.` },
     { q: "Which reformer brand do most studios use?", a: `Balanced Body and Merrithew (STOTT PILATES) are the two names you will see most in studios. Our guide to the best Pilates reformer brands compares them.` },
     { q: "How did you choose these products?", a: `We searched Amazon for each kind of studio equipment, kept items that were available on ${GIFTS_CHECKED}, and favored strong sellers and established brands. Specs come from each listing or the manufacturer. We have not tested every product ourselves, and several are household-grade items that suit a small studio: where that is the case, the entry says so.` },

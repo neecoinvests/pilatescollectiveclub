@@ -4,8 +4,8 @@ import type { GuideItem } from "@/components/EquipmentGuide";
 // checked 2026-10-12). Specs are taken from each listing. Pages spread an
 // entry and override badge/body/pros/cons for their own context.
 
-export const PRICES_CHECKED = "October 20, 2026";
-export const PRICES_CHECKED_ISO = "2026-10-20";
+export const PRICES_CHECKED = "December 2, 2026";
+export const PRICES_CHECKED_ISO = "2026-12-02";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -20,7 +20,7 @@ export const CATALOG = {
   },
   metroIQ: {
     id: "balanced-body-metro-iq", name: "Balanced Body Metro IQ Reformer (Wheelbarrow Wheels)", brand: "Balanced Body", price: "$2,330.00", url: amz("B09HNCMTZL"),
-    availability: "made-to-order", soldBy: "Balanced Body",
+    availability: "made-to-order", wasPrice: "$2,524.00", wasLabel: "List", pctOff: 8, soldBy: "Balanced Body",
     specs: ["Patented telescoping frame: 98\" in use, 62\" for storage", "8-wheel carriage system", "5 Balanced Body Signature Springs", "4-position footbar with 9\" of adjustment", "3-position headrest; 5.5\" non-slip standing platform", "85 lb"],
     body: "Balanced Body's answer to small homes. The patented telescoping frame shortens from 98 inches to 62 inches so the machine slides under a bed, yet it keeps the brand's five Signature Springs and an 8-wheel carriage.",
   },
@@ -43,20 +43,20 @@ export const CATALOG = {
     body: "PersonalHour's entry wood reformer: a hand-finished wooden frame, PU wheels for a quiet ride, and an adjustable footbar, at roughly half the price of the brand's flagship machines.",
   },
   delavinTower: {
-    id: "delavin-wood-reformer-tower", name: "DELAVIN Solid Wood Reformer with Tower", brand: "DELAVIN", price: "$1,377.49", url: amz("B0D2ZT4Z5H"),
-    availability: "in-stock", soldBy: "Neohome",
+    id: "delavin-wood-reformer-tower", name: "DELAVIN Solid Wood Reformer with Tower", brand: "DELAVIN", price: "$1,179.99", url: amz("B0D2ZT4Z5H"),
+    availability: "low-stock", wasPrice: "$1,377.49", wasLabel: "List", pctOff: 14, soldBy: "Neohome",
     specs: ["One-piece solid wood frame, about 90% pre-assembled", "Stainless steel tower", "7-level adjustable footbar", "5-position pulley tower; push-through and roll-down bars", "Max user weight 440 lb", "90.5\" L × 29.1\" W × 76.4\" H; 287 lb"],
     body: "A reformer and tower in one, with a solid wood frame and a stainless steel tower. It arrives mostly assembled, so you attach the tower and start. A newer brand than the established names, so check warranty terms.",
   },
   paetaTower: {
-    id: "paeta-wood-reformer-tower", name: "PAETA Wooden Reformer with Tower & Mat", brand: "PAETA", price: "$1,399.99", url: amz("B0DRTKSLN8"),
-    availability: "in-stock", soldBy: "PAETA US",
+    id: "paeta-wood-reformer-tower", name: "PAETA Wooden Reformer with Tower & Mat", brand: "PAETA", price: "$1,299.99", url: amz("B0DRTKSLN8"),
+    availability: "in-stock", wasPrice: "$1,399.99", wasLabel: "List", pctOff: 7, soldBy: "PAETA US",
     specs: ["Oak frame with reinforced steel tubing and iron legs", "Piano-wire springs, tested for 50,000 uses per the listing", "Tower with spring hooks inside and outside", "Converter mat for tower work", "Sitting box and jumpboard included", "Ships in three boxes"],
     body: "An oak reformer with an integrated tower and converter mat, so you get most of the Cadillac repertoire in one footprint. Sold by PAETA, a newer brand without the track record of the studio names.",
   },
   vevorMaple: {
-    id: "vevor-maple-reformer", name: "VEVOR Maple Wood Reformer", brand: "VEVOR", price: "$1,309.90", url: amz("B0F43LNJNM"),
-    availability: "in-stock", soldBy: "Amazon.com",
+    id: "vevor-maple-reformer", name: "VEVOR Maple Wood Reformer", brand: "VEVOR", price: "$1,055.61", url: amz("B0F43LNJNM"),
+    availability: "low-stock", soldBy: "Amazon.com",
     specs: ["Solid maple frame", "Supports up to 400 lb", "6 piano-steel springs (1 strong, 3 medium, 2 light)", "Jumpboard, box and shoulder pads included", "Microfiber leather upholstery", "176 lb"],
     body: "A solid maple reformer sold and shipped by Amazon.com, with six springs, a jumpboard and a box included. The lowest-priced maple-frame machine we list.",
   },
@@ -67,8 +67,8 @@ export const CATALOG = {
     body: "Merrithew's (STOTT PILATES) home package: an aluminum-rail SPX reformer plus box, roll-up pole, platform extender and straps, sold and shipped by Amazon.com. A version with a vertical storage stand is also listed.",
   },
   spxHomeStand: {
-    id: "merrithew-at-home-spx-stand", name: "Merrithew At Home SPX Reformer Package with Vertical Stand", brand: "Merrithew", price: "$3,549.00", url: amz("B0BSZ92NMH"),
-    availability: "back-order", soldBy: "Merrithew",
+    id: "merrithew-at-home-spx-stand", name: "Merrithew At Home SPX Reformer Package with Vertical Stand", brand: "Merrithew", price: "$2,360.24", url: amz("B0BSZ92NMH"),
+    availability: "back-order", wasPrice: "$3,549.00", wasLabel: "List", pctOff: 33, soldBy: "Merrithew",
     specs: ["Includes a vertical stand to store the reformer upright", "Aluminum rails", "5 springs: 4 × 100%, 1 × 50%", "Box, roll-up pole, platform extender and straps included", "96.5\" L × 26\" W × 10\" H; 115 lb"],
     body: "The same At Home SPX package with a vertical stand, so the reformer can be stored upright when not in use.",
   },
@@ -158,7 +158,7 @@ export const CATALOG = {
   },
   spxMatConverter: {
     id: "merrithew-mat-converter-22", name: "Merrithew Mat Converter 22\" (SPX Max)", brand: "Merrithew", price: "$470.00", url: amz("B0B7V9XL5R"),
-    availability: "low-stock", soldBy: "Merrithew",
+    availability: "unavailable", soldBy: "Merrithew",
     specs: ["Turns a reformer with a Vertical Frame into a virtual Cadillac", "Stable surface for rollers, arcs and boxes", "22\" for SPX Max"],
     body: "A mat platform for the SPX Max that adds supported planks and, with a Vertical Frame, Cadillac-style work.",
   },

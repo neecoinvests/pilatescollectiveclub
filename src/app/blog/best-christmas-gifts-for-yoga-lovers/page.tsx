@@ -27,7 +27,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Christmas 2026",
   eyebrowAccent: "Yoga Gifts",
   h1: "Best Christmas Gifts",
-  h1Accent: "for Yoga Lovers (2026): 13 Picks",
+  h1Accent: "for Yoga Lovers (2026): 15 Picks",
   readTime: "10 min read",
   updatedLabel: `Prices checked ${GIFTS_CHECKED}`,
   datePublished: GIFTS_CHECKED_ISO,
@@ -37,7 +37,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Mats · Props · Rest and recovery",
   intro: [
     "The best yoga gifts are simple: a better mat than the one they would buy themselves, the props a studio has and a home practice lacks, or something that makes the hour after class feel as good as the class.",
-    "Below are 13 gifts from $9.99 to $399, from Manduka, Liforme, Gaiam, Retrospec and Oura. Many double up for Pilates, which uses the same mats, blocks and bolsters. Every one was in stock on Amazon when we checked.",
+    "Below are 15 gifts from $9.99 to $299, from Manduka, Liforme, Gaiam, Retrospec, Therabody, Apple and Oura. Many double up for Pilates, which uses the same mats, blocks and bolsters. Every one was in stock on Amazon when we checked.",
   ],
   quickPicks: [
     { label: "Best mat to gift", itemId: "manduka-pro-yoga-mat" },
@@ -51,14 +51,14 @@ const GUIDE: EquipmentGuideProps = {
       kind: "table",
       eyebrow: "At a glance",
       heading: "Yoga mats compared",
-      columns: ["Mat", "Regular price", "Thickness", "Stands out for"],
+      columns: ["Mat", "Price", "Thickness", "Stands out for"],
       rows: [
         ["Gaiam Premium Print Yoga Mat, 6 mm", "$34.99", "6 mm", "Cushioning and prints"],
         ["Gaiam Dry-Grip Yoga Mat", "$49.94", "See listing", "Grip when damp"],
         ["Manduka PRO Yoga Mat, 6 mm", "$144.00", "6 mm", "Lifetime guarantee"],
         ["Liforme Classic Yoga Mat", "$165.00", "4.2 mm", "Alignment markings"],
       ],
-      note: `Regular Amazon prices checked on ${GIFTS_CHECKED}. Many of these are discounted through Cyber Monday, so the price on Amazon may be lower today.`,
+      note: `Amazon prices checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.`,
     },
     {
       kind: "products",
@@ -95,6 +95,8 @@ const GUIDE: EquipmentGuideProps = {
         xmas("toeSpacers", "Best Under $10"),
         xmas("fiveMinuteJournal", "Best for Mindfulness"),
         xmas("owala24", "Best Bottle"),
+        xmas("theragunMini3", "Best Recovery Gift"),
+        gift("appleWatchSE3", { badge: "Best Tech Gift" }),
         gift("oura5", { badge: "The Splurge" }),
       ],
     },
@@ -105,7 +107,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Is a yoga mat good for Pilates?", a: `Yes for most mat work. Pilates involves more rolling on the spine, so a thicker mat (6 mm or more) is more comfortable. Our guide to the best Pilates mats has thicker choices.` },
     { q: "How many yoga blocks should I buy?", a: `Two. Most poses that use a block use a pair, and the Gaiam block is sold singly.` },
     { q: "How did you choose these gifts?", a: `We searched Amazon for each kind of gift, kept products that were in stock on ${GIFTS_CHECKED}, and favored the ones with the strongest Amazon sales rank from brands people know. Specs come from each listing. We have not tested every product ourselves.` },
-    { q: "Are these prices final?", a: `They are the regular Amazon prices we checked on ${GIFTS_CHECKED}. Many of these gifts are discounted through Cyber Monday (November 30), so you may see a lower price on Amazon. Prices change often, so check the listing before you buy.` },
+    { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${GIFTS_CHECKED}. Where Amazon shows a list price, we show it next to the current price. Prices change often, so check the listing before you buy.` },
   ],
   related: [
     { title: "Self-Care Christmas Gifts", excerpt: "Sleep, bath and massage gifts for a slower December.", href: "/blog/best-self-care-christmas-gifts", imageUrl: "/pictures/stitch-studio-bench-towels.png", category: "Gifts", readTime: "10 min read" },

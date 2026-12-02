@@ -89,7 +89,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "What is the best fitness advent calendar for beginners?", a: "The KELUMI Fitness Advent Calendar 2026 ($39.99) is the most beginner-friendly we found: every box has a guide card explaining the item, with a daily goal and a 24-day check-in tracker." },
     { q: "Is there a Hyrox advent calendar?", a: "Yes, as a book: Ho Ho Hyrox by James Cormack ($11.99) has 25 Christmas Hyrox workouts with gym and home options. The same author wrote Merry WODmas for CrossFit." },
     { q: "Are fitness advent calendars worth it?", a: "As a fun, motivating countdown and a starter home kit, yes. The accessories are entry-level, so they suit beginners and casual trainers more than people with a well-equipped gym." },
-    { q: "When do advent calendars sell out?", a: "Popular calendars can sell out in late November. Black Friday is November 27 and Cyber Monday November 30; buying before then is the safer bet for a December 1 start." },
+    { q: "When do advent calendars sell out?", a: "Popular calendars sell out in late November, and by December many are gone. If one here is still in stock, check the delivery date: starting a few days late just means opening several doors at once." },
   ],
   related: [
     { title: "Best Pilates & Yoga Advent Calendars (2026)", excerpt: "Prop kits, practice books and mindfulness cards.", href: "/blog/best-pilates-yoga-advent-calendars", imageUrl: "/pictures/stitch-magic-circle-hand.png", category: "Gifts", readTime: "8 min read" },

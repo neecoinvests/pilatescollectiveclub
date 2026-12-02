@@ -68,6 +68,17 @@ const GUIDE: DealsGuideProps = {
       "intro": "Thoughtful gifts that do not need a big budget.",
       "items": [
         {
+          "asin": "B07663TDHG",
+          "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
+          "badge": "Best high-waisted leggings",
+          "note": "Beyond Yoga's high-waisted midi leggings.",
+          "price": "$49.97",
+          "wasPrice": "$99.00",
+          "wasLabel": "List",
+          "pctOff": 50,
+          "lowStock": true
+        },
+        {
           "asin": "B0GFPGMWWS",
           "name": "TAVI Stacy Slouch Pilates Socks (2-Pack)",
           "badge": "Best socks",
@@ -93,14 +104,20 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best bag",
           "note": "A roomy tote with space for a mat and shoes.",
-          "price": "$37.99"
+          "price": "$26.97",
+          "wasPrice": "$28.49",
+          "wasLabel": "List",
+          "pctOff": 5
         },
         {
           "asin": "B086HNGNFZ",
           "name": "Gaiam Pilates Ring Fitness Circle (15\")",
           "badge": "Best prop",
           "note": "A 15-inch Pilates ring with foam-padded handles, sold by Amazon.com.",
-          "price": "$19.99"
+          "price": "$19.06",
+          "wasPrice": "$19.99",
+          "wasLabel": "List",
+          "pctOff": 5
         }
       ]
     },
@@ -114,7 +131,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Bala Bangles Wrist & Ankle Weights (2 lb pair)",
           "badge": "Best weights",
           "note": "Bala's 2 lb bangles, the most stylish small weights around.",
-          "price": "$65.00"
+          "price": "$64.50"
         },
         {
           "asin": "B0FXN42JWR",
@@ -122,20 +139,6 @@ const GUIDE: DealsGuideProps = {
           "badge": "Best bralette",
           "note": "Varley's soft Freesoft bralette.",
           "price": "$66.00"
-        },
-        {
-          "asin": "B08M8ZTKJS",
-          "name": "Lululemon Align High-Rise Pant 25\"",
-          "badge": "Best premium leggings",
-          "note": "High-rise leggings with a flat waistband, a reformer-studio favorite. Sold on Amazon by a reseller, not by Lululemon.",
-          "price": "$98.00"
-        },
-        {
-          "asin": "B07663TDHG",
-          "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
-          "badge": "Best high-waisted leggings",
-          "note": "Beyond Yoga's high-waisted midi leggings.",
-          "price": "$99.00"
         },
         {
           "asin": "B0DFZPBZDV",
@@ -149,22 +152,24 @@ const GUIDE: DealsGuideProps = {
           "name": "Manduka PRO Yoga Mat (6mm)",
           "badge": "Best mat",
           "note": "Manduka's dense PRO mat.",
-          "price": "$144.00",
-          "lowStock": true
+          "price": "$144.00"
         },
         {
           "asin": "B09X66N6GX",
           "name": "Liforme Original Yoga Mat",
           "badge": "Best alignment mat",
           "note": "Liforme's mat with alignment markers and a bag.",
-          "price": "$164.95"
+          "price": "$165.00"
         },
         {
           "asin": "B0CNS894RH",
           "name": "Therabody TheraGun Relief Massage Gun",
           "badge": "Best recovery",
           "note": "Therabody's easy three-speed massage gun.",
-          "price": "$159.99"
+          "price": "$119.99",
+          "wasPrice": "$159.99",
+          "wasLabel": "List",
+          "pctOff": 25
         }
       ]
     },
@@ -178,21 +183,40 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody TheraGun Mini (3rd Gen)",
           "badge": "Best massage gun",
           "note": "Therabody's compact Mini, easy to keep in a gym bag.",
-          "price": "$219.99"
+          "price": "$154.99",
+          "wasPrice": "$219.99",
+          "wasLabel": "List",
+          "pctOff": 30
+        },
+        {
+          "asin": "B0HJ9ZNRKT",
+          "name": "Apple Watch SE 3 (GPS, 40mm)",
+          "badge": "Best tech gift",
+          "note": "The most affordable current Apple Watch, with the essentials for tracking workouts and sleep. Works best with an iPhone.",
+          "price": "$199.00",
+          "wasPrice": "$249.00",
+          "wasLabel": "List",
+          "pctOff": 20
         },
         {
           "asin": "B0D9WWB3WX",
           "name": "OURA Ring 4 Smart Ring",
           "badge": "Best tech",
           "note": "A smart ring for sleep, activity and recovery.",
-          "price": "$349.00"
+          "price": "$249.00",
+          "wasPrice": "$349.00",
+          "wasLabel": "List",
+          "pctOff": 29
         },
         {
           "asin": "B0FHBZCGDC",
           "name": "Hyperice Normatec Elite Hips",
           "badge": "Best recovery splurge",
           "note": "Hyperice's compression system for hips and lower back.",
-          "price": "$599.00"
+          "price": "$549.00",
+          "wasPrice": "$599.00",
+          "wasLabel": "List",
+          "pctOff": 8
         },
         {
           "asin": "B07G5J3SKS",
@@ -222,7 +246,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "h": "Order early.",
-      "b": "Prices are often lowest around Black Friday and Cyber Monday, and delivery slows in December. Check the delivery date on the listing."
+      "b": "Delivery slows in December. Check the delivery date on the listing before you order."
     },
     {
       "h": "Check the holiday returns window.",
@@ -240,7 +264,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "When should I order Christmas gifts?",
-      "a": "Early. Black Friday (November 27) and Cyber Monday (November 30) usually bring the best prices of the season, and delivery slows in December. Check the delivery estimate on each listing."
+      "a": "As early as you can: delivery slows in December. Check the delivery estimate on each listing."
     },
     {
       "q": "What if I do not know her size?",

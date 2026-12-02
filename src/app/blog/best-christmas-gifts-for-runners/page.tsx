@@ -51,13 +51,13 @@ const GUIDE: EquipmentGuideProps = {
       kind: "table",
       eyebrow: "At a glance",
       heading: "Running watches compared",
-      columns: ["Watch", "Regular price", "Battery (per listing)", "Best for"],
+      columns: ["Watch", "Price", "Battery (per listing)", "Best for"],
       rows: [
         ["Garmin Forerunner 165", "$249.99", "Up to 11 days", "Newer runners"],
         ["Garmin Forerunner 265", "$449.99", "Up to 13 days", "Club runners"],
         ["Garmin Forerunner 970", "$749.99", "Up to 15 days", "Marathon and trail"],
       ],
-      note: `Regular Amazon prices checked on ${GIFTS_CHECKED}. Many of these are discounted through Cyber Monday, so the price on Amazon may be lower today.`,
+      note: `Amazon prices checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.`,
     },
     {
       kind: "products",
@@ -124,7 +124,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Should I buy running shoes as a gift?", a: `Usually not. Fit is personal and most runners stick to one model. A gift card to their running store is safer.` },
     { q: "What is a good gift for a marathon runner?", a: `Recovery. A Theragun Mini for travel to races, a foam roller, or compression boots such as the Therabody JetBoots Prime for a big gift.` },
     { q: "How did you choose these gifts?", a: `We searched Amazon for each kind of gift, kept products that were in stock on ${GIFTS_CHECKED}, and favored the ones with the strongest Amazon sales rank from brands people know. Specs come from each listing. We have not tested every product ourselves.` },
-    { q: "Are these prices final?", a: `They are the regular Amazon prices we checked on ${GIFTS_CHECKED}. Many of these gifts are discounted through Cyber Monday (November 30), so you may see a lower price on Amazon. Prices change often, so check the listing before you buy.` },
+    { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${GIFTS_CHECKED}. Where Amazon shows a list price, we show it next to the current price. Prices change often, so check the listing before you buy.` },
   ],
   related: [
     { title: "Christmas Gifts for Fitness Lovers", excerpt: "Massage guns, dumbbells, trackers and bottles they will use.", href: "/blog/best-christmas-gifts-for-fitness-lovers", imageUrl: "/pictures/stitch-studio-modern-row.png", category: "Gifts", readTime: "10 min read" },

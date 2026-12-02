@@ -52,7 +52,7 @@ const GUIDE: EquipmentGuideProps = {
     { kind: "prose", id: "machines-first", eyebrow: "Start here", heading: "How Lagree machines are bought", paragraphs: ["Lagree Fitness is both a method and a brand. Studios that teach it operate as licensees, and the Megaformer, the machine in a licensed class, is sold by Lagree Fitness directly, mainly to studios and licensees, with pricing quoted on request. Your first step is therefore a conversation with Lagree Fitness about a license, territory and which machines it covers, not a shopping cart.", "What Lagree Fitness does sell on Amazon is The Micro, its compact machine, along with the rear platform, handlebars and pulley cables that complete it. Ask Lagree Fitness whether and how The Micro can be used under a studio license before you plan a room around it.", "Some studios teach slow, spring-resistance classes on other makers' machines without the Lagree name. If you go that way, you cannot call the classes Lagree, and the rest of this list still applies."] },
     {
       kind: "table", id: "checklist", eyebrow: "Checklist", heading: "Equipment checklist for a ten-machine studio", intro: "A planning list for a typical group room. Scale the quantities to your class size.",
-      columns: ["Item", "Quantity", "Regular price each"],
+      columns: ["Item", "Quantity", "Price each"],
       rows: [
         ["Megaformer", "10", "Quoted by Lagree Fitness"],
         ["Instructor headset microphone", "1 to 2", "$115.00"],
@@ -66,7 +66,7 @@ const GUIDE: EquipmentGuideProps = {
         ["Sweat towels, 24 pack", "3 to 4", "$29.99"],
         ["Lockers, 6 door", "2", "$259.99"],
       ],
-      note: `Regular Amazon prices checked on ${GIFTS_CHECKED}. Some items are discounted through Cyber Monday. Quantities are a starting point for planning, not a rule.`,
+      note: `Amazon prices checked on ${GIFTS_CHECKED}. Quantities are a starting point for planning, not a rule.`,
     },
     {
       kind: "products", id: "machines", eyebrow: "Machines", heading: "What Lagree Fitness sells on Amazon",

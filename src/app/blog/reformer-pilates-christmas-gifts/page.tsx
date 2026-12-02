@@ -72,7 +72,8 @@ const GUIDE: DealsGuideProps = {
           "name": "toesox Low Rise Grip Socks (2-Pack)",
           "badge": "Best grip socks",
           "note": "toesox's full-toe grip socks, 2-pack.",
-          "price": "$30.00"
+          "price": "$30.00",
+          "lowStock": true
         },
         {
           "asin": "B0GFPGMWWS",
@@ -93,14 +94,17 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best bag",
           "note": "A tote with space for shoes and a change of clothes.",
-          "price": "$37.99"
+          "price": "$26.97",
+          "wasPrice": "$28.49",
+          "wasLabel": "List",
+          "pctOff": 5
         },
         {
           "asin": "B0BJ2G3JNW",
           "name": "CRZ YOGA Butterluxe Jacket",
           "badge": "Best layer",
           "note": "A soft jacket for the walk to and from class.",
-          "price": "$40.80"
+          "price": "$48.00"
         }
       ]
     },
@@ -114,7 +118,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Pilates Ring Fitness Circle (15\")",
           "badge": "Best ring",
           "note": "A 15-inch Pilates ring with foam-padded handles, sold by Amazon.com.",
-          "price": "$19.99"
+          "price": "$19.06",
+          "wasPrice": "$19.99",
+          "wasLabel": "List",
+          "pctOff": 5
         },
         {
           "asin": "B002YR1YJ8",
@@ -128,7 +135,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Core Sliding Discs (Set of 2)",
           "badge": "Best for reformer-style moves",
           "note": "Sliders that mimic the carriage for lunges and planks.",
-          "price": "$10.99"
+          "price": "$10.99",
+          "wasPrice": "$12.55",
+          "wasLabel": "List",
+          "pctOff": 12
         },
         {
           "asin": "B0BQCJRL6Q",
@@ -149,21 +159,30 @@ const GUIDE: DealsGuideProps = {
           "name": "Hyperice Hypersphere Go Vibrating Massage Ball",
           "badge": "Best for feet and hips",
           "note": "A vibrating massage ball.",
-          "price": "$109.00"
+          "price": "$69.00",
+          "wasPrice": "$109.00",
+          "wasLabel": "List",
+          "pctOff": 37
         },
         {
           "asin": "B0CNS894RH",
           "name": "Therabody TheraGun Relief Massage Gun",
           "badge": "Best massage gun",
           "note": "Therabody's three-speed massage gun.",
-          "price": "$159.99"
+          "price": "$119.99",
+          "wasPrice": "$159.99",
+          "wasLabel": "List",
+          "pctOff": 25
         },
         {
           "asin": "B08HW7GXSQ",
           "name": "Therabody WaveRoller Vibrating Foam Roller",
           "badge": "Best roller",
           "note": "Therabody's vibrating foam roller.",
-          "price": "$179.99"
+          "price": "$149.99",
+          "wasPrice": "$179.99",
+          "wasLabel": "List",
+          "pctOff": 17
         }
       ]
     },
@@ -191,7 +210,10 @@ const GUIDE: DealsGuideProps = {
           "name": "PAETA Wooden Foldable Reformer with Sitting Box",
           "badge": "Best wood reformer under $1,000",
           "note": "A wooden foldable reformer with a sitting box.",
-          "price": "$899.99"
+          "price": "$699.99",
+          "wasPrice": "$899.99",
+          "wasLabel": "List",
+          "pctOff": 22
         },
         {
           "asin": "B09HNCMTZL",
@@ -199,7 +221,9 @@ const GUIDE: DealsGuideProps = {
           "badge": "Best for small spaces",
           "note": "Balanced Body's telescoping reformer.",
           "price": "$2,330.00",
-          "lowStock": true
+          "wasPrice": "$2,524.00",
+          "wasLabel": "List",
+          "pctOff": 8
         },
         {
           "asin": "B004FGT0TM",
@@ -222,7 +246,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "h": "Order early.",
-      "b": "Prices are often lowest around Black Friday and Cyber Monday, and delivery slows in December. Check the delivery date on the listing."
+      "b": "Delivery slows in December. Check the delivery date on the listing before you order."
     },
     {
       "h": "Check the holiday returns window.",
@@ -240,11 +264,11 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "When should I order Christmas gifts?",
-      "a": "Early. Black Friday (November 27) and Cyber Monday (November 30) usually bring the best prices of the season, and delivery slows in December. Check the delivery estimate on each listing."
+      "a": "As early as you can: delivery slows in December. Check the delivery estimate on each listing."
     },
     {
       "q": "Are these prices current?",
-      "a": "They are the Amazon prices we checked on October 14, 2026. Reformers and recovery tools often go on sale around Black Friday and Cyber Monday; we will refresh prices before the holidays."
+      "a": "They are the Amazon prices we checked on December 2, 2026. Prices change often, so check the listing before you buy."
     }
   ],
   "guides": [

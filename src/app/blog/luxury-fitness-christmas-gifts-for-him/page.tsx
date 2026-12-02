@@ -37,7 +37,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Tech · Recovery · Home machines",
   intro: [
     "Plenty of men now train on the reformer and the Megaformer, and the ones who train seriously are notoriously hard to buy for. The answer is a gift that upgrades how they train or recover: kit they would never justify buying for themselves.",
-    "Here are 14 premium gifts from $249 to $3,349, from a titanium running watch to Normatec boots and a home Lagree machine, with the Amazon price we checked today.",
+    "Here are 14 premium gifts from $179.95 to $3,349, from a titanium running watch to Normatec boots and a home Lagree machine, with the Amazon price we checked today.",
   ],
   quickPicks: [
     { label: "Best watch", itemId: "garmin-forerunner-970" },
@@ -53,9 +53,9 @@ const GUIDE: EquipmentGuideProps = {
       heading: "Luxury gifts for him by type",
       columns: ["Type", "Picks", "Price range"],
       rows: [
-        ["Tech", "Powerbeats Pro 2, WHOOP Life, Garmin Forerunner 970, Apple Watch Ultra 4", "$249 to $774"],
-        ["Recovery", "Hypervolt 3 Pro, Theragun PRO Plus, Normatec 3 Legs, Normatec Elite, JetBoots PRO Plus", "$349 to $1,149.99"],
-        ["Home machines", "Schwinn IC4, Lagree Micro, Echelon Smart Connect, Align C8-PRO, Merrithew SPX", "$795.99 to $3,349"],
+        ["Tech", "Powerbeats Pro 2, WHOOP Life, Garmin Forerunner 970, Apple Watch Ultra 4", "$179.95 to $774"],
+        ["Recovery", "Hypervolt 3 Pro, Theragun PRO Plus, Normatec 3 Legs, Normatec Elite, JetBoots PRO Plus", "$309 to $949"],
+        ["Home machines", "Schwinn IC4, Lagree Micro, Echelon Smart Connect, Align C8-PRO, Merrithew SPX", "$799 to $3,349"],
       ],
       note: `Amazon prices checked on ${GIFTS_CHECKED}.`,
     },
@@ -80,7 +80,7 @@ const GUIDE: EquipmentGuideProps = {
         gift("hypervolt3Pro", { badge: "Best Massage Gun", pros: ["Heated head", "4-hour battery"], cons: ["2.5 lb"] }),
         gift("theragunProPlus", { badge: "Most Advanced Massage Gun", pros: ["Heat and vibration therapy"], cons: ["Cold attachment sold separately"] }),
         gift("normatec3Legs", { badge: "Best Recovery Gift", pros: ["The original compression boots", "7 levels"], cons: ["Hose to a control unit"] }),
-        gift("normatecElite", { badge: "Best Wireless Boots", pros: ["Hose-free"], cons: ["$1,099"] }),
+        gift("normatecElite", { badge: "Best Wireless Boots", pros: ["Hose-free"], cons: ["$949"] }),
         gift("jetbootsProPlus", { badge: "Most Advanced Boots", pros: ["Compression, vibration and light"], cons: ["$1,149.99"] }),
       ],
     },
@@ -99,10 +99,10 @@ const GUIDE: EquipmentGuideProps = {
     },
   ],
   faqs: [
-    { q: "What is a good luxury fitness gift for a man?", a: "A premium watch such as the Garmin Forerunner 970 ($749.99), recovery kit such as Normatec 3 Legs ($899) or a Hypervolt 3 Pro ($349), or a home machine such as the Lagree Micro ($990)." },
+    { q: "What is a good luxury fitness gift for a man?", a: "A premium watch such as the Garmin Forerunner 970 ($749.99), recovery kit such as Normatec 3 Legs ($799) or a Hypervolt 3 Pro ($309), or a home machine such as the Lagree Micro ($990)." },
     { q: "Do men do Pilates and Lagree?", a: "Yes. Many men take reformer and Lagree classes, and men who train hard often value recovery tools and home machines." },
     { q: "Which home reformer suits a tall man?", a: "Check each machine's height range. Align-Pilates lists the C8-PRO for users up to 193 cm (about 6'4\"). Lagree Fitness says the Micro fits users up to 6'8\"." },
-    { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${GIFTS_CHECKED}. Many of these products go on sale around Black Friday (November 27) and Cyber Monday (November 30).` },
+    { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.` },
   ],
   related: [
     { title: "Best Pilates Gifts for Him", excerpt: "Gifts for men who do Pilates, at every budget.", href: "/blog/best-pilates-gifts-for-him", imageUrl: "/pictures/stitch-studio-modern-row.png", category: "Gifts", readTime: "8 min read" },

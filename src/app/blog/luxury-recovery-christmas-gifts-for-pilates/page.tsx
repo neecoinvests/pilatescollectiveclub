@@ -6,7 +6,7 @@ const SLUG = "luxury-recovery-christmas-gifts-for-pilates";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-bench-towels.png";
 const TITLE = "Luxury Recovery Christmas Gifts for Pilates Lovers (2026)";
-const DESCRIPTION = "14 luxury recovery Christmas gifts for Pilates lovers: Normatec and JetBoots compression boots, Theragun, a HigherDOSE sauna blanket and Oura Ring 5.";
+const DESCRIPTION = "13 luxury recovery Christmas gifts for Pilates lovers: Normatec and JetBoots compression boots, Theragun massage guns, heat therapy and Oura Ring 5.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -26,7 +26,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Christmas 2026",
   eyebrowAccent: "Recovery & Wellness",
   h1: "Luxury Recovery Christmas Gifts",
-  h1Accent: "for Pilates Lovers (2026): 14 Picks",
+  h1Accent: "for Pilates Lovers (2026): 13 Picks",
   readTime: "11 min read",
   updatedLabel: `Prices checked ${GIFTS_CHECKED}`,
   datePublished: "2026-10-15",
@@ -35,15 +35,14 @@ const GUIDE: EquipmentGuideProps = {
   heroAlt: "Folded towels on a bench in a Pilates studio",
   heroCaption: "Compression boots · Massage guns · Heat · Sleep",
   intro: [
-    "People who train hard love recovery tech, and it is exactly the kind of thing they rarely buy for themselves. Compression boots, a premium massage gun or a sauna blanket turn the hours after class into part of the routine.",
-    "Below are 14 recovery gifts from Hyperice, Therabody, HigherDOSE and Oura, from $219.99 to $1,549, with the price and stock we checked on Amazon today. The specs come from each listing.",
+    "People who train hard love recovery tech, and it is exactly the kind of thing they rarely buy for themselves. Compression boots, a premium massage gun or a heat therapy wrap turn the hours after class into part of the routine.",
+    "Below are 13 recovery gifts from Hyperice, Therabody and Oura, from $159.99 to $1,349, with the price and stock we checked on Amazon today. The specs come from each listing.",
   ],
   quickPicks: [
     { label: "Best compression boots", itemId: "hyperice-normatec-3-legs" },
     { label: "Best wireless boots", itemId: "hyperice-normatec-elite" },
     { label: "Best value boots", itemId: "therabody-jetboots-prime" },
     { label: "Best massage gun", itemId: "therabody-theragun-pro-plus" },
-    { label: "Best wellness splurge", itemId: "higherdose-infrared-sauna-blanket" },
   ],
   blocks: [
     {
@@ -70,8 +69,8 @@ const GUIDE: EquipmentGuideProps = {
         gift("normatec3Legs", { badge: "Best Compression Boots", pros: ["The original air-compression system", "7 levels and app features"], cons: ["Hose to a control unit"] }),
         gift("normatecElite", { badge: "Best Wireless Boots", pros: ["No hoses or control box", "Synchronized legs"], cons: ["More expensive than Normatec 3"] }),
         gift("jetbootsProPlus", { badge: "Most Advanced Boots", pros: ["Compression, vibration and light", "8 presets"], cons: ["The priciest boots here"] }),
-        gift("normatec3Lower", { badge: "Best for Legs + Hips", pros: ["Legs and hip attachments"], cons: ["$1,149"] }),
-        gift("normatec3Full", { badge: "The Complete System", pros: ["Legs, arms and hips"], cons: ["$1,549"] }),
+        gift("normatec3Lower", { badge: "Best for Legs + Hips", pros: ["Legs and hip attachments"], cons: ["$999"] }),
+        gift("normatec3Full", { badge: "The Complete System", pros: ["Legs, arms and hips"], cons: ["$1,349"] }),
       ],
     },
     {
@@ -90,11 +89,10 @@ const GUIDE: EquipmentGuideProps = {
       kind: "products",
       id: "wellness",
       eyebrow: "Rest and wellness",
-      heading: "Sleep, sauna and tracking",
+      heading: "Sleep and tracking",
       items: [
         gift("smartGoggles", { badge: "Best Wind-Down Gift", pros: ["Heat, compression and vibration", "Blackout design"], cons: ["For relaxation, not muscle recovery"] }),
         gift("oura5", { badge: "Best Tracker", pros: ["Sleep, activity and stress in a ring", "All-titanium"], cons: ["Monthly membership after the first month", "Needs the sizing kit"] }),
-        gift("higherdose", { badge: "Best Wellness Splurge", pros: ["Home sauna sessions", "9 heat levels"], cons: ["Low stock"] }),
       ],
     },
     {
@@ -110,14 +108,14 @@ const GUIDE: EquipmentGuideProps = {
     },
   ],
   faqs: [
-    { q: "What is the best luxury recovery gift?", a: "Compression boots are the standout luxury recovery gift. Hyperice Normatec 3 Legs ($899) is the original system; Therabody JetBoots Prime ($549.99) is a wireless, lower-priced alternative." },
+    { q: "What is the best luxury recovery gift?", a: "Compression boots are the standout luxury recovery gift. Hyperice Normatec 3 Legs ($799) is the original system; Therabody JetBoots Prime ($549.99) is a wireless, lower-priced alternative." },
     { q: "Are Normatec boots worth it?", a: "For someone who trains several times a week, many find them a worthwhile part of recovery. They use sequential air compression with 7 levels on Normatec 3. They are a luxury rather than a necessity." },
     { q: "Which Theragun is best as a gift?", a: "The Theragun PRO Plus ($649.99) is Therabody's most advanced model, adding heat and vibration. The Theragun PRO 5th Gen ($529.99) is the classic professional model, and the Prime Plus ($429.99) adds heat at a lower price." },
     { q: "Does the Oura Ring need a subscription?", a: "Yes. Per the listing, the first month of membership is included and it costs $5.99 a month afterwards." },
-    { q: "Will these arrive by Christmas?", a: "Most are in stock; a few are marked low stock. Check the delivery estimate on each listing, and remember prices often drop around Black Friday (November 27) and Cyber Monday (November 30)." },
+    { q: "Will these arrive by Christmas?", a: "Most are in stock; a few are marked low stock. Check the delivery estimate on each listing." },
   ],
   related: [
-    { title: "Pilates Christmas Gifts Over $500", excerpt: "16 splurge gifts, from reformers to recovery.", href: "/blog/pilates-christmas-gifts-over-500", imageUrl: "/pictures/stitch-luxury-studio-wide.png", category: "Gifts", readTime: "12 min read" },
+    { title: "Pilates Christmas Gifts Over $500", excerpt: "14 splurge gifts, from reformers to recovery.", href: "/blog/pilates-christmas-gifts-over-500", imageUrl: "/pictures/stitch-luxury-studio-wide.png", category: "Gifts", readTime: "12 min read" },
     { title: "Best Massage Gun for Pilates", excerpt: "Massage guns compared for Pilates recovery.", href: "/blog/best-massage-gun-for-pilates", imageUrl: "/pictures/stitch-studio-shelf-props.png", category: "Recovery", readTime: "9 min read" },
     { title: "Best Luxury Pilates Gifts", excerpt: "Premium gifts for the Pilates lover.", href: "/blog/best-luxury-pilates-gifts", imageUrl: "/pictures/stitch-retail-activewear.png", category: "Gifts", readTime: "9 min read" },
     { title: "Pilates Christmas Gifts for Her", excerpt: "18 ideas she'll use, at every budget.", href: "/blog/best-pilates-christmas-gifts-for-her", imageUrl: "/pictures/stitch-retail-activewear.png", category: "Gifts", readTime: "9 min read" },

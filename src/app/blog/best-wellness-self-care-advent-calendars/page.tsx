@@ -36,7 +36,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Tea · Self-care · Candles · Bath",
   intro: [
     "Not every advent calendar needs to be about training harder. For anyone who moves a lot, the most welcome gift in December is often the opposite: a tea to wind down with after an evening class, a candle for a stretch at home, or a bath that eases sore legs.",
-    "These calendars are all live and in stock on Amazon today, with the contents taken from each listing. This is the category with the best-known brands: Twinings, Pukka, Stash, Taylors of Harrogate, Tea Forte and Kitsch.",
+    "The contents below are taken from each listing. Now that December has started, some calendars have sold out; those are marked as unavailable. This is the category with the best-known brands: Twinings, Pukka, Stash, Taylors of Harrogate, Tea Forte and Kitsch.",
   ],
   quickPicks: [
     { label: "Best tea calendar", itemId: "twinings-tea-advent-calendar" },
@@ -66,7 +66,7 @@ const GUIDE: EquipmentGuideProps = {
       eyebrow: "Self-care",
       heading: "Self-care, candle and bath calendars",
       items: [
-        advent("kitsch", { badge: "Best Self-Care Splurge", pros: ["Hair and skin care from a known brand", "Satin pillowcase and bonnet"], cons: ["12 days, not 24", "$118.99"] }),
+        advent("kitsch", { badge: "Best Self-Care Splurge", pros: ["Hair and skin care from a known brand", "Satin pillowcase and bonnet"], cons: ["12 days, not 24", "$119.00"] }),
         advent("esprayCandle", { badge: "Best for Wind-Down Evenings", pros: ["24 scents", "Beautiful packaging"], cons: ["Small candles"] }),
         advent("bodyEarth", { badge: "Best Spa Calendar", pros: ["Foot creams, lotions and bath treats", "Under $30"], cons: ["7 of the 24 are festive accessories"] }),
         advent("mivgcrlBath", { badge: "Best for Sore Muscles", pros: ["Epsom salt bath bombs", "24 scents"], cons: ["Needs a bathtub"] }),
@@ -89,8 +89,8 @@ const GUIDE: EquipmentGuideProps = {
     { q: "What is the best tea advent calendar?", a: "The Twinings Tea Advent Calendar ($25.99) is the best all-rounder: 48 tea bags, two a day, from 20 of Twinings' blends, sold by Amazon. Tea Forte ($78) is the luxury choice with 24 different loose-leaf pyramid infusers." },
     { q: "Which tea advent calendar has caffeine-free tea?", a: "Pukka's calendar includes caffeine-free herbal blends alongside black and green teas, and the STASH calendar lists 9 caffeine-free and 15 caffeinated teas." },
     { q: "What is in the Kitsch advent calendar?", a: "Per the listing: rice water shampoo and conditioner bars, a hair perfume, a satin pillowcase and bonnet, claw clips, hair elastics, dermaplane oil and 12 dermaplaners, over 12 days." },
-    { q: "What is a good self-care advent calendar for someone who works out?", a: "A bath calendar like the MIVGCRL Epsom salt bath bombs ($25.49), or a tea calendar for wind-down evenings after class." },
-    { q: "When should I order?", a: "By late November for a December 1 start. Black Friday is November 27 and Cyber Monday November 30; popular calendars can sell out before then." },
+    { q: "What is a good self-care advent calendar for someone who works out?", a: "A bath calendar like the MIVGCRL Epsom salt bath bombs ($29.99), or a tea calendar for wind-down evenings after class." },
+    { q: "When should I order?", a: "Ideally by late November for a December 1 start. In December, check the delivery date on the listing: starting a few days late just means opening several doors at once." },
   ],
   related: [
     { title: "Best Pilates & Yoga Advent Calendars (2026)", excerpt: "Prop kits, practice books and mindfulness cards.", href: "/blog/best-pilates-yoga-advent-calendars", imageUrl: "/pictures/stitch-magic-circle-hand.png", category: "Gifts", readTime: "8 min read" },

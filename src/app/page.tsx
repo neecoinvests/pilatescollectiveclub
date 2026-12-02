@@ -288,7 +288,7 @@ const FEATURED_ITEMS: FeaturedItem[] = [
 // Journal cards on the homepage: one from each part of the site rather than a run of city guides.
 const GUIDES = [
   { title: "Best Pilates Christmas Gifts (2026)", excerpt: "Gifts for Pilates lovers at every budget, plus every other Christmas gift guide in one place.", href: "/blog/best-pilates-christmas-gifts", category: "Christmas", readTime: "9 min read" },
-  { title: "Best Self-Care Christmas Gifts (2026)", excerpt: "Sleep, massage and bath gifts for a slower December, from $14 to $399.", href: "/blog/best-self-care-christmas-gifts", category: "Christmas", readTime: "10 min read" },
+  { title: "Best Self-Care Christmas Gifts (2026)", excerpt: "Sleep, massage and bath gifts for a slower December, from $10 to $549.", href: "/blog/best-self-care-christmas-gifts", category: "Christmas", readTime: "10 min read" },
   { title: "Pilates Secret Santa Christmas Gifts", excerpt: "Crowd-pleasing Pilates gifts under $30 for office and studio swaps.", href: "/blog/pilates-secret-santa-christmas-gifts", category: "Christmas", readTime: "7 min read" },
   { title: "Pilates Essentials (2026): The Complete List", excerpt: "Every Pilates essential on one page: the best, budget and splurge pick for leggings, grip socks, mat, props, recovery and a home reformer.", href: "/blog/pilates-essentials", category: "Equipment", readTime: "14 min read" },
   { title: "The Beginner's Guide to Reformer Pilates", excerpt: "What to expect in your first reformer class, how to choose a studio, and how to progress with confidence.", href: "/blog/beginners-guide-to-reformer-pilates", category: "Beginner Guide", readTime: "8 min read" },

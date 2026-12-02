@@ -6,8 +6,8 @@ export const XMAS_DATE = "Friday, December 25, 2026";
 
 // Date the prices on the Christmas pages were last
 // checked against live Amazon listings. Update it whenever prices are refreshed.
-export const SEASONAL_PRICES_CHECKED = "November 28, 2026";
-export const SEASONAL_PRICES_CHECKED_ISO = "2026-11-28";
+export const SEASONAL_PRICES_CHECKED = "December 2, 2026";
+export const SEASONAL_PRICES_CHECKED_ISO = "2026-12-02";
 
 // Cyber Monday pages were re-checked separately, once Amazon's Black Friday deals went live.
 export const CM_PRICES_CHECKED = "November 28, 2026";
@@ -32,7 +32,7 @@ export const CM_GUIDES: SeasonalGuide[] = [
 ];
 
 export const XMAS_GUIDES: SeasonalGuide[] = [
-  { href: "/blog/pilates-christmas-gifts-over-500", title: "Pilates Christmas Gifts Over $500", excerpt: "16 splurge gifts: reformers, the Lagree Micro, Normatec and Theragun.", imageUrl: "/pictures/stitch-luxury-studio-wide.png", group: "Christmas" },
+  { href: "/blog/pilates-christmas-gifts-over-500", title: "Pilates Christmas Gifts Over $500", excerpt: "14 splurge gifts: reformers, the Lagree Micro, Normatec and Theragun.", imageUrl: "/pictures/stitch-luxury-studio-wide.png", group: "Christmas" },
   { href: "/blog/home-pilates-studio-christmas-gift", title: "Home Pilates Studio Christmas Gift", excerpt: "Reformers with towers, a Cadillac, barrel and chair.", imageUrl: "/pictures/stitch-reformer-row-studio.png", group: "Christmas" },
   { href: "/blog/luxury-recovery-christmas-gifts-for-pilates", title: "Luxury Recovery Christmas Gifts", excerpt: "Compression boots, massage guns, a sauna blanket and Oura Ring 5.", imageUrl: "/pictures/stitch-studio-bench-towels.png", group: "Christmas" },
   { href: "/blog/best-home-workout-machine-christmas-gift", title: "Home Workout Machine Christmas Gifts", excerpt: "Reformer, Lagree Micro or indoor bike? Compared.", imageUrl: "/pictures/stitch-reformer-spring-detail.png", group: "Christmas" },
@@ -45,7 +45,7 @@ export const XMAS_GUIDES: SeasonalGuide[] = [
   { href: "/blog/best-pilates-christmas-gifts-for-her", title: "Pilates Christmas Gifts for Her", excerpt: "Thoughtful gifts for the woman who lives in her grip socks.", imageUrl: "/pictures/stitch-retail-activewear.png", group: "Christmas" },
   { href: "/blog/reformer-pilates-christmas-gifts", title: "Reformer Pilates Christmas Gifts", excerpt: "From grip socks to a home reformer, gifts for reformer regulars.", imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png", group: "Christmas" },
   { href: "/blog/best-christmas-gifts-for-fitness-lovers", title: "Christmas Gifts for Fitness Lovers", excerpt: "Massage guns, dumbbells, trackers and bottles they will use.", imageUrl: "/pictures/stitch-studio-modern-row.png", group: "Christmas" },
-  { href: "/blog/best-christmas-gifts-for-yoga-lovers", title: "Christmas Gifts for Yoga Lovers", excerpt: "Mats, props and wind-down gifts from $10 to $399.", imageUrl: "/pictures/stitch-mat-setup-beige.png", group: "Christmas" },
+  { href: "/blog/best-christmas-gifts-for-yoga-lovers", title: "Christmas Gifts for Yoga Lovers", excerpt: "Mats, props and wind-down gifts from $10 to $299.", imageUrl: "/pictures/stitch-mat-setup-beige.png", group: "Christmas" },
   { href: "/blog/best-christmas-gifts-for-runners", title: "Christmas Gifts for Runners", excerpt: "Watches, belts, socks and recovery gear.", imageUrl: "/pictures/stitch-water-towel-bench.png", group: "Christmas" },
   { href: "/blog/best-self-care-christmas-gifts", title: "Self-Care Christmas Gifts", excerpt: "Sleep, bath and massage gifts for a slower December.", imageUrl: "/pictures/stitch-studio-bench-towels.png", group: "Christmas" },
   { href: "/blog/best-fitness-christmas-gifts-under-50", title: "Fitness Christmas Gifts Under $50", excerpt: "24 useful gifts from $8 to $50.", imageUrl: "/pictures/stitch-studio-shelf-props.png", group: "Christmas" },

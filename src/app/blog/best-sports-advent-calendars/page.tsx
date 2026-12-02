@@ -36,7 +36,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Golf · Cycling · Basketball · Football · Soccer · Pickleball · Fishing · Outdoors",
   intro: [
     "Almost every sport now has its own advent calendar, from golf tees to bike tools. The best ones are useful well beyond December: a metabo bike toolkit or a box of fishing lures is still in use next summer.",
-    "We picked one or two calendars per sport, all live and in stock on Amazon today, with the contents taken from each listing. A few come from big names (metabo, Funko and the officially licensed NBA and NFL TeenyMates); most others are from newer Amazon brands.",
+    "We picked one or two calendars per sport, with the contents taken from each listing. Now that December has started, several have sold out; those are marked as unavailable. A few come from big names (metabo, Funko and the officially licensed NBA and NFL TeenyMates); most others are from newer Amazon brands.",
   ],
   quickPicks: [
     { label: "Best for golfers", itemId: "gowinn-golf-advent-calendar" },
@@ -62,7 +62,7 @@ const GUIDE: EquipmentGuideProps = {
       eyebrow: "Cycling",
       heading: "Cycling advent calendars",
       items: [
-        advent("metaboBike", { badge: "Best for Cyclists", pros: ["A real maintenance toolkit", "From a long-established tool brand"], cons: ["Low stock, ships from Amazon Germany", "$72.31"] }),
+        advent("metaboBike", { badge: "Best for Cyclists", pros: ["A real maintenance toolkit", "From a long-established tool brand"], cons: ["Low stock, ships from Amazon Germany", "$84.00"] }),
         advent("zjtapeBike", { badge: "Best for Commuters", pros: ["Lighting, safety and storage accessories", "Under $40"], cons: ["Less of a workshop kit"] }),
       ],
     },
@@ -103,11 +103,11 @@ const GUIDE: EquipmentGuideProps = {
     },
   ],
   faqs: [
-    { q: "What is the best golf advent calendar?", a: "The Gowinn Golf Advent Calendar 2026 ($49.99) is the most complete we found, with tees, ball markers, divot tools, a cap, a water bottle and towels. KreativeKraft is a cheaper, more novelty option at $18.99." },
-    { q: "Is there a cycling advent calendar with real tools?", a: "Yes. The metabo Bicycle Tool Advent Calendar 2026 ($72.31) includes a mini ratchet with 11 bits, a chain rivet, a spoke tensioner, tire levers and valve tools, plus a saddle bag and torch." },
+    { q: "What is the best golf advent calendar?", a: "The Gowinn Golf Advent Calendar 2026 ($49.99) is the most complete we found, with tees, ball markers, divot tools, a cap, a water bottle and towels. KreativeKraft is a cheaper, more novelty option at $14.99." },
+    { q: "Is there a cycling advent calendar with real tools?", a: "Yes. The metabo Bicycle Tool Advent Calendar 2026 ($84.00) includes a mini ratchet with 11 bits, a chain rivet, a spoke tensioner, tire levers and valve tools, plus a saddle bag and torch." },
     { q: "Are there official NBA and NFL advent calendars?", a: "Yes. TeenyMates NBA and NFL advent calendars ($64.99 each) contain officially licensed mini figures with real team uniforms. Funko also makes a 14-day NBA Pocket POP! calendar." },
     { q: "What is in a pickleball advent calendar?", a: "The Sean's Choice calendar includes 4 pickleballs (2 outdoor, 2 indoor), a cooling towel, ball retriever, paddle eraser, grip tapes, a cap and socks, plus a few fun extras." },
-    { q: "When should I order a sports advent calendar?", a: "By late November for a December 1 start. Black Friday is November 27 and Cyber Monday November 30, but popular calendars can sell out first." },
+    { q: "When should I order a sports advent calendar?", a: "Ideally by late November for a December 1 start. In December, check the delivery date on the listing: starting a few days late just means opening several doors at once." },
   ],
   related: [
     { title: "Best Fitness & Gym Advent Calendars (2026)", excerpt: "Workout gear countdowns and daily challenge books.", href: "/blog/best-fitness-gym-advent-calendars", imageUrl: "/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg", category: "Gifts", readTime: "8 min read" },

@@ -68,32 +68,41 @@ const GUIDE: DealsGuideProps = {
       "intro": "Useful whatever their level, and no sizing needed.",
       "items": [
         {
-          "asin": "B0GSJHPSQT",
-          "name": "Byrex Pilates Kit (Ring, Ball, Bands, Sliders)",
+          "asin": "B0FLTG357V",
+          "name": "PhysKcal Pilates Kit (Ring, Ball and Bands)",
           "badge": "Best all-rounder",
-          "note": "A ring, ball, bands and sliders: a home Pilates kit in one box.",
-          "price": "$19.99"
+          "note": "A 15 inch Pilates ring, a mini ball and five resistance bands in one box.",
+          "price": "$23.95"
         },
         {
           "asin": "B086HNGNFZ",
           "name": "Gaiam Pilates Ring (15\")",
           "badge": "Best classic prop",
           "note": "A 15-inch Pilates ring.",
-          "price": "$19.99"
+          "price": "$19.06",
+          "wasPrice": "$19.99",
+          "wasLabel": "List",
+          "pctOff": 5
         },
         {
           "asin": "B010TJC4IM",
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Best small prop",
           "note": "A soft 9-inch Pilates ball.",
-          "price": "$9.95"
+          "price": "$9.95",
+          "wasPrice": "$13.95",
+          "wasLabel": "List",
+          "pctOff": 29
         },
         {
           "asin": "B01A58FHQ8",
           "name": "THERABAND Resistance Bands Set (Beginner Kit)",
           "badge": "Best bands",
           "note": "A three-band beginner set.",
-          "price": "$13.71"
+          "price": "$9.78",
+          "wasPrice": "$13.71",
+          "wasLabel": "List",
+          "pctOff": 29
         },
         {
           "asin": "B0BZYCJK89",
@@ -128,14 +137,15 @@ const GUIDE: DealsGuideProps = {
           "name": "Tucketts Toeless Grip Socks",
           "badge": "Best stylish socks",
           "note": "Toeless grip socks with a ballet look.",
-          "price": "$17.99"
+          "price": "$18.99"
         },
         {
           "asin": "B011IU43WG",
           "name": "Shandali Stickyfiber Yoga Towel",
           "badge": "Best mat towel",
           "note": "A grippy, mat-sized towel for sweaty classes.",
-          "price": "$19.99"
+          "price": "$19.99",
+          "lowStock": true
         },
         {
           "asin": "B011NQZBAI",
@@ -149,7 +159,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Impulse Yoga Knee Pad Cushion (1\")",
           "badge": "Best for kneeling",
           "note": "A thick cushion for kneeling work.",
-          "price": "$19.99"
+          "price": "$21.99"
         }
       ]
     },
@@ -170,14 +180,20 @@ const GUIDE: DealsGuideProps = {
           "name": "Dr Teal's Relax & Relief Epsom Salt Soak",
           "badge": "Best treat",
           "note": "A eucalyptus and spearmint Epsom salt soak for after class.",
-          "price": "$6.99"
+          "price": "$5.87",
+          "wasPrice": "$6.99",
+          "wasLabel": "List",
+          "pctOff": 16
         },
         {
           "asin": "B0964G1N18",
           "name": "Gaiam Core Sliding Discs (Set of 2)",
           "badge": "Best for home",
           "note": "Sliding discs for core work on any floor.",
-          "price": "$10.99"
+          "price": "$10.99",
+          "wasPrice": "$12.55",
+          "wasLabel": "List",
+          "pctOff": 12
         }
       ]
     }
@@ -193,7 +209,7 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "h": "Order early.",
-      "b": "Prices are often lowest around Black Friday and Cyber Monday, and delivery slows in December. Check the delivery date on the listing."
+      "b": "Delivery slows in December. Check the delivery date on the listing before you order."
     },
     {
       "h": "Check the holiday returns window.",
@@ -211,11 +227,11 @@ const GUIDE: DealsGuideProps = {
     },
     {
       "q": "When should I order Christmas gifts?",
-      "a": "Early. Black Friday (November 27) and Cyber Monday (November 30) usually bring the best prices of the season, and delivery slows in December. Check the delivery estimate on each listing."
+      "a": "As early as you can: delivery slows in December. Check the delivery estimate on each listing."
     },
     {
       "q": "Are these prices current?",
-      "a": "They are the Amazon prices we checked on October 14, 2026. Prices change, especially around Black Friday and Cyber Monday; we will refresh them before the holidays."
+      "a": "They are the Amazon prices we checked on December 2, 2026. Prices change often, so check the listing before you buy."
     }
   ],
   "guides": [

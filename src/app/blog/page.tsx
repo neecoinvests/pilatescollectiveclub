@@ -120,7 +120,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
   },
   {
     title: "Best Self-Care Christmas Gifts (2026)",
-    excerpt: "Sleep, massage and bath gifts from $18 to $399.",
+    excerpt: "Sleep, massage and bath gifts from $10 to $549.",
     href: "/blog/best-self-care-christmas-gifts",
     category: "Guide",
     readTime: "10 min",
@@ -151,7 +151,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-studio-modern-row.png",
   },
   {
-    title: "Pilates Christmas Gifts Over $500 (2026): 16 Splurge Gifts",
+    title: "Pilates Christmas Gifts Over $500 (2026): 14 Splurge Gifts",
     excerpt: "Home reformers, the Lagree Micro, Normatec boots, Theragun, a sauna blanket and indoor bikes.",
     href: "/blog/pilates-christmas-gifts-over-500",
     category: "Guide",

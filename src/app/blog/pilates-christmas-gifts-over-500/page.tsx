@@ -6,8 +6,8 @@ import { gift, GIFTS_CHECKED, GIFTS_CHECKED_ISO } from "@/lib/giftCatalog";
 const SLUG = "pilates-christmas-gifts-over-500";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-luxury-studio-wide.png";
-const TITLE = "Pilates Christmas Gifts Over $500 (2026): 16 Splurge Gifts";
-const DESCRIPTION = "16 splurge Pilates Christmas gifts from $529.99 to $3,349: home reformers, the Lagree Micro, Normatec boots, Theragun, a sauna blanket and indoor bikes.";
+const TITLE = "Pilates Christmas Gifts Over $500 (2026): 14 Splurge Gifts";
+const DESCRIPTION = "14 splurge Pilates Christmas gifts from $529.99 to $3,349: home reformers, the Lagree Micro, Normatec boots, Theragun and indoor bikes.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -27,7 +27,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Christmas 2026",
   eyebrowAccent: "Splurge Gifts",
   h1: "Pilates Christmas Gifts Over $500",
-  h1Accent: "(2026): 16 Splurge Gifts",
+  h1Accent: "(2026): 14 Splurge Gifts",
   readTime: "12 min read",
   updatedLabel: `Prices checked ${GIFTS_CHECKED}`,
   datePublished: "2026-10-15",
@@ -37,7 +37,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Reformers · Recovery · Lagree · Indoor bikes",
   intro: [
     "Some Christmases call for the big gift: the one that changes how someone trains for years, not weeks. For a Pilates lover that means a reformer of their own, a Lagree machine, or the kind of recovery kit you usually only find in a sports clinic.",
-    "Here are 16 gifts from $529.99 to $3,349, all on Amazon with the price and stock we checked today. Every one is something a serious Pilates practitioner will use several times a week.",
+    "Here are 14 gifts from $529.99 to $3,349, all on Amazon with the price and stock we checked today. Every one is something a serious Pilates practitioner will use several times a week.",
   ],
   quickPicks: [
     { label: "Best reformer gift", itemId: "align-c8-pro" },
@@ -53,8 +53,8 @@ const GUIDE: EquipmentGuideProps = {
       heading: "Splurge gifts by budget",
       columns: ["Budget", "Best gifts", "Best for"],
       rows: [
-        ["$500 to $1,000", "Theragun PRO, Theragun PRO Plus, Normatec Elite Hips, JetBoots Prime, HigherDOSE sauna blanket, PAETA wooden reformer, Schwinn IC4, Lagree Micro, Normatec 3 Legs", "Recovery lovers, first home machine"],
-        ["$1,000 to $2,000", "Normatec Elite, Echelon Smart Connect, DELAVIN reformer with tower", "Daily trainers, home cardio"],
+        ["$500 to $1,000", "Theragun PRO, Theragun PRO Plus, Normatec Elite Hips, PAETA wooden reformer, Schwinn IC4, Lagree Micro, Normatec 3 Legs, Normatec Elite", "Recovery lovers, first home machine"],
+        ["$1,000 to $2,000", "Echelon Smart Connect, DELAVIN reformer with tower", "Daily trainers, home cardio"],
         ["$2,000 and up", "Balanced Body Metro IQ, PersonalHour Janet La Force Plus, Align-Pilates C8-PRO, Merrithew At Home SPX", "Studio regulars ready for their own reformer"],
       ],
       note: `Prices are Amazon prices checked on ${GIFTS_CHECKED} and can change before Christmas.`,
@@ -92,10 +92,8 @@ const GUIDE: EquipmentGuideProps = {
       heading: "Recovery gifts",
       items: [
         gift("theragunPro", { badge: "Classic Massage Gun", pros: ["6 attachments", "Built-in routines"], cons: ["Ships at a later date: check the listing"] }),
-        gift("jetbootsPrime", { badge: "Best Value Boots", pros: ["Wireless", "Folds into a backpack"], cons: ["Choose the right inseam size"] }),
         gift("normatecHips", { badge: "Best for Hips & Back", pros: ["Cordless", "Up to 4 hours of battery"], cons: ["Hips and lower back only"] }),
         gift("theragunProPlus", { badge: "Best Massage Gun", pros: ["Heat and vibration on top of percussion"], cons: ["Cold attachment sold separately"] }),
-        gift("higherdose", { badge: "Best Wellness Splurge", pros: ["Home sauna, no installation", "9 heat levels"], cons: ["Low stock"] }),
         gift("normatec3Legs", { badge: "Best Recovery Gift", pros: ["The original air-compression boots", "7 levels"], cons: ["Needs floor or sofa space to use"] }),
         gift("normatecElite", { badge: "Best Wireless Normatec", pros: ["Hose-free", "Synchronized legs"], cons: ["Costs more than Normatec 3"] }),
       ],
@@ -107,16 +105,16 @@ const GUIDE: EquipmentGuideProps = {
       body: [
         "Most gifts here are in stock. A few are marked low stock, so do not leave them late.",
         "Check the delivery estimate on the listing before you order, especially for reformers, which are large and heavy.",
-        "For boots and rings, sizing matters: JetBoots come in inseam sizes. If unsure, check the holiday returns window on the listing.",
+        "For boots and rings, sizing matters: compression boots come in leg-length sizes. If unsure, check the holiday returns window on the listing.",
       ],
     },
   ],
   faqs: [
-    { q: "What is the best expensive gift for a Pilates lover?", a: "A home reformer is the gift most Pilates lovers want. The Align-Pilates C8-PRO ($2,750) uses the same springs as Align's professional reformers; for under $1,000, the PAETA wooden foldable reformer is $699.98. For recovery, Normatec 3 Legs boots are $899." },
+    { q: "What is the best expensive gift for a Pilates lover?", a: "A home reformer is the gift most Pilates lovers want. The Align-Pilates C8-PRO ($2,750) uses the same springs as Align's professional reformers; for under $1,000, the PAETA wooden foldable reformer is $699.99. For recovery, Normatec 3 Legs boots are $799." },
     { q: "Is a home reformer a good Christmas gift?", a: "For someone who takes classes several times a week and has the space, yes. Measure the room, check the delivery date, and choose a foldable or telescoping model if space is tight." },
-    { q: "Normatec or Therabody JetBoots?", a: "Normatec 3 Legs ($899) is the original air-compression system with 7 levels. JetBoots Prime ($549.99) is wireless and more portable at a lower price. JetBoots PRO Plus ($1,149.99) adds vibration and light therapy." },
+    { q: "Normatec or Therabody JetBoots?", a: "Normatec 3 Legs ($799) is the original air-compression system with 7 levels. Therabody's JetBoots PRO Plus adds vibration and light therapy; our luxury recovery guide compares both ranges." },
     { q: "Is the Lagree Micro worth it as a gift?", a: "For a Lagree regular, yes: it brings the Megaformer-style workout home for $990 and stores under a bed or against a wall. The rear platform, handlebars and cables are sold separately." },
-    { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${GIFTS_CHECKED}. Prices often drop around Black Friday (November 27) and Cyber Monday (November 30), so it can pay to wait if delivery time allows.` },
+    { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.` },
   ],
   related: [
     { title: "Home Pilates Studio Christmas Gift", excerpt: "Reformers with towers, Cadillacs and studio apparatus.", href: "/blog/home-pilates-studio-christmas-gift", imageUrl: "/pictures/stitch-reformer-row-studio.png", category: "Gifts", readTime: "12 min read" },
