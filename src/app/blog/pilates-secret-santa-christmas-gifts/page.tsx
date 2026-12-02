@@ -75,14 +75,11 @@ const GUIDE: DealsGuideProps = {
           "price": "$23.95"
         },
         {
-          "asin": "B086HNGNFZ",
-          "name": "Gaiam Pilates Ring (15\")",
+          "asin": "B078KFF7ND",
+          "name": "ProBody Pilates Circle (14\")",
           "badge": "Best classic prop",
-          "note": "A 15-inch Pilates ring.",
-          "price": "$19.06",
-          "wasPrice": "$19.99",
-          "wasLabel": "List",
-          "pctOff": 5
+          "note": "A 14 inch Pilates ring with a fiberglass core, about 30 lb of resistance and latex-free foam grips. Carry pouch included.",
+          "price": "$23.95"
         },
         {
           "asin": "B010TJC4IM",
@@ -186,14 +183,11 @@ const GUIDE: DealsGuideProps = {
           "pctOff": 16
         },
         {
-          "asin": "B0964G1N18",
-          "name": "Gaiam Core Sliding Discs (Set of 2)",
+          "asin": "B0C1FWWZG3",
+          "name": "ZILLEEN Exercise Sliders (Set of 2)",
           "badge": "Best for home",
-          "note": "Sliding discs for core work on any floor.",
-          "price": "$10.99",
-          "wasPrice": "$12.55",
-          "wasLabel": "List",
-          "pctOff": 12
+          "note": "Two dual-sided sliding discs: plastic for carpet, foam for hard floors. For lunges, planks and core work.",
+          "price": "$6.99"
         }
       ]
     }

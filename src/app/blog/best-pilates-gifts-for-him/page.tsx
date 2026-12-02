@@ -55,7 +55,7 @@ const PRODUCTS = [
     price: "$144.00",
     verdict: "Best Mat for Serious Practitioners",
     description: "The Manduka PRO is the professional standard in pilates and yoga mats, and one of the few pieces of studio equipment that men and women buy identically. At 6mm thick, it provides full joint protection for knees and spine during mat work; the closed-cell PVC surface grips without sticking, and the lifetime guarantee means it's the last mat he'll need to buy. Professional instructors buy this for themselves. For a man who is serious about his practice, it's the most impactful equipment upgrade available at this price.",
-    affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     rank: "03",

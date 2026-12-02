@@ -137,7 +137,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Manduka PRO Pilates Mat", description: "Both Pilates and barre use a mat for floor work. The PRO handles the sustained floor sequences in both disciplines: its density protects the knees during the kneeling and side-lying work common to both methods.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" },
+  { name: "Manduka PRO Pilates Mat", description: "Both Pilates and barre use a mat for floor work. The PRO handles the sustained floor sequences in both disciplines: its density protects the knees during the kneeling and side-lying work common to both methods.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "ToeSox Grip Socks", description: "The standard footwear for both Pilates and barre studios. Individual toe pockets improve the balance and proprioception that both methods emphasize.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B00A6YUEEW?tag=pilatescollective-20" },
   { name: "TheraBand Resistance Bands Set", description: "Light resistance bands bridge the two disciplines, used in barre for standing arm work and in Pilates for reformer-style resistance exercises at home.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Pilates-only: the magic circle has no barre equivalent and is the piece of equipment most likely to push a barre practitioner towards Pilates. The inner thigh and arm integration it teaches is distinctive.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },

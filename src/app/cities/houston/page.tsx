@@ -139,7 +139,7 @@ const GEAR = [
     name: "Pilates Mat",
     note: "Our pick: Manduka PRO Yoga & Pilates Mat (6mm). Essential for mat classes and home practice during Houston's long, hot summers.",
     price: "$144.00",
-    url: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     name: "Magic Circle",

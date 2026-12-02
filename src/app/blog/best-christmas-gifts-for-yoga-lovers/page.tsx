@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import EquipmentGuide, { type EquipmentGuideProps } from "@/components/EquipmentGuide";
 import { gift, GIFTS_CHECKED, GIFTS_CHECKED_ISO } from "@/lib/giftCatalog";
 import { xmas } from "@/lib/xmasCatalog";
+import { studio } from "@/lib/studioCatalog";
 
 const SLUG = "best-christmas-gifts-for-yoga-lovers";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
@@ -27,7 +28,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Christmas 2026",
   eyebrowAccent: "Yoga Gifts",
   h1: "Best Christmas Gifts",
-  h1Accent: "for Yoga Lovers (2026): 15 Picks",
+  h1Accent: "for Yoga Lovers (2026): 16 Picks",
   readTime: "10 min read",
   updatedLabel: `Prices checked ${GIFTS_CHECKED}`,
   datePublished: GIFTS_CHECKED_ISO,
@@ -37,7 +38,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Mats · Props · Rest and recovery",
   intro: [
     "The best yoga gifts are simple: a better mat than the one they would buy themselves, the props a studio has and a home practice lacks, or something that makes the hour after class feel as good as the class.",
-    "Below are 15 gifts from $9.99 to $299, from Manduka, Liforme, Gaiam, Retrospec, Therabody, Apple and Oura. Many double up for Pilates, which uses the same mats, blocks and bolsters. Every one was in stock on Amazon when we checked.",
+    "Below are 16 gifts from $9.99 to $299, from Manduka, Liforme, Gaiam, Retrospec, Therabody, Apple and Oura. Many double up for Pilates, which uses the same mats, blocks and bolsters. Every one was in stock on Amazon when we checked.",
   ],
   quickPicks: [
     { label: "Best mat to gift", itemId: "manduka-pro-yoga-mat" },
@@ -83,6 +84,7 @@ const GUIDE: EquipmentGuideProps = {
         xmas("gaiamBlock", "Best Stocking Stuffer"),
         xmas("retrospecZafu", "Best Under $30"),
         xmas("mandukaCommuter", "Best Add-On"),
+        studio("bbArc", "Best for Backbends"),
       ],
     },
     {

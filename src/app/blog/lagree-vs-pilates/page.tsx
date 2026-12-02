@@ -137,7 +137,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Manduka PRO Pilates Mat", description: "If you are considering Pilates alongside or instead of Lagree, a high-quality mat is where mat Pilates begins. The PRO provides the stable surface that classical and contemporary Pilates mat work requires.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" },
+  { name: "Manduka PRO Pilates Mat", description: "If you are considering Pilates alongside or instead of Lagree, a high-quality mat is where mat Pilates begins. The PRO provides the stable surface that classical and contemporary Pilates mat work requires.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "TheraBand Resistance Bands Set", description: "Resistance bands allow Pilates-specific spring resistance work at home: the element most similar to what the Megaformer offers in Lagree sessions, without the machine.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Pilates-specific and has no Lagree equivalent. The magic circle teaches the lateral integration and centring that distinguishes Pilates most clearly from the Lagree method.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
   { name: "ToeSox Grip Socks", description: "Required for both Pilates and Lagree reformer work. The grip prevents sliding on footbars and carriages: a non-negotiable safety item for either method.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B00A6YUEEW?tag=pilatescollective-20" },

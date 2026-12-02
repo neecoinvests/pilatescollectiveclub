@@ -39,7 +39,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Machines · Props · Sound and light · Front desk · Cleaning",
   intro: [
     "A Lagree studio is built around one thing: a room of identical machines, loud music and a class that moves on the instructor's count. That makes the equipment list shorter than a Pilates studio's, but the machines come with a difference. Lagree is a licensed method, and its Megaformers are sold by Lagree Fitness directly, not on Amazon.",
-    "So this list has two parts. First, how the machines are bought and what you can order on Amazon from Lagree Fitness itself. Second, the 32 products that fit out the rest of the room: sound, an instructor microphone, timers, lighting, props, the front desk, lockers and cleaning supplies. Every Amazon item was available when we checked.",
+    "So this list has two parts. First, how the machines are bought and what you can order on Amazon from Lagree Fitness itself. Second, the 33 products that fit out the rest of the room: sound, an instructor microphone, timers, lighting, props, the front desk, lockers and cleaning supplies. Every Amazon item was available when we checked.",
   ],
   quickPicks: [
     { label: "On Amazon from Lagree Fitness", itemId: "lagree-micro" },
@@ -133,6 +133,7 @@ const GUIDE: EquipmentGuideProps = {
       intro: "Grip socks are standard in class and some clients like gloves for the handles. Both are easy retail lines.",
       items: [
         gift("taviSocks", { badge: "Best Retail Grip Socks" }),
+        studio("bulkGripSocks", "Best Loaner Socks"),
         gift("taviGloves", { badge: "Best Retail Gloves" }),
       ],
     },

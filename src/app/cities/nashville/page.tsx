@@ -139,7 +139,7 @@ const GEAR = [
     name: "Pilates Mat",
     note: "Our pick: Manduka PRO Yoga & Pilates Mat (6mm). Useful for mat classes and home practice. A 6mm closed-cell mat handles Nashville's studio variety well.",
     price: "$144.00",
-    url: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     name: "Magic Circle",

@@ -181,7 +181,7 @@ const GEAR = [
     name: "Pilates Mat (6mm)",
     note: "Our pick: Manduka PRO Yoga & Pilates Mat (6mm). Orlando's year-round warm climate makes outdoor and home mat practice genuinely practical: a quality mat is worth owning.",
     price: "$144.00",
-    url: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     name: "Magic Circle",

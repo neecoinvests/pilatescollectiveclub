@@ -60,11 +60,11 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "PAETA 86\" Foldable Reformer, Dual Resistance",
-    price: "$449.99",
+    price: "$339.99",
     verdict: "Reinforced carbon steel frame, springs + cords, folds",
     description:
-      "PAETA's 86\" dual-resistance reformer, sold directly by PAETA US, is a real, live Amazon listing at $449.99. The listing specifies a reinforced carbon steel frame rated to support 400 lb, adjustable shoulder rests, a claim of testing for 10,000+ uses, an included storage box, and a design that folds for storage. Like the other budget entries here, PAETA is a generic brand without the instructor recognition or long track record of Balanced Body, Merrithew, or Align-Pilates: treat the 10,000-use and 400 lb figures as seller claims rather than independently verified specs, and check current owner reviews before ordering. The 86\" extended deck is notably longer than most foldable reformers in this price range, which matters if you're taller or prefer more carriage travel.",
-    affiliateUrl: "https://www.amazon.com/dp/B0G1YL9QTN?tag=pilatescollective-20",
+      "PAETA's 86\" dual-resistance reformer, sold directly by PAETA US, is a real, live Amazon listing at $339.99. The listing specifies a reinforced carbon steel frame rated to support 400 lb, adjustable shoulder rests, a claim of testing for 10,000+ uses, an included storage box, and a design that folds for storage. Like the other budget entries here, PAETA is a generic brand without the instructor recognition or long track record of Balanced Body, Merrithew, or Align-Pilates: treat the 10,000-use and 400 lb figures as seller claims rather than independently verified specs, and check current owner reviews before ordering. The 86\" extended deck is notably longer than most foldable reformers in this price range, which matters if you're taller or prefer more carriage travel.",
+    affiliateUrl: "https://www.amazon.com/dp/B0FXMD72Q2?tag=pilatescollective-20",
     tag: "Longest Budget Deck",
   },
   {

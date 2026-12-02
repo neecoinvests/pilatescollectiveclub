@@ -110,14 +110,11 @@ const GUIDE: DealsGuideProps = {
           "pctOff": 5
         },
         {
-          "asin": "B086HNGNFZ",
-          "name": "Gaiam Pilates Ring Fitness Circle (15\")",
+          "asin": "B002YQW3IU",
+          "name": "Balanced Body Ultra-Fit Circle (15\")",
           "badge": "Best prop",
-          "note": "A 15-inch Pilates ring with foam-padded handles, sold by Amazon.com.",
-          "price": "$19.06",
-          "wasPrice": "$19.99",
-          "wasLabel": "List",
-          "pctOff": 5
+          "note": "The Pilates ring from the brand that builds studio reformers, with a soft rubberized shell and padded handles inside and out.",
+          "price": "$35.00"
         }
       ]
     },
@@ -134,11 +131,11 @@ const GUIDE: DealsGuideProps = {
           "price": "$64.50"
         },
         {
-          "asin": "B0FXN42JWR",
-          "name": "Varley Freesoft Harley Bralette",
-          "badge": "Best bralette",
-          "note": "Varley's soft Freesoft bralette.",
-          "price": "$66.00"
+          "asin": "B002XVSNRG",
+          "name": "Balanced Body Pilates Arc",
+          "note": "A 4 lb foam barrel that works as a spine corrector on the floor or as a wedge on a reformer. From Balanced Body.",
+          "price": "$189.99",
+          "badge": "Best home studio prop"
         },
         {
           "asin": "B0DFZPBZDV",
@@ -256,7 +253,7 @@ const GUIDE: DealsGuideProps = {
   "faqs": [
     {
       "q": "What do you buy a woman who loves Pilates?",
-      "a": "Grip socks and a good water bottle for class, premium leggings or a bralette, Bala weights for home workouts, or a massage gun for recovery. For a big gift, a home reformer."
+      "a": "Grip socks and a good water bottle for class, premium leggings, Bala weights for home workouts, or a massage gun for recovery. For a big gift, a home reformer."
     },
     {
       "q": "What is a luxury Pilates gift for her?",

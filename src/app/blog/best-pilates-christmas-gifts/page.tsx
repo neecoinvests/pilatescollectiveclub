@@ -48,7 +48,7 @@ const PRODUCTS = [
     price: "$144.00",
     verdict: "Best Overall Christmas Gift",
     description: "A Manduka PRO under the tree is the gift practitioners know, want and rarely buy for themselves. It is the professional standard: 6 mm of dense cushioning, a closed-cell surface that does not absorb moisture, and a lifetime guarantee from Manduka. The standard size is 71 by 26 inches and it weighs 7.5 lb, so it suits a home practice more than a daily commute. Sold by Amazon.com.",
-    affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     rank: "02",
@@ -108,11 +108,11 @@ const PRODUCTS = [
   },
   {
     rank: "09",
-    name: "TAVI Stacy Slouch Grip Socks (2-Pack)",
-    price: "$40.00",
-    verdict: "Best Grip Socks to Gift",
-    description: "Slouchy, good-looking grip socks from a studio favorite brand, in organic cotton with TAVI's triangle grip pattern. Two pairs in the pack.",
-    affiliateUrl: "https://www.amazon.com/dp/B0GFPGMWWS?tag=pilatescollective-20",
+    name: "Balanced Body Pilates Arc",
+    price: "$189.99",
+    verdict: "Best Home Studio Gift",
+    description: "A light foam barrel from Balanced Body that does much of the work of a wooden spine corrector. It weighs about 4 lb, works on the floor or as a wedge on a reformer, and opens up the back in a way a mat alone cannot.",
+    affiliateUrl: "https://www.amazon.com/dp/B002XVSNRG?tag=pilatescollective-20",
   },
   {
     rank: "10",
@@ -151,7 +151,7 @@ const CRITERIA = [
   },
   {
     heading: "Budget by relationship",
-    body: "For a close partner or parent: the Manduka PRO ($144), the Theragun Mini ($154.99) or the Oura Ring 5 ($299) are appropriate. For a friend or colleague: the Ultra-Fit Circle ($35) or TAVI grip socks ($40). For a truly big gift, compression boots or a home reformer.",
+    body: "For a close partner or parent: the Manduka PRO ($144), the Theragun Mini ($154.99) or the Oura Ring 5 ($299) are appropriate. For a friend or colleague: the Ultra-Fit Circle ($35) or a ToeSox 3-pack ($44). For a truly big gift, compression boots or a home reformer.",
   },
   {
     heading: "Clothing needs correct sizing",
@@ -219,7 +219,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best Overall Christmas Gift", "Best Premium Christmas Gift", "Best Recovery Gift", "Best Stocking Stuffer", "Best Gift Under $60", "Best Tech Gift", "Best Leggings to Gift", "Best Pilates Prop", "Best Grip Socks to Gift", "Best Massage Gun", "Best Luxury Gift", "The Showstopper"];
+const QP_NOTES = ["Best Overall Christmas Gift", "Best Premium Christmas Gift", "Best Recovery Gift", "Best Stocking Stuffer", "Best Gift Under $60", "Best Tech Gift", "Best Leggings to Gift", "Best Pilates Prop", "Best Home Studio Gift", "Best Massage Gun", "Best Luxury Gift", "The Showstopper"];
 
 const ITEM_LIST = productItemList("Best Pilates Christmas Gifts (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 

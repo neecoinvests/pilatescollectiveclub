@@ -63,7 +63,7 @@ const PRODUCTS = [
     price: "$144.00",
     verdict: "The Professional's Mat",
     description: "Many instructors bring their own mat to the studio for demonstrations, and the Manduka PRO is what serious professionals choose. At 6mm thick, it cushions the knees and spine during demonstration exercises; its closed-cell surface grips under both hands and feet without slipping. The lifetime guarantee means it will outlast years of professional use. An instructor who is still using a standard studio mat for their demonstrations will immediately feel the difference. This is the mat that professionals buy for themselves when they're ready to invest.",
-    affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     rank: "04",

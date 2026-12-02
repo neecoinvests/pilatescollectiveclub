@@ -319,7 +319,7 @@ const PRODUCT_CATEGORIES = [
         name: "Manduka PRO Yoga & Pilates Mat (6mm)",
         description: "A dense 6mm mat built for lifetime durability, per Manduka. The reliable foundation of any home practice.",
         price: "$144.00",
-        affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+        affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
         imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg",
       },
       {

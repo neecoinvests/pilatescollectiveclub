@@ -74,7 +74,7 @@ const EQUIPMENT = [
 ];
 
 const PRODUCTS = [
-  { name: "Manduka PRO Pilates Mat", description: "A mat you leave unrolled the night before removes the friction of morning practice. The quality makes the routine feel like a considered ritual rather than a chore: relevant when willpower is lowest.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" },
+  { name: "Manduka PRO Pilates Mat", description: "A mat you leave unrolled the night before removes the friction of morning practice. The quality makes the routine feel like a considered ritual rather than a chore: relevant when willpower is lowest.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "The ideal morning Pilates opener. Two minutes of thoracic extension on a full-length roller wakes the spine and nervous system more effectively than stretching alone.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
   { name: "TheraBand Resistance Bands Set", description: "Light resistance band work in the morning activates the postural muscles before a day of desk work. 10 minutes provides more lasting postural benefit than the same time spent stretching.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Requires no space to set up and adds meaningful resistance to the morning core and hip work that makes reformer Pilates results replicable at home.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },

@@ -114,14 +114,11 @@ const GUIDE: DealsGuideProps = {
       "intro": "Props that recreate reformer-style work on the mat.",
       "items": [
         {
-          "asin": "B086HNGNFZ",
-          "name": "Gaiam Pilates Ring Fitness Circle (15\")",
+          "asin": "B002YQW3IU",
+          "name": "Balanced Body Ultra-Fit Circle (15\")",
           "badge": "Best ring",
-          "note": "A 15-inch Pilates ring with foam-padded handles, sold by Amazon.com.",
-          "price": "$19.06",
-          "wasPrice": "$19.99",
-          "wasLabel": "List",
-          "pctOff": 5
+          "note": "The Pilates ring from the brand that builds studio reformers, with a soft rubberized shell and padded handles inside and out.",
+          "price": "$35.00"
         },
         {
           "asin": "B002YR1YJ8",
@@ -131,14 +128,11 @@ const GUIDE: DealsGuideProps = {
           "price": "$30.00"
         },
         {
-          "asin": "B0964G1N18",
-          "name": "Gaiam Core Sliding Discs (Set of 2)",
-          "badge": "Best for reformer-style moves",
-          "note": "Sliders that mimic the carriage for lunges and planks.",
-          "price": "$10.99",
-          "wasPrice": "$12.55",
-          "wasLabel": "List",
-          "pctOff": 12
+          "asin": "B002XVSNRG",
+          "name": "Balanced Body Pilates Arc",
+          "badge": "Best home studio prop",
+          "note": "A 4 lb foam barrel that works as a spine corrector on the floor or as a wedge on a reformer. From Balanced Body.",
+          "price": "$189.99"
         },
         {
           "asin": "B0BQCJRL6Q",

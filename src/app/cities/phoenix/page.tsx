@@ -132,7 +132,7 @@ const GEAR = [
     name: "Pilates Mat",
     note: "Our pick: Manduka PRO Yoga & Pilates Mat (6mm). Phoenix's year-round sunshine makes outdoor mat practice practical for much of the year. A quality 6mm mat is worth owning.",
     price: "$144.00",
-    url: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     name: "Resistance Bands Set",

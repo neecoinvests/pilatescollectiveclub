@@ -67,7 +67,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Manduka PRO Pilates Mat", description: "The quality of your mat affects how easily you settle into focused practice. A firm, non-slip surface removes the micro-distractions of sliding or uneven support: useful when the goal is mental stillness.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" },
+  { name: "Manduka PRO Pilates Mat", description: "The quality of your mat affects how easily you settle into focused practice. A firm, non-slip surface removes the micro-distractions of sliding or uneven support: useful when the goal is mental stillness.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "The supine thoracic opening on a full-length foam roller activates the parasympathetic nervous system via diaphragmatic stretch and chest opening: a direct physiological intervention for anxiety.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
   { name: "TheraBand Resistance Bands Set", description: "For home practice between sessions. Resistance band Pilates exercises maintain the somatic focus and breath regulation that make studio Pilates effective for anxiety management.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Trideer 9-inch Pilates Ball", description: "Placed on the abdomen or ribs during breathing exercises, the small ball provides proprioceptive feedback that improves breath awareness during Pilates practice.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20" },

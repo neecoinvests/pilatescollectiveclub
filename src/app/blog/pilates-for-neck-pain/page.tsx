@@ -67,7 +67,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Manduka PRO Pilates Mat", description: "The firm, supportive surface matters for neck-pain practice: unstable mats cause compensatory tension. The PRO provides the stable base that allows neck and shoulder work to be done correctly.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" },
+  { name: "Manduka PRO Pilates Mat", description: "The firm, supportive surface matters for neck-pain practice: unstable mats cause compensatory tension. The PRO provides the stable base that allows neck and shoulder work to be done correctly.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "Used lengthwise under the spine to open the thoracic region: the primary driver of neck and upper shoulder tension in most desk workers and Pilates practitioners.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
   { name: "Trideer 9-inch Pilates Ball", description: "Placed under the head during supine exercises for gentle cervical decompression: a useful adjunct to Pilates for acute neck tension.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20" },
   { name: "TheraBand Resistance Bands Set", description: "For scapular stabilization and rotator cuff strengthening: the shoulder girdle work that directly reduces the compensatory neck tension common in Pilates beginners.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },

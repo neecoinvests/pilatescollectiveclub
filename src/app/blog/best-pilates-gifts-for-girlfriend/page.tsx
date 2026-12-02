@@ -55,7 +55,7 @@ const PRODUCTS = [
     price: "$144.00",
     verdict: "Best Mat Gift",
     description: "The Manduka PRO is the mat that professional pilates instructors buy for themselves. It is 6mm thick for joint support, made from a high-density closed-cell PVC that resists moisture and never absorbs sweat, and carries a lifetime guarantee: Manduka will replace it free if it ever wears out. The non-slip surface grips even during dynamic rolling and footwork. It weighs 7.5 lbs, so it stays put. If she's been practicing on a cheap studio mat, this will transform her home practice. An heirloom-grade gift.",
-    affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     rank: "03",

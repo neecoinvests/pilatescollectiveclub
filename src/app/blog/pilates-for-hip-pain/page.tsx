@@ -67,7 +67,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Manduka PRO Pilates Mat", description: "Adequate density for hip and glute work in side-lying and supine positions. A firm, stable surface matters more than cushioning when hip mobility is the goal.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" },
+  { name: "Manduka PRO Pilates Mat", description: "Adequate density for hip and glute work in side-lying and supine positions. A firm, stable surface matters more than cushioning when hip mobility is the goal.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "TriggerPoint GRID Foam Roller", description: "For hip flexor, glute, and IT band release before Pilates sessions. Rolling the glute medius and piriformis before practice significantly improves the quality of hip-focused exercises.", price: "$28.99", affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20" },
   { name: "TheraBand Mini Loop Resistance Bands", description: "Mini loops for hip abductor strengthening: clamshells, side-lying leg lifts, and standing hip work. Light resistance builds the glute medius strength that reduces hip pain long-term.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B07RG81MVD?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Inner thigh and adductor resistance to complement the abductor work, both sides of the hip need loading for balanced function.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },

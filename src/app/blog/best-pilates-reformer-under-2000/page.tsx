@@ -55,11 +55,11 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "PAETA 86\" Foldable Reformer, Dual Resistance",
-    price: "$449.99",
+    price: "$339.99",
     verdict: "Best value genuine spring reformer",
     description:
-      "Combines springs and cords in a reinforced carbon steel frame rated to 400lb, with adjustable shoulder rests and a stated 10,000+ use durability test, shipped with its own box. A genuine carriage-and-rail spring reformer, real and live on Amazon at $449.99, from a generic brand rather than an established maker.",
-    affiliateUrl: "https://www.amazon.com/dp/B0G1YL9QTN?tag=pilatescollective-20",
+      "Combines springs and cords in a reinforced carbon steel frame rated to 400lb, with adjustable shoulder rests and a stated 10,000+ use durability test. A genuine carriage-and-rail spring reformer, real and live on Amazon at $339.99, from a generic brand rather than an established maker.",
+    affiliateUrl: "https://www.amazon.com/dp/B0FXMD72Q2?tag=pilatescollective-20",
     tag: "Value Pick",
   },
   {

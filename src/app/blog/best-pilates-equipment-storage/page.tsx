@@ -64,12 +64,12 @@ const PRODUCTS = [
   },
   {
     rank: "04",
-    name: "Rolling Storage Cart with Mesh Baskets",
-    price: "From $60",
+    name: "Mythinglogic Rolling Home Gym Organizer",
+    price: "$79.99",
     verdict: "Best for props in a shared room",
     description:
-      "A three-tier rolling cart is the single most practical answer to the shared-room problem, and it is the item most home studios end up wishing they had bought first. Everything small (bands, magic circle, balls, socks, hand weights) lives in the baskets, the whole cart rolls to where you are practicing, and afterwards it rolls back against a wall or into a cupboard. That mobility removes the friction that quietly kills home practice: setting up stops being a five-minute hunt through three rooms. Mesh baskets are the right choice over solid ones because you can see what is in them and because damp bands and grip socks dry rather than sitting in still air. Check the caster quality and the total weight rating, since carts loaded with hand weights are heavier than the cheap ones expect, and look for at least one basket deep enough to take a foam roller upright.",
-    affiliateUrl: "https://www.amazon.com/s?k=3+tier+rolling+storage+cart+mesh+baskets&tag=pilatescollective-20",
+      "A rolling rack is the single most practical answer to the shared-room problem. This one has three mesh shelves for hand weights and small props, a side holder for mats and foam rollers, a basket and hooks for bands and straps, and locking wheels. Everything small lives on it, the whole rack rolls to where you are practicing, and afterwards it rolls back against a wall. That mobility removes the friction that quietly kills home practice: setting up stops being a five-minute hunt through three rooms. Mesh shelves are the right choice because you can see what is on them and damp bands and grip socks can dry. Put the heaviest weights on the lowest shelf.",
+    affiliateUrl: "https://www.amazon.com/dp/B097DTNTD1?tag=pilatescollective-20",
     tag: "Best for Props",
   },
   {

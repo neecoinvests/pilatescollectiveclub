@@ -126,7 +126,7 @@ const jsonLd = {
   ],
 };
 const PRODUCTS = [
-  { name: "Manduka PRO Pilates Mat", description: "The mat used in clinical Pilates settings, 6mm density absorbs reformer and floor work alike. Non-slip surface works on hardwood and carpet.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" },
+  { name: "Manduka PRO Pilates Mat", description: "The mat used in clinical Pilates settings, 6mm density absorbs reformer and floor work alike. Non-slip surface works on hardwood and carpet.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "Full-length foam roller for thoracic mobilization and spinal articulation: an essential tool for anyone using Pilates to address back pain.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Provides light resistance for inner thigh, hip flexor, and glute activation: all muscle groups that directly support spinal stability.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
   { name: "TheraBand Resistance Bands Set", description: "Three resistance levels for progressive loading of back and core exercises. Used in both clinical and home Pilates settings.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },

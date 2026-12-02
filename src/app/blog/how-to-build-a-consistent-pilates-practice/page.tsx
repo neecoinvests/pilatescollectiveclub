@@ -126,7 +126,7 @@ const jsonLd = {
   ],
 };
 const PRODUCTS = [
-  { name: "Manduka PRO Pilates Mat", description: "A mat you're proud to own makes home practice easier to maintain. The quality signals commitment, and the non-degrading foam means it performs identically in session 500 as in session 1.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" },
+  { name: "Manduka PRO Pilates Mat", description: "A mat you're proud to own makes home practice easier to maintain. The quality signals commitment, and the non-degrading foam means it performs identically in session 500 as in session 1.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "TheraBand Resistance Bands Set", description: "Resistance bands make meaningful home sessions possible in 15-20 minutes: the minimum viable practice length for maintaining consistency between studio classes.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "A full-length foam roller stays out of the way when not in use but enables a 10-minute spinal opening session at any time. Low barrier to entry makes it the consistency tool of choice.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
   { name: "Gorilla Fit Gym Workout Journal", description: "Tracking Pilates sessions, progress, and how each session feels builds the self-awareness that sustains long-term practice. Even brief notes create the feedback loop that habit formation requires.", price: "$19.99", affiliateUrl: "https://www.amazon.com/dp/B0CNW2F8YC?tag=pilatescollective-20" },

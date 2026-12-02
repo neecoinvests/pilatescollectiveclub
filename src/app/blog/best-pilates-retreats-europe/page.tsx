@@ -105,7 +105,7 @@ const jsonLd = {
   ],
 };
 const QUICK_PICKS = [
-  { name: "Manduka PRO Yoga and Pilates Mat (71\")", price: "$144.00", url: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20", note: "The dense studio-standard mat" },
+  { name: "Manduka PRO Yoga and Pilates Mat (71\")", price: "$144.00", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "The dense studio-standard mat" },
   { name: "OPTP PRO-ROLLER Foam Roller (36\")", price: "$62.99", url: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20", note: "Full-length roller for recovery" },
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Grip socks most retreats ask for" },
   { name: "Gaiam Cargo Yoga Mat Bag", price: "$19.99", url: "https://www.amazon.com/dp/B079W416C6?tag=pilatescollective-20", note: "Full-zip carrier for travel" },
@@ -244,7 +244,7 @@ export default function BestPilatesRetreatsEuropePage() {
                     </div>
                   </div>
                 </a>
-                <a href="https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" target="_blank" rel="noopener noreferrer sponsored" style={{ textDecoration: "none" }}>
+                <a href="https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" target="_blank" rel="noopener noreferrer sponsored" style={{ textDecoration: "none" }}>
                   <div style={{ backgroundColor: "#ede9e3", borderRadius: "12px", padding: "20px", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
                     <div>
                       <h3 className="r-hx" style={{ fontSize: "15px", color: "#0a0a0a", marginBottom: "8px" }}>Pilates Mat (6mm)</h3>

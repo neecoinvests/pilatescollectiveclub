@@ -39,7 +39,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Reformers · Apparatus · Props · Room · Front desk · Cleaning",
   intro: [
     "Opening a Pilates studio means buying two very different kinds of thing. The first is the equipment clients pay to use: reformers, towers, chairs and barrels. The second is everything that makes the room work as a business: the sound, the mirrors, somewhere to put shoes, a way to take payment and a way to keep it all clean.",
-    "This list covers both, with 40 products you can order on Amazon, from studio reformers sold by Balanced Body and Align-Pilates to towels and disinfecting wipes. Every item was available when we checked. Use the checklist table to plan quantities, then work through each section.",
+    "This list covers both, with 42 products you can order on Amazon, from studio reformers sold by Balanced Body and Align-Pilates to towels and disinfecting wipes. Every item was available when we checked. Use the checklist table to plan quantities, then work through each section.",
   ],
   quickPicks: [
     { label: "The studio reformer", itemId: "balanced-body-studio-reformer" },
@@ -112,6 +112,7 @@ const GUIDE: EquipmentGuideProps = {
         studio("basicsDumbbells", "Best Hand Weights"),
         studio("fitSimplifyBands", "Best Loop Bands"),
         xmas("gaiamBlock", "Best Block"),
+        studio("proBodyYogaBall", "Best Stability Ball"),
         studio("gymOrganizer", "Best Prop Storage"),
       ],
     },
@@ -152,10 +153,11 @@ const GUIDE: EquipmentGuideProps = {
       ],
     },
     {
-      kind: "products", id: "retail", eyebrow: "Retail", heading: "Grip socks to sell at the desk",
+      kind: "products", id: "retail", eyebrow: "Retail", heading: "Grip socks to sell or lend at the desk",
       intro: "Most reformer studios require grip socks, and new clients forget them. Stock a few pairs to sell.",
       items: [
         gift("taviSocks", { badge: "Best Retail Grip Socks" }),
+        studio("bulkGripSocks", "Best Loaner Socks"),
       ],
     },
     {

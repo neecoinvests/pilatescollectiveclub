@@ -47,7 +47,7 @@ const PRODUCTS = [
     price: "$144.00",
     verdict: "The Heirloom Gift",
     description: "If she's been rolling out a basic studio mat or an entry-level mat she bought years ago, the Manduka PRO is the upgrade she hasn't given herself. It is 6mm thick for full joint cushioning, made from a high-density closed-cell PVC that never absorbs moisture or odor, and backed by a lifetime guarantee: Manduka replaces it free if it ever wears out. Non-slip on both sides, heavy enough to stay anchored, and available in a range of refined colors. Professional instructors buy this mat for themselves. It is the most enduring, practical gift in pilates.",
-    affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     rank: "02",

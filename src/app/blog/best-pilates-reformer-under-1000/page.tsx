@@ -50,12 +50,12 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "PAETA 86\" Foldable Reformer, Dual Resistance",
-    price: "$449.99",
+    price: "$339.99",
     verdict: "Best value genuine spring reformer",
     tag: "Value Pick",
     description:
-      "The dual-resistance PAETA combines springs and cords in a reinforced carbon steel frame rated to 400lb, with adjustable shoulder rests and a stated 10,000+ use durability test. It's a genuine carriage-and-rail spring reformer, not a cord-only machine, and a real, live Amazon listing at $449.99, shipped with its own box. As with the piano-wire model above, this is a generic brand rather than an established Pilates equipment maker, so we can vouch for what the listing states, not for how it holds up over years of use.",
-    affiliateUrl: "https://www.amazon.com/dp/B0G1YL9QTN?tag=pilatescollective-20",
+      "The dual-resistance PAETA combines springs and cords in a reinforced carbon steel frame rated to 400lb, with adjustable shoulder rests and a stated 10,000+ use durability test. It's a genuine carriage-and-rail spring reformer, not a cord-only machine, and a real, live Amazon listing at $339.99. As with the piano-wire model above, this is a generic brand rather than an established Pilates equipment maker, so we can vouch for what the listing states, not for how it holds up over years of use.",
+    affiliateUrl: "https://www.amazon.com/dp/B0FXMD72Q2?tag=pilatescollective-20",
     pros: ["Genuine spring-plus-cord resistance", "400lb-rated reinforced steel frame", "Includes box, tested for 10,000+ uses per listing"],
     cons: ["Generic brand, no established reputation", "Cord component alongside springs, not pure spring", "No independent longevity verification"],
   },

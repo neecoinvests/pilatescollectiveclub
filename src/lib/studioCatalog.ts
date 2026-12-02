@@ -218,6 +218,20 @@ export const STUDIO_ITEMS = {
     body: "Low-cost colored lighting for the dim, music-led look many high-intensity studios use.",
     pros: ["Costs very little", "App control"], cons: ["Consumer grade: plan proper lighting for the long term"],
   },
+  bulkGripSocks: {
+    id: "bulk-grip-socks-50-pairs", name: "Grip Socks, 50 Pairs (Bulk Pack)", brand: "Sureio", price: "$41.49", url: amz("B0BRKP6X3F"),
+    availability: "in-stock", soldBy: "Yeyuaniss",
+    specs: ["50 pairs of non-slip socks with grip dots", "Polyester and cotton blend", "About 8.7 inches in foot length, one size"],
+    body: "A bulk pack for the front desk: hand a pair to the client who forgot theirs, or sell them at a low price. Not a premium sock, but far cheaper per pair than retail brands.",
+    pros: ["Under a dollar a pair", "Saves a class for a client without socks"], cons: ["One size", "Basic quality"],
+  },
+  proBodyYogaBall: {
+    id: "probody-yoga-ball-65", name: "ProBody Pilates Yoga Ball, 65 cm", brand: "ProBody Pilates", price: "$19.95", url: amz("B01DVHNRVM"),
+    availability: "in-stock", soldBy: "ProBody Pilates",
+    specs: ["65 cm anti-burst PVC stability ball", "Static load tested to 660 lb; for users up to 270 lb, per the listing", "Pump, two plugs and an exercise guide included", "Also sold in 55 cm and 75 cm"],
+    body: "A full-size stability ball for core, balance and prenatal work. The 65 cm suits most adults; smaller and taller clients need the 55 cm and 75 cm.",
+    pros: ["Pump included", "Three sizes on the listing"], cons: ["Bulky to store inflated"],
+  },
 } satisfies Record<string, Base>;
 
 export type StudioKey = keyof typeof STUDIO_ITEMS;

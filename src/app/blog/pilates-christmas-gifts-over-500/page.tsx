@@ -54,7 +54,7 @@ const GUIDE: EquipmentGuideProps = {
       columns: ["Budget", "Best gifts", "Best for"],
       rows: [
         ["$500 to $1,000", "Theragun PRO, Theragun PRO Plus, Normatec Elite Hips, PAETA wooden reformer, Schwinn IC4, Lagree Micro, Normatec 3 Legs, Normatec Elite", "Recovery lovers, first home machine"],
-        ["$1,000 to $2,000", "Echelon Smart Connect, DELAVIN reformer with tower", "Daily trainers, home cardio"],
+        ["$1,000 to $2,000", "Echelon Smart Connect, PAETA reformer with tower", "Daily trainers, home cardio"],
         ["$2,000 and up", "Balanced Body Metro IQ, PersonalHour Janet La Force Plus, Align-Pilates C8-PRO, Merrithew At Home SPX", "Studio regulars ready for their own reformer"],
       ],
       note: `Prices are Amazon prices checked on ${GIFTS_CHECKED} and can change before Christmas.`,
@@ -67,7 +67,7 @@ const GUIDE: EquipmentGuideProps = {
       intro: "A reformer at home is the gift most Pilates lovers secretly want. Check room dimensions and the delivery estimate before you buy.",
       items: [
         gift("paetaWoodFold", { badge: "Best Under $1,000", pros: ["Solid oak frame", "Folds away", "Sitting box included"], cons: ["Newer brand than the studio names"] }),
-        item("delavinTower", { badge: "Best with a Tower", pros: ["Reformer and tower in one", "Solid wood frame", "In stock"], cons: ["287 lb and tall: needs a dedicated spot"] }),
+        item("paetaTower", { badge: "Best with a Tower", pros: ["Reformer and tower in one", "Converter mat, sitting box and jumpboard included", "In stock"], cons: ["Newer brand", "Ships in three boxes"] }),
         item("metroIQ", { badge: "Best for Small Homes", pros: ["Telescopes from 98\" to 62\" for storage", "Balanced Body Signature Springs", "85 lb"], cons: ["Low stock"] }),
         item("janetLaForce", { badge: "Most Beautiful", pros: ["Solid walnut", "Folds upright on wheels", "Jumpboard and box included"], cons: ["Low stock"] }),
         item("alignC8Pro", { badge: "Best Reformer Gift", pros: ["Same springs as Align's professional reformers", "Stackable, optional leg extensions", "In stock"], cons: ["Low bed without the leg extensions"] }),

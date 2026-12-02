@@ -181,7 +181,7 @@ const GEAR = [
     name: "Pilates Mat (6mm)",
     note: "Our pick: Manduka PRO Yoga & Pilates Mat (6mm). Essential for mat classes and Sacramento's extended warm seasons when outdoor practice is appealing.",
     price: "$144.00",
-    url: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20",
+    url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
   },
   {
     name: "Magic Circle",

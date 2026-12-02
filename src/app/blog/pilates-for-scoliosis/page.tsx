@@ -69,7 +69,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Manduka PRO Pilates Mat", description: "A non-compressing, consistent-density mat for scoliosis Pilates work. Surface stability is important for exercises that require precise lateral positioning and asymmetric corrections.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0066T7I54?tag=pilatescollective-20" },
+  { name: "Manduka PRO Pilates Mat", description: "A non-compressing, consistent-density mat for scoliosis Pilates work. Surface stability is important for exercises that require precise lateral positioning and asymmetric corrections.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "For thoracic mobility and lateral curve release. Placed laterally under the convex side of the curve, a foam roller allows passive opening of the compressed side.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
   { name: "TheraBand Resistance Bands Set", description: "For asymmetric strengthening: loading the weaker side of the curve to address the muscular imbalances that develop alongside structural scoliosis.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Provides lateral resistance that can be applied asymmetrically: useful for loading the convex side musculature and building the strength that helps manage curve progression.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
