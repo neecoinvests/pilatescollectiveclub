@@ -70,7 +70,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Premium Yoga Mat (6mm)",
           "badge": "Best budget mat",
           "note": "A 6mm printed mat that is thick enough for rolling work.",
-          "price": "$24.48"
+          "price": "$28.49"
         },
         {
           "asin": "B0000DZFXZ",
@@ -139,7 +139,7 @@ const GUIDE: DealsGuideProps = {
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Best small ball",
           "note": "A soft 9-inch ball for core and spine work.",
-          "price": "$9.95"
+          "price": "$7.95"
         },
         {
           "asin": "B01A58FHQ8",
@@ -190,7 +190,7 @@ const GUIDE: DealsGuideProps = {
           "name": "HPYGN Exercise Handles (Pair)",
           "badge": "Best replacement handles",
           "note": "Replacement handles for cable machines and reformer ropes: braided nylon straps with a wide rubber grip, rated by the brand to hold 260 kg. A cheap fix for worn or slippery handles. Check they suit your machine's clips before ordering. Sold by HPYGN Store.",
-          "price": "$9.99",
+          "price": "$9.98",
           "sale2026": {
             "price": "$9.47",
             "pct": 37
@@ -208,7 +208,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Amazon Basics High-Density Foam Roller (36\")",
           "badge": "Best value roller",
           "note": "A long, high-density roller for back and spine release.",
-          "price": "$31.16"
+          "price": "$25.10"
         },
         {
           "asin": "B006GUC9KC",
@@ -237,19 +237,18 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody TheraGun Relief Massage Gun",
           "badge": "Best entry massage gun",
           "note": "Therabody's simple three-speed massage gun.",
-          "price": "$159.99",
+          "price": "$119.99",
           "sale2026": {
             "price": "$99.99",
             "pct": 38
-          },
-          "unavailable": true
+          }
         },
         {
           "asin": "B0G82W9ZZK",
           "name": "Hyperice Hypervolt Go 3 Massage Gun",
           "badge": "Best compact massage gun",
           "note": "Hyperice's lightweight Hypervolt Go 3, with a carry case.",
-          "price": "$119.00",
+          "price": "$129.00",
           "sale2026": {
             "price": "$119.00",
             "pct": 20

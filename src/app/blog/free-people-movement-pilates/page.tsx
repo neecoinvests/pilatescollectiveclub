@@ -37,7 +37,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "FP Movement Good Karma Legging",
-    price: "$74.10",
+    price: "$53.74",
     verdict: "Best Legging",
     description:
       "The Good Karma is Free People Movement&apos;s flagship legging for a reason: buttery-soft fabric with a high waist that genuinely stays in place through the full Pilates mat repertoire. The compression is light to medium, which suits mat work and private session formats where proprioceptive feedback matters less than comfort over a long class. Fully opaque at every angle, which is non-negotiable in a method where you are frequently horizontal with an instructor present. The range of muted, earthy tones is exactly what the FP Movement customer expects from the brand, and it delivers on that aesthetic consistently.",
@@ -142,7 +142,7 @@ export default function FreePeopleMovementPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Free People Movement<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): Honest Review</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

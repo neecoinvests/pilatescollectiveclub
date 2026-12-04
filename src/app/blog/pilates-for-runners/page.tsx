@@ -69,8 +69,8 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "TriggerPoint GRID Foam Roller", description: "The standard myofascial release tool for runners using Pilates. IT band, calf, quad, and hip flexor rolling before Pilates sessions improves the quality of the movement work and accelerates recovery.", price: "$28.99", affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Hip abductor and glute strengthening between sessions. The glute medius weakness that causes most running injuries is precisely what Pilates resistance band work targets.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TriggerPoint GRID Foam Roller", description: "The standard myofascial release tool for runners using Pilates. IT band, calf, quad, and hip flexor rolling before Pilates sessions improves the quality of the movement work and accelerates recovery.", price: "$39.95", affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Hip abductor and glute strengthening between sessions. The glute medius weakness that causes most running injuries is precisely what Pilates resistance band work targets.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "Runners need a stable, high-density mat for the hip and core work that makes Pilates most effective as a running complement. A non-slip surface matters during single-leg balance work.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Hip adductor and abductor resistance work to complement the unilateral strength that running develops. Efficient for the lateral hip work runners most commonly neglect.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
   { name: "Trideer 9-inch Pilates Ball", description: "Used for hip and glute activation during mat Pilates, between the knees during bridging, it activates the adductor-glute chain that stabilizes the pelvis during running gait.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20" },
@@ -97,7 +97,7 @@ export default function PilatesForRunnersPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Runners:<br /><span style={{ color: "#a98a5f" }}>The Work That Actually Helps</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

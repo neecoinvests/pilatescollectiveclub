@@ -107,7 +107,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "What is the best fitness tracker for Pilates?", a: "For iPhone users, the Apple Watch Series 12; for long battery life, the Garmin Venu 4 (up to 10 days). If they would rather not wear a watch to class, the Oura Ring 5 or a WHOOP band tracks sleep and recovery without a screen." },
     { q: "Oura or WHOOP?", a: "Oura Ring 5 ($399) is a ring with a monthly membership after the first month. WHOOP's price is a 12-month membership with the device included: $199 for WHOOP One or $359 for WHOOP Life with ECG." },
     { q: "Can you wear a smartwatch to reformer Pilates?", a: "Many people do. Some prefer a ring or band so nothing catches on straps or the carriage; ask the studio if they have a policy." },
-    { q: "What are the best earbuds for working out?", a: "Beats Powerbeats Pro 2 ($249) have earhooks that stay put. AirPods Pro 3 ($199) add heart rate sensing; Bose QuietComfort Ultra Earbuds 2nd Gen ($224.99) lead on noise canceling." },
+    { q: "What are the best earbuds for working out?", a: "Beats Powerbeats Pro 2 ($249) have earhooks that stay put. AirPods Pro 3 ($199) add heart rate sensing; Bose QuietComfort Ultra Earbuds 2nd Gen ($229.00) lead on noise canceling." },
     { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.` },
   ],
   related: [

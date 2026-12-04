@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "TriggerPoint GRID Foam Roller",
-    price: "$28.99",
+    price: "$39.95",
     verdict: "Best recovery tool for cyclists",
     description:
       "Cycling creates predictable tightness patterns: the hip flexors shorten from sustained flexion, the IT band tightens from repetitive pedalling, the thoracic spine stiffens from the sustained flexed riding position, and the glutes deactivate from hours of seated loading. The TriggerPoint GRID Foam Roller addresses all four of these patterns efficiently in the 10-15 minutes before a Pilates session or after a ride. The multi-density surface provides more targeted release than flat foam rollers, particularly for the thoracic spine and IT band: two areas where specific pressure rather than broad compression is needed. Used consistently, it maintains the range of motion that Pilates work develops across a full training week.",
@@ -139,7 +139,7 @@ export default function PilatesForCyclistsPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Cyclists:<br /><span style={{ color: "#a98a5f" }}>Power, Posture & Recovery</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

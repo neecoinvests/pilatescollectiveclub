@@ -35,20 +35,20 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "WINDFOOT Pilates Reformer",
-    price: "$295.99",
+    price: "$289.99",
     verdict: "Not Your Reformer: a real, budget-tier Amazon alternative with no app",
     description:
-      "To be upfront: this is not a Your Reformer product, and it doesn't have the integrated app or the furniture-grade finish Your Reformer is known for. It's a basic, no-frills reformer, but it's a genuine, currently-sold Amazon listing at $295.99, which puts real Amazon purchase protection and same-week delivery within reach for buyers priced out of Your Reformer's direct-sale hardware. If you want a connected, premium home studio experience, buy from Your Reformer directly; if you just want working reformer hardware today at a fraction of the cost and are happy to source your own class content, this is an honest, disclosed alternative to consider.",
+      "To be upfront: this is not a Your Reformer product, and it doesn't have the integrated app or the furniture-grade finish Your Reformer is known for. It's a basic, no-frills reformer, but it's a genuine, currently-sold Amazon listing at $289.99, which puts real Amazon purchase protection and same-week delivery within reach for buyers priced out of Your Reformer's direct-sale hardware. If you want a connected, premium home studio experience, buy from Your Reformer directly; if you just want working reformer hardware today at a fraction of the cost and are happy to source your own class content, this is an honest, disclosed alternative to consider.",
     affiliateUrl: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20",
     tag: "Budget Amazon Alternative",
   },
   {
     rank: "02",
     name: "DWKWE Pilates Reformer",
-    price: "$284.99",
+    price: "$299.99",
     verdict: "Not Your Reformer: a second real, budget-tier Amazon alternative",
     description:
-      "Also not a Your Reformer product and, like the WINDFOOT above, it skips the app and the wood-accented furniture look entirely. We include it as a second genuine, currently-sold Amazon option at $284.99 for readers comparing budget hardware side by side before deciding whether Your Reformer's premium, app-connected package is worth the price difference to them. Confirm current specs and stock directly on the Amazon listing before buying.",
+      "Also not a Your Reformer product and, like the WINDFOOT above, it skips the app and the wood-accented furniture look entirely. We include it as a second genuine, currently-sold Amazon option at $299.99 for readers comparing budget hardware side by side before deciding whether Your Reformer's premium, app-connected package is worth the price difference to them. Confirm current specs and stock directly on the Amazon listing before buying.",
     affiliateUrl: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20",
     tag: "Budget Amazon Alternative",
   },
@@ -142,7 +142,7 @@ const jsonLd = {
         { "@type": "Question", "name": "Is Your Reformer a spring or bungee reformer?", "acceptedAnswer": { "@type": "Answer", "text": "Your Reformer describes its machines as using spring resistance rather than bungee cords, which would distinguish it from brands like AeroPilates that use elastic cord resistance. We could not independently verify the exact spring configuration, so confirm the current spec directly with the brand." } },
         { "@type": "Question", "name": "Where is Your Reformer made?", "acceptedAnswer": { "@type": "Answer", "text": "Your Reformer is an Australian brand; production location and other manufacturing details should be confirmed directly with the company rather than assumed." } },
         { "@type": "Question", "name": "Can I use Your Reformer without the app?", "acceptedAnswer": { "@type": "Answer", "text": "Your Reformer describes the app subscription as optional and the hardware as usable without connectivity. Confirm this directly with the brand if it's a deciding factor for you." } },
-        { "@type": "Question", "name": "Is there a cheaper alternative to Your Reformer on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, though these are honest disclosures rather than like-for-like substitutes: the WINDFOOT Pilates Reformer ($295.99) and the DWKWE Pilates Reformer ($284.99) are both real, currently-sold Amazon listings. Neither includes Your Reformer's app or furniture-grade finish: they're basic hardware for buyers who want a purchase-today option at a fraction of the price." } },
+        { "@type": "Question", "name": "Is there a cheaper alternative to Your Reformer on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, though these are honest disclosures rather than like-for-like substitutes: the WINDFOOT Pilates Reformer ($289.99) and the DWKWE Pilates Reformer ($299.99) are both real, currently-sold Amazon listings. Neither includes Your Reformer's app or furniture-grade finish: they're basic hardware for buyers who want a purchase-today option at a fraction of the price." } },
       ],
     },
   ],
@@ -167,7 +167,7 @@ export default function YourReformerPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Your Reformer<br /><span style={{ color: "#a98a5f" }}>(2026): The Connected Home Studio</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -230,7 +230,7 @@ export default function YourReformerPilatesPage() {
                   { q: "Is Your Reformer a spring or bungee reformer?", a: "Your Reformer describes its machines as using spring resistance rather than bungee cords, which would distinguish it from brands like AeroPilates that use elastic cord resistance. We could not independently verify the exact spring configuration, so confirm the current spec directly with the brand." },
                   { q: "Where is Your Reformer made?", a: "Your Reformer is an Australian brand. Production location and other manufacturing details should be confirmed directly with the company rather than assumed." },
                   { q: "Can I use Your Reformer without the app?", a: "Your Reformer describes the app subscription as optional and the hardware as usable without connectivity. Confirm this directly with the brand if it's a deciding factor for you." },
-                  { q: "Is there a cheaper alternative to Your Reformer on Amazon?", a: "Yes, though these are honest disclosures rather than like-for-like substitutes: the WINDFOOT Pilates Reformer ($295.99) and the DWKWE Pilates Reformer ($284.99) are both real, currently-sold Amazon listings. Neither includes Your Reformer's app or furniture-grade finish: they're basic hardware for buyers who want a purchase-today option at a fraction of the price." },
+                  { q: "Is there a cheaper alternative to Your Reformer on Amazon?", a: "Yes, though these are honest disclosures rather than like-for-like substitutes: the WINDFOOT Pilates Reformer ($289.99) and the DWKWE Pilates Reformer ($299.99) are both real, currently-sold Amazon listings. Neither includes Your Reformer's app or furniture-grade finish: they're basic hardware for buyers who want a purchase-today option at a fraction of the price." },
                 ].map((item) => (
                   <div key={item.q} className="rounded-2xl p-6" style={{ backgroundColor: "#ede9e3" }}>
                     <p className="text-base mb-2 r-hx" style={{ color: "#0a0a0a" }}>{item.q}</p>

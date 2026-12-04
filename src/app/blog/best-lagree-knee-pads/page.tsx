@@ -70,7 +70,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Gaiam Yoga Knee Pads (Set of 2)",
-    price: "$17.99",
+    price: "$17.15",
     verdict: "Best floor cushion for home work",
     description:
       "Loose cushions are the wrong tool on a moving carriage, but they are the right tool on the floor. If you do Lagree-style mat work at home (kneeling core work, bird dogs, tabletop holds, lunges between Megaformer sessions) a cushion you set down under each knee is simpler than wearing sleeves. The Gaiam set gives you two pads, so you can put one under each knee in tabletop or under knee and hand separately in a plank variation. Sold by Amazon.com. Keep these for floor work rather than taking them onto a studio carriage: a pad that does not travel with the platform is exactly the problem wearable sleeves solve, and many studios do not permit loose items on the machine anyway.",
@@ -80,7 +80,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)",
-    price: "$20.72",
+    price: "$21.99",
     verdict: "Thickest cushion for sensitive knees",
     description:
       "At 1 inch (25mm), this is the thickest option here and the one to consider if your knees are the actual reason you avoid kneeling work: bony knees with little natural padding, or simply a hard floor at home. Thickness is a double-edged feature, which is why this sits below the sleeves. A 25mm cushion spreads pressure well, but it also lifts the knee enough to change the geometry of a kneeling lunge, tipping the pelvis and shifting where the work lands. Use it for floor sequences where comfort is the priority, and treat it as the upper limit of how thick kneeling padding should be. As with any cushion, it belongs on the floor at home rather than on a moving carriage.",
@@ -90,7 +90,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "HASSLICKIT Yoga Knee Pad Cushion (24 x 9.8 x 0.8 in)",
-    price: "$14.99",
+    price: "$12.99",
     verdict: "Best long pad for two knees at once",
     description:
       "The HASSLICKIT pad is long and narrow: the listing gives 24 x 9.8 x 0.8 inches, which means both knees fit on it at once in tabletop, or one knee and the opposite foot in a kneeling lunge without the pad ending under your shin. At 0.8 inch it is a little thinner than the Impulse, which keeps kneeling alignment closer to normal while still taking the hard edge off a floor. It is the cheapest pick here and the easiest way to find out whether padding fixes your kneeling discomfort at all before spending more. The same rule applies: this is a floor cushion for home work, not something to lay on a studio carriage.",
@@ -170,7 +170,7 @@ export default function BestLagreeKneePadsPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Knee Pads<br /><span style={{ color: "#a98a5f" }}>Best Picks for the Carriage (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

@@ -81,7 +81,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "ACWARM HOME 40\" Mini Rebounder (440 lb Load)",
-    price: "$69.98",
+    price: "$69.97",
     verdict: "Best budget: try rebounding for under $70",
     description:
       "Sold by Amazon.com. A 40-inch mini rebounder with a stated 440 lb load rating, at the lowest price on this page. This is the pick for finding out whether rebounder cardio fits your routine before spending more. Expect a budget build: the listing title doesn&apos;t say whether it uses springs or bungees, so check that detail if noise matters in your home. If you end up jumping several times a week and want a softer feel, you will know exactly what to upgrade to.",
@@ -165,7 +165,7 @@ export default function BestCardioRebounderPage() {
             <h1 className="mb-6 r-d r-h1" style={h2Style}>
               Best Rebounder for<br /><span style={{ color: "#a98a5f" }}>Lagree-Style Cardio (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ ...bodyStyle }}>

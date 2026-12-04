@@ -103,10 +103,10 @@ const jsonLd = {
 
 const QUICK_PICKS = [
   { name: "Manduka PRO Yoga Mat (6mm)", price: "$144.00", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "Dense mat for frequent home sessions" },
-  { name: "Sportneer Adjustable Ankle Weights (2-10 lb)", price: "$29.77", url: "https://www.amazon.com/dp/B07F25L7QK?tag=pilatescollective-20", note: "Adds progressive load to mat work" },
+  { name: "Sportneer Adjustable Ankle Weights (2-10 lb)", price: "$33.99", url: "https://www.amazon.com/dp/B07F25L7QK?tag=pilatescollective-20", note: "Adds progressive load to mat work" },
   { name: "Byrex Pilates Kit (Ring, Ball, Bands & Sliders)", price: "$24.99", url: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20", note: "Props to keep home sessions varied" },
-  { name: "Polar H10 Heart Rate Monitor", price: "$104.65", url: "https://www.amazon.com/dp/B07PM54P4N?tag=pilatescollective-20", note: "Accurate heart rate for tracking effort" },
-  { name: "Etekcity Smart Scale", price: "$19.94", url: "https://www.amazon.com/dp/B095YJW56C?tag=pilatescollective-20", note: "Track weight and body fat at home" },
+  { name: "Polar H10 Heart Rate Monitor", price: "$92.94", url: "https://www.amazon.com/dp/B07PM54P4N?tag=pilatescollective-20", note: "Accurate heart rate for tracking effort" },
+  { name: "Etekcity Smart Scale", price: "$23.99", url: "https://www.amazon.com/dp/B095YJW56C?tag=pilatescollective-20", note: "Track weight and body fat at home" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: Pilates for Weight Loss (2026): Honest Expectations", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -126,7 +126,7 @@ export default function PilatesForWeightLossPage() {
           title={<>Pilates for Weight Loss<br /><span style={{ color: "#0a0a0a" }}>What the Evidence Says</span></>}
           date="Updated May 2026"
           readTime="10 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

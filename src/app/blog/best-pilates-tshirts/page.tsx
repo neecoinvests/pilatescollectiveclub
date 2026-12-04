@@ -43,7 +43,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Nike Dri-FIT Legend Training Tee",
-    price: "$37.00",
+    price: "$29.38",
     verdict: "Best Budget",
     description: "Nike's standard-issue Dri-FIT Legend is the workhorse pick for practitioners who train daily and don't want to think too hard about laundry. It wicks effectively, holds its shape through dozens of washes, and is available in an extensive color range. At $37, it's the most cost-effective option on this list.",
     affiliateUrl: "https://www.amazon.com/dp/B0CR775CQR?tag=pilatescollective-20",
@@ -155,7 +155,7 @@ export default function BestPilatesTshirtsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates T-Shirts<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

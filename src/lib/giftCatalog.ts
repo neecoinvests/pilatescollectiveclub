@@ -5,8 +5,8 @@ import type { GuideItem } from "@/components/EquipmentGuide";
 // badge/body/pros/cons for their own context. Reformers and studio apparatus
 // live in reformerCatalog.ts.
 
-export const GIFTS_CHECKED = "December 2, 2026";
-export const GIFTS_CHECKED_ISO = "2026-12-02";
+export const GIFTS_CHECKED = "December 4, 2026";
+export const GIFTS_CHECKED_ISO = "2026-12-04";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -57,7 +57,7 @@ export const GIFTS = {
   },
   higherdose: {
     id: "higherdose-infrared-sauna-blanket", name: "HigherDOSE Infrared Sauna Blanket", brand: "HigherDOSE", price: "$699.00", url: amz("B09M8YQ4KB"),
-    availability: "unavailable", soldBy: "FRONT ROW",
+    availability: "back-order", soldBy: "FRONT ROW",
     specs: ["Portable infrared sauna blanket for home", "9 temperature levels with a handheld controller", "Low-EMF design", "Lined with amethyst, tourmaline, charcoal and clay, per the listing"],
     body: "A sauna session at home, no installation needed. The wellness gift that pairs naturally with a Pilates habit.",
   },
@@ -146,8 +146,8 @@ export const GIFTS = {
     body: "A wooden, foldable home reformer with a sitting box, at the gateway price for a real reformer gift.",
   },
   appleWatch12: {
-    id: "apple-watch-series-12", name: "Apple Watch Series 12 (GPS, 42mm)", brand: "Apple", price: "$329.99", url: amz("B0HJ9ZXCSD"),
-    availability: "in-stock", wasPrice: "$399.00", wasLabel: "List", pctOff: 17, soldBy: "Amazon.com",
+    id: "apple-watch-series-12", name: "Apple Watch Series 12 (GPS, 42mm)", brand: "Apple", price: "$329.00", url: amz("B0HJ9ZXCSD"),
+    availability: "in-stock", wasPrice: "$399.00", wasLabel: "List", pctOff: 18, soldBy: "Amazon.com",
     specs: ["Measures HRV as often as every five minutes, per the listing", "Overnight health metrics in the Vitals app", "Readiness score for the day", "Heart Rate Zones and workout metrics"],
     body: "Apple's main smartwatch: health, sleep and workout tracking that suits someone who mixes Pilates with walking, running or strength work. The link opens the 42mm Light Gold; other sizes and colors are on the listing.",
   },
@@ -194,8 +194,8 @@ export const GIFTS = {
     body: "WHOOP's top tier, adding ECG and heart health features to sleep and recovery tracking.",
   },
   airpodsPro3: {
-    id: "apple-airpods-pro-3", name: "Apple AirPods Pro 3", brand: "Apple", price: "$189.00", url: amz("B0FQFB8FMG"),
-    availability: "in-stock", wasPrice: "$249.00", wasLabel: "List", pctOff: 24, soldBy: "Amazon.com",
+    id: "apple-airpods-pro-3", name: "Apple AirPods Pro 3", brand: "Apple", price: "$199.00", url: amz("B0FQFB8FMG"),
+    availability: "in-stock", wasPrice: "$249.00", wasLabel: "List", pctOff: 20, soldBy: "Amazon.com",
     specs: ["Active noise cancellation, up to 2x more than AirPods Pro 2, per the listing", "Built-in heart rate sensing for 50 workout types", "Live Translation with Apple Intelligence"],
     body: "Apple's best earbuds, now with heart rate sensing for workouts.",
   },
@@ -206,8 +206,8 @@ export const GIFTS = {
     body: "Workout earbuds with earhooks that stay put through planks, jumps and rolling work.",
   },
   boseQCUltra2: {
-    id: "bose-quietcomfort-ultra-earbuds-2", name: "Bose QuietComfort Ultra Earbuds (2nd Gen)", brand: "Bose", price: "$224.99", url: amz("B0F7M3HPBD"),
-    availability: "in-stock", wasPrice: "$299.00", wasLabel: "List", pctOff: 25, soldBy: "Amazon.com",
+    id: "bose-quietcomfort-ultra-earbuds-2", name: "Bose QuietComfort Ultra Earbuds (2nd Gen)", brand: "Bose", price: "$229.00", url: amz("B0F7M3HPBD"),
+    availability: "in-stock", wasPrice: "$299.00", wasLabel: "List", pctOff: 23, soldBy: "Amazon.com",
     specs: ["Bose's best noise cancellation in earbuds, per the listing", "CustomTune adapts to the shape of your ears", "Bose Immersive Audio", "IPX4 rated"],
     body: "Premium noise-cancelling earbuds for the commute to class and everything after.",
   },
@@ -218,8 +218,8 @@ export const GIFTS = {
     body: "Hyperice's professional massage gun, now with a heated attachment.",
   },
   marcyMat: {
-    id: "marcy-equipment-floor-mat", name: "Marcy Equipment Mat & Floor Protector (78\" x 36\")", brand: "Marcy", price: "$29.85", url: amz("B0041GQH3S"),
-    availability: "in-stock", wasPrice: "$32.98", wasLabel: "List", pctOff: 9, soldBy: "Amazon.com",
+    id: "marcy-equipment-floor-mat", name: "Marcy Equipment Mat & Floor Protector (78\" x 36\")", brand: "Marcy", price: "$24.49", url: amz("B0041GQH3S"),
+    availability: "in-stock", wasPrice: "$29.99", wasLabel: "List", pctOff: 18, soldBy: "Amazon.com",
     specs: ["78\" \u00d7 36\" \u00d7 0.25\" EVA foam", "Absorbs impact and protects floors", "Non-slip surface to stabilize machines"],
     body: "A floor protector to put under a home machine. Measure the machine first: the Micro with its rear platform is 81.5 inches long, per Lagree Fitness.",
   },

@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "LumaDoc Handheld Red Light Therapy",
-    price: "$99.99",
+    price: "$119.99",
     verdict: "Best FSA/HSA-eligible option",
     description:
       "The LumaDoc device combines blue and near-infrared light in one handheld unit and is FSA/HSA eligible, which effectively lowers its real cost for anyone with pre-tax health spending funds available. The blue light setting is a genuine point of difference from the pure red/NIR devices elsewhere on this list: it's typically marketed for skin-focused use, so if you're interested in red light therapy for both muscle recovery and skin benefits, this is the device that covers both without buying two separate tools. For Pilates recovery specifically, the near-infrared setting is what you'd use on sore hip flexors, the lower back, or shoulders after a session.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "BONTANNY Portable Red Light Therapy",
-    price: "$132.99",
+    price: "$139.99",
     verdict: "Best premium handheld pick",
     description:
       "The BONTANNY device is the most feature-forward option on this list, with three selectable wavelengths and clinical-grade LEDs, giving practitioners more control over treatment depth than a single-wavelength wand allows. Being able to switch between wavelength settings matters if you're targeting different tissue depths: a more superficial red setting for surface soreness versus a near-infrared setting intended to reach deeper into larger muscle groups like the quads or glutes. It's the highest-priced device here, and that premium buys genuine flexibility for practitioners who want to fine-tune their recovery routine rather than use a single fixed setting.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Infarex Handheld Infrared Heating Wand",
-    price: "$30.99",
+    price: "$32.99",
     verdict: "Best budget pick",
     description:
       "The Infarex wand, from M Pain Management Technologies, is the lowest-cost device on this list and the right entry point for anyone who wants to try infrared heat therapy before committing to a pricier device. It is a handheld infrared heat lamp with a simple High/Low switch, an angled head that reaches shoulders, back and legs, and a 6 ft cord. It ships with a spare bulb, which saves you from hunting for a compatible part later. As a heating wand rather than an LED panel, it gives warmth rather than the measured red and near-infrared wavelengths of the pricier devices above, which some practitioners find more immediately soothing on tight hip flexors or a sore lower back after a long reformer class. Keep it moving and never rest it on your skin, as the maker instructs.",
@@ -152,7 +152,7 @@ export default function BestRedLightTherapyDeviceForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Red Light Therapy<br /><span style={{ color: "#a98a5f" }}>Device for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

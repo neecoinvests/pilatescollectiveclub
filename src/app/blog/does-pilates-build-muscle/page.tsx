@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Yes4All Neoprene Dumbbell Set 1-3lb",
-    price: "$10.61",
+    price: "$9.99",
     verdict: "Best light dumbbell set for Pilates",
     description:
       "A set of light dumbbells (1lb, 2lb, and 3lb) used during the standing arm series in mat and reformer Pilates creates genuine muscular overload in the shoulder stabilizers and rotator cuff that bodyweight Pilates alone does not provide. The neoprene coating gives secure grip with sweaty hands, and the hex shape prevents rolling on studio floors. The 1-3lb range is specifically appropriate for Pilates: heavier weights compromise form and shift the exercise away from the precision Pilates requires. This set covers the full progression from beginner to advanced mat arm work without becoming the kind of gym equipment that feels out of place in a studio.",
@@ -149,7 +149,7 @@ export default function DoesPilatesBuildMusclePage() {
             <h1 className="mb-6 r-d r-h1">
               Does Pilates<br /><span style={{ color: "#a98a5f" }}>Build Muscle?</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

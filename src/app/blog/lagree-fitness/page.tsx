@@ -124,7 +124,7 @@ const ALTERNATIVES: Pick[] = [
     tier: "Not Lagree",
     shortName: "Pilates reformer (budget)",
     name: "WINDFOOT Foldable Pilates Reformer",
-    price: "$295.99",
+    price: "$289.99",
     url: amz("B0D31767J1"),
     description:
       "This is a Pilates reformer, not a Lagree machine. It is a foldable spring-and-carriage reformer from a newer budget brand with less of a track record. It suits Pilates reformer workouts at home, but it will not reproduce Lagree-specific moves or the Megaformer layout.",
@@ -145,7 +145,7 @@ type Gear = { category: string; name: string; price: string; url: string; note: 
 
 const GEAR: Gear[] = [
   { category: "Grip socks", name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: amz("B07QHNDHW3"), note: "Lagree is sweaty and slow: grip on the carriage and platform matters.", guideHref: "/blog/best-lagree-grip-socks" },
-  { category: "Knee pad", name: "Impulse Yoga Knee Pad Cushion (1\")", price: "$20.72", url: amz("B06WV6XVV9"), note: "Cushions kneeling work on the carriage or the floor.", guideHref: "/blog/best-lagree-knee-pads" },
+  { category: "Knee pad", name: "Impulse Yoga Knee Pad Cushion (1\")", price: "$21.99", url: amz("B06WV6XVV9"), note: "Cushions kneeling work on the carriage or the floor.", guideHref: "/blog/best-lagree-knee-pads" },
   { category: "Gloves", name: "Gaiam Grippy Yoga Gloves", price: "$7.65", url: amz("B001VROVEM"), note: "Helps sweaty hands on handlebars and platforms.", guideHref: "/blog/best-pilates-gloves" },
   { category: "Shorts", name: "CRZ YOGA Butterluxe Biker Shorts 6\"", price: "$24.00", url: amz("B0B28B34XX"), note: "Tight biker shorts do not ride up or catch on the carriage.", guideHref: "/blog/best-lagree-shorts" },
   { category: "Towel", name: "Shandali Stickyfiber Yoga Towel", price: "$19.99", url: amz("B011IU43WG"), note: "Keeps a sweaty carriage from getting slippery.", guideHref: "/blog/best-sweat-towel-for-lagree" },
@@ -199,7 +199,7 @@ const FAQS = [
   },
   {
     q: "Is a Pilates reformer the same as a Lagree Micro?",
-    a: "No. Both use springs and a sliding carriage, but the Lagree method is a different workout with its own machine layout, pace and exercises. A Pilates reformer such as the WINDFOOT foldable ($295.99) or the Merrithew At Home SPX ($3,349.00) is built for Pilates, not Lagree.",
+    a: "No. Both use springs and a sliding carriage, but the Lagree method is a different workout with its own machine layout, pace and exercises. A Pilates reformer such as the WINDFOOT foldable ($289.99) or the Merrithew At Home SPX ($3,349.00) is built for Pilates, not Lagree.",
   },
 ];
 
@@ -296,7 +296,7 @@ const QUICK_PICKS = [
   { name: "Lagree Fitness Micro Rear Platform", price: "$290.00", url: "https://www.amazon.com/dp/B0BKN2LSWD?tag=pilatescollective-20", note: "Rear platform that unlocks more moves" },
   { name: "Lagree Fitness Micro Handlebars (Pair)", price: "$190.00", url: "https://www.amazon.com/dp/B0BKMP89SH?tag=pilatescollective-20", note: "Handlebars for The Micro, sold as a pair" },
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks for class" },
-  { name: "Impulse Yoga Knee Pad Cushion (1\")", price: "$20.72", url: "https://www.amazon.com/dp/B06WV6XVV9?tag=pilatescollective-20", note: "1-inch knee pad for kneeling work" },
+  { name: "Impulse Yoga Knee Pad Cushion (1\")", price: "$21.99", url: "https://www.amazon.com/dp/B06WV6XVV9?tag=pilatescollective-20", note: "1-inch knee pad for kneeling work" },
 ];
 
 const PARTNER_ENTRY = (
@@ -344,7 +344,7 @@ export default function LagreeFitnessPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Fitness<br /><span style={{ color: "#a98a5f" }}>(2026): The Micro, Megaformer &amp; What to Buy</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

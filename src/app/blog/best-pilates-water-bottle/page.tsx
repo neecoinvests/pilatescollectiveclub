@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Stanley Quencher H2.0 FlowState 40oz",
-    price: "$44.70",
+    price: "$45.00",
     verdict: "Best overall Pilates water bottle",
     description:
       "The Stanley Quencher has become ubiquitous in studio changing rooms and reformer classes for good reason. The 40oz capacity means you will not run dry through a double session, and the vacuum insulation keeps water cold for over 12 hours without condensation forming on the exterior: a meaningful consideration when the bottle sits on a studio floor or bench. The rotating lid handles three positions: a wide straw opening for drinking mid-exercise, a fully open position, and a closed seal for transport. The broad base is stable on reformer side rails and studio floors, and the handle integrates grip loops for slipping onto a bag exterior. Available in over 40 colorways.",
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Owala FreeSip 32oz Insulated",
-    price: "$29.99",
+    price: "$27.99",
     verdict: "Best for sipping mid-exercise",
     description:
       "The Owala FreeSip earns its position through the most thoughtfully designed drinking mechanism on this list. The patented FreeSip spout integrates both a built-in straw for sipping in any position and a wide opening for drinking directly: no switching lids for different activities. The lid locks securely for transport and opens with a single button press, keeping it closed in a bag. The insulation matches Hydro Flask at a lower price, keeping water cold for 24 hours. The tapered base fits standard cup holders and most bag side pockets. For practitioners who want to drink comfortably between exercises without stopping to remove or replace a lid, the FreeSip mechanism is the cleanest solution available.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "S'well 17oz Stainless Bottle",
-    price: "$24.50",
+    price: "$23.99",
     verdict: "Best compact studio bottle",
     description:
       "The S'well 17oz is the right choice for practitioners who want a compact, refined bottle that fits in bag side pockets and sits neatly beside a reformer without dominating the space. The narrow profile fits standard bag water bottle pockets, gym cubbies, and studio benches more cleanly than the wider Stanley and Hydro Flask formats. The triple-layer insulation keeps water cold for 24 hours and hot drinks warm for 12. The lid is leak-proof when closed, and the smooth exterior has no exposed paint or powder coat to chip: it looks consistently clean through years of studio use. Best for lighter sessions or practitioners who prefer a smaller carry.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Nalgene Tritan Wide Mouth 32oz",
-    price: "$16.07",
+    price: "$16.43",
     verdict: "Best budget Pilates bottle",
     description:
       "The Nalgene Tritan 32oz is the honest budget recommendation for practitioners who want a reliable, durable water bottle without paying a premium for insulation they may not need. The BPA-free Tritan plastic is virtually indestructible: Nalgene bottles routinely outlast insulated steel alternatives by years. The wide mouth makes it easy to fill, add ice, and clean thoroughly. The lid is leak-proof when closed and attaches to bags via the loop. It does not insulate (water will warm to room temperature over a session), which is an honest trade-off at this price. For practitioners who refill frequently or keep their bottle in an insulated bag, the temperature limitation rarely matters in practice.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Takeya Actives Insulated 24oz",
-    price: "$29.99",
+    price: "$22.49",
     verdict: "Best mid-size insulated bottle",
     description:
       "Takeya's Actives 24oz sits between the compact S'well and the full-size Stanley in both capacity and price. The insulated stainless construction keeps water cold for 24 hours, the spout lid opens and closes with one hand without touching your mouth, and the carrying loop doubles as a bag attachment point. The 24oz format is the right size for a single reformer session without the weight of a 32oz or 40oz bottle. The bottle fits most car cup holders and bag side pockets without forcing. Takeya's quality control is consistent and their bottles match or exceed Hydro Flask's performance at a meaningfully lower price point.",
@@ -161,7 +161,7 @@ export default function BestPilatesWaterBottlePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Water Bottles<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

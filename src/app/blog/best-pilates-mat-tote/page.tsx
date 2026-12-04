@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Cargo Yoga Mat Bag",
-    price: "$19.99",
+    price: "$18.64",
     verdict: "Best overall mat tote",
     description:
       "The Gaiam Classic is the default recommendation for practitioners who want a dedicated mat carrier without overthinking it. The zippered main compartment fits most standard Pilates and yoga mats rolled to their natural diameter, and the side mesh pocket holds a water bottle securely without the bag tipping. The shoulder strap is padded and adjustable, distributing the weight of a filled mat bag comfortably across a 15-minute walk to class. The range of colorways is broad, and the fabric holds up to repeated daily use without fraying at the seams. For mat Pilates practitioners attending regular classes, this bag solves the mat-carry problem cleanly and economically.",
@@ -161,7 +161,7 @@ export default function BestPilatesMatTotePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Mat Tote Bags<br /><span style={{ color: "#a98a5f" }}>(2026): Carry in Style</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -82,7 +82,7 @@ const MODELS = [
       "To be clear upfront: this is not an Elina Pilates product. But Elina is known specifically for wood-framed reformers, and DELAVIN's Solid Wood Pilates Reformer is a genuinely comparable, currently-sold Amazon listing in that same material category: a one-piece solid wood frame rather than aluminum. It has a 7-level adjustable footbar and a 5-position pulley system. If you want the wood-reformer look and feel Elina is known for, but need a real, verifiable Amazon purchase rather than a dealer-quoted price, this is a legitimate alternative to consider, not a substitute for Elina's own engineering or finish.",
     tag: "Wood-Frame Alternative",
     affiliateUrl: "https://www.amazon.com/dp/B0D2ZT4Z5H?tag=pilatescollective-20",
-    price: "$1,219.99",
+    price: "$1,179.99",
   },
   {
     rank: "07",
@@ -92,17 +92,17 @@ const MODELS = [
       "Again, not Elina-branded, but a real, currently-sold Amazon listing in the same solid-wood category Elina is known for. VEVOR's reformer uses a solid maple frame and genuine piano steel springs across 6 resistance levels, and it ships with a box, jumpboard, and shoulder pads included, which changes the value comparison versus buying those separately. If Elina's own listings remain unverifiable on Amazon and you want a complete wood-reformer package you can actually check out today, this is a reasonable substitute to evaluate.",
     tag: "Wood-Frame Alternative",
     affiliateUrl: "https://www.amazon.com/dp/B0F43LNJNM?tag=pilatescollective-20",
-    price: "$1,309.90",
+    price: "$1,047.52",
   },
   {
     rank: "08",
     name: "PAETA Wooden Foldable Reformer with Sitting Box",
     verdict: "Not Elina: a genuine, more affordable wood-frame alternative actually sold on Amazon",
     description:
-      "The most affordable of the three wood-reformer alternatives we could verify, and again, not an Elina product. PAETA's reformer uses a solid oak frame and includes a full accessory set with the sitting box. At $699.98 it's meaningfully cheaper than either Elina's dealer-quoted pricing or the other two wood alternatives above, making it a starting point if budget is the primary constraint and you still want a genuine, real-wood build rather than the more common aluminum-and-upholstery construction.",
+      "The most affordable of the three wood-reformer alternatives we could verify, and again, not an Elina product. PAETA's reformer uses a solid oak frame and includes a full accessory set with the sitting box. At $699.99 it's meaningfully cheaper than either Elina's dealer-quoted pricing or the other two wood alternatives above, making it a starting point if budget is the primary constraint and you still want a genuine, real-wood build rather than the more common aluminum-and-upholstery construction.",
     tag: "Best Value Wood Alternative",
     affiliateUrl: "https://www.amazon.com/dp/B0D7M7JNFV?tag=pilatescollective-20",
-    price: "$699.98",
+    price: "$699.99",
   },
 ];
 
@@ -148,7 +148,7 @@ const jsonLd = {
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Is Elina Pilates sold on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "We could not find genuine, live Elina Pilates listings on Amazon for any of the models covered in this guide, and re-confirmed this with a live Amazon catalog search that returned zero genuine Elina-brand results. Treat any Amazon search result or third-party listing claiming to be Elina equipment with caution, and buy through Elina's own channels or an authorized dealer instead." } },
-        { "@type": "Question", "name": "Is there a wood-frame reformer like Elina's that's actually sold on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Elina is known specifically for wood-framed reformers, and we verified three genuinely comparable, currently-sold Amazon listings in that same category: the DELAVIN Solid Wood Pilates Reformer ($1,219.99), the VEVOR Wooden Reformer with Sitting Box ($1,309.90), and the PAETA Wooden Foldable Reformer with Sitting Box ($699.98). None of these are Elina-branded: they are honest, disclosed alternatives in the same material category, not a substitute for Elina's own engineering." } },
+        { "@type": "Question", "name": "Is there a wood-frame reformer like Elina's that's actually sold on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Elina is known specifically for wood-framed reformers, and we verified three genuinely comparable, currently-sold Amazon listings in that same category: the DELAVIN Solid Wood Pilates Reformer ($1,179.99), the VEVOR Wooden Reformer with Sitting Box ($1,047.52), and the PAETA Wooden Foldable Reformer with Sitting Box ($699.99). None of these are Elina-branded: they are honest, disclosed alternatives in the same material category, not a substitute for Elina's own engineering." } },
         { "@type": "Question", "name": "How does Elina Pilates compare to Balanced Body?", "acceptedAnswer": { "@type": "Answer", "text": "Balanced Body has a longer track record, a broader global service and parts network, a larger accessories ecosystem, and real, verifiable Amazon listings with published pricing. Elina publishes wood-finish and aluminum reformer models aimed at the same boutique-studio and home market, but we could not verify current pricing or Amazon availability for any of them: get that directly from Elina or an authorized dealer before comparing the two brands on price." } },
         { "@type": "Question", "name": "Where is Elina Pilates made?", "acceptedAnswer": { "@type": "Answer", "text": "Elina Pilates describes itself as a European manufacturer. We have not independently verified further manufacturing details: confirm specifics with the brand directly if that matters to your decision." } },
         { "@type": "Question", "name": "Is Elina Pilates good for a home studio?", "acceptedAnswer": { "@type": "Answer", "text": "Elina markets its wood-finish reformers as designed to look at home in a living space rather than a clinical steel-framed machine, which is a real point of differentiation on paper. We could not verify current pricing or Amazon availability, so treat that as a starting point for your own research with Elina or an authorized dealer, not a purchase recommendation." } },
@@ -158,9 +158,9 @@ const jsonLd = {
 };
 
 const QUICK_PICKS = [
-  { name: "DELAVIN Solid Wood Pilates Reformer", price: "$1,219.99", url: "https://www.amazon.com/dp/B0D2ZT4Z5H?tag=pilatescollective-20", note: "Solid wood reformer on Amazon" },
-  { name: "VEVOR Wooden Reformer with Sitting Box", price: "$1,309.90", url: "https://www.amazon.com/dp/B0F43LNJNM?tag=pilatescollective-20", note: "Wooden reformer with sitting box" },
-  { name: "PAETA Wooden Foldable Reformer with Sitting Box", price: "$699.98", url: "https://www.amazon.com/dp/B0D7M7JNFV?tag=pilatescollective-20", note: "Foldable wooden reformer with sitting box" },
+  { name: "DELAVIN Solid Wood Pilates Reformer", price: "$1,179.99", url: "https://www.amazon.com/dp/B0D2ZT4Z5H?tag=pilatescollective-20", note: "Solid wood reformer on Amazon" },
+  { name: "VEVOR Wooden Reformer with Sitting Box", price: "$1,047.52", url: "https://www.amazon.com/dp/B0F43LNJNM?tag=pilatescollective-20", note: "Wooden reformer with sitting box" },
+  { name: "PAETA Wooden Foldable Reformer with Sitting Box", price: "$699.99", url: "https://www.amazon.com/dp/B0D7M7JNFV?tag=pilatescollective-20", note: "Foldable wooden reformer with sitting box" },
 ];
 
 export default function ElinaPilatesPage() {
@@ -179,7 +179,7 @@ export default function ElinaPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Elina Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): Equipment Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 12 min read</p>
             <TopPick label="Top Amazon alternative" name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -273,7 +273,7 @@ export default function ElinaPilatesPage() {
               <div className="space-y-6">
                 {[
                   { q: "Is Elina Pilates sold on Amazon?", a: "We could not find genuine, live Elina Pilates listings on Amazon for any of the models covered in this guide, and re-confirmed this with a fresh live catalog search that returned zero genuine Elina-brand results. Treat any Amazon search result or unfamiliar ASIN claiming to be Elina equipment with caution, and buy through Elina's own channels or an authorized dealer instead." },
-                  { q: "Is there a wood-frame reformer like Elina's that's actually sold on Amazon?", a: "Yes. Elina is known specifically for wood-framed reformers, and we verified three genuinely comparable, currently-sold Amazon listings in that category: the DELAVIN Solid Wood Pilates Reformer ($1,219.99), the VEVOR Wooden Reformer with Sitting Box ($1,309.90), and the PAETA Wooden Foldable Reformer with Sitting Box ($699.98). None are Elina-branded: they're honest, disclosed alternatives, not a substitute for Elina's own engineering." },
+                  { q: "Is there a wood-frame reformer like Elina's that's actually sold on Amazon?", a: "Yes. Elina is known specifically for wood-framed reformers, and we verified three genuinely comparable, currently-sold Amazon listings in that category: the DELAVIN Solid Wood Pilates Reformer ($1,179.99), the VEVOR Wooden Reformer with Sitting Box ($1,047.52), and the PAETA Wooden Foldable Reformer with Sitting Box ($699.99). None are Elina-branded: they're honest, disclosed alternatives, not a substitute for Elina's own engineering." },
                   { q: "How does Elina Pilates compare to Balanced Body?", a: "Balanced Body has a longer track record, a broader global service network, a larger accessories ecosystem, and real, verifiable Amazon listings with published pricing. Elina publishes wood-finish and aluminum reformer models aimed at a similar market, but we could not verify current pricing or Amazon availability for any of them: get that directly from Elina or an authorized dealer before comparing the two brands on price." },
                   { q: "Where is Elina Pilates made?", a: "Elina Pilates describes itself as a European manufacturer. We have not independently verified further manufacturing details: confirm specifics with the brand directly if that matters to your decision." },
                   { q: "Is Elina Pilates good for a home studio?", a: "Elina markets its wood-finish reformers as designed to look at home in a living space rather than a clinical steel-framed machine, which is a real point of differentiation on paper. We could not verify current pricing or Amazon availability, so treat that as a starting point for your own research with Elina or an authorized dealer, not a purchase recommendation." },

@@ -117,7 +117,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Varley Freesoft Piped Full Leggings",
-        price: "$98.00",
+        price: "$49.00",
         url: amz("B0FXN378H8"),
         description:
           "Varley's Freesoft line is its soft, brushed-feel fabric, and this full-length piped pair is sold through Shopbop, an Amazon company. It is the pick if you want one pair that looks polished on the way to class and stays put through a slow, sweaty 45 minutes.",
@@ -182,10 +182,10 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "Muezna Pilates Grip Socks (6 Pairs)",
-        price: "$7.59",
+        price: "$7.99",
         url: amz("B0DQ53GSP5"),
         description:
-          "Six pairs for $7.59. Because Lagree socks get soaked, a multi-pack that means you always have a clean, dry pair in your bag is worth more than it sounds.",
+          "Six pairs for $7.99. Because Lagree socks get soaked, a multi-pack that means you always have a clean, dry pair in your bag is worth more than it sounds.",
       },
       {
         tier: "Splurge",
@@ -238,7 +238,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)",
-        price: "$20.72",
+        price: "$21.99",
         url: amz("B06WV6XVV9"),
         description:
           "At 1\" (25mm) thick, this is the more cushioned of our two picks, and the one to choose if kneeling is already uncomfortable for you.",
@@ -246,7 +246,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "HASSLICKIT Yoga Knee Pad Cushion",
-        price: "$14.99",
+        price: "$12.99",
         url: amz("B0D7QB8PYM"),
         description:
           "A 24 x 9.8 x 0.8 in pad. It is slightly thinner than the Impulse pad and long enough to cover both knees side by side.",
@@ -294,7 +294,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Splurge",
         name: "STANLEY Quencher H2.0 Tumbler 40 oz",
-        price: "$39.99",
+        price: "$42.50",
         url: amz("B0CP9Y3152"),
         description:
           "Far more capacity than one class needs, which makes it better for all-day desk-to-studio use. A straw tumbler is not a fully sealed bottle, so keep it upright.",
@@ -335,7 +335,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Gaiam Core Sliding Discs (2)",
-        price: "$16.59",
+        price: "$10.99",
         url: amz("B0964G1N18"),
         description:
           "A pair of sliding discs from an established fitness brand. Two discs let you do both single-leg and two-hand moves.",
@@ -399,7 +399,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Splurge",
         name: "Therabody TheraGun Relief",
-        price: "$159.99",
+        price: "$119.99",
         url: amz("B0CNS894RH"),
         description:
           "Therabody's entry-level massage gun. It is simpler than the brand's pro models, which suits general post-class soreness.",
@@ -607,9 +607,9 @@ const QUICK_PICKS = [
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks from the original studio brand" },
   { name: "TAVI Half Finger Gym Gloves", price: "$31.99", url: "https://www.amazon.com/dp/B09GPVMF86?tag=pilatescollective-20", note: "Half-finger grip gloves for the handles" },
   { name: "CRZ YOGA Butterluxe Leggings 25\"", price: "$32.00", url: "https://www.amazon.com/dp/B09P1G2952?tag=pilatescollective-20", note: "Opaque, buttery leggings for the carriage" },
-  { name: "Varley Freesoft Piped Full Leggings", price: "$98.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Premium leggings from a studio-favorite brand" },
-  { name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)", price: "$20.72", url: "https://www.amazon.com/dp/B06WV6XVV9?tag=pilatescollective-20", note: "1-inch knee pad for kneeling work" },
-  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.59", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
+  { name: "Varley Freesoft Piped Full Leggings", price: "$49.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Premium leggings from a studio-favorite brand" },
+  { name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)", price: "$21.99", url: "https://www.amazon.com/dp/B06WV6XVV9?tag=pilatescollective-20", note: "1-inch knee pad for kneeling work" },
+  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
 ];
 
 export default function LagreeEssentialsPage() {
@@ -628,7 +628,7 @@ export default function LagreeEssentialsPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Essentials<br /><span style={{ color: "#a98a5f" }}>(2026): What to Wear, Bring &amp; Buy</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>
@@ -823,7 +823,7 @@ export default function LagreeEssentialsPage() {
                       ))}
                     </div>
                     <p className="text-base leading-relaxed mt-6" style={bodyStyle}>
-                      If you only go to class and skip the home and recovery gear, what you wear and bring comes to {fmt(CLASS_BUDGET_TOTAL)} on a budget or {fmt(CLASS_BEST_TOTAL)} for the best picks. Most of the gap between the two kits is clothing: Varley leggings and bralette ($98.00 + $66.00) against CRZ YOGA ($32.00 + $28.00). Swapping leggings for $24.00 biker shorts saves $8.00 on the budget kit and $54.40 on the best kit. The Micro setup is extra: {fmt(990)} for the machine, {fmt(MICRO_SETUP_TOTAL)} with all three accessories.
+                      If you only go to class and skip the home and recovery gear, what you wear and bring comes to {fmt(CLASS_BUDGET_TOTAL)} on a budget or {fmt(CLASS_BEST_TOTAL)} for the best picks. Most of the gap between the two kits is clothing: Varley leggings and bralette ($49.00 + $66.00) against CRZ YOGA ($32.00 + $28.00). Swapping leggings for $24.00 biker shorts saves $8.00 on the budget kit and $54.40 on the best kit. The Micro setup is extra: {fmt(990)} for the machine, {fmt(MICRO_SETUP_TOTAL)} with all three accessories.
                     </p>
                   </div>
                 )}

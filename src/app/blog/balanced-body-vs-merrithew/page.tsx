@@ -111,8 +111,8 @@ const PRODUCTS = [
   { name: "Balanced Body Studio Reformer (Revo Footbar)", description: "The real Balanced Body flagship sold on Amazon: Strata rock maple frame, five Signature Springs, full tower compatibility. Made to order; does not fold.", price: "$4,700", affiliateUrl: "https://www.amazon.com/dp/B002XVWIFE?tag=pilatescollective-20" },
   { name: "Merrithew At Home SPX Reformer Package", description: "Merrithew's real home-market reformer sold on Amazon: five-spring system with fine light-end gradation, sized to fit along a wall in most bedrooms. We could not verify a folding feature for this listing.", price: "$3,349", affiliateUrl: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20" },
   { name: "Byrex Pilates Prop Kit (Ring, Ball, Bands)", description: "A real, currently-sold prop kit rather than a brand-specific magic circle: works regardless of which reformer brand you choose, and is a useful addition to any home practice.", price: "$24.99", affiliateUrl: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20" },
-  { name: "Eccentfit Pilates Grip Pads (4-Pack)", description: "Cheap insurance for standing and kneeling work on either brand's carriage, and it protects the upholstery. Check pad dimensions against your carriage width before ordering.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B0GGR4QXNH?tag=pilatescollective-20" },
-  { name: "Gaiam Premium Yoga Mat, 6mm", description: "A real, useful mat for home practice while you're deciding between reformer brands, or for the mat work that complements either machine.", price: "$39.99", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
+  { name: "Eccentfit Pilates Grip Pads (4-Pack)", description: "Cheap insurance for standing and kneeling work on either brand's carriage, and it protects the upholstery. Check pad dimensions against your carriage width before ordering.", price: "$6.49", affiliateUrl: "https://www.amazon.com/dp/B0GGR4QXNH?tag=pilatescollective-20" },
+  { name: "Gaiam Premium Yoga Mat, 6mm", description: "A real, useful mat for home practice while you're deciding between reformer brands, or for the mat work that complements either machine.", price: "$28.49", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
 ];
 
 const KIT_NOTES = [
@@ -142,7 +142,7 @@ export default function BalancedBodyVsMerrithewPage() {
             <h1 className="mb-6 r-d r-h1">
               Balanced Body vs Merrithew:<br /><span style={{ color: "#a98a5f" }}>Which Reformer Is Right for You?</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 13 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 13 min read</p>
             <TopPick label="Top pick for home buyers" name={PRODUCTS[1].name} price={PRODUCTS[1].price} note="In stock on Amazon; sized to fit along a wall in most bedrooms" url={PRODUCTS[1].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

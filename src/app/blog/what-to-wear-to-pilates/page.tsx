@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     category: "Top",
     name: "Hanes Originals Comfywear French Terry Cropped Crewneck",
-    price: "$24.99",
+    price: "$19.49",
     tag: "Best Warm-Up Layer",
     description:
       "A warm-up layer keeps your core warm during setup and rest periods, and comes off for the active work. This Hanes crewneck, sold by Amazon.com, is lightweight soft-stretch French terry with a boxy cropped fit, so it does not bunch when you lie down on the mat or carriage and packs into a bag without adding bulk. The listing describes it as year-round weight, and the neutral colors work over any legging.",
@@ -194,7 +194,7 @@ export default function WhatToWearToPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               What to Wear<br /><span style={{ color: "#a98a5f" }}>to Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

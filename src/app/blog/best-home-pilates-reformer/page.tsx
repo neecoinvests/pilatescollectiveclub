@@ -39,7 +39,7 @@ const PRODUCTS = [
     rank: "01",
     name: "Stamina AeroPilates 287",
     tier: "Budget",
-    price: "$349.99",
+    price: "$356.99",
     verdict: "Best budget entry point",
     description:
       "The 287 is the least expensive way to get a real sliding-carriage reformer at home. Resistance comes from three heavy-duty elastic bungee cords rather than springs, which feels softer than a studio machine but works well for foundational footwork, stretching and the rowing series. It has a padded 3-position headrest, padded footbar, foam hand and foot straps, and it folds on wheels to store. The 17.5-inch platform is narrower than studio carriages, so it suits smaller frames best. Two workout DVDs and a wall chart are included.",
@@ -200,7 +200,7 @@ export default function BestHomeReformerPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Home Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>(2026): Honestly Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -320,7 +320,7 @@ export default function BestHomeReformerPage() {
             <div className="mb-16">
               <h2 className="mb-4 r-d r-h2">Start from your constraint, not the price list</h2>
               <p className="text-base leading-relaxed mb-8" style={{ color: "#3a3530" }}>
-                Almost nobody buying a reformer is choosing freely between a $349.99 machine and a $4,700 one. In practice one constraint decides it: a budget ceiling, a room that will not take a permanent 8.5-foot footprint, or a torso too long for a short rail. Find your constraint below and go straight to the guide written for it.
+                Almost nobody buying a reformer is choosing freely between a $356.99 machine and a $4,700 one. In practice one constraint decides it: a budget ceiling, a room that will not take a permanent 8.5-foot footprint, or a torso too long for a short rail. Find your constraint below and go straight to the guide written for it.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {[

@@ -78,7 +78,7 @@ const GUIDE: DealsGuideProps = {
           "name": "COOSPO H6 Heart Rate Monitor",
           "badge": "Budget heart rate",
           "note": "A chest-strap heart rate monitor with Bluetooth and ANT+, so it pairs with phone apps, sports watches, bike computers and machines like the Peloton bike and Concept2 rower. Chest straps are generally more accurate than wrist sensors during hard intervals. Wet the electrodes before you put it on. Sold by CooSpo.",
-          "price": "$28.49",
+          "price": "$29.99",
           "sale2026": {
             "price": "$24.22",
             "pct": 19

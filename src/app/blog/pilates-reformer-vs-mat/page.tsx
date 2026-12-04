@@ -70,9 +70,9 @@ const jsonLd = {
 
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "The foundation of the mat system: Joseph Pilates' 34 exercises require only a mat. If you are choosing between mat and reformer practice, a high-quality mat is the essential starting point.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "PAETA Wooden Foldable Reformer", description: "If budget and space allow, a home reformer transforms what is achievable in independent practice. Entry-level machines from AeroPilates and Merrithew start the reformer system at accessible price points.", price: "$699.98", affiliateUrl: "https://www.amazon.com/dp/B0D7M7JNFV?tag=pilatescollective-20" },
+  { name: "PAETA Wooden Foldable Reformer", description: "If budget and space allow, a home reformer transforms what is achievable in independent practice. Entry-level machines from AeroPilates and Merrithew start the reformer system at accessible price points.", price: "$699.99", affiliateUrl: "https://www.amazon.com/dp/B0D7M7JNFV?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Bridges mat and reformer practice: provides the lateral resistance that the reformer springs offer, making it the best single tool for bringing reformer benefits to mat sessions.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Resistance bands provide spring-like resistance for mat practice. Not a substitute for the reformer, but a meaningful upgrade to mat-only home practice that approximates some of what the springs add.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Resistance bands provide spring-like resistance for mat practice. Not a substitute for the reformer, but a meaningful upgrade to mat-only home practice that approximates some of what the springs add.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "Adds the spinal articulation and thoracic mobility work that the reformer supports through its spring system. A core tool for anyone whose practice is primarily mat-based.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
 ];
 
@@ -97,7 +97,7 @@ export default function ReformerVsMatPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates Reformer vs Mat:<br /><span style={{ color: "#a98a5f" }}>Key Differences Explained</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

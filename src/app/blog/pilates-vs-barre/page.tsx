@@ -139,7 +139,7 @@ const jsonLd = {
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "Both Pilates and barre use a mat for floor work. The PRO handles the sustained floor sequences in both disciplines: its density protects the knees during the kneeling and side-lying work common to both methods.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "ToeSox Grip Socks", description: "The standard footwear for both Pilates and barre studios. Individual toe pockets improve the balance and proprioception that both methods emphasize.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B00A6YUEEW?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Light resistance bands bridge the two disciplines, used in barre for standing arm work and in Pilates for reformer-style resistance exercises at home.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Light resistance bands bridge the two disciplines, used in barre for standing arm work and in Pilates for reformer-style resistance exercises at home.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Pilates-only: the magic circle has no barre equivalent and is the piece of equipment most likely to push a barre practitioner towards Pilates. The inner thigh and arm integration it teaches is distinctive.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "Used in Pilates more than barre, the foam roller provides the thoracic opening that makes Pilates particularly effective as a postural corrective: a meaningful advantage over barre for desk workers.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
 ];
@@ -168,7 +168,7 @@ export default function PilatesVsBarrePage() {
           }
           date="May 2026"
           readTime="8 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />}
         />
 

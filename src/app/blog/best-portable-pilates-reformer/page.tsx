@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Best Portable Pilates Reformer (2026): 6 Real Picks",
-  description: "The best portable and foldable Pilates reformers in 2026: six live Amazon listings, from a $295.99 folding machine to professional coil-spring models.",
+  description: "The best portable and foldable Pilates reformers in 2026: six live Amazon listings, from a $289.99 folding machine to professional coil-spring models.",
   keywords: ["best portable pilates reformer", "foldable pilates reformer", "portable pilates reformer 2026", "compact pilates reformer home", "pilates reformer amazon", "travel pilates reformer", "best home pilates reformer portable", "lightweight pilates reformer", "pilates reformer small space", "aeropilates reformer", "budget folding reformer"],
   openGraph: {
     title: "Best Portable Pilates Reformer (2026): 6 Real Picks",
@@ -35,10 +35,10 @@ const REFORMERS = [
   {
     rank: 1,
     name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board",
-    price: "$295.99",
+    price: "$289.99",
     verdict: "Cheapest genuinely portable, folding reformer",
     tag: "Best Budget",
-    description: "The live Amazon catalog includes a real tier of budget, generic-brand full reformers. WINDFOOT is one of the two lowest-priced of them: a real, live, currently-sold Amazon listing at $295.99, sold by YIWU MUZHU. It's a genuine carriage-and-rail spring reformer, pre-assembled roughly 90% out of the box (a 5–10 minute setup), with a padded rebounder for cardio and a non-slip leather surface, and it folds for storage, making it about as genuinely portable as this category gets. It's a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support, which is worth weighing against its price.",
+    description: "The live Amazon catalog includes a real tier of budget, generic-brand full reformers. WINDFOOT is one of the two lowest-priced of them: a real, live, currently-sold Amazon listing at $289.99, sold by YIWU MUZHU. It's a genuine carriage-and-rail spring reformer, pre-assembled roughly 90% out of the box (a 5–10 minute setup), with a padded rebounder for cardio and a non-slip leather surface, and it folds for storage, making it about as genuinely portable as this category gets. It's a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support, which is worth weighing against its price.",
     affiliateUrl: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20",
     pros: ["Real, currently-sold Amazon listing", "Lowest price of any reformer in this guide", "Folds for storage, pre-assembled ~90%"],
     cons: ["Generic brand, no established track record", "No certification recognition among instructors", "Unclear long-term durability or warranty support"],
@@ -46,10 +46,10 @@ const REFORMERS = [
   {
     rank: 2,
     name: "DWKWE Gray Metal Frame Foldable Reformer, 88\"",
-    price: "$284.99",
+    price: "$299.99",
     verdict: "Dual resistance in a genuinely foldable frame",
     tag: "Best Dual Resistance",
-    description: "DWKWE's 88\" reformer, sold by Jun's Wonderful Store, is a real, live Amazon listing at $284.99 in the same budget-generic-brand tier as WINDFOOT. The listing describes a height-adjustable footbar, dual spring-and-latex resistance, a jump board and headrest included, a reinforced metal frame, and a design that folds for storage. As with WINDFOOT, this is a generic brand without an established track record, treat durability and warranty support as unverified beyond the listing, but it's a real, foldable, carriage-and-rail reformer.",
+    description: "DWKWE's 88\" reformer, sold by Jun's Wonderful Store, is a real, live Amazon listing at $299.99 in the same budget-generic-brand tier as WINDFOOT. The listing describes a height-adjustable footbar, dual spring-and-latex resistance, a jump board and headrest included, a reinforced metal frame, and a design that folds for storage. As with WINDFOOT, this is a generic brand without an established track record, treat durability and warranty support as unverified beyond the listing, but it's a real, foldable, carriage-and-rail reformer.",
     affiliateUrl: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20",
     pros: ["Real, currently-sold Amazon listing", "Height-adjustable footbar, dual spring-and-latex resistance", "Folds for storage"],
     cons: ["Generic brand, no established track record", "Dual resistance system's long-term durability unverified", "No certification recognition among instructors"],
@@ -68,7 +68,7 @@ const REFORMERS = [
   {
     rank: 4,
     name: "AeroPilates 701 Premier Reformer",
-    price: "$555.99",
+    price: "$550.99",
     verdict: "Best budget established-brand portable reformer",
     tag: "Best Value",
     description: "A more accessible entry point in the AeroPilates range at roughly a third of the Pro XP 557's price. It uses the same elastic cord resistance system rather than coil springs. We could not verify specific spring/cord counts, fold mechanism, or included accessories for this exact listing beyond what's on the current Amazon page: confirm those details there before ordering rather than assuming they match another AeroPilates model.",
@@ -106,7 +106,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "headline": "Best Portable Pilates Reformer (2026): 6 Real Picks",
-      "description": "Reviewed: six real, verified portable and foldable Pilates reformers in 2026, from a $295.99 budget generic-brand folding tier through professional-grade coil-spring machines.",
+      "description": "Reviewed: six real, verified portable and foldable Pilates reformers in 2026, from a $289.99 budget generic-brand folding tier through professional-grade coil-spring machines.",
       "url": "https://pilatescollectiveclub.com/blog/best-portable-pilates-reformer",
       "datePublished": "2026-06-01",
       "dateModified": "2026-10-20",
@@ -153,9 +153,9 @@ const jsonLd = {
 
 
 const QUICK_PICKS = [
-  { name: "AeroPilates 701 Premier Reformer", price: "$555.99", url: "https://www.amazon.com/dp/B07G5J3SKS?tag=pilatescollective-20", note: "Established brand, folds for storage" },
-  { name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board", price: "$295.99", url: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20", note: "Budget foldable reformer with jump board" },
-  { name: "DWKWE Gray Metal Frame Foldable Reformer, 88\"", price: "$284.99", url: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20", note: "Cheapest foldable spring reformer" },
+  { name: "AeroPilates 701 Premier Reformer", price: "$550.99", url: "https://www.amazon.com/dp/B07G5J3SKS?tag=pilatescollective-20", note: "Established brand, folds for storage" },
+  { name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board", price: "$289.99", url: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20", note: "Budget foldable reformer with jump board" },
+  { name: "DWKWE Gray Metal Frame Foldable Reformer, 88\"", price: "$299.99", url: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20", note: "Cheapest foldable spring reformer" },
   { name: "AeroPilates Pro XP 557 Reformer", price: "$1,329.99", url: "https://www.amazon.com/dp/B0012TJI8S?tag=pilatescollective-20", note: "AeroPilates' top home model" },
   { name: "Balanced Body Metro IQ Reformer", price: "$2,330", url: "https://www.amazon.com/dp/B09HNCMTZL?tag=pilatescollective-20", note: "Balanced Body's compact studio-grade option" },
 ];
@@ -176,7 +176,7 @@ export default function BestPortablePilatesReformerPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Portable<br />Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>2026 Reviews</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -64,7 +64,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "ANJANK Small Portable Gym Timer Clock",
-    price: "$39.99",
+    price: "$35.99",
     verdict: "Best for mounting on equipment",
     description: "The ANJANK timer attaches with a strong built-in magnet, so it can be stuck directly to a Megaformer's steel frame or any other metal surface in the studio rather than clipped to clothing. It ships with a remote control, which lets an instructor start, pause, or reset the countdown from across the room without walking over to the unit mid-class: useful when you're cueing a group through a 90-second hold and don't want to break form to touch a screen.",
     affiliateUrl: "https://www.amazon.com/dp/B0D1CJW6LV?tag=pilatescollective-20",
@@ -73,7 +73,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Tempospark Gym Timer Clock",
-    price: "$32.99",
+    price: "$29.99",
     verdict: "Best large-display option",
     description: "Tempospark's clock uses a 12-inch LED display, big enough to read from across a full studio floor rather than from a single machine. It comes with a remote and supports Tabata- and EMOM-style interval structures, which maps well onto Lagree's work/transition pattern for a class where every client needs to see the countdown, not just the ones near the front.",
     affiliateUrl: "https://www.amazon.com/dp/B0FX9L6L33?tag=pilatescollective-20",
@@ -168,7 +168,7 @@ export default function BestIntervalTimerForLagreePage() {
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
               Best Interval Timer for Lagree &amp; Pilates (2026): Studio Clocks Ranked
             </h1>
-            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked October 20, 2026 · 6 min read</p>
+            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <hr style={{ borderColor: "#e8e0db" }} className="mb-8" />
             <p className="text-lg leading-relaxed" style={{ color: "#5c4a3d" }}>

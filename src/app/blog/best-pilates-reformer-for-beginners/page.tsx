@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Best Pilates Reformer for Beginners (2026): 6 Starter Picks",
-  description: "The best Pilates reformers for beginners: six live Amazon listings, from a $295.99 spring-based starter machine to established-brand studio-grade models.",
+  description: "The best Pilates reformers for beginners: six live Amazon listings, from a $289.99 spring-based starter machine to established-brand studio-grade models.",
   keywords: ["best pilates reformer for beginners", "pilates reformer beginner 2026", "easiest pilates reformer to use", "starter pilates reformer", "beginner home pilates reformer", "best first pilates reformer", "pilates reformer beginner guide", "budget spring reformer"],
   openGraph: {
     title: "Best Pilates Reformer for Beginners (2026): 6 Starter Picks",
@@ -39,18 +39,18 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "AeroPilates 287 Reformer",
-    price: "$349.99",
+    price: "$356.99",
     verdict: "Best budget entry for absolute beginners",
-    description: "For an absolute beginner who wants to try reformer Pilates at home before committing to a studio or a higher investment machine, the AeroPilates 287 is the most accessible starting point among the real, currently-sold reformers we could verify. It uses elastic cord resistance. We could not confirm specific details like carriage material or included accessories beyond what the current listing shows, so check that directly. Buy the 287 as an exploration tool. If you practice on it for three months and the reformer has become central to your practice, consider upgrading to a coil-spring machine. If you practice twice and it becomes a clothes rack, you've spent $349.99 rather than several thousand.",
+    description: "For an absolute beginner who wants to try reformer Pilates at home before committing to a studio or a higher investment machine, the AeroPilates 287 is the most accessible starting point among the real, currently-sold reformers we could verify. It uses elastic cord resistance. We could not confirm specific details like carriage material or included accessories beyond what the current listing shows, so check that directly. Buy the 287 as an exploration tool. If you practice on it for three months and the reformer has become central to your practice, consider upgrading to a coil-spring machine. If you practice twice and it becomes a clothes rack, you've spent $356.99 rather than several thousand.",
     affiliateUrl: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20",
     tag: "Safest First Buy",
   },
   {
     rank: "03",
     name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board",
-    price: "$295.99",
+    price: "$289.99",
     verdict: "Cheapest genuine spring reformer, for a beginner who wants real springs, not cord",
-    description: "The live Amazon catalog includes a real tier of budget, generic-brand full reformers. WINDFOOT is worth knowing about specifically for a beginner: it's a real, live, currently-sold Amazon listing at $295.99, sold by YIWU MUZHU, and unlike the AeroPilates 287 above, it's a genuine carriage-and-rail spring reformer rather than an elastic-cord machine, pre-assembled roughly 90% out of the box (a 5–10 minute setup), with a padded rebounder for cardio and a non-slip leather surface, and it folds for storage. It's a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support: a real trade-off against the AeroPilates 287's brand history at a similar price. For a beginner on a tight budget who specifically wants to learn on genuine spring resistance rather than cord, this is the honest low-cost option to know exists.",
+    description: "The live Amazon catalog includes a real tier of budget, generic-brand full reformers. WINDFOOT is worth knowing about specifically for a beginner: it's a real, live, currently-sold Amazon listing at $289.99, sold by YIWU MUZHU, and unlike the AeroPilates 287 above, it's a genuine carriage-and-rail spring reformer rather than an elastic-cord machine, pre-assembled roughly 90% out of the box (a 5–10 minute setup), with a padded rebounder for cardio and a non-slip leather surface, and it folds for storage. It's a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support: a real trade-off against the AeroPilates 287's brand history at a similar price. For a beginner on a tight budget who specifically wants to learn on genuine spring resistance rather than cord, this is the honest low-cost option to know exists.",
     affiliateUrl: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20",
     tag: "Budget Spring Entry",
   },
@@ -126,7 +126,7 @@ const jsonLd = {
       "mainEntity": [
         { "@type": "Question", "name": "How many sessions do I need before buying a home reformer?", "acceptedAnswer": { "@type": "Answer", "text": "A minimum of 6–10 studio sessions. Ideally 3–6 months of regular practice. You need to know the foundational exercises (footwork, the hundred, rowing series) and how to set spring resistance before home practice is productive." } },
         { "@type": "Question", "name": "Is a budget cord-based reformer good enough for a beginner?", "acceptedAnswer": { "@type": "Answer", "text": "For exploring whether reformer Pilates is for you, yes. For building a serious practice, no: the limitations of a budget, elastic-cord machine become apparent within 2–3 months of regular use compared with a genuine coil-spring reformer." } },
-        { "@type": "Question", "name": "Is the budget WINDFOOT reformer a real alternative to the AeroPilates 287 for a beginner?", "acceptedAnswer": { "@type": "Answer", "text": "It's a real, live, currently-sold Amazon listing at $295.99, and unlike the AeroPilates 287 it uses genuine spring resistance rather than elastic cord. But WINDFOOT is a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support, while AeroPilates is an established brand with a longer history. For a beginner on a tight budget who specifically wants to learn on real springs, WINDFOOT is worth knowing about; for a beginner who values brand support and track record more, the AeroPilates 287 is the safer choice." } },
+        { "@type": "Question", "name": "Is the budget WINDFOOT reformer a real alternative to the AeroPilates 287 for a beginner?", "acceptedAnswer": { "@type": "Answer", "text": "It's a real, live, currently-sold Amazon listing at $289.99, and unlike the AeroPilates 287 it uses genuine spring resistance rather than elastic cord. But WINDFOOT is a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support, while AeroPilates is an established brand with a longer history. For a beginner on a tight budget who specifically wants to learn on real springs, WINDFOOT is worth knowing about; for a beginner who values brand support and track record more, the AeroPilates 287 is the safer choice." } },
         { "@type": "Question", "name": "What is the best reformer for someone completely new to Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "The AeroPilates 287 or Pro XP 557 for beginners with no studio background who prefer an established brand. WINDFOOT is a real, low-cost genuine-spring alternative from a generic brand for beginners on a tighter budget. Merrithew's At Home SPX Reformer Package or the Balanced Body Studio Reformer for practitioners who have trained in a studio and are ready to invest properly, both are genuine coil-spring machines actually sold on Amazon." } },
         { "@type": "Question", "name": "Do I need a box with my reformer?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The box is required for the Long Box series, Short Box series, and several rowing exercises that form a substantial part of the beginner-to-intermediate repertoire. Most budget machines don't include it; most premium machines sell it as an add-on. Budget for it." } },
       ],
@@ -153,7 +153,7 @@ export default function BestPilatesReformerForBeginnersPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Reformer for Beginners (2026):<br /><span style={{ color: "#a98a5f" }}>What to Buy (and When to Buy It)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -274,7 +274,7 @@ export default function BestPilatesReformerForBeginnersPage() {
                   },
                   {
                     q: "Is the budget WINDFOOT reformer a real alternative to the AeroPilates 287 for a beginner?",
-                    a: "It's a real, live, currently-sold Amazon listing at $295.99, and unlike the AeroPilates 287 it uses genuine spring resistance rather than elastic cord. But WINDFOOT is a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support, while AeroPilates is an established brand with a longer history. For a beginner on a tight budget who specifically wants to learn on real springs, WINDFOOT is worth knowing about; for a beginner who values brand support and track record more, the AeroPilates 287 is the safer choice.",
+                    a: "It's a real, live, currently-sold Amazon listing at $289.99, and unlike the AeroPilates 287 it uses genuine spring resistance rather than elastic cord. But WINDFOOT is a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support, while AeroPilates is an established brand with a longer history. For a beginner on a tight budget who specifically wants to learn on real springs, WINDFOOT is worth knowing about; for a beginner who values brand support and track record more, the AeroPilates 287 is the safer choice.",
                   },
                   {
                     q: "What is the best reformer for someone completely new to Pilates?",

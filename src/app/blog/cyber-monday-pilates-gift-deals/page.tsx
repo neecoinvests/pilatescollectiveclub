@@ -81,7 +81,7 @@ const GUIDE: DealsGuideProps = {
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Small prop",
           "note": "A soft 9-inch Pilates ball for core and spine work.",
-          "price": "$9.95"
+          "price": "$7.95"
         },
         {
           "asin": "B0GSJHPSQT",
@@ -126,7 +126,7 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best bag",
           "note": "A roomy tote for a mat, shoes and a change of clothes.",
-          "price": "$30.39",
+          "price": "$26.97",
           "sale2026": {
             "price": "$25.06",
             "pct": 34
@@ -137,7 +137,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Bala Bangles Wrist & Ankle Weights (2 lb pair)",
           "badge": "Best weights",
           "note": "Bala's 2 lb bangles, a stylish small weight for wrists or ankles.",
-          "price": "$65.00",
+          "price": "$64.50",
           "sale2026": {
             "price": "$48.75",
             "pct": 25
@@ -173,7 +173,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Hyperice Hypersphere Go Vibrating Massage Ball",
           "badge": "Best recovery ball",
           "note": "A vibrating massage ball for feet, hips and shoulders.",
-          "price": "$69.00"
+          "price": "$89.00"
         },
         {
           "asin": "B0000DZFXZ",
@@ -187,7 +187,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody TheraGun Mini (3rd Gen)",
           "badge": "Best massage gun",
           "note": "Therabody's pocket-size massage gun.",
-          "price": "$142.99",
+          "price": "$154.99",
           "sale2026": {
             "price": "$154.99",
             "pct": 30

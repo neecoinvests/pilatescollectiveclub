@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Herschel Novel Duffel Bag",
-    price: "$109.99",
+    price: "$110.00",
     verdict: "Best duffel for men",
     description:
       "Herschel's Novel Duffel is the clean, unfussy studio duffel that handles a complete Pilates kit without drawing attention to itself. The capacity is generous (a full change of clothes, gym shoes, a towel, and accessories fit without compromising organization) and the separate shoe compartment isolates footwear cleanly from the rest of the bag. The design avoids the overtly athletic branding that makes many gym bags feel out of place in other contexts, which suits practitioners who head from class to work or social commitments. The construction is durable and consistent with Herschel's reputation, and the range of colorways skews appropriately neutral for practitioners who prefer their bag to read as a bag rather than a sports statement.",
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Nike Brasilia 9.5 Gym Bag",
-    price: "$49.99",
+    price: "$59.99",
     verdict: "Best value bag for men",
     description:
       "Nike's Brasilia 9.5 is the practical, no-nonsense studio bag for men who want reliable function at a straightforward price. The separate shoe compartment is a genuine standout at this price point: properly sized and ventilated, it handles larger men's shoes that budget bags struggle with. The main compartment is spacious enough for a full kit change, and the organization includes an interior zip pocket and exterior slip pockets for items that need to be accessed quickly. The durability is consistent across the Brasilia line, and the bag handles the wear of multiple sessions per week without premature aging. For practitioners who want to invest budget in quality gear rather than the bag that carries it, the Brasilia is the standard recommendation.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Adidas Linear Duffel",
-    price: "$46.00",
+    price: "$44.00",
     verdict: "Best budget bag for men",
     description:
       "Adidas's Linear Duffel is the entry-level option for men who need a capable studio bag without a significant outlay. The capacity is sufficient for a standard Pilates kit (grip socks, a change of clothes, a water bottle) and the zippered front pocket and end pockets provide enough organization for the basics. The polyester construction is durable and wipes clean easily, and the adjustable shoulder strap handles both hand and shoulder carry. Where it underperforms relative to premium options is in the shoe compartment: the Linear doesn't have one, which means footwear shares space with clean clothes unless managed with a separate shoe bag. For practitioners who don't carry studio shoes or who use a dedicated shoe bag, this limitation is manageable.",
@@ -161,7 +161,7 @@ export default function BestPilatesBagMenPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Bags<br /><span style={{ color: "#a98a5f" }}>for Men (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

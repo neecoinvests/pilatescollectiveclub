@@ -71,8 +71,8 @@ const jsonLd = {
 const PRODUCTS = [
   { name: "ToeSox Grip Socks", description: "The first thing to buy before your first studio session. Most studios require grip socks for hygiene and safety on the reformer: arriving prepared signals you're serious.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B00A6YUEEW?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "Bringing your own mat to studio sessions is always an option and avoids studio rental fees. A personal mat also means consistent surface quality regardless of which studio you attend.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "Under Armour Studio Lite Tote", description: "A dedicated studio bag keeps grip socks, mat, water, and a change of clothes organized. Reducing friction is how consistent studio attendance becomes a lasting habit.", price: "$40.64", affiliateUrl: "https://www.amazon.com/dp/B0D1W4RK7S?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "For the home sessions between studio visits. Consistency matters more than frequency: resistance bands allow meaningful practice on the days when studio attendance isn't possible.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "Under Armour Studio Lite Tote", description: "A dedicated studio bag keeps grip socks, mat, water, and a change of clothes organized. Reducing friction is how consistent studio attendance becomes a lasting habit.", price: "$31.50", affiliateUrl: "https://www.amazon.com/dp/B0D1W4RK7S?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "For the home sessions between studio visits. Consistency matters more than frequency: resistance bands allow meaningful practice on the days when studio attendance isn't possible.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "The piece of equipment most instructors recommend buying first. Having a magic circle at home allows reinforcement of class exercises without needing the full studio setup.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
 ];
 
@@ -97,7 +97,7 @@ export default function HowToFindStudioPage() {
             <h1 className="mb-6 r-d r-h1">
               How to Find a Great Pilates Studio<br /><span style={{ color: "#a98a5f" }}>Before You Commit</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

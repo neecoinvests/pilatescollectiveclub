@@ -37,10 +37,10 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Varley Freesoft Piped Full Leggings",
-    price: "$98.00",
+    price: "$49.00",
     verdict: "Best Varley legging for Pilates",
     description:
-      "The Freesoft Piped Full Leggings are Varley&apos;s full-length legging, made from the brand&apos;s Freesoft fabric and finished with a piped seam down the outer leg: a small detail that reads as considered rather than plain. This listing is the Marina colorway, a deep tonal blue that fits the muted, boutique-studio palette Varley is known for. At $98.00, it&apos;s one of the more accessible entry points into the brand&apos;s legging range.",
+      "The Freesoft Piped Full Leggings are Varley&apos;s full-length legging, made from the brand&apos;s Freesoft fabric and finished with a piped seam down the outer leg: a small detail that reads as considered rather than plain. This listing is the Marina colorway, a deep tonal blue that fits the muted, boutique-studio palette Varley is known for. At $49.00, it&apos;s one of the more accessible entry points into the brand&apos;s legging range.",
     affiliateUrl: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20",
     tag: "Top Pick",
   },
@@ -67,10 +67,10 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Varley Marla Button Placket Tank",
-    price: "$89.60",
+    price: "$76.80",
     verdict: "Best Varley tank",
     description:
-      "The Marla is a Varley tank with a button-placket front: a simple layer to wear over a sports bra or under the Davidson Sweat, with the placket adding a little polish for studio-to-street wear. This listing is in Black, sold via Shopbop (an Amazon company), which makes it the easiest Varley tank to pair with anything else on this list. At $89.60 it&apos;s a straightforward first tank to add to a Varley rotation.",
+      "The Marla is a Varley tank with a button-placket front: a simple layer to wear over a sports bra or under the Davidson Sweat, with the placket adding a little polish for studio-to-street wear. This listing is in Black, sold via Shopbop (an Amazon company), which makes it the easiest Varley tank to pair with anything else on this list. At $76.80 it&apos;s a straightforward first tank to add to a Varley rotation.",
     affiliateUrl: "https://www.amazon.com/dp/B0FP3MWK1Z?tag=pilatescollective-20",
     tag: "Best Tank",
   },
@@ -140,7 +140,7 @@ export default function VarleyPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Varley for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>The Boutique Studio Brand Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Varley's full-length Freesoft legging, sold by Shopbop on Amazon" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -103,10 +103,10 @@ const jsonLd = {
 
 const QUICK_PICKS = [
   { name: "Manduka PRO Yoga Mat (6mm)", price: "$144.00", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "A dense home mat for the sessions between classes" },
-  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$11.99", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Light-to-medium resistance for home sessions" },
-  { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$19.78", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Adds resistance to short home workouts" },
+  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$9.78", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Light-to-medium resistance for home sessions" },
+  { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$19.06", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Adds resistance to short home workouts" },
   { name: "Gym Workout Journal (A5)", price: "$19.99", url: "https://www.amazon.com/dp/B0CNW2F8YC?tag=pilatescollective-20", note: "Track sessions to keep a steady routine" },
-  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.59", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Enough grip socks for several classes a week" },
+  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Enough grip socks for several classes a week" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: How Often Should You Do Pilates? (2026 Expert Guide)", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -126,7 +126,7 @@ export default function HowOftenShouldYouDoPilatesPage() {
           title={<>How Often Should You<br /><span style={{ color: "#0a0a0a" }}>Do Pilates?</span></>}
           date="Updated May 2026"
           readTime="7 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

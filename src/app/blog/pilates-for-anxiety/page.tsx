@@ -69,7 +69,7 @@ const jsonLd = {
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "The quality of your mat affects how easily you settle into focused practice. A firm, non-slip surface removes the micro-distractions of sliding or uneven support: useful when the goal is mental stillness.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "The supine thoracic opening on a full-length foam roller activates the parasympathetic nervous system via diaphragmatic stretch and chest opening: a direct physiological intervention for anxiety.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "For home practice between sessions. Resistance band Pilates exercises maintain the somatic focus and breath regulation that make studio Pilates effective for anxiety management.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "For home practice between sessions. Resistance band Pilates exercises maintain the somatic focus and breath regulation that make studio Pilates effective for anxiety management.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Trideer 9-inch Pilates Ball", description: "Placed on the abdomen or ribs during breathing exercises, the small ball provides proprioceptive feedback that improves breath awareness during Pilates practice.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Light resistance work for home sessions: the rhythmic engagement and release pattern of magic circle exercises builds the mind-body connection that Pilates is most valued for in stress management.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
 ];
@@ -95,7 +95,7 @@ export default function PilatesForAnxietyPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Anxiety:<br /><span style={{ color: "#a98a5f" }}>The Science of the Calm</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

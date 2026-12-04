@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Bikeroo Padded Replacement Saddle (Wide)",
-    price: "$14.49",
+    price: "$19.99",
     verdict: "Best overall: replace the saddle, do not cover it",
     description:
       "The most effective fix in this category is not a cushion at all. Stock spin bike saddles are narrow racing shapes chosen to look serious, and most riders' sit bones are wider than the saddle can support, so body weight lands on soft tissue instead of bone. A wider replacement saddle with a central relief channel moves the load back onto the sit bones where it belongs, which is what actually stops the pain. Bikeroo's wide model fits the standard rail clamp used by almost every indoor bike, so it is a ten-minute swap with one Allen key. The central cutout matters more than the padding depth: it relieves perineal pressure, which is the specific complaint most riders describe as numbness rather than soreness. Measure your sit bone width before buying: most bike shops will do it free, and it turns this from a guess into a fitting.",
@@ -162,7 +162,7 @@ export default function BestSpinBikeSeatCushionPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Spin Bike<br /><span style={{ color: "#a98a5f" }}>Seat Cushions (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

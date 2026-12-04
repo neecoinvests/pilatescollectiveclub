@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Dreo Smart Tower Fan",
-    price: "$116.94",
+    price: "$129.98",
     verdict: "Best overall home gym fan",
     description:
       "The Dreo Smart Tower Fan consistently tops independent home gym fan tests for its combination of strong airflow, low noise, and app-controlled scheduling: a useful feature for practitioners who want the fan running before they begin a session without manually adjusting it at the start of each workout. The 90-degree oscillation covers a wide zone that suits both a spin bike facing one direction and a Megaformer or mat area beside it. At its highest setting, airflow is strong enough to noticeably cool a 300-400 square foot exercise room. The noise at maximum speed is measurably lower than comparable-airflow tower fans from other brands. WiFi and voice assistant (Alexa/Google) control are built in at no additional subscription cost.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Vornado 660 Large Room Air Circulator",
-    price: "$142.87",
+    price: "$119.95",
     verdict: "Best for moving air throughout an entire room",
     description:
       "Where tower fans push air in a narrow stream, Vornado's whole-room circulation design moves air in a vortex pattern that creates continuous circulation throughout the space rather than cooling only the person directly in front of the unit. For home gym rooms where multiple people train, or for practitioners who move between a spin bike and a Megaformer in different parts of the room, the 660's room-wide circulation is more effective than a directional fan at any single position. Noise is moderate at high settings, and the simple 4-speed dial is the opposite of smart-fan complexity: intentional for practitioners who want to set it and forget it.",
@@ -161,7 +161,7 @@ export default function BestPersonalFanPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Personal Fan<br /><span style={{ color: "#a98a5f" }}>for Home Gym (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

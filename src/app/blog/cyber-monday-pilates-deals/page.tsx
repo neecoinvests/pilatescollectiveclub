@@ -135,12 +135,11 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody TheraGun Relief Massage Gun",
           "badge": "Best recovery gift",
           "note": "Therabody's entry massage gun, with three speeds.",
-          "price": "$159.99",
+          "price": "$119.99",
           "sale2026": {
             "price": "$99.99",
             "pct": 38
-          },
-          "unavailable": true
+          }
         }
       ]
     },
@@ -177,7 +176,7 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best gym bag",
           "note": "A roomy tote with space for a mat, shoes and a change of clothes.",
-          "price": "$30.39",
+          "price": "$26.97",
           "sale2026": {
             "price": "$25.06",
             "pct": 34

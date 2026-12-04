@@ -70,7 +70,7 @@ const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "The firm, supportive surface matters for neck-pain practice: unstable mats cause compensatory tension. The PRO provides the stable base that allows neck and shoulder work to be done correctly.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "Used lengthwise under the spine to open the thoracic region: the primary driver of neck and upper shoulder tension in most desk workers and Pilates practitioners.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
   { name: "Trideer 9-inch Pilates Ball", description: "Placed under the head during supine exercises for gentle cervical decompression: a useful adjunct to Pilates for acute neck tension.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "For scapular stabilization and rotator cuff strengthening: the shoulder girdle work that directly reduces the compensatory neck tension common in Pilates beginners.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "For scapular stabilization and rotator cuff strengthening: the shoulder girdle work that directly reduces the compensatory neck tension common in Pilates beginners.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Posture Corrector Back Brace", description: "Worn during desk work to reinforce the scapular retraction that Pilates builds: useful during the hours between sessions.", price: "From $25", affiliateUrl: "https://www.amazon.com/s?k=posture+corrector+back+brace+adjustable&tag=pilatescollective-20" },
 ];
 
@@ -95,7 +95,7 @@ export default function PilatesForNeckPainPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Neck<br />&amp; Shoulder Pain:<br /><span style={{ color: "#a98a5f" }}>Exercises That Work</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

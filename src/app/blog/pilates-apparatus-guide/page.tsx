@@ -222,18 +222,18 @@ const apparatusData = [
 
 const PRODUCTS = [
   { name: "Byrex Pilates Prop Kit (Ring, Ball & Bands)", description: "We could not verify a standalone Balanced Body magic circle as a specific live Amazon listing. This kit bundles a ring, ball, and resistance bands: a genuine, currently-sold alternative used in mat, standing, and reformer work that teaches the lateral body connections central to the full apparatus system.", price: "$24.99", affiliateUrl: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20" },
-  { name: "Gaiam Premium Yoga Mat (6mm)", description: "Where most practitioners begin: the mat is the foundation of the Pilates system. We could not verify a Manduka mat at this price as a specific live listing; this Gaiam 6mm mat is a real, currently-sold alternative, marketed as a yoga mat but firm enough for daily Pilates practice.", price: "$39.99", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", description: "Where most practitioners begin: the mat is the foundation of the Pilates system. We could not verify a Manduka mat at this price as a specific live listing; this Gaiam 6mm mat is a real, currently-sold alternative, marketed as a yoga mat but firm enough for daily Pilates practice.", price: "$28.49", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
   { name: "Balanced Body Pilates Arc (Spine Corrector)", description: "The most accessible full apparatus piece for home studios, genuinely sold by Balanced Body on Amazon. Supports spinal extension and hip flexor lengthening: exercises impossible to replicate on the mat alone.", price: "$189.99", affiliateUrl: "https://www.amazon.com/dp/B002XVSNRG?tag=pilatescollective-20" },
-  { name: "Muezna Pilates Grip Socks (6-Pair)", description: "Essential once reformer or standing chair work is introduced: grip socks prevent foot slippage, a real safety consideration on any apparatus with a sliding or elevated surface.", price: "$7.59", affiliateUrl: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20" },
+  { name: "Muezna Pilates Grip Socks (6-Pair)", description: "Essential once reformer or standing chair work is introduced: grip socks prevent foot slippage, a real safety consideration on any apparatus with a sliding or elevated surface.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20" },
   { name: "TriggerPoint GRID 2.0 Foam Roller", description: "A real, durable foam roller (roller only, not massage balls) for the thoracic mobility and self-myofascial release work described above, used before sessions as mobilization or after for recovery.", price: "$74.99", affiliateUrl: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20" },
 ];
 
 const QUICK_PICKS = [
   { name: "Balanced Body Pilates Arc (Spine Corrector)", price: "$189.99", url: "https://www.amazon.com/dp/B002XVSNRG?tag=pilatescollective-20", note: "Balanced Body's arc for spinal extension work" },
   { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20", note: "Textured roller for release work" },
-  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$39.99", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for mat practice" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.49", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for mat practice" },
   { name: "Byrex Pilates Prop Kit (Ring, Ball & Bands)", price: "$24.99", url: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20", note: "Ring, ball and bands in one kit" },
-  { name: "Muezna Pilates Grip Socks (6-Pair)", price: "$7.59", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks" },
+  { name: "Muezna Pilates Grip Socks (6-Pair)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: Pilates Apparatus Guide (2026): Every Machine Explained", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -258,7 +258,7 @@ export default function PilatesApparatusGuidePage() {
               <span style={{ color: "#a98a5f" }}>Every Piece of Equipment Explained</span>
             </h1>
             <p style={{ fontSize: "15px", marginBottom: "32px", color: "#6f6964" }}>
-              Prices checked October 20, 2026 &middot; 12 min read
+              Prices checked December 4, 2026 &middot; 12 min read
             </p>
               <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div style={{ width: "64px", height: "1px", backgroundColor: "#ddd6cc", marginBottom: "32px" }} />

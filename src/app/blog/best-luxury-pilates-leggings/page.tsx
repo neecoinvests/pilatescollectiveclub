@@ -71,7 +71,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Sweaty Betty Power 7/8 Workout Legging",
-    price: "$134",
+    price: "$107.20",
     verdict: "Best Sculpting Legging",
     description: "Sweaty Betty's Power legging is the British brand's studio staple, and it's sold and shipped by Amazon.com directly. The fabric is super-stretchy with flattering seaming that sculpts through the seat and thigh, it's sweat-wicking and quick-drying, and it holds compression through deep flexion instead of relaxing over a class. A side pocket and a back zip pocket hold a key or a card, which none of the other leggings here offer.",
     affiliateUrl: "https://www.amazon.com/dp/B08HHTVMRX?tag=pilatescollective-20",
@@ -80,7 +80,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Year of Ours Studio Monday Full Legging",
-    price: "$120",
+    price: "$84",
     verdict: "The Benchmark",
     description: "Year of Ours has become the legging of choice in a lot of boutique studios, and the Studio Monday is its signature: a lightweight activewear jersey with real stretch, designed for low-impact work like Pilates rather than running or lifting. It's less compressive than the Power legging, which many practitioners prefer for breathing and deep flexion, and the fabric moves with you rather than holding you in. Sold by Shopbop, an Amazon company.",
     affiliateUrl: "https://www.amazon.com/dp/B0H7T8Q7XG?tag=pilatescollective-20",
@@ -89,7 +89,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging",
-    price: "$99",
+    price: "$68.79",
     verdict: "Softest Fabric",
     description: "Beyond Yoga's Spacedye is the legging people describe as the softest they own. The heathered, space-dyed fabric (87% polyester, 13% elastane) prioritizes comfort over compression, and the 5-inch high waistband gives gentle smoothing without pressure points, which makes it ideal for longer, slower mat sessions and holds. It comes in a wide, inclusive size range and dozens of colors. Sold by Zappos on Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B07663TDHG?tag=pilatescollective-20",
@@ -156,7 +156,7 @@ export default function BestLuxuryPilatesLeggingsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Luxury Pilates Leggings<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p style={{ fontSize: "17px", color: "#3a3530", lineHeight: 1.55, marginBottom: "16px" }}>

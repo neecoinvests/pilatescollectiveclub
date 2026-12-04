@@ -76,7 +76,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Hydro Flask 40oz Wide Mouth Bottle",
-    price: "$48.45",
+    price: "$37.50",
     verdict: "Best Practical Gift",
     description: "An instructor teaching back-to-back classes across a full day needs a water bottle that doesn't run out before the last session. The 40oz Hydro Flask is the right size for a professional's teaching day: large enough to cover four to five hours without a refill, double-wall vacuum insulated so water stays cold the entire time. The wide mouth takes ice easily and the flex cap is secure in any bag. A simple, premium, genuinely useful gift that requires no knowledge of their personal style or preferences.",
     affiliateUrl: "https://www.amazon.com/dp/B0G996RFY4?tag=pilatescollective-20",
@@ -189,7 +189,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Gifts for a Pilates Instructor
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

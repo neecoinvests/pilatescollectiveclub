@@ -100,7 +100,7 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag 24L",
           "badge": "Studio bag",
           "note": "A lightweight 24L nylon tote (1.3 lb) with a built-in yoga mat strap, side pockets for a water bottle, and room for a 15.6\" laptop. It is big enough for a change of clothes and shoes, so it works as a work bag on class days. Sold by BAGSMART.",
-          "price": "$30.39",
+          "price": "$26.97",
           "sale2026": {
             "price": "$25.06",
             "pct": 34

@@ -79,7 +79,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Eurzom 2-Pairs Yoga Pilates Gloves with Grips",
-    price: "$9.99",
+    price: "$11.99",
     verdict: "Best value 2-pack: two pairs for under $10",
     description: "Two pairs of yoga/Pilates grip gloves for $9.99, sold by Yaoshinegoup. Having a second pair means one can dry while you wear the other: useful if you practice several times a week.",
     affiliateUrl: "https://www.amazon.com/dp/B0DZ2CZS1J?tag=pilatescollective-20",
@@ -89,7 +89,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "MhIL Workout Gloves for Women",
-    price: "$9.99",
+    price: "$11.95",
     verdict: "Best wrist support: for Lagree and weighted work",
     description: "A breathable glove with wrist wrap support built in, sold by MhIL. The wrist wrap is a useful detail for Pilates practitioners who feel strain during plank and push-up work on the reformer box, and the breathable construction helps during sweaty Megaformer sessions.",
     affiliateUrl: "https://www.amazon.com/dp/B08R6CB2K6?tag=pilatescollective-20",
@@ -188,7 +188,7 @@ export default function BestPilatesGlovesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Gloves (2026):<br /><span style={{ color: "#a98a5f" }}>Grip Gloves for Reformer &amp; Lagree</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked November 4, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Half-finger grip glove from a dedicated Pilates and barre brand" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -241,7 +241,7 @@ export default function BestPilatesGlovesPage() {
               body="Gloves protect your hands; the surface under you and the machine you train on shape everything else. If you practice at home, a dense studio-grade mat and a budget home reformer are the two upgrades regulars say they wish they had bought sooner."
               picks={[
                 { name: "Manduka PRO Yoga Mat (6mm)", price: "$144", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "Sold by Amazon.com. The dense mat studios use: firm enough for Pilates wrist and knee work." },
-                { name: "WINDFOOT Foldable Pilates Reformer", price: "$295.99", url: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20", note: "A budget spring reformer from a newer brand: folds away after use." },
+                { name: "WINDFOOT Foldable Pilates Reformer", price: "$289.99", url: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20", note: "A budget spring reformer from a newer brand: folds away after use." },
               ]}
               guideHref="/blog/best-pilates-reformer-under-500"
               guideLabel="Compare home reformers under $500"

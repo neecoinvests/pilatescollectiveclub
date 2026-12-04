@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Haulcove EVA Foam Floor Tiles (18 pc)",
-    price: "$22.99",
+    price: "$25.99",
     verdict: "Best budget starter set",
     description:
       "The Haulcove set is the cheapest way onto this list and the obvious starting point if you're flooring a single corner rather than a whole room. Eighteen interlocking EVA foam tiles from Haulcove US give you a practical practice area for mat work without committing to a full-room budget. Because the tiles interlock, you can buy a second pack later and extend the coverage as the space you've given over to practice grows, rather than needing to plan the whole room out from day one.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Nazhura Home Gym Mat (12-pack, 48 sq ft)",
-    price: "$45.95",
+    price: "$39.95",
     verdict: "Best for mid-size rooms",
     description:
       "The Nazhura set sits between the small starter packs and the full-room ProsourceFit option. Twelve interlocking tiles from seller PEARSONS1979 cover 48 square feet, which is a sensible amount for a mid-size room without paying for far more coverage than you need. It's the pick for anyone who has measured their space and landed somewhere between 'one corner' and 'the whole room.'",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "AIRHOP Exercise Equipment Mats (48 sq ft, rubber top)",
-    price: "$119.99",
+    price: "$99.98",
     verdict: "Best heavier-duty option",
     description:
       "AIRHOP's mats cover the same 48 square feet as the Nazhura set but are built differently: a rubber top over the tile rather than plain EVA foam. That construction is the reason to choose this over the cheaper foam-only options: a rubber surface resists compression and denting under sustained or concentrated weight far better than foam alone, which matters if a reformer or other apparatus is going to sit in the room. The higher price reflects that heavier-duty build rather than extra square footage, so this is the pick when durability under equipment matters more than covering the largest possible area for the least money.",
@@ -151,7 +151,7 @@ export default function BestFlooringForHomePilatesStudioPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Flooring for a<br /><span style={{ color: "#a98a5f" }}>Home Pilates Studio</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

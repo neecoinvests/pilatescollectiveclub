@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Essentials Thick Yoga Mat 10mm",
-    price: "$24.98",
+    price: "$24.20",
     verdict: "Best mat for arthritic joints",
     description:
       "A 10mm mat is the most important equipment upgrade for practitioners with arthritis. Standard 4-6mm mats provide insufficient cushioning for kneeling, quadruped (hands and knees), and seated exercises that place direct pressure on arthritic knees, wrists, and hips. The Gaiam Essentials 10mm mat provides enough cushioning to meaningfully reduce discomfort in these positions without creating the instability that very thick foam can cause. The non-slip surface handles perspiration, and the mat is light enough to carry to class without adding physical strain. For practitioners with significant knee or wrist arthritis, a 10mm mat is often the single change that makes floor-based Pilates consistently accessible.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Copper Fit Freedom Knee Compression Sleeve",
-    price: "$11.39",
+    price: "$9.88",
     verdict: "Best knee support for Pilates",
     description:
       "A knee compression sleeve worn during Pilates provides warmth, proprioceptive support, and mild compression that can reduce pain and improve joint awareness for practitioners with knee osteoarthritis or inflammatory arthritis. The warmth effect is particularly relevant in studio environments where lying on a cool reformer can stiffen arthritic joints mid-session. Copper Compression's sleeve design is low-profile enough to wear under standard Pilates leggings without bulk, and the graduated compression maintains position through a full class without sliding down. The sleeve is most effective as a complement to appropriate exercise modification, not as a substitute for informing an instructor about joint limitations.",
@@ -139,7 +139,7 @@ export default function PilatesForArthritisPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Arthritis:<br /><span style={{ color: "#a98a5f" }}>Benefits, Safe Exercises & Modifications</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

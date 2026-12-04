@@ -189,9 +189,9 @@ const FAQS = [
 
 const QUICK_PICKS = [
   { name: "Merrithew At Home SPX Reformer Package", price: "$3,349.00", url: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20", note: "Merrithew's home package, sold by Amazon.com" },
-  { name: "AeroPilates 287 Reformer", price: "$349.99", url: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20", note: "The established-brand budget reformer" },
+  { name: "AeroPilates 287 Reformer", price: "$356.99", url: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20", note: "The established-brand budget reformer" },
   { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20", note: "Textured roller for release work" },
-  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$39.99", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for the mat corner" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.49", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for the mat corner" },
   { name: "Byrex Pilates Prop Kit (Ring, Ball, Bands & Sliders)", price: "$24.99", url: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20", note: "Small props in one kit" },
 ];
 
@@ -735,7 +735,7 @@ export default function HomePilatesStudioSetupPage() {
                       <p style={{ fontSize: "15px", color: "#3a3530", lineHeight: 1.6, marginBottom: "12px" }}>A Gaiam Premium 6mm mat: marketed as a yoga mat, but a firm, non-slip 6mm mat works well for daily Pilates practice.</p>
                     </div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                      <span style={{ fontSize: "15px", fontWeight: 600, color: "#0a0a0a" }}>$39.99</span>
+                      <span style={{ fontSize: "15px", fontWeight: 600, color: "#0a0a0a" }}>$28.49</span>
                       <span style={{ fontSize: "12.5px", fontWeight: 600, color: "#c5a882" }}>Shop →</span>
                     </div>
                   </div>

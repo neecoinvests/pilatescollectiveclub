@@ -52,7 +52,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging",
-    price: "$99",
+    price: "$68.79",
     verdict: "Most Luxurious Leggings",
     description: "Ask a room of reformer regulars which leggings they reach for first and Beyond Yoga's Spacedye comes up again and again. The heathered space-dyed fabric is exceptionally soft, with enough stretch for full-range work on the carriage, and the 5-inch high waistband gives gentle, smoothing compression without digging in during roll-ups. They come in a wide, inclusive size range and a long list of colors, which makes them an easy gift to get right. Sold by Zappos on Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B07663TDHG?tag=pilatescollective-20",
@@ -166,7 +166,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Luxury Pilates Gifts
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

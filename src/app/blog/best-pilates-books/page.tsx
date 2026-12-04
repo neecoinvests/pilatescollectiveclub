@@ -38,7 +38,7 @@ const BOOKS = [
   {
     rank: "01",
     name: "Return to Life Through Contrology Joseph H. Pilates",
-    price: "$17.90",
+    price: "$17.95",
     tag: "The Original",
     description:
       "Written by Joseph Pilates himself in 1945, this is the foundational text of the entire method. It contains the complete original mat repertoire, 34 exercises photographed and described in Pilates' own words, alongside his philosophy of health, breathing, and the relationship between mind and body. Every serious practitioner should read it at least once. The exercises are harder than they look; the philosophy is more modern than you'd expect from an 80-year-old text.",
@@ -71,7 +71,7 @@ const BOOKS = [
   {
     rank: "04",
     name: "The Pilates Bible Lynne Robinson",
-    price: "$26.48",
+    price: "$31.99",
     tag: "Best Reference",
     description:
       "A comprehensive, well-photographed reference covering the full breadth of the Pilates method: mat, reformer, Cadillac, chair, and barrel. Robinson's approach is more contemporary than Siler's but rooted in classical principles, and the book's format makes it genuinely useful as an ongoing reference rather than a one-time read. The sections on modifications for injury and pregnancy are particularly strong. The most complete single-volume Pilates reference available.",
@@ -165,8 +165,8 @@ const jsonLd = {
 };
 
 const QUICK_PICKS = [
-  { name: "Return to Life Through Contrology", price: "$17.90", url: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20", note: "Joseph Pilates' own 1945 text" },
-  { name: "The Pilates Bible", price: "$26.48", url: "https://www.amazon.com/dp/0857836706?tag=pilatescollective-20", note: "The most comprehensive single guide" },
+  { name: "Return to Life Through Contrology", price: "$17.95", url: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20", note: "Joseph Pilates' own 1945 text" },
+  { name: "The Pilates Bible", price: "$31.99", url: "https://www.amazon.com/dp/0857836706?tag=pilatescollective-20", note: "The most comprehensive single guide" },
   { name: "The Pilates Body", price: "$17.53", url: "https://www.amazon.com/dp/0593980441?tag=pilatescollective-20", note: "The classic at-home guide, revised" },
   { name: "Pilates Anatomy", price: "$17.81", url: "https://www.amazon.com/dp/1492567701?tag=pilatescollective-20", note: "Anatomy behind each exercise" },
 ];
@@ -190,7 +190,7 @@ export default function BestPilatesBooksPage() {
           title={<>Best Pilates Books<br /><span style={{ color: "#0a0a0a" }}>(2026): Every Level</span></>}
           date="Updated May 2026"
           readTime="8 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

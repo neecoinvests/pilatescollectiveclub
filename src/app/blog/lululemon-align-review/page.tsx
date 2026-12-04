@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Lululemon Align High-Rise Pant 28\"",
-    price: "$104.00",
+    price: "$98.00",
     verdict: "The flagship, and the right choice for most",
     description:
       "The 28-inch Align Pant is the most purchased piece of activewear in the history of studio Pilates, and it earns that position. Nulu fabric, Lululemon's proprietary blend, is lighter and softer than any comparable legging at any price point, creating a sensation of wearing almost nothing during practice. This is not a marketing claim: practitioners who transition to the Align from other premium leggings consistently describe the same experience. For Pilates specifically, the absence of fabric resistance through hip flexion, spinal rotation, and articulation exercises is a genuine performance advantage. The waistband is wide, flat, and non-rolling. The fabric is completely opaque through every movement in the Pilates repertoire. At $98–$128, it is expensive, but it lasts through years of consistent studio practice with proper care.",
@@ -140,7 +140,7 @@ export default function LululemonAlignReviewPage() {
             <h1 className="mb-6 r-d r-h1">
               Lululemon Align Review<br /><span style={{ color: "#a98a5f" }}>(2026): Worth It for Pilates?</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

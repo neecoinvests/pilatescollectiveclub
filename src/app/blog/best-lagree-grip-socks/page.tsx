@@ -126,10 +126,10 @@ const PRODUCTS = [
   {
     rank: "10",
     name: "Gaiam Grippy Studio Yoga Socks",
-    price: "$9.49",
+    price: "$9.99",
     verdict: "Best open-toe budget option",
     description:
-      "If you have a trial class booked tomorrow and want to avoid paying studio-reception prices, Gaiam is the cheap, widely available fallback. It is a yoga sock first, not a Lagree-specific design, and the open-toe style has the same pros and cons as the Tucketts pair above: cooler and more toe contact, less coverage. At $9.49 (sold by Amazon.com at the time we checked) it is a reasonable way to find out whether you enjoy Lagree before you spend more. If you keep going, upgrade to a pair you choose deliberately for the sole pattern and fit.",
+      "If you have a trial class booked tomorrow and want to avoid paying studio-reception prices, Gaiam is the cheap, widely available fallback. It is a yoga sock first, not a Lagree-specific design, and the open-toe style has the same pros and cons as the Tucketts pair above: cooler and more toe contact, less coverage. At $9.99 (sold by Amazon.com at the time we checked) it is a reasonable way to find out whether you enjoy Lagree before you spend more. If you keep going, upgrade to a pair you choose deliberately for the sole pattern and fit.",
     affiliateUrl: "https://www.amazon.com/dp/B079VX3FBG?tag=pilatescollective-20",
     tag: "Budget Open-Toe",
   },
@@ -210,7 +210,7 @@ export default function BestLagreeGripSocksPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Socks<br /><span style={{ color: "#a98a5f" }}>The Best Grip Socks for Lagree (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked November 16, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -4,8 +4,8 @@ import EquipmentGuide, { type EquipmentGuideProps, type GuideItem } from "@/comp
 const SLUG = "best-lagree-workout-sets";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-retail-activewear.png";
-const CHECKED = "October 20, 2026";
-const CHECKED_ISO = "2026-10-20";
+const CHECKED = "December 4, 2026";
+const CHECKED_ISO = "2026-12-04";
 const TITLE = "Best Lagree Workout Sets (2026): 5 Matching Outfits";
 const DESCRIPTION = "Matching legging and bra sets for Lagree: Beyond Yoga, Varley, Sweaty Betty, CRZ YOGA and SUUKSESS, with set prices from $39.95 to $183.96 on Amazon.";
 
@@ -13,13 +13,13 @@ const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescoll
 
 const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
   beyondLegging: {
-    id: "beyond-yoga-spacedye-caught-in-the-midi", name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging", brand: "Beyond Yoga", price: "$99.00", url: amz("B07663TDHG"),
+    id: "beyond-yoga-spacedye-caught-in-the-midi", name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging", brand: "Beyond Yoga", price: "$68.79", url: amz("B07663TDHG"),
     availability: "in-stock", soldBy: "Zappos",
     specs: ["Spacedye fabric: 87% polyester, 13% elastane", "5\" high waistband", "28\" midi inseam", "No outseam", "Machine washable"],
     body: "Beyond Yoga's best-known legging, in its signature soft Spacedye fabric. The high waistband stays put through planks and lunges, and there is no outside seam to rub on the carriage.",
   },
   beyondBra: {
-    id: "beyond-yoga-spacedye-lift-your-spirits-bra", name: "Beyond Yoga Spacedye Lift Your Spirits Bra", brand: "Beyond Yoga", price: "$68.00", url: amz("B07HRVHSST"),
+    id: "beyond-yoga-spacedye-lift-your-spirits-bra", name: "Beyond Yoga Spacedye Lift Your Spirits Bra", brand: "Beyond Yoga", price: "$48.60", url: amz("B07HRVHSST"),
     availability: "in-stock", soldBy: "Grivet Outdoors",
     specs: ["Spacedye fabric: 87% polyester, 13% elastane", "Medium support", "Removable pads", "4-way stretch", "Contouring seams"],
     body: "The matching bra in the same Spacedye fabric, with medium support and removable pads. Choose the same color as the legging for a true set.",
@@ -37,13 +37,13 @@ const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
     body: "The FreeSoft bra that matches the legging: soft but compressive, with removable cups. Stock was low in some sizes when we checked.",
   },
   sbLegging: {
-    id: "sweaty-betty-power-7-8-legging", name: "Sweaty Betty Power 7/8 Workout Leggings", brand: "Sweaty Betty", price: "$134.00", url: amz("B08HHTVMRX"),
+    id: "sweaty-betty-power-7-8-legging", name: "Sweaty Betty Power 7/8 Workout Leggings", brand: "Sweaty Betty", price: "$107.20", url: amz("B08HHTVMRX"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Sweat-wicking, quick-drying fabric", "Sculpting seams", "Side pocket and back zip pocket", "24\" inseam"],
     body: "Sweaty Betty's multi-sport legging is sweat-wicking and quick-drying, which matters in a class as sweaty as Lagree. The back zip pocket holds a key or card.",
   },
   sbBra: {
-    id: "sweaty-betty-power-medium-bra", name: "Sweaty Betty Power Medium Racer Back Sports Bra", brand: "Sweaty Betty", price: "$26.10", url: amz("B0BW197M92"),
+    id: "sweaty-betty-power-medium-bra", name: "Sweaty Betty Power Medium Racer Back Sports Bra", brand: "Sweaty Betty", price: "$29.16", url: amz("B0BW197M92"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Medium support", "Stretchy, sweat-wicking, quick-drying", "Scoop neck", "Looped back with adjustable T-bar strap"],
     body: "Sweaty Betty's bestselling Power Bra, with an adjustable strap. Sold and shipped by Amazon.com; colors and prices vary by size.",
@@ -104,9 +104,9 @@ const GUIDE: EquipmentGuideProps = {
       heading: "The five sets compared",
       columns: ["Set", "Legging", "Bra", "Set price"],
       rows: [
-        ["Beyond Yoga Spacedye", "$99.00", "$68.00", "$167.00"],
+        ["Beyond Yoga Spacedye", "$68.79", "$48.60", "$167.00"],
         ["Varley FreeSoft", "$98.00", "$72.00", "$170.00"],
-        ["Sweaty Betty Power", "$134.00", "$26.10", "$183.96"],
+        ["Sweaty Betty Power", "$107.20", "$29.16", "$183.96"],
         ["CRZ YOGA Butterluxe", "$32.00", "$28.00", "$60.00"],
         ["SUUKSESS two-piece", "Included", "Built-in-bra tank", "$39.95"],
       ],
@@ -160,7 +160,7 @@ const GUIDE: EquipmentGuideProps = {
   faqs: [
     { q: "What should I wear to Lagree?", a: "Fitted, sweat-wicking clothing: a high-waisted 7/8 legging, a supportive bra or fitted top, and grip socks. Loose clothing can catch on the springs and carriage." },
     { q: "Are matching sets good for Lagree?", a: "Yes. A legging and bra from the same line usually share a fabric and waistband design, so the set stays in place together and feels consistent against the carriage." },
-    { q: "What is the best Lagree workout set?", a: `Our top pick is the Beyond Yoga Spacedye set ($99 legging and $68 bra on ${CHECKED}). For the sweatiest classes, Sweaty Betty's sweat-wicking Power set; on a budget, CRZ YOGA Butterluxe for $60.` },
+    { q: "What is the best Lagree workout set?", a: `Our top pick is the Beyond Yoga Spacedye set ($68.79 legging and $48.60 bra on ${CHECKED}). For the sweatiest classes, Sweaty Betty's sweat-wicking Power set; on a budget, CRZ YOGA Butterluxe for $60.` },
     { q: "Should I wear shorts or leggings to Lagree?", a: "Either works. Leggings protect your knees and skin on the carriage during kneeling work; shorts are cooler. See our guide to Lagree shorts." },
   ],
   related: [

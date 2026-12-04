@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: 3,
     name: "Under Armour Men's Tech Mesh Shorts",
-    price: "$24.99",
+    price: "$19.80",
     verdict: "Best mid-price men's short",
     description: "Sold and shipped by Amazon.com, this is an easy, reliable buy from an established athletic brand at well under half the price of the premium picks. It is a general training short rather than a Pilates-specific cut, so check the fit before class: you want it close enough that it does not ride up or catch on the footbar during carriage work. A sensible choice if you are trying a few classes before committing to studio-specific kit.",
     affiliateUrl: "https://www.amazon.com/dp/B07D17QDRM?tag=pilatescollective-20",
@@ -64,7 +64,7 @@ const PRODUCTS = [
   {
     rank: 4,
     name: "Under Armour Men's HeatGear Armour Leggings",
-    price: "$28.25",
+    price: "$25.93",
     verdict: "Best men's compression tights for reformer",
     description: "Compression tights are the right choice for many men's Pilates practice: they allow instructors to see your leg and hip alignment clearly, they do not shift or bunch on the reformer carriage, and they give proprioceptive feedback that helps with precision footwork. HeatGear is Under Armour's established compression line, and this listing is sold by Amazon.com. Wear them alone or under shorts if you prefer extra coverage.",
     affiliateUrl: "https://www.amazon.com/dp/B0874W7Z7R?tag=pilatescollective-20",
@@ -164,7 +164,7 @@ export default function BestPilatesClothesForMenPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Clothes<br /><span style={{ color: "#a98a5f" }}>for Men (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

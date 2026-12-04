@@ -77,10 +77,10 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Gaiam Grippy Studio Yoga Socks",
-    price: "$9.49",
+    price: "$9.99",
     verdict: "Established brand, open-toe, non-slip: our budget pick",
     description:
-      "Sold by Amazon.com, the Gaiam Grippy Studio Yoga Socks come from an established brand with a long track record in yoga and Pilates accessories. They're an open-toe style with a non-slip sole, which makes them a solid all-rounder for studio reformer classes or home mat work. At $9.49, they sit at a reasonable price for a single pair from a recognizable name.",
+      "Sold by Amazon.com, the Gaiam Grippy Studio Yoga Socks come from an established brand with a long track record in yoga and Pilates accessories. They're an open-toe style with a non-slip sole, which makes them a solid all-rounder for studio reformer classes or home mat work. At $9.99, they sit at a reasonable price for a single pair from a recognizable name.",
     affiliateUrl: "https://www.amazon.com/dp/B079VX3FBG?tag=pilatescollective-20",
     tag: "Best Budget",
   },
@@ -171,7 +171,7 @@ const jsonLd = {
     {
       "@type": "Question",
       "name": "What's the best overall grip sock for Pilates?",
-      "acceptedAnswer": { "@type": "Answer", "text": "The toesox Low Rise Grip Socks 2-Pack (Full Toe, $30.00) are our top overall pick, from the original studio grip-sock brand. For a premium slouch style, the TAVI Stacy Slouch 2-Pack ($40.00) is our premium pick. On a budget, the Gaiam Grippy Studio Yoga Socks ($9.49) or the Muezna 6-pair pack ($7.99) are the value options." }
+      "acceptedAnswer": { "@type": "Answer", "text": "The toesox Low Rise Grip Socks 2-Pack (Full Toe, $30.00) are our top overall pick, from the original studio grip-sock brand. For a premium slouch style, the TAVI Stacy Slouch 2-Pack ($40.00) is our premium pick. On a budget, the Gaiam Grippy Studio Yoga Socks ($9.99) or the Muezna 6-pair pack ($7.99) are the value options." }
     },
     {
       "@type": "Question",
@@ -199,7 +199,7 @@ export default function BestGripSocksPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Grip Socks<br /><span style={{ color: "#a98a5f" }}>(2026): 6 Verified Picks</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked November 16, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Full-toe 2-pack from the original studio grip-sock brand" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -324,7 +324,7 @@ export default function BestGripSocksPage() {
                 {[
                   { q: "Do I need grip socks for Pilates?", a: "For studio reformer classes, yes: most studios require them for hygiene and safety reasons. For home mat practice, they're optional, but many practitioners find they genuinely improve balance and foot connection during standing and mat exercises." },
                   { q: "Can I use yoga socks for Pilates?", a: "Yoga grip socks often have a dot pattern only at the ball of the foot, which can be insufficient for reformer footwork where the heel also needs grip on the footbar. As a general rule, look for full sole coverage for reformer classes." },
-                  { q: "What's the best overall grip sock for Pilates?", a: "The toesox Low Rise Grip Socks 2-Pack (Full Toe, $30.00) are our top overall pick, from the original studio grip-sock brand. For a premium slouch style, the TAVI Stacy Slouch 2-Pack ($40.00) is our premium pick. On a budget, the Gaiam Grippy Studio Yoga Socks ($9.49) or the Muezna 6-pair pack ($7.99) are the value options." },
+                  { q: "What's the best overall grip sock for Pilates?", a: "The toesox Low Rise Grip Socks 2-Pack (Full Toe, $30.00) are our top overall pick, from the original studio grip-sock brand. For a premium slouch style, the TAVI Stacy Slouch 2-Pack ($40.00) is our premium pick. On a budget, the Gaiam Grippy Studio Yoga Socks ($9.99) or the Muezna 6-pair pack ($7.99) are the value options." },
                   { q: "How many pairs do I need?", a: "Two pairs minimum as a general rule. If you practice three or more times per week, three or more pairs means you'll always have a fresh, dry pair available without rushing laundry." },
                 ].map((item) => (
                   <div key={item.q} className="rounded-2xl p-6" style={{ backgroundColor: "#ede9e3" }}>

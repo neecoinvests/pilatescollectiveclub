@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Best Pilates Reformer for Small Spaces (2026): 7 Picks",
-  description: "The best Pilates reformers for small spaces: seven foldable and compact Amazon picks, from a $295.99 budget machine to established-brand studio models.",
+  description: "The best Pilates reformers for small spaces: seven foldable and compact Amazon picks, from a $289.99 budget machine to established-brand studio models.",
   keywords: ["best pilates reformer for small spaces", "compact pilates reformer 2026", "small space reformer pilates", "foldable reformer small apartment", "best folding pilates reformer", "pilates reformer small room", "portable pilates reformer", "pilates reformer apartment", "budget folding reformer"],
   openGraph: {
     title: "Best Pilates Reformers for Small Spaces (2026): 7 Compact Picks",
@@ -35,20 +35,20 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board",
-    price: "$295.99",
+    price: "$289.99",
     verdict: "Cheapest genuinely foldable option, smallest stored footprint",
     description:
-      "The live Amazon catalog includes a real tier of budget, generic-brand full reformers. WINDFOOT is one of the two lowest-priced of them and, for a genuinely small space, arguably the most relevant: a real, live, currently-sold Amazon listing at $295.99, sold by YIWU MUZHU, describing a genuine carriage-and-rail spring reformer that's pre-assembled roughly 90% out of the box (a 5–10 minute setup), with a padded rebounder for cardio and a non-slip leather surface, and folds for storage. It's a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support, but for a small apartment on a tight budget, it's a real reformer that actually folds away.",
+      "The live Amazon catalog includes a real tier of budget, generic-brand full reformers. WINDFOOT is one of the two lowest-priced of them and, for a genuinely small space, arguably the most relevant: a real, live, currently-sold Amazon listing at $289.99, sold by YIWU MUZHU, describing a genuine carriage-and-rail spring reformer that's pre-assembled roughly 90% out of the box (a 5–10 minute setup), with a padded rebounder for cardio and a non-slip leather surface, and folds for storage. It's a generic brand with no established track record, no instructor certification recognition, and unclear long-term durability or warranty support, but for a small apartment on a tight budget, it's a real reformer that actually folds away.",
     affiliateUrl: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20",
     tag: "Best Budget Fold",
   },
   {
     rank: "02",
     name: "DWKWE Gray Metal Frame Foldable Reformer, 88\"",
-    price: "$284.99",
+    price: "$299.99",
     verdict: "Dual resistance, genuinely folds, reinforced frame",
     description:
-      "DWKWE's 88\" reformer, sold by Jun's Wonderful Store, is another real, live Amazon listing in the same budget-generic-brand tier as WINDFOOT, at $284.99. The listing describes a height-adjustable footbar, dual spring-and-latex resistance, a jump board and headrest included, a reinforced metal frame, and a design that folds for storage: a genuine space-saving option for a small room. As with WINDFOOT, this is a generic brand without an established track record; treat durability and warranty support as unverified beyond the listing, and check current owner reviews before ordering.",
+      "DWKWE's 88\" reformer, sold by Jun's Wonderful Store, is another real, live Amazon listing in the same budget-generic-brand tier as WINDFOOT, at $299.99. The listing describes a height-adjustable footbar, dual spring-and-latex resistance, a jump board and headrest included, a reinforced metal frame, and a design that folds for storage: a genuine space-saving option for a small room. As with WINDFOOT, this is a generic brand without an established track record; treat durability and warranty support as unverified beyond the listing, and check current owner reviews before ordering.",
     affiliateUrl: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20",
     tag: "Best Dual Resistance",
   },
@@ -85,7 +85,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "AeroPilates 701 Premier Reformer",
-    price: "$555.99",
+    price: "$550.99",
     verdict: "Best budget mid-tier compact option",
     description:
       "The AeroPilates 701 Premier sits below the Pro XP 557 in price while using the same elastic cord resistance approach rather than coil springs. We could not verify specific claims about carriage length, folding mechanism, or footbar adjustability for this exact listing beyond what the current Amazon page shows. It's a reasonable option for a practitioner prioritizing a lower price and a genuinely space-conscious machine over spring feel.",
@@ -95,7 +95,7 @@ const PRODUCTS = [
   {
     rank: "07",
     name: "AeroPilates 287 Reformer",
-    price: "$349.99",
+    price: "$356.99",
     verdict: "Most affordable entry-level option",
     description:
       "The AeroPilates 287 is the lowest-priced reformer in this guide and a reasonable starting point for a practitioner in a genuinely small space who wants to try reformer Pilates before a larger investment. It uses elastic cord resistance, and the resistance range is suitable for beginners and maintenance practice, though it will feel limiting as proficiency develops. We could not verify specific carriage length or fold behavior for this listing: check the current Amazon page for those details.",
@@ -110,7 +110,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "headline": "Best Pilates Reformers for Small Spaces (2026): 7 Compact Picks",
-      "description": "The best compact Pilates reformers for small spaces and apartments: seven real, verified Amazon listings, foldable, portable, and short-footprint options, from $295.99 to established-brand studio-grade machines.",
+      "description": "The best compact Pilates reformers for small spaces and apartments: seven real, verified Amazon listings, foldable, portable, and short-footprint options, from $289.99 to established-brand studio-grade machines.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-reformer-for-small-spaces",
       "datePublished": "2026-05-21",
       "dateModified": "2026-10-20",
@@ -172,7 +172,7 @@ export default function BestPilatesReformerSmallSpacesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>for Small Spaces (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

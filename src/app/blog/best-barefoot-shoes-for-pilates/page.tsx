@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "MIFAWA Barefoot Shoes",
-    price: "$26.35",
+    price: "$23.58",
     verdict: "Best overall barefoot shoe for Pilates practitioners",
     description:
       "The MIFAWA is a zero-drop, wide-toe-box shoe built as a cross-trainer, which makes it the most versatile pick on this list for a Pilates practitioner: the flat, level sole and roomy forefoot let the toes splay the way reformer footwork trains, and the cross-trainer construction means it holds up to gym and everyday wear rather than being a delicate, single-purpose shoe. At this price it is an easy first pair to try without deciding whether barefoot footwear is a long-term commitment, and if it suits you, it is sturdy enough to become a daily shoe rather than a trial you outgrow in a month.",
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "ELETON Barefoot Shoes",
-    price: "$20.21",
+    price: "$22.99",
     verdict: "Best for hiking, water use, and outdoor versatility",
     description:
       "The ELETON pairs a wide toe box and zero drop with a build meant for hiking and water use, which makes it the pick for anyone who wants the same foot mechanics they train in class to carry over to trail walks, beach days, or anything that gets the shoe wet. Where the MIFAWA reads as a general cross-trainer, the ELETON is aimed more specifically at outdoor and water conditions, so it suits Pilates practitioners who are also active hikers or swimmers and want one barefoot shoe that covers both the gym and the outdoors.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "WHITIN Cross Training Minimalist Shoes",
-    price: "$40.84",
+    price: "$42.99",
     verdict: "Best from an established minimalist-shoe brand",
     description:
       "WHITIN is a name that has been in the minimalist-shoe category longer than most of the newer entrants on this list, and this cross-training model delivers the barefoot feel the brand is known for in a shoe built for general gym use. It costs more than the other options here, but for practitioners who want a barefoot shoe from a brand with a track record specifically in this category, rather than a newer or more generalist maker, it is the safer bet.",
@@ -152,7 +152,7 @@ export default function BestBarefootShoesForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Barefoot Shoes<br /><span style={{ color: "#a98a5f" }}>for Pilates Practitioners</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

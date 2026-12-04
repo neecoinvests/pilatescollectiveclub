@@ -62,7 +62,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "THERABAND Professional Latex Resistance Band Set (7-Pack)",
-    price: "$19.47",
+    price: "$19.80",
     verdict: "Best Professional Resistance Bands",
     description: "THERABAND is the band physiotherapists and clinical Pilates teachers actually use, and its color-coded system is the one most rehab programs are written around. This professional set gives you seven 6-foot bands in seven progressive resistance levels, which covers everything from shoulder rehab to leg work in the mat repertoire. Natural latex gives smooth, progressive tension (choose THERABAND's non-latex bands if you have a latex allergy). It's the least expensive item on this list and one of the most useful.",
     affiliateUrl: "https://www.amazon.com/dp/B07RF9FYM6?tag=pilatescollective-20",
@@ -156,7 +156,7 @@ export default function BestLuxuryPilatesAccessoriesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Luxury Pilates Accessories<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p style={{ fontSize: "17px", color: "#3a3530", lineHeight: 1.55, marginBottom: "16px" }}>

@@ -89,7 +89,7 @@ const BASICS: Pick[] = [
     badge: "Best Bath Soak",
     shortName: "Epsom salt",
     name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)",
-    price: "$5.87",
+    price: "$5.89",
     url: amz("B0092MG5JW"),
     description:
       "Magnesium sulfate scented with eucalyptus and spearmint essential oils. To be honest about it, evidence that magnesium absorbs through skin in any useful amount is weak. The 20-minute warm bath is the part that feels good, and the scent makes it a ritual. At under $6, that is fine. Sold by Amazon.com.",
@@ -99,7 +99,7 @@ const BASICS: Pick[] = [
     badge: "Best Compression Socks",
     shortName: "Compression socks",
     name: "FITRELL Compression Socks 20–30 mmHg (3 Pairs)",
-    price: "$12.99",
+    price: "$14.99",
     url: amz("B07VWT4XRG"),
     description:
       "Three pairs of knee-high, graduated compression socks with moisture-wicking fabric. Many people like how they feel on calves after heavy leg days, though research on compression for recovery is mixed. Size by calf circumference: this listing is S/M, which fits a 9–15 inch calf. If you have a circulation condition, ask your doctor before using 20–30 mmHg compression.",
@@ -112,7 +112,7 @@ const GUNS: Pick[] = [
     badge: "Best Budget Massage Gun",
     shortName: "Budget massage gun",
     name: "RENPHO Active Massage Gun",
-    price: "$79.98",
+    price: "$69.98",
     url: amz("B0F29VM2KV"),
     description:
       "A metal-bodied massage gun with a brushless motor, five speeds from 1,800 to 3,200 RPM and USB-C charging, per the listing. It covers the basics of a premium gun for a fraction of the price. Sold by Renpho Wellness.",
@@ -122,7 +122,7 @@ const GUNS: Pick[] = [
     badge: "Best Value",
     shortName: "Travel massage gun",
     name: "Hyperice Hypervolt Go 3",
-    price: "$149.00",
+    price: "$129.00",
     url: amz("B0G82W9ZZK"),
     description:
       "A 1.6 lb travel gun with 5 speeds, flat and wedge heads, up to 4 hours of battery and USB-C charging, in a carry case. It is light and quiet enough to use in the studio changing room right after class. Sold by Hyperice.",
@@ -132,7 +132,7 @@ const GUNS: Pick[] = [
     badge: "Best Premium",
     shortName: "Premium massage gun",
     name: "TheraGun Mini (3rd Gen)",
-    price: "$219.99",
+    price: "$154.99",
     url: amz("B0DV7JN7ZD"),
     description:
       "Three attachments, one-button control with three speeds, and Bluetooth for guided routines in the Therabody app. Compact enough for a gym bag, with the brand most physical therapists' clients already know. Sold by TheraGun.",
@@ -144,7 +144,7 @@ const SPLURGE: Pick = {
   badge: "The Splurge",
   shortName: "Compression boots",
   name: "Hyperice Normatec 3 Legs (Standard)",
-  price: "$899.00",
+  price: "$799.00",
   url: amz("B0B72QBWHC"),
   description:
     "Dynamic air compression boots with 7 levels, 5 overlapping zones and ZoneBoost targeting. They are a luxury: they feel excellent after a hard leg day, and they make sense if you train Lagree five or more times a week. They are not essential for anyone. Choose the size carefully; this listing is Standard. Sold by Hyperice.",
@@ -280,12 +280,12 @@ function Divider({ label }: { label: string }) {
 }
 
 const QUICK_PICKS = [
-  { name: "Hyperice Hypervolt Go 3", price: "$149.00", url: "https://www.amazon.com/dp/B0G82W9ZZK?tag=pilatescollective-20", note: "Compact massage gun from Hyperice" },
-  { name: "TheraGun Mini (3rd Gen)", price: "$219.99", url: "https://www.amazon.com/dp/B0DV7JN7ZD?tag=pilatescollective-20", note: "Therabody's mini massage gun" },
+  { name: "Hyperice Hypervolt Go 3", price: "$129.00", url: "https://www.amazon.com/dp/B0G82W9ZZK?tag=pilatescollective-20", note: "Compact massage gun from Hyperice" },
+  { name: "TheraGun Mini (3rd Gen)", price: "$154.99", url: "https://www.amazon.com/dp/B0DV7JN7ZD?tag=pilatescollective-20", note: "Therabody's mini massage gun" },
   { name: "TriggerPoint GRID Foam Roller (13\")", price: "$28.96", url: "https://www.amazon.com/dp/B00BIBMB70?tag=pilatescollective-20", note: "Textured foam roller for legs and back" },
-  { name: "Hyperice Normatec 3 Legs (Standard)", price: "$899.00", url: "https://www.amazon.com/dp/B0B72QBWHC?tag=pilatescollective-20", note: "Compression boots for serious recovery" },
+  { name: "Hyperice Normatec 3 Legs (Standard)", price: "$799.00", url: "https://www.amazon.com/dp/B0B72QBWHC?tag=pilatescollective-20", note: "Compression boots for serious recovery" },
   { name: "Kieba Massage Lacrosse Balls (Set of 2)", price: "$7.99", url: "https://www.amazon.com/dp/B017V7UKW2?tag=pilatescollective-20", note: "Lacrosse balls for glutes and feet" },
-  { name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)", price: "$5.87", url: "https://www.amazon.com/dp/B0092MG5JW?tag=pilatescollective-20", note: "Epsom salt soak after class" },
+  { name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)", price: "$5.89", url: "https://www.amazon.com/dp/B0092MG5JW?tag=pilatescollective-20", note: "Epsom salt soak after class" },
 ];
 
 export default function LagreeRecoveryPage() {
@@ -304,7 +304,7 @@ export default function LagreeRecoveryPage() {
             <h1 className="mb-6 r-d r-h1">
               Sore After Lagree?<br /><span style={{ color: "#a98a5f" }}>What Helps, and the Gear Worth Buying</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

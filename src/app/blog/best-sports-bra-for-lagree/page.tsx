@@ -37,7 +37,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Under Armour Women's Infinity 2 High Impact Sports Bra",
-    price: "$48.66",
+    price: "$60.00",
     verdict: "Best high support: jump and lunge work",
     description:
       "If your studio programs jumping lunges, rebounder intervals or fast cardio blocks, start here. This is a bra Under Armour sells specifically as high impact, which is the support tier you want when the class stops being slow and controlled. Lagree is mostly slow tempo with long time under tension, but the moments that are not (a burst of jumps off the platform, a run of fast lunges) are exactly where an under-supportive bra becomes the only thing you can think about. It is sold and shipped by Amazon.com, which keeps returns simple if the band size is off. Before you commit, do the one check that matters for Lagree: lie back on the floor or a bench in it and see whether anything on the back presses into your spine, because a large share of the repertoire is performed supine on a firm carriage. If you only buy one supportive bra for Lagree, this is the one we would point most people to.",
@@ -167,7 +167,7 @@ export default function BestSportsBraForLagreePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Sports Bras<br /><span style={{ color: "#a98a5f" }}>for Lagree (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

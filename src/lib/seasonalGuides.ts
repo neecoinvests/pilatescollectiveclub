@@ -6,8 +6,8 @@ export const XMAS_DATE = "Friday, December 25, 2026";
 
 // Date the prices on the Christmas pages were last
 // checked against live Amazon listings. Update it whenever prices are refreshed.
-export const SEASONAL_PRICES_CHECKED = "December 2, 2026";
-export const SEASONAL_PRICES_CHECKED_ISO = "2026-12-02";
+export const SEASONAL_PRICES_CHECKED = "December 4, 2026";
+export const SEASONAL_PRICES_CHECKED_ISO = "2026-12-04";
 
 // Cyber Monday pages were re-checked separately, once Amazon's Black Friday deals went live.
 export const CM_PRICES_CHECKED = "November 28, 2026";

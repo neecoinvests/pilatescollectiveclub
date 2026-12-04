@@ -13,7 +13,7 @@ const DESCRIPTION = "Black Friday and Cyber Monday 2026 recap for Normatec, Ther
 // Amazon prices on December 1, 2026 (Creators API), after the sale ended. These override the gift catalog
 // for this page only. The list price and saving are the ones Amazon shows today.
 const LIVE: Partial<Record<GiftKey, Partial<GuideItem>>> = {
-  jetbootsPrime: { price: "$549.99", availability: "unavailable" },
+  jetbootsPrime: { price: "$439.99", availability: "back-order", wasPrice: "$549.99", wasLabel: "List", pctOff: 20 },
   normatec3Legs: { price: "$799.00", availability: "in-stock", wasPrice: "$899.00", wasLabel: "List", pctOff: 11 },
   normatec3Lower: { price: "$999.00", availability: "in-stock", wasPrice: "$1,149.00", wasLabel: "List", pctOff: 13 },
   jetbootsProPlus: { price: "$919.99", availability: "in-stock", wasPrice: "$1,149.99", wasLabel: "List", pctOff: 20 },
@@ -79,7 +79,7 @@ const GUIDE: EquipmentGuideProps = {
       rows: [
         ["Therabody ThermBack LED", "$259.99", "$329.99", "$259.99 (21% off)"],
         ["Therabody Theragun Prime Plus", "$349.99", "$429.99", "$349.99 (19% off)"],
-        ["Therabody JetBoots Prime", "Out of stock", "$549.99", "$419.99 (24% off)"],
+        ["Therabody JetBoots Prime", "$439.99", "$549.99", "$419.99 (24% off)"],
         ["Therabody Theragun PRO Plus", "$549.99", "$649.99", "$519.99 (20% off)"],
         ["Hyperice Normatec 3 Legs", "$799.00", "$899.00", "$719.00 (20% off)"],
         ["Hyperice Normatec 3 Lower Body", "$999.00", "$1,149.00", "$919.00 (20% off)"],

@@ -35,17 +35,17 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Sweaty Betty Nimbus Cloud Tote Bag",
-    price: "$112.28",
+    price: "$118.71",
     verdict: "Best premium tote from a studio brand",
     description:
-      "Sweaty Betty is one of the activewear labels you see most often in boutique Pilates studios, and the Nimbus Cloud is its tote bag, sold and shipped by Amazon.com. The listing describes it as insulated, which helps keep a water bottle or post-class snack cool between work and the studio. At $112.28 it is the premium pick in this guide; check the listing photos and dimensions to confirm it fits your mat and change of clothes before you buy.",
+      "Sweaty Betty is one of the activewear labels you see most often in boutique Pilates studios, and the Nimbus Cloud is its tote bag, sold and shipped by Amazon.com. The listing describes it as insulated, which helps keep a water bottle or post-class snack cool between work and the studio. At $118.71 it is the premium pick in this guide; check the listing photos and dimensions to confirm it fits your mat and change of clothes before you buy.",
     affiliateUrl: "https://www.amazon.com/dp/B0DFCXLG2Z?tag=pilatescollective-20",
     tag: "Premium Pick",
   },
   {
     rank: "02",
     name: "BAGSMART Gym Tote Bag 24L",
-    price: "$37.99",
+    price: "$26.97",
     verdict: "Best value studio tote",
     description:
       "The best-value alternative to the Everywhere Tote. Per the listing: 24L, 18.5\" across the top and 12.6\" tall, just 1.32 lb in soft nylon, with a built-in yoga mat strap, side pockets for a water bottle and room for a 15.6-inch laptop, so it works as a studio bag and a work bag. Sold by the BAGSMART Official Store.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "BAGSMART Reiki Puffy Gym Bag",
-    price: "$19.99",
+    price: "$24.99",
     verdict: "Best budget bag with a wet pouch",
     description:
       "A compact puffy duffel (16.9\" x 8.6\" x 7.6\") with a roll-top elastic band that holds a standard mat up to 1.5\" thick, a separate dry/wet pouch for sweaty clothes, quick-access side pockets and a removable shoulder strap. Small enough to slide under a studio bench. Sold by BAGSMART.",
@@ -179,7 +179,7 @@ export default function BestPilatesBagPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Bags<br /><span style={{ color: "#a98a5f" }}>(2026): Studio Totes Ranked</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
             <TopPick label="Top value pick" name={PRODUCTS[1].name} price={PRODUCTS[1].price} note="24L gym tote with compartments, sold by BAGSMART on Amazon" url={PRODUCTS[1].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -109,7 +109,7 @@ const PRODUCTS = [
   { name: "Balanced Body Padded Jumpboard", description: "Balanced Body's own jumpboard for the Studio Reformer line, turning it into cardio equipment for jump training. Fits Balanced Body's carriage mounting; check compatibility with your exact model before ordering.", price: "$280", affiliateUrl: "https://www.amazon.com/dp/B08CS4LJZ7?tag=pilatescollective-20" },
   { name: "Merrithew Jumpboard (22-inch, SPX/SPX Max)", description: "The Merrithew-specific jumpboard sized for the SPX and SPX Max carriage. Made to order: allow lead time.", price: "$470", affiliateUrl: "https://www.amazon.com/dp/B004ICZD2Q?tag=pilatescollective-20" },
   { name: "Balanced Body Sitting Box Lite", description: "Opens the short box, long box and overhead series on the Studio Reformer. Sits on the carriage rather than mounting to the frame.", price: "$150", affiliateUrl: "https://www.amazon.com/dp/B0723DT2JP?tag=pilatescollective-20" },
-  { name: "Pilates Reformer Grip Pads (4-pack)", description: "Non-slip pads for standing and kneeling work on either machine's carriage. Protects the upholstery, which is the first surface to show age on any reformer.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B0GGR4QXNH?tag=pilatescollective-20" },
+  { name: "Pilates Reformer Grip Pads (4-pack)", description: "Non-slip pads for standing and kneeling work on either machine's carriage. Protects the upholstery, which is the first surface to show age on any reformer.", price: "$6.49", affiliateUrl: "https://www.amazon.com/dp/B0GGR4QXNH?tag=pilatescollective-20" },
   { name: "Balanced Body Replacement Reformer Ropes with Clips", description: "Genuine Balanced Body replacement ropes for the Studio Reformer and Allegro line. Keep a spare set: springs and ropes lose tension gradually rather than failing visibly.", price: "$35", affiliateUrl: "https://www.amazon.com/dp/B0CYM27QMZ?tag=pilatescollective-20" },
   { name: "STAR BRITE Ultimate Vinyl Clean", description: "A vinyl-safe cleaner for either machine's upholstery. Alcohol-heavy and bleach-based cleaners dry vinyl until it cracks; a vinyl-rated formula costs the same and doesn't. Sold by Amazon.com.", price: "$14.95", affiliateUrl: "https://www.amazon.com/dp/B01CZ2ZW4O?tag=pilatescollective-20" },
 ];
@@ -135,7 +135,7 @@ export default function Allegro2VsSpxMaxPage() {
             <h1 className="mb-6 r-d r-h1">
               Balanced Body vs<br /><span style={{ color: "#a98a5f" }}>Merrithew</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

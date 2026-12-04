@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Rymora Calf Compression Sleeves",
-    price: "$13.49",
+    price: "$14.99",
     verdict: "Best fit range across sizes",
     description:
       "Rymora's calf compression sleeves come as a pair and are offered across multiple sizes, which matters for a garment that only works when the fit is right: too loose and the graduated compression doesn't do its job, too tight and it restricts rather than supports. For practitioners who've struggled to find a one-size-fits-all sleeve that actually fits their calf, Rymora's sizing options make it easier to land on a snug, comfortable fit for Lagree and reformer sessions.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "PhysFlex Calf Compression Sleeves",
-    price: "$9.85",
+    price: "$9.99",
     verdict: "Best budget calf sleeve",
     description:
       "PhysFlex is the lowest-priced option here and is built with shin splint and general lower-leg pain relief support in mind: a useful overlap for Pilates and Lagree practitioners managing calf or shin soreness from repeated footbar and carriage work. It's a low-commitment way to find out whether calf compression actually helps your recovery before spending more on a premium sleeve.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Cambivo Calf Compression Sleeves (3 Pairs)",
-    price: "$15.29",
+    price: "$16.99",
     verdict: "Best multi-pack value",
     description:
       "Cambivo sells its calf compression sleeves in a 3-pair pack, which brings the per-pair cost down considerably and means you always have a clean pair on hand: genuinely useful if you're wearing sleeves to every Lagree or reformer session and washing them between classes. For practitioners who've decided calf compression is a regular part of their routine, this multi-pack is the most economical way to stock up.",
@@ -151,7 +151,7 @@ export default function BestCompressionSleevesForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Compression Sleeves<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

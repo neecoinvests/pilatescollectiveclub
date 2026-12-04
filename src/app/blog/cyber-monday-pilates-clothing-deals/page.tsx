@@ -95,7 +95,8 @@ const GUIDE: DealsGuideProps = {
           "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
           "badge": "Best high-waisted",
           "note": "Beyond Yoga's high-waisted midi leggings.",
-          "price": "$66.33"
+          "price": "$68.79",
+          "lowStock": true
         }
       ]
     },
@@ -120,7 +121,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Sweaty Betty Power Medium Racer Back Bra",
           "badge": "Best support",
           "note": "Sweaty Betty's medium-support racerback bra.",
-          "price": "$59.93"
+          "price": "$51.24"
         },
         {
           "asin": "B0FXN42JWR",
@@ -218,7 +219,7 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best bag",
           "note": "A tote with room for a mat, shoes and a change of clothes.",
-          "price": "$30.39",
+          "price": "$26.97",
           "sale2026": {
             "price": "$25.06",
             "pct": 34

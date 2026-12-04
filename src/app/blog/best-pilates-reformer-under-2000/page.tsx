@@ -35,10 +35,10 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "PAETA Wooden Foldable Reformer w/ Sitting Box",
-    price: "$699.98",
+    price: "$699.99",
     verdict: "Best fully equipped genuine spring reformer under $2,000",
     description:
-      "Genuine spring reformers do exist under $2,000: live Amazon listings include a real tier of budget, generic-brand full reformers with genuine spring construction, several of them well under $2,000. This PAETA model is the most complete: a solid oak frame, 500lb capacity, and a full accessory set included, adjustable headrest, shoulder pads, sitting box, and jump board. PAETA is a generic brand without an established reputation among instructors, so treat long-term durability and warranty claims with appropriate caution, but this is a genuine, well-equipped spring reformer, not a cord machine, at $699.98.",
+      "Genuine spring reformers do exist under $2,000: live Amazon listings include a real tier of budget, generic-brand full reformers with genuine spring construction, several of them well under $2,000. This PAETA model is the most complete: a solid oak frame, 500lb capacity, and a full accessory set included, adjustable headrest, shoulder pads, sitting box, and jump board. PAETA is a generic brand without an established reputation among instructors, so treat long-term durability and warranty claims with appropriate caution, but this is a genuine, well-equipped spring reformer, not a cord machine, at $699.99.",
     affiliateUrl: "https://www.amazon.com/dp/B0D7M7JNFV?tag=pilatescollective-20",
     tag: "Best Equipped",
   },
@@ -65,20 +65,20 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "DWKWE Gray Metal Frame Foldable Reformer, 88\"",
-    price: "$284.99",
+    price: "$299.99",
     verdict: "Cheapest genuine spring reformer with dual resistance",
     description:
-      "A real, currently-sold Amazon listing at $284.99: a reinforced metal frame with a height-adjustable footbar, spring-plus-latex dual resistance, and a jump board and headrest included. Sold by a third-party seller rather than an established brand: genuine spring resistance, unverified long-term durability.",
+      "A real, currently-sold Amazon listing at $299.99: a reinforced metal frame with a height-adjustable footbar, spring-plus-latex dual resistance, and a jump board and headrest included. Sold by a third-party seller rather than an established brand: genuine spring resistance, unverified long-term durability.",
     affiliateUrl: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20",
     tag: "Budget Pick",
   },
   {
     rank: "05",
     name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board",
-    price: "$295.99",
+    price: "$289.99",
     verdict: "Cheapest genuine spring reformer overall",
     description:
-      "One of the two lowest-priced genuine spring-based full reformers we could verify as a live Amazon listing, at $295.99. Ships roughly 90% pre-assembled with a stated 5–10 minute setup, includes a padded rebounder for cardio, and has a non-slip leather surface with high-density padding. Generic dropship brand: real spring reformer, but no track record to point to.",
+      "One of the two lowest-priced genuine spring-based full reformers we could verify as a live Amazon listing, at $289.99. Ships roughly 90% pre-assembled with a stated 5–10 minute setup, includes a padded rebounder for cardio, and has a non-slip leather surface with high-density padding. Generic dropship brand: real spring reformer, but no track record to point to.",
     affiliateUrl: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20",
     tag: "Lowest Price",
   },
@@ -143,9 +143,9 @@ const jsonLd = {
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is there a genuine spring-based Pilates reformer under $2,000?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. WINDFOOT ($295.99), DWKWE ($284.99), and three PAETA models ($419.99–$699.98) are all real, currently-sold, genuine spring or spring-plus-cord carriage reformers well under $2,000. They come from generic or dropship brands rather than established makers like Balanced Body or Merrithew, so treat brand track record and warranty support with caution. Among established brands, the cheapest genuine spring reformer we could verify on Amazon is the Balanced Body Metro IQ at $2,330, just over this budget." } },
+        { "@type": "Question", "name": "Is there a genuine spring-based Pilates reformer under $2,000?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. WINDFOOT ($289.99), DWKWE ($299.99), and three PAETA models ($419.99–$699.99) are all real, currently-sold, genuine spring or spring-plus-cord carriage reformers well under $2,000. They come from generic or dropship brands rather than established makers like Balanced Body or Merrithew, so treat brand track record and warranty support with caution. Among established brands, the cheapest genuine spring reformer we could verify on Amazon is the Balanced Body Metro IQ at $2,330, just over this budget." } },
         { "@type": "Question", "name": "Is $2,000 enough to buy a good Pilates reformer?", "acceptedAnswer": { "@type": "Answer", "text": "It buys several genuine spring reformers, if you're comfortable with a generic or dropship brand rather than an established maker: the WINDFOOT, DWKWE and PAETA models all qualify. It also buys a well-reviewed established-brand cord machine like the AeroPilates Pro XP 557. It does not, as far as we could verify, buy a genuine spring reformer from an established brand like Balanced Body: the cheapest of those is $2,330, just over budget." } },
-        { "@type": "Question", "name": "What is the cheapest real spring Pilates reformer?", "acceptedAnswer": { "@type": "Answer", "text": "Among genuine, live Amazon listings, the DWKWE ($284.99, springs plus latex bands) and the WINDFOOT ($295.99) are the lowest-priced full carriage-and-rail reformers with real spring resistance. Both are generic brands without an established track record. For genuine spring resistance from an established maker, the cheapest we could verify is the Balanced Body Metro IQ at $2,330." } },
+        { "@type": "Question", "name": "What is the cheapest real spring Pilates reformer?", "acceptedAnswer": { "@type": "Answer", "text": "Among genuine, live Amazon listings, the DWKWE ($299.99, springs plus latex bands) and the WINDFOOT ($289.99) are the lowest-priced full carriage-and-rail reformers with real spring resistance. Both are generic brands without an established track record. For genuine spring resistance from an established maker, the cheapest we could verify is the Balanced Body Metro IQ at $2,330." } },
         { "@type": "Question", "name": "Should I buy a used reformer instead?", "acceptedAnswer": { "@type": "Answer", "text": "It is worth comparing before you decide. A commercial-grade frame from an established brand is built for well over a decade of daily studio use, and the parts that wear out are springs, ropes and upholstery, which are replaceable for a few hundred dollars. At this budget, a used studio machine is a genuine alternative to a new budget-brand spring reformer, and which wins depends on what turns up locally and in what condition." } },
         { "@type": "Question", "name": "What is the difference between spring and bungee reformers?", "acceptedAnswer": { "@type": "Answer", "text": "Spring reformers use coil springs calibrated to specific resistance values: the same mechanism used in professional studios. The resistance profile is close to linear. Bungee (cord) reformers use elastic cord, which resists progressively more as it stretches, so the feel is softer at the start of a rep and firmer at the end. Springs are generally preferred for structured or advanced programming; cord systems suit beginners and rehabilitation well." } },
       ],
@@ -171,11 +171,11 @@ export default function BestPilatesReformerUnder2000Page() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>Under $2,000 (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              Genuine spring reformers do exist under $2,000: well under it, in fact. Live Amazon listings include a real tier of budget, generic-brand full reformers (WINDFOOT, DWKWE, and three PAETA models) with genuine coil-spring construction, ranging from $295.99 to $699.98. This guide covers all six genuine, currently-sold reformers under $2,000, plus the established-brand spring reformers that start just above this budget.
+              Genuine spring reformers do exist under $2,000: well under it, in fact. Live Amazon listings include a real tier of budget, generic-brand full reformers (WINDFOOT, DWKWE, and three PAETA models) with genuine coil-spring construction, ranging from $289.99 to $699.99. This guide covers all six genuine, currently-sold reformers under $2,000, plus the established-brand spring reformers that start just above this budget.
             </p>
           </div>
         </section>
@@ -212,7 +212,7 @@ export default function BestPilatesReformerUnder2000Page() {
             <div className="mb-16">
               <h2 className="mb-4 r-d r-h2">Budget spring reformers vs. established brands</h2>
               <p className="text-base leading-relaxed mb-4" style={{ color: "#3a3530" }}>
-                Worth saying plainly: if you only look at established brands like Balanced Body, Merrithew and Align-Pilates, you won&apos;t find a genuine spring reformer under $2,000. Look more broadly at live Amazon listings and there is a real tier of generic and dropship-brand reformers (WINDFOOT, DWKWE, and PAETA) that use genuine coil-spring or spring-plus-cord carriage construction, not cords alone, all priced between $295.99 and $699.98.
+                Worth saying plainly: if you only look at established brands like Balanced Body, Merrithew and Align-Pilates, you won&apos;t find a genuine spring reformer under $2,000. Look more broadly at live Amazon listings and there is a real tier of generic and dropship-brand reformers (WINDFOOT, DWKWE, and PAETA) that use genuine coil-spring or spring-plus-cord carriage construction, not cords alone, all priced between $289.99 and $699.99.
               </p>
               <p className="text-base leading-relaxed" style={{ color: "#3a3530" }}>
                 These are real, currently-sold, full carriage-and-rail reformers: genuine Pilates reformers, not toys. But they come from brands without instructor recognition, certification, or a long warranty history, and we can&apos;t independently verify how they hold up over years of regular use. If an established brand&apos;s track record matters more to you than saving over $1,000, the cheapest genuine spring reformer we could verify from a recognized maker is the Balanced Body Metro IQ at $2,330: see the table below.
@@ -255,7 +255,7 @@ export default function BestPilatesReformerUnder2000Page() {
               <h2 className="mb-6 r-d r-h2">Choosing between the picks, or spending more</h2>
               <div className="space-y-4">
                 {[
-                  { label: "Take a WINDFOOT, DWKWE or PAETA if genuine spring resistance matters most and brand name doesn't", body: "All five are real carriage-and-rail reformers with genuine coil-spring or spring-plus-cord resistance, ranging from $295.99 to $699.98. None comes from an established Pilates equipment maker, so long-term durability and after-sale support are unverified beyond the listings themselves." },
+                  { label: "Take a WINDFOOT, DWKWE or PAETA if genuine spring resistance matters most and brand name doesn't", body: "All five are real carriage-and-rail reformers with genuine coil-spring or spring-plus-cord resistance, ranging from $289.99 to $699.99. None comes from an established Pilates equipment maker, so long-term durability and after-sale support are unverified beyond the listings themselves." },
                   { label: "Take the AeroPilates Pro XP 557 if you want an established brand's track record", body: "At $1,329.99 this is the best-built cord-resistance machine we could verify from a brand with real history, with a rebounder and a fold-flat design the brand markets around, though we could not independently verify exact folded dimensions." },
                   { label: "Buy used if you want spring resistance from an established studio brand for less", body: "A used Balanced Body or Merrithew frame at this budget is a serious option, not a compromise. Springs, ropes and upholstery are the only real wear items and they are inexpensive to replace, so the frame and rails are what actually matter in an inspection." },
                   { label: "Spend $330 more if an established brand's spring reformer is non-negotiable", body: "The cheapest coil-spring reformer we could verify from a recognized maker as a live Amazon listing is the Balanced Body Metro IQ at $2,330. This is the honest floor for that combination of brand and spring resistance, not a compromise pick." },
@@ -272,9 +272,9 @@ export default function BestPilatesReformerUnder2000Page() {
               <h2 className="mb-8 r-d r-h2">Frequently asked questions</h2>
               <div className="space-y-6">
                 {[
-                  { q: "Is there a genuine spring-based Pilates reformer under $2,000?", a: "Yes. WINDFOOT ($295.99), DWKWE ($284.99), and three PAETA models ($419.99–$699.98) are all real, currently-sold, genuine spring or spring-plus-cord carriage reformers well under $2,000. They come from generic or dropship brands rather than established makers like Balanced Body or Merrithew, so treat brand track record and warranty support with caution. Among established brands, the cheapest genuine spring reformer we could verify on Amazon is the Balanced Body Metro IQ at $2,330, just over this budget." },
+                  { q: "Is there a genuine spring-based Pilates reformer under $2,000?", a: "Yes. WINDFOOT ($289.99), DWKWE ($299.99), and three PAETA models ($419.99–$699.99) are all real, currently-sold, genuine spring or spring-plus-cord carriage reformers well under $2,000. They come from generic or dropship brands rather than established makers like Balanced Body or Merrithew, so treat brand track record and warranty support with caution. Among established brands, the cheapest genuine spring reformer we could verify on Amazon is the Balanced Body Metro IQ at $2,330, just over this budget." },
                   { q: "Is $2,000 enough to buy a good Pilates reformer?", a: "It buys several genuine spring reformers, if you're comfortable with a generic or dropship brand rather than an established maker: the WINDFOOT, DWKWE and PAETA models all qualify. It also buys a well-reviewed established-brand cord machine like the AeroPilates Pro XP 557. It does not, as far as we could verify, buy a genuine spring reformer from an established brand like Balanced Body: the cheapest of those is $2,330, just over budget." },
-                  { q: "What is the cheapest real spring Pilates reformer?", a: "Among genuine, live Amazon listings, the DWKWE ($284.99, springs plus latex bands) and the WINDFOOT ($295.99) are the lowest-priced full carriage-and-rail reformers with real spring resistance. Both are generic brands without an established track record. For genuine spring resistance from an established maker, the cheapest we could verify is the Balanced Body Metro IQ at $2,330." },
+                  { q: "What is the cheapest real spring Pilates reformer?", a: "Among genuine, live Amazon listings, the DWKWE ($299.99, springs plus latex bands) and the WINDFOOT ($289.99) are the lowest-priced full carriage-and-rail reformers with real spring resistance. Both are generic brands without an established track record. For genuine spring resistance from an established maker, the cheapest we could verify is the Balanced Body Metro IQ at $2,330." },
                   { q: "Should I buy a used reformer instead?", a: "It is worth comparing before you decide. A commercial-grade frame from an established brand is built for well over a decade of daily studio use, and the parts that wear out are springs, ropes and upholstery, which are replaceable for a few hundred dollars. At this budget, a used studio machine is a genuine alternative to a new budget-brand spring reformer, and which wins depends on what turns up locally and in what condition." },
                   { q: "What is the difference between spring and bungee reformers?", a: "Spring reformers use coil springs calibrated to specific resistance values: the same mechanism used in professional studios. The resistance profile is close to linear. Bungee (cord) reformers use elastic cord, which resists progressively more as it stretches, so the feel is softer at the start of a rep and firmer at the end. Springs are generally preferred for structured or advanced programming; cord systems suit beginners and rehabilitation well." },
                 ].map((item) => (

@@ -46,7 +46,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Varley Freesoft Piped Full Leggings",
-    price: "$98.00",
+    price: "$49.00",
     verdict: "Premium pick, studio to street",
     description:
       "Varley is the pick if you want one pair that looks as considered outside the studio as it does on the carriage. This is a full-length legging with contrast piping, and the price shown is for the Marina colorway on the listing, which is sold by Shopbop (an Amazon company); other colors may be priced differently. The appeal for Lagree is mostly about what a premium pair tends to do well over months rather than weeks: hold its shape through repeated hot, sweaty washes, and keep the waistband sitting where you put it while you work through a long, slow set of lunges and planks. Full length gives maximum coverage on the carriage, which is useful in kneeling and side-lying work, at the cost of extra warmth in a hot room. Look at the waistband and the piping placement on the product photos before buying: you want a wide, flat band and seams that will not press into you in a plank. Treat it the way you would any premium activewear: cold wash, no tumble dryer.",
@@ -66,7 +66,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Under Armour Men's HeatGear Armour Leggings",
-    price: "$28.25",
+    price: "$25.93",
     verdict: "Best option for men",
     description:
       "Men often arrive at their first Lagree class in loose gym shorts and discover within ten minutes why that does not work: loose fabric rides up in a lunge, can catch on the carriage edge or springs, and leaves bare skin on vinyl in kneeling positions, which sticks and leaves sweat on a shared machine. A fitted legging fixes all of it, and Under Armour's HeatGear Armour legging is the straightforward, widely available option. HeatGear is the name Under Armour gives its warm-conditions gear, which suits a studio that runs hot. Wear it on its own or under a short, whichever you are comfortable with. A fitted leg also lets your instructor see your hip and knee alignment, which is half the value of a coached class. If you prefer shorts, see our Lagree shorts guide, which includes men's options with a built-in liner.",
@@ -79,7 +79,7 @@ const PRODUCTS = [
     price: "~$98",
     verdict: "Brand-direct pick (lululemon.com)",
     description:
-      "Not sold on Amazon by Lululemon: this links to lululemon.com. On Amazon, Wunder Train appears only via third-party resellers priced above retail, so we link to Lululemon directly; the approximate $98 price is Lululemon's own. If you already shop Lululemon, this is the line to look at for Lagree rather than the Align. Lululemon positions Wunder Train as a training tight, whereas Align is sold on a weightless, barely-there feel aimed at yoga and low-impact work. That distinction matters on a Megaformer, where you want a legging that stays put and supports you through long time-under-tension sets rather than one designed to disappear. The high rise is the other reason it suits the format: a tall waistband is less likely to roll down when you fold into a pike or work in a reverse plank. Check the inseam options on Lululemon's site before ordering, since Lululemon sells its tights in several lengths.",
+      "Not sold on Amazon by Lululemon: this links to lululemon.com. On Amazon, Wunder Train appears only via third-party resellers priced above retail, so we link to Lululemon directly; the approximate $49 price is Lululemon's own. If you already shop Lululemon, this is the line to look at for Lagree rather than the Align. Lululemon positions Wunder Train as a training tight, whereas Align is sold on a weightless, barely-there feel aimed at yoga and low-impact work. That distinction matters on a Megaformer, where you want a legging that stays put and supports you through long time-under-tension sets rather than one designed to disappear. The high rise is the other reason it suits the format: a tall waistband is less likely to roll down when you fold into a pike or work in a reverse plank. Check the inseam options on Lululemon's site before ordering, since Lululemon sells its tights in several lengths.",
     affiliateUrl: "https://shop.lululemon.com/",
     tag: "Brand-Direct",
   },
@@ -156,7 +156,7 @@ export default function BestLeggingsForLagreePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Leggings<br /><span style={{ color: "#a98a5f" }}>for Lagree (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -214,7 +214,7 @@ export default function BestLeggingsForLagreePage() {
               body="Two more pieces make the biggest difference on a Megaformer: grip socks, because most studios require them and bare feet slip on a sweaty platform, and a supportive sports bra for the jump and lunge sequences."
               picks={[
                 { name: "toesox Low Rise Grip Socks 2-Pack", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "The original studio grip-sock brand, full-toe." },
-                { name: "Under Armour Women's Infinity 2 High Impact Sports Bra", price: "$48.66", url: "https://www.amazon.com/dp/B0C12Q3L89?tag=pilatescollective-20", note: "Sold by Amazon.com. High-impact support for jump and lunge work." },
+                { name: "Under Armour Women's Infinity 2 High Impact Sports Bra", price: "$60.00", url: "https://www.amazon.com/dp/B0C12Q3L89?tag=pilatescollective-20", note: "Sold by Amazon.com. High-impact support for jump and lunge work." },
               ]}
               guideHref="/blog/lagree-essentials"
               guideLabel="See the complete Lagree essentials list"

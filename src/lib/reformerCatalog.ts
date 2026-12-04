@@ -4,8 +4,8 @@ import type { GuideItem } from "@/components/EquipmentGuide";
 // checked 2026-10-12). Specs are taken from each listing. Pages spread an
 // entry and override badge/body/pros/cons for their own context.
 
-export const PRICES_CHECKED = "December 2, 2026";
-export const PRICES_CHECKED_ISO = "2026-12-02";
+export const PRICES_CHECKED = "December 4, 2026";
+export const PRICES_CHECKED_ISO = "2026-12-04";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -55,7 +55,7 @@ export const CATALOG = {
     body: "An oak reformer with an integrated tower and converter mat, so you get most of the Cadillac repertoire in one footprint. Sold by PAETA, a newer brand without the track record of the studio names.",
   },
   vevorMaple: {
-    id: "vevor-maple-reformer", name: "VEVOR Maple Wood Reformer", brand: "VEVOR", price: "$1,055.61", url: amz("B0F43LNJNM"),
+    id: "vevor-maple-reformer", name: "VEVOR Maple Wood Reformer", brand: "VEVOR", price: "$1,047.52", url: amz("B0F43LNJNM"),
     availability: "low-stock", soldBy: "Amazon.com",
     specs: ["Solid maple frame", "Supports up to 400 lb", "6 piano-steel springs (1 strong, 3 medium, 2 light)", "Jumpboard, box and shoulder pads included", "Microfiber leather upholstery", "176 lb"],
     body: "A solid maple reformer sold and shipped by Amazon.com, with six springs, a jumpboard and a box included. The lowest-priced maple-frame machine we list.",
@@ -68,19 +68,19 @@ export const CATALOG = {
   },
   spxHomeStand: {
     id: "merrithew-at-home-spx-stand", name: "Merrithew At Home SPX Reformer Package with Vertical Stand", brand: "Merrithew", price: "$2,360.24", url: amz("B0BSZ92NMH"),
-    availability: "back-order", wasPrice: "$3,549.00", wasLabel: "List", pctOff: 33, soldBy: "Merrithew",
+    availability: "unavailable", soldBy: "Merrithew",
     specs: ["Includes a vertical stand to store the reformer upright", "Aluminum rails", "5 springs: 4 × 100%, 1 × 50%", "Box, roll-up pole, platform extender and straps included", "96.5\" L × 26\" W × 10\" H; 115 lb"],
     body: "The same At Home SPX package with a vertical stand, so the reformer can be stored upright when not in use.",
   },
   allegroStretch: {
     id: "balanced-body-allegro-stretch", name: "Balanced Body Allegro Stretch Reformer", brand: "Balanced Body", price: "$3,710.00", url: amz("B093R8DYC9"),
-    availability: "made-to-order", soldBy: "Balanced Body",
+    availability: "unavailable", soldBy: "Balanced Body",
     specs: ["Carriage 2\" wider and 6\" longer, frame 18\" longer than the standard Allegro", "Anodized aluminum frame", "36\" footbar with 4 locking positions", "5 Balanced Body Signature Springs", "8-wheel suspension; integrated transport wheels", "111\" L × 24.5\" W × 14\" H (14\" legs)"],
     body: "The long version of Balanced Body's best-known aluminum reformer, built for taller and larger users: a wider, longer carriage and an 18-inch-longer frame than the standard Allegro.",
   },
   allegroStretchTower: {
     id: "balanced-body-allegro-stretch-tower", name: "Balanced Body Allegro Stretch with Tower & Mat", brand: "Balanced Body", price: "$5,275.00", url: amz("B0CQRQ9ZP4"),
-    availability: "made-to-order", soldBy: "Balanced Body",
+    availability: "unavailable", soldBy: "Balanced Body",
     specs: ["Reformer, tower and drop-in mat conversion", "Carriage 34.5\" × 24.5\"; frame 111\"", "Tower: 22 spring-attachment points, 8 tower springs, maple roll-down bar", "3-sided push-through bar, 2 heights", "5 Signature Springs; 8-wheel suspension", "251 lb"],
     body: "The Allegro Stretch with a tower and mat conversion: reformer, tower and mat work on one footprint, sized for taller users.",
   },
@@ -98,7 +98,7 @@ export const CATALOG = {
   },
   studioRevo: {
     id: "balanced-body-studio-reformer", name: "Balanced Body Studio Reformer (Revo Footbar)", brand: "Balanced Body", price: "$4,700.00", url: amz("B002XVWIFE"),
-    availability: "made-to-order", soldBy: "Balanced Body",
+    availability: "unavailable", soldBy: "Balanced Body",
     specs: ["Solid Strata Rock Maple frame", "5 Signature Springs, up to 46 resistance settings", "Revo 4-position locking footbar; Revo 5-position springbar", "TwistLock shoulder rests", "Safety-rated ropes with non-slip cleats", "92.6\" L × 26.5\" W × 15\" H"],
     body: "The reference studio reformer: a solid Strata Rock Maple frame, a carriage Balanced Body describes as one of the longest, smoothest rides available, and five Signature Springs giving up to 46 resistance settings.",
   },
@@ -110,7 +110,7 @@ export const CATALOG = {
   },
   studioTower: {
     id: "balanced-body-studio-reformer-tower", name: "Balanced Body Studio Reformer with Tower & Mat", brand: "Balanced Body", price: "$6,975.00", url: amz("B01NAUBYBF"),
-    availability: "made-to-order", soldBy: "Balanced Body",
+    availability: "unavailable", soldBy: "Balanced Body",
     specs: ["Strata Rock Maple reformer with Revo footbar and springbar", "Hand-crafted stainless steel tower; 8 tower springs", "3-sided push-through bar; 23\" maple roll-down bar", "Twin upholstered conversion mats", "Sitting box, D-ring loops and handles included", "95\" L × 26.5\" W × 78\" H; 341 lb"],
     body: "The full Studio Reformer system: reformer, stainless steel tower and mat conversion. The single-footprint answer for a home studio or a private-session room.",
   },
@@ -128,7 +128,7 @@ export const CATALOG = {
   },
   ladderBarrel: {
     id: "balanced-body-ladder-barrel", name: "Balanced Body Ladder Barrel", brand: "Balanced Body", price: "$2,195.00", url: amz("B01NBVI3JU"),
-    availability: "made-to-order", soldBy: "Balanced Body",
+    availability: "unavailable", soldBy: "Balanced Body",
     specs: ["Single-pedal adjustment of the ladder-to-barrel distance", "Dual padding and upholstery", "Grab bar and foot brace", "47.25\" L × 36\" W × 38\" H", "122 lb"],
     body: "For swan, side-lying and spinal extension work. A single foot pedal slides the barrel to the right distance from the ladder.",
   },

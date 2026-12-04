@@ -102,10 +102,10 @@ const jsonLd = {
 };
 
 const QUICK_PICKS = [
-  { name: "ProBody Pilates Ball Small (9-inch)", price: "$9.95", url: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20", note: "Small ball between the knees for pelvic floor work" },
-  { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$19.78", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Gentle inner-thigh resistance" },
+  { name: "ProBody Pilates Ball Small (9-inch)", price: "$7.95", url: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20", note: "Small ball between the knees for pelvic floor work" },
+  { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$19.06", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Gentle inner-thigh resistance" },
   { name: "Manduka PRO Yoga Mat (6mm)", price: "$144.00", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "A firm mat for supine pelvic floor work" },
-  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$11.99", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Light bands for hip and glute work" },
+  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$9.78", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Light bands for hip and glute work" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: Pilates for Pelvic Floor (2026): Exercises & Guidance", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -125,7 +125,7 @@ export default function PilatesForPelvicFloorPage() {
           title={<>Pilates and the Pelvic Floor<br /><span style={{ color: "#0a0a0a" }}>What Actually Works</span></>}
           date="Updated May 2026"
           readTime="10 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

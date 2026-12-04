@@ -126,11 +126,11 @@ const jsonLd = {
   ],
 };
 const PRODUCTS = [
-  { name: "Return to Life Through Contrology", description: "The classical canon, 34 exercises in sequence as Joseph Pilates designed them. Reading it alongside modern instruction reveals exactly what has changed and what has stayed the same.", price: "$17.90", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
+  { name: "Return to Life Through Contrology", description: "The classical canon, 34 exercises in sequence as Joseph Pilates designed them. Reading it alongside modern instruction reveals exactly what has changed and what has stayed the same.", price: "$17.95", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
   { name: "Pilates Anatomy by Rael Isacowitz", description: "Contemporary perspective on Pilates biomechanics from the BASI Systems founder. Represents the thoughtful, evidence-informed approach of the contemporary school: grounded in the original method.", price: "$17.81", affiliateUrl: "https://www.amazon.com/dp/1492567701?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "Both schools begin here. Classical and contemporary practitioners agree on one thing: a quality mat is non-negotiable. The PRO handles both rolling exercises and stability work equally well.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Used in both traditions: classical as Joseph Pilates designed it, contemporary with modifications. One of the few apparatus pieces that crosses the classical-contemporary divide without controversy.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "More associated with contemporary STOTT-influenced approaches than classical practice. Bands allow the progressive, rehabilitation-informed resistance work that distinguishes contemporary from classical protocols.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "More associated with contemporary STOTT-influenced approaches than classical practice. Bands allow the progressive, rehabilitation-informed resistance work that distinguishes contemporary from classical protocols.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
 ];
 
 const QP_NOTES = ["The classical canon of 34 exercises", "The contemporary view from BASI's founder", "The mat both schools start on", "A prop used in both traditions", "Bands for contemporary, rehab-style progressions"];
@@ -153,7 +153,7 @@ export default function ClassicalVsContemporaryPage() {
           title={<>Classical vs Contemporary Pilates:<br /><span style={{ color: "#0a0a0a" }}>Which Style Is Right for You?</span></>}
           date="Updated May 2026"
           readTime="7 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />}
         />
 

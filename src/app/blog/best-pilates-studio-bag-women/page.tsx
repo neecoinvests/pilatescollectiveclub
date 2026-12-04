@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Nike Brasilia 9.5 Training Duffel",
-    price: "$49.99",
+    price: "$59.99",
     verdict: "Best budget studio bag",
     description:
       "Nike's Brasilia 9.5 is the standard against which budget studio bags are measured, and it earns that position through consistent delivery of the fundamentals. The capacity is generous for the price, the shoe bag pocket keeps footwear separated, and the main compartment handles a full studio kit without issue. The organization is straightforward rather than elaborate, and the fabric handles repeated use without showing it disproportionately. For practitioners who want a reliable functional bag while keeping costs low, or want a second bag to leave packed and ready at home, the Brasilia 9.5 is the honest recommendation.",
@@ -161,7 +161,7 @@ export default function BestPilatesStudioBagWomenPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Studio Bags<br /><span style={{ color: "#a98a5f" }}>for Women (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

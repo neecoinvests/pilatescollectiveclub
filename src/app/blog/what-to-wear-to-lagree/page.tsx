@@ -76,7 +76,7 @@ const OUTFITS: { id: string; title: string; who: string; items: Item[] }[] = [
       { id: "heynuts", role: "Leggings", name: "HeyNuts Pure&Plain Workout Pro 1.0 Leggings 25\"", price: "$19.99", url: amz("B0CTCFMDMJ"), description: "A 25-inch full-length legging at under $20. Full length covers your knees for kneeling work on the carriage.", guide: { label: "Best leggings for Lagree", href: "/blog/best-leggings-for-lagree" } },
       { id: "crz-crop-tank", role: "Top", name: "CRZ YOGA Quick Dry Racerback Crop Tank", price: "$20.00", url: amz("B0H1HV6YXB"), description: "A quick-dry racerback crop tank. Cropped tops have no hem to slide up or fall over your face in plank and bear.", guide: { label: "Best Lagree tops", href: "/blog/best-lagree-tops" } },
       { id: "oalka", role: "Sports bra", name: "Oalka Longline Padded Sports Bra", price: "$14.99", url: amz("B08JTQ4JHP"), description: "A padded longline crop that doubles as a top on hot days. Lagree is low-impact, so you do not need a high-impact bra unless you prefer one.", guide: { label: "Best sports bra for Lagree", href: "/blog/best-sports-bra-for-lagree" } },
-      { id: "muezna-6", role: "Grip socks", name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.59", url: amz("B0DQ53GSP5"), description: "Six pairs of grip socks for under $8: enough for a week of classes without doing laundry. Most studios require grip socks on the machine.", guide: { label: "Lagree socks", href: "/blog/best-lagree-grip-socks" } },
+      { id: "muezna-6", role: "Grip socks", name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: amz("B0DQ53GSP5"), description: "Six pairs of grip socks for under $8: enough for a week of classes without doing laundry. Most studios require grip socks on the machine.", guide: { label: "Lagree socks", href: "/blog/best-lagree-grip-socks" } },
     ],
   },
   {
@@ -95,8 +95,8 @@ const OUTFITS: { id: string; title: string; who: string; items: Item[] }[] = [
     title: "The premium outfit",
     who: "The boutique-studio look, head to toe.",
     items: [
-      { id: "varley-leggings", role: "Leggings", name: "Varley Freesoft Piped Full Leggings", price: "$98.00", url: amz("B0FXN378H8"), description: "Varley's soft Freesoft fabric with contrast piping, sold by Shopbop (an Amazon company).", guide: { label: "Best leggings for Lagree", href: "/blog/best-leggings-for-lagree" } },
-      { id: "varley-tank", role: "Top", name: "Varley Marla Button Placket Tank", price: "$89.60", url: amz("B0FP3MWK1Z"), description: "A fitted tank with a button placket: the studio-to-coffee piece. Sold by Shopbop.", guide: { label: "Best Lagree tops", href: "/blog/best-lagree-tops" } },
+      { id: "varley-leggings", role: "Leggings", name: "Varley Freesoft Piped Full Leggings", price: "$49.00", url: amz("B0FXN378H8"), description: "Varley's soft Freesoft fabric with contrast piping, sold by Shopbop (an Amazon company).", guide: { label: "Best leggings for Lagree", href: "/blog/best-leggings-for-lagree" } },
+      { id: "varley-tank", role: "Top", name: "Varley Marla Button Placket Tank", price: "$76.80", url: amz("B0FP3MWK1Z"), description: "A fitted tank with a button placket: the studio-to-coffee piece. Sold by Shopbop.", guide: { label: "Best Lagree tops", href: "/blog/best-lagree-tops" } },
       { id: "varley-bra", role: "Sports bra", name: "Varley Freesoft Harley Bralette", price: "$66.00", url: amz("B0FXN42JWR"), description: "A Freesoft bralette that matches the leggings. Light support suits Lagree's low-impact movement. Sold by Shopbop.", guide: { label: "Best sports bra for Lagree", href: "/blog/best-sports-bra-for-lagree" } },
       { id: "tavi-stacy", role: "Grip socks", name: "TAVI Stacy Slouch Pilates Socks (2-Pack)", price: "$40.00", url: amz("B0GFPGMWWS"), description: "Slouchy, closed-toe grip socks from TAVI, a studio favorite. Two pairs per pack.", guide: { label: "Lagree socks", href: "/blog/best-lagree-grip-socks" } },
     ],
@@ -107,7 +107,7 @@ const BRING: Item[] = [
   { id: "rainleaf", role: "Sweat towel", name: "Rainleaf Microfiber Towel (Quick Dry, Compact)", price: "$12.99", url: amz("B01K1TX77W"), description: "A compact, quick-dry microfiber towel. You will sweat onto the carriage and platform; wipe yourself and the machine between moves.", guide: { label: "Best sweat towel for Lagree", href: "/blog/best-sweat-towel-for-lagree" } },
   { id: "gaiam-gloves", role: "Grip gloves (optional)", name: "Gaiam Grippy Yoga Gloves", price: "$7.65", url: amz("B001VROVEM"), description: "Optional. Grippy gloves help if sweaty hands slip on the handles or platform in plank.", guide: { label: "Lagree gloves", href: "/blog/best-lagree-gloves" } },
   { id: "crz-jacket", role: "Layer", name: "CRZ YOGA Butterluxe Jacket (Waist Length)", price: "$48.00", url: amz("B0BJ2G3JNW"), description: "A slim zip layer with thumbholes for the cold studio before class and the walk home after.", guide: { label: "Lagree jacket", href: "/blog/best-lagree-jacket" } },
-  { id: "bagsmart", role: "Bag", name: "BAGSMART Gym Bag (Shoe Compartment)", price: "$25.19", url: amz("B0DMS9Q287"), description: "A lightweight duffel with a shoe compartment: your sneakers go in there while you train in grip socks.", guide: { label: "Lagree bag", href: "/blog/best-lagree-bag" } },
+  { id: "bagsmart", role: "Bag", name: "BAGSMART Gym Bag (Shoe Compartment)", price: "$31.99", url: amz("B0DMS9Q287"), description: "A lightweight duffel with a shoe compartment: your sneakers go in there while you train in grip socks.", guide: { label: "Lagree bag", href: "/blog/best-lagree-bag" } },
 ];
 
 const SUMMER_SWAP: Item = { id: "crz-biker", role: "Summer swap", name: "CRZ YOGA Butterluxe Biker Shorts 6\"", price: "$24.00", url: amz("B0B28B34XX"), description: "Swap leggings for fitted 6-inch biker shorts in summer. Fitted, not loose: loose running shorts ride up and gape in bear and wheelbarrow.", guide: { label: "Lagree shorts", href: "/blog/best-lagree-shorts" } };
@@ -216,11 +216,11 @@ function Divider({ label }: { label: string }) {
 
 const QUICK_PICKS = [
   { name: "CRZ YOGA Butterluxe Leggings 25\"", price: "$32.00", url: "https://www.amazon.com/dp/B09P1G2952?tag=pilatescollective-20", note: "Opaque, buttery leggings for the carriage" },
-  { name: "Varley Freesoft Piped Full Leggings", price: "$98.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Premium leggings from a studio-favorite brand" },
+  { name: "Varley Freesoft Piped Full Leggings", price: "$49.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Premium leggings from a studio-favorite brand" },
   { name: "CRZ YOGA Butterluxe U Back Sports Bra", price: "$28.00", url: "https://www.amazon.com/dp/B09ZP9VXLJ?tag=pilatescollective-20", note: "Medium-support bra that stays put" },
   { name: "toesox Low Rise Grip Socks (Full Toe, 2-Pack)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks" },
   { name: "CRZ YOGA Quick Dry Racerback Crop Tank", price: "$20.00", url: "https://www.amazon.com/dp/B0H1HV6YXB?tag=pilatescollective-20", note: "Quick-dry crop tank" },
-  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.59", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
+  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
 ];
 
 export default function WhatToWearToLagreePage() {
@@ -239,7 +239,7 @@ export default function WhatToWearToLagreePage() {
             <h1 className="mb-6 r-d r-h1">
               What to Wear to Lagree<br /><span style={{ color: "#a98a5f" }}>(2026): 3 Complete Outfits</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

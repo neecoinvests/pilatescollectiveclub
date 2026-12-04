@@ -60,7 +60,7 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best gym bag",
           "note": "A lightweight 24L nylon tote (1.3 lb) with a built-in yoga mat strap, side pockets for a water bottle, and room for a 15.6\" laptop. It is big enough for a change of clothes and shoes, so it works as a work bag on class days. Sold by BAGSMART.",
-          "price": "$30.39",
+          "price": "$26.97",
           "sale2026": {
             "price": "$25.06",
             "pct": 34
@@ -82,7 +82,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody TheraGun Mini (3rd Gen)",
           "badge": "Best massage gun",
           "note": "The third-generation Theragun Mini is 30% smaller, lighter and quieter than the original, and fits in a tote. It has three speeds, one-button control and three attachments (Dampener, Standard Ball and Thumb), plus a travel lock. It connects to the Therabody app over Bluetooth for guided routines. Sold by TheraGun.",
-          "price": "$142.99",
+          "price": "$154.99",
           "sale2026": {
             "price": "$154.99",
             "pct": 30

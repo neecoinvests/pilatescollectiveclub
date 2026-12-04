@@ -106,7 +106,7 @@ export default function MerrithewV2MaxReviewPage() {
           title={<>Merrithew Rehab V2 Max Plus Review<br /><span style={{ color: "#0a0a0a" }}>(2026): Worth the Upgrade?</span></>}
           date="Updated September 2026"
           readTime="11 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

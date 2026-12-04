@@ -76,7 +76,7 @@ const EQUIPMENT = [
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "A mat you leave unrolled the night before removes the friction of morning practice. The quality makes the routine feel like a considered ritual rather than a chore: relevant when willpower is lowest.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "The ideal morning Pilates opener. Two minutes of thoracic extension on a full-length roller wakes the spine and nervous system more effectively than stretching alone.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Light resistance band work in the morning activates the postural muscles before a day of desk work. 10 minutes provides more lasting postural benefit than the same time spent stretching.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Light resistance band work in the morning activates the postural muscles before a day of desk work. 10 minutes provides more lasting postural benefit than the same time spent stretching.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Requires no space to set up and adds meaningful resistance to the morning core and hip work that makes reformer Pilates results replicable at home.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
   { name: "Trideer 9-inch Pilates Ball", description: "Used in breathing and proprioception exercises at the start of the morning routine. The ball's tactile feedback helps establish body awareness before the more demanding exercises.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20" },
 ];
@@ -102,7 +102,7 @@ export default function PilatesMorningRoutinePage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates Morning<br />Routine:<br /><span style={{ color: "#a98a5f" }}>10, 20 & 30 Minutes</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

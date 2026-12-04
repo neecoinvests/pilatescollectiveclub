@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "ZELUS Weighted Vest",
-    price: "$27.89",
+    price: "$22.99",
     verdict: "Best overall starting point",
     description:
       "ZELUS sells this vest across a run of weight options from 6lb up to 30lb, so you pick the load that matches where you actually are rather than being locked into whatever a single fixed-weight vest ships with. For most people starting load-bearing walks alongside Pilates, that means choosing something in the 6 to 12lb range and knowing there is room to size up to a heavier version later rather than replacing the whole vest. It has a reflective stripe, which is a small but genuinely useful detail if your walks happen at dawn, dusk, or through a winter that gets dark by five. At under $30 it is priced to actually try the category rather than commit to it, which is the right way to find out whether you will wear a vest consistently before spending more.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Poudee Weighted Vest (12lb)",
-    price: "$17.99",
+    price: "$19.99",
     verdict: "Best budget entry point",
     description:
       "At under $15, this is the cheapest way to find out whether a weighted vest is something you will actually use before spending more on one. It comes fixed at 12lb, which sits within the range most beginners are advised to build toward rather than start at, so it is worth easing into gradually: wear it unweighted or for shorter walks at first if 12lb feels like a jump from nothing. There is no adjustability here, which is the trade-off for the price: once you have it, that is the load, so anyone likely to want to progress upward should expect to eventually replace it rather than grow with it. As a low-commitment way to trial the category, it does the job.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "APEXUP Weighted Vest (30lb)",
-    price: "$79.95",
+    price: "$99.95",
     verdict: "Best adjustable option for running and strength work",
     description:
       "APEXUP builds this one for a dual purpose, running and strength training, rather than purely gentle walking, and the 30lb capacity with adjustability reflects that. It suits someone who wants a single vest that scales from a light walking load up toward genuinely demanding strength or conditioning sessions, rather than a vest bought specifically for low-intensity load-bearing work alongside Pilates. If your interest is purely the gentle bone-and-posture walking case this category is often recommended for, this is more vest than you need; if you also train more intensely and want one piece of equipment that covers both, the adjustability and higher ceiling make it a reasonable single purchase.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "RUNmax Run Fast Weighted Vest",
-    price: "$37.38",
+    price: "$37.89",
     verdict: "Best expandable system for growing into heavier loads",
     description:
       "RUNmax ships this vest at 20lb but built on an expandable system rated up to 140lb of total capacity, which is a genuinely different proposition from a fixed vest: you are buying the harness once and adding weight to it over months or years rather than replacing the whole vest when 20lb stops being enough. That makes it a sensible middle purchase for anyone who suspects they will want to progress past a beginner load but does not yet know how far. The honest caveat is the same one that applies to any heavier vest: 140lb of capacity does not mean you should load anywhere near that for Pilates-adjacent walking and standing work, and the useful range for most people stays well under a fraction of what the harness can technically hold.",
@@ -152,7 +152,7 @@ export default function BestWeightedVestForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Weighted Vests<br /><span style={{ color: "#a98a5f" }}>for Pilates Practitioners</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

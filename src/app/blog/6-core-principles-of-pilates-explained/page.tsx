@@ -162,8 +162,8 @@ const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "The six principles are most fully expressed on a stable, consistent surface. The PRO's density and grip allow the concentration and precision that the method demands without distraction.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Designed specifically to teach the activation connections that embody the Pilates principles: centring, control, and integration of the whole body in every exercise.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "Spinal articulation, one of the most central expressions of the Pilates principles, is developed through consistent thoracic mobilization. The foam roller supports this foundational work.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Home practice resistance work that applies the six principles outside the studio. Using bands with full concentration and control develops the somatic intelligence that Pilates is designed to build.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
-  { name: "Return to Life Through Contrology", description: "The original text by Joseph Pilates: the primary source for understanding what the principles meant in their original context. Essential reading for any serious practitioner.", price: "$17.90", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Home practice resistance work that applies the six principles outside the studio. Using bands with full concentration and control develops the somatic intelligence that Pilates is designed to build.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "Return to Life Through Contrology", description: "The original text by Joseph Pilates: the primary source for understanding what the principles meant in their original context. Essential reading for any serious practitioner.", price: "$17.95", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
 ];
 
 const QP_NOTES = ["A stable, consistent surface for mat practice", "Teaches centring, control and integration", "Spinal articulation and thoracic mobility work", "Resistance work to practice the principles at home", "Joseph Pilates' original text"];
@@ -186,7 +186,7 @@ export default function SixPrinciplesPage() {
           title={<>The 6 Core Principles of Pilates,<br /><span style={{ color: "#0a0a0a" }}>Explained</span></>}
           date="Updated May 2026"
           readTime="6 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />}
         />
 

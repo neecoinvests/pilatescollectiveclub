@@ -99,7 +99,7 @@ const PICKS: Pick[] = [
     badge: "Best Sports Bra",
     shortName: "Sports bra",
     name: "Under Armour Women's Infinity 2 High Impact Sports Bra",
-    price: "$48.66",
+    price: "$60.00",
     url: amz("B0C12Q3L89"),
     description:
       "Neither class has jumping, so why high support? Because both put you in long planks, inversions and kneeling work where a light bralette shifts. This one has a locked-in, high-support fit, an injection-molded pad and a front mesh panel for breathability. Sold by Amazon.com.",
@@ -119,7 +119,7 @@ const PICKS: Pick[] = [
     badge: "Best Water Bottle",
     shortName: "Water bottle",
     name: "Owala FreeSip Insulated Water Bottle 32 oz",
-    price: "$29.99",
+    price: "$27.99",
     url: amz("B085DVHQ57"),
     description:
       "A 32-ounce double-wall insulated bottle that keeps drinks cold for up to 24 hours. The FreeSip spout lets you sip through the built-in straw or tilt and swig, which is quicker in a short transition. The push-button lid locks, so it will not leak in your bag. Sold by Amazon.com.",
@@ -270,7 +270,7 @@ function Divider({ label }: { label: string }) {
 
 const QUICK_PICKS = [
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks for either studio" },
-  { name: "Under Armour Women's Infinity 2 High Impact Sports Bra", price: "$48.66", url: "https://www.amazon.com/dp/B0C12Q3L89?tag=pilatescollective-20", note: "High-support bra for intense classes" },
+  { name: "Under Armour Women's Infinity 2 High Impact Sports Bra", price: "$60.00", url: "https://www.amazon.com/dp/B0C12Q3L89?tag=pilatescollective-20", note: "High-support bra for intense classes" },
   { name: "CRZ YOGA Butterluxe Biker Shorts 6\"", price: "$24.00", url: "https://www.amazon.com/dp/B0B28B34XX?tag=pilatescollective-20", note: "Biker shorts that stay put on the carriage" },
   { name: "Shandali Stickyfiber Yoga Towel (24\" x 72\")", price: "$19.99", url: "https://www.amazon.com/dp/B011IU43WG?tag=pilatescollective-20", note: "Grippy towel for a sweaty carriage" },
   { name: "The Micro by Lagree Fitness", price: "$990.00", url: "https://www.amazon.com/dp/B0BBT7YV93?tag=pilatescollective-20", note: "Lagree's own home machine" },
@@ -292,7 +292,7 @@ export default function LagreeVsSolidcorePage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree vs Solidcore<br /><span style={{ color: "#a98a5f" }}>(2026): What Actually Differs</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

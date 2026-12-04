@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Polar H10 Heart Rate Monitor Chest Strap",
-    price: "$104.65",
+    price: "$92.94",
     verdict: "Best overall accuracy",
     description:
       "The Polar H10 is widely regarded as the gold standard among consumer heart rate chest straps, and it's the most expensive option here for that reason. It's sold directly by Amazon.com rather than a third-party listing, which is worth knowing if that matters to you when buying hardware you'll wear against your skin. For Lagree and spin training, where heart rate accuracy during rapid intensity changes genuinely matters for zone-based programming, the H10 is the clear premium pick: the strap you buy once and don't think about again.",
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "COOSPO H6 Heart Rate Monitor Chest Strap",
-    price: "$25.49",
+    price: "$29.99",
     verdict: "Best budget pick",
     description:
       "The COOSPO H6 is the most affordable chest strap on this list and a sensible starting point if you just want a reliable strap for tracking zones in class without paying premium pricing. Like the pricier options here, it supports both Bluetooth and ANT+, so it pairs with a phone app and a bike console or Pilates equipment display at the same time. For practitioners who mainly want to see their heart rate zone in class rather than chase the last percentage point of accuracy, this covers the basics at a fraction of the H10's price.",
@@ -151,7 +151,7 @@ export default function BestHeartRateMonitorPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Heart Rate Monitor<br /><span style={{ color: "#a98a5f" }}>for Pilates & Spin (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

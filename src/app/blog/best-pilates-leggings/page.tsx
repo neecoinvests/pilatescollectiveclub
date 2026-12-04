@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const URL = "https://pilatescollectiveclub.com/blog/best-pilates-leggings";
 const HERO = "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg";
-const CHECKED = "October 20, 2026";
+const CHECKED = "December 4, 2026";
 const TITLE = "Best Pilates Leggings (2026): 5 Picks for Reformer & Mat";
 const DESCRIPTION = "The 5 best Pilates leggings on Amazon, from $26 to $134: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and CRZ YOGA, compared on waistband, length and fabric.";
 
@@ -53,7 +53,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging",
-    price: "$99.00",
+    price: "$68.79",
     verdict: "Softest premium legging",
     description:
       "Beyond Yoga's Spacedye fabric is famous for its soft feel, and this is its best-known legging. Per the listing: a 5\" waistband that sits at your natural waist with gentle compression, 87% polyester and 13% elastane, no outseam for a smooth line on the carriage, and a 28\" midi inseam. Sold by Zappos, an Amazon company.",
@@ -63,7 +63,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Sweaty Betty Power 7/8 Workout Leggings",
-    price: "$134.00",
+    price: "$107.20",
     verdict: "Best for sweaty and dynamic classes",
     description:
       "A multi-sport legging that is sweat-wicking and quick-drying, which makes it a good choice for heated studios, jumpboard classes and Lagree. The listing mentions sculpting seams, a side pocket and a back zip pocket, and a 24\" inseam. Sold and shipped by Amazon.com.",
@@ -93,13 +93,13 @@ const PRODUCTS = [
 ];
 
 const BRAS = [
-  { name: "Beyond Yoga Spacedye Lift Your Spirits Bra", price: "$68.00", url: amz("B07HRVHSST"), note: "Matches the Beyond Yoga legging. Medium support, removable pads." },
-  { name: "Sweaty Betty Power Medium Racer Back Sports Bra", price: "$26.10", url: amz("B0BW197M92"), note: "Matches the Sweaty Betty legging. Adjustable T-bar strap; sold by Amazon.com." },
+  { name: "Beyond Yoga Spacedye Lift Your Spirits Bra", price: "$48.60", url: amz("B07HRVHSST"), note: "Matches the Beyond Yoga legging. Medium support, removable pads." },
+  { name: "Sweaty Betty Power Medium Racer Back Sports Bra", price: "$29.16", url: amz("B0BW197M92"), note: "Matches the Sweaty Betty legging. Adjustable T-bar strap; sold by Amazon.com." },
   { name: "CRZ YOGA Butterluxe Y Back Sports Bra", price: "$28.00", url: amz("B0B3CP6VY9"), note: "A soft, light-support bra for the budget rotation." },
 ];
 
 const FAQS = [
-  { q: "What are the best leggings for Pilates?", a: `Our top pick is the Lululemon Align 25" ($98 on Amazon on ${CHECKED}, sold by a reseller). For the softest feel, Beyond Yoga Spacedye ($99); for sweaty classes, Sweaty Betty Power ($134); on a budget, CRZ YOGA Naked Feeling ($26).` },
+  { q: "What are the best leggings for Pilates?", a: `Our top pick is the Lululemon Align 25" ($98 on Amazon on ${CHECKED}, sold by a reseller). For the softest feel, Beyond Yoga Spacedye ($68.79); for sweaty classes, Sweaty Betty Power ($107.20); on a budget, CRZ YOGA Naked Feeling ($26).` },
   { q: "What length legging is best for Pilates?", a: "A 7/8 or 25\" inseam is the most popular choice for reformer Pilates. It keeps fabric clear of the springs and straps and shows the grip of your socks. Full-length and midi styles work well for mat." },
   { q: "Can I wear shorts to Pilates instead of leggings?", a: "Shorts are fine for mat Pilates but less comfortable on the reformer, where you lie on the carriage and kneel on it. Most people prefer leggings for reformer classes." },
   { q: "Do I need compression leggings for Pilates?", a: "No. Any opaque, well-fitting legging works. Compression is a preference: some people like the supported feel, others prefer soft, light-compression styles like Varley FreeSoft or Beyond Yoga Spacedye." },

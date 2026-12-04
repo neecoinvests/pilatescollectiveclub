@@ -42,7 +42,7 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0B153HHKD?tag=pilatescollective-20",
     pieces: [
       { label: "Power Cropped Legging (black)", price: "$98.00", url: "https://www.amazon.com/dp/B0B153HHKD?tag=pilatescollective-20" },
-      { label: "Power Medium Racer Back Bra (black)", price: "$59.84", url: "https://www.amazon.com/dp/B0BSB22J5P?tag=pilatescollective-20" },
+      { label: "Power Medium Racer Back Bra (black)", price: "$51.24", url: "https://www.amazon.com/dp/B0BSB22J5P?tag=pilatescollective-20" },
     ],
     tag: "Best for Sizing",
   },
@@ -179,7 +179,7 @@ export default function BestPilatesSetsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Sets<br /><span style={{ color: "#a98a5f" }}>(2026): Ranked & Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[2].name} price={PRODUCTS[2].price} note={QP_NOTES[2]} url={PRODUCTS[2].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

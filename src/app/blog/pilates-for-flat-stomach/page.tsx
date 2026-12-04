@@ -112,10 +112,10 @@ const coreExercises = [
 
 const QUICK_PICKS = [
   { name: "Manduka PRO Yoga Mat (6mm)", price: "$144.00", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "Dense mat for core-focused floor work" },
-  { name: "Gaiam Core Sliding Discs (Set of 2)", price: "$16.59", url: "https://www.amazon.com/dp/B0964G1N18?tag=pilatescollective-20", note: "Sliders that make core moves harder" },
-  { name: "ProBody Pilates Ball Small (9-inch)", price: "$9.95", url: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20", note: "Small ball for deep abdominal work" },
+  { name: "Gaiam Core Sliding Discs (Set of 2)", price: "$10.99", url: "https://www.amazon.com/dp/B0964G1N18?tag=pilatescollective-20", note: "Sliders that make core moves harder" },
+  { name: "ProBody Pilates Ball Small (9-inch)", price: "$7.95", url: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20", note: "Small ball for deep abdominal work" },
   { name: "Byrex Pilates Kit (Ring, Ball, Bands & Sliders)", price: "$24.99", url: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20", note: "Ring, ball, bands and sliders in one kit" },
-  { name: "Sportneer Adjustable Ankle Weights (2-10 lb)", price: "$29.77", url: "https://www.amazon.com/dp/B07F25L7QK?tag=pilatescollective-20", note: "Adds load to leg and core series" },
+  { name: "Sportneer Adjustable Ankle Weights (2-10 lb)", price: "$33.99", url: "https://www.amazon.com/dp/B07F25L7QK?tag=pilatescollective-20", note: "Adds load to leg and core series" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: Pilates for a Flat Stomach (2026): What Actually Works", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -135,7 +135,7 @@ export default function PilatesForFlatStomachPage() {
           title={<>Pilates for a Flat Stomach<br /><span style={{ color: "#0a0a0a" }}>What Works and What Doesn't</span></>}
           date="Updated May 2026"
           readTime="8 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

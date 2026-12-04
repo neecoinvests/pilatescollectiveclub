@@ -14,7 +14,7 @@ const PAGE_URL = "https://pilatescollectiveclub.com/blog/reformer-pilates-essent
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-reformer-sunlit-minimal.png";
 const TITLE = "Reformer Pilates Essentials (2026): What to Bring & Wear";
 const DESCRIPTION =
-  "Reformer Pilates essentials for every stage of class: what to wear, what to bring, what to skip, plus home reformers from $295.99. Every pick verified.";
+  "Reformer Pilates essentials for every stage of class: what to wear, what to bring, what to skip, plus home reformers from $289.99. Every pick verified.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Reformer Pilates Essentials (2026)",
-    description: "What to wear, what to bring, what to skip, plus home reformers from $295.99.",
+    description: "What to wear, what to bring, what to skip, plus home reformers from $289.99.",
     images: [HERO_IMAGE],
   },
   keywords: [
@@ -84,29 +84,29 @@ const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescoll
 
 // ─── Individual verified products (prices verified 2026-09-27) ──────────────
 const P = {
-  sportsnewTote: { name: "Sportsnew Tote Yoga Mat Gym Bag 20L", price: "$24.35", url: amz("B0BHP38PNG") },
-  bagsmartDuffle: { name: "BAGSMART Duffle Bag (Gym / Weekender)", price: "$21.43", url: amz("B0CSYNW3X3") },
+  sportsnewTote: { name: "Sportsnew Tote Yoga Mat Gym Bag 20L", price: "$29.99", url: amz("B0BHP38PNG") },
+  bagsmartDuffle: { name: "BAGSMART Duffle Bag (Gym / Weekender)", price: "$24.21", url: amz("B0CSYNW3X3") },
   lululemonBelt: { name: "Lululemon Everywhere Belt Bag", price: "~$38", url: "https://shop.lululemon.com/", directSite: "lululemon.com" },
   owala: { name: "Owala FreeSip Stainless Steel Water Bottle, 24 oz", price: "$29.99", url: amz("B0BZYCJK89") },
-  stanley: { name: "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz (Cream)", price: "$39.99", url: amz("B0CP9Y3152") },
+  stanley: { name: "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz (Cream)", price: "$42.50", url: amz("B0CP9Y3152") },
   toesox: { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: amz("B07QHNDHW3") },
-  muezna: { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.59", url: amz("B0DQ53GSP5") },
+  muezna: { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: amz("B0DQ53GSP5") },
   tavi: { name: "TAVI Stacy Slouch Pilates Socks, 2-Pack", price: "$40.00", url: amz("B0GFPGMWWS") },
   tucketts: { name: "Tucketts Toeless Grip Socks (Allegro)", price: "$18.99", url: amz("B072F6QR84") },
   taviGloves: { name: "TAVI Half Finger Gym Gloves (Full-Coverage Grips)", price: "$31.99", url: amz("B09GPVMF86") },
   gaiamGloves: { name: "Gaiam Grippy Yoga Gloves", price: "$7.65", url: amz("B001VROVEM") },
-  varleyLeggings: { name: "Varley Freesoft Piped Full Leggings (Marina)", price: "$98.00", url: amz("B0FXN378H8") },
+  varleyLeggings: { name: "Varley Freesoft Piped Full Leggings (Marina)", price: "$49.00", url: amz("B0FXN378H8") },
   crzLeggings: { name: "CRZ YOGA Butterluxe Leggings 25\"", price: "$32.00", url: amz("B09P1G2952") },
   alo: { name: "Alo Yoga Airbrush Legging", price: "~$128", url: "https://www.aloyoga.com/", directSite: "aloyoga.com" },
   varleyBra: { name: "Varley Freesoft Harley Bralette (Marina)", price: "$66.00", url: amz("B0FXN42JWR") },
   crzBra: { name: "CRZ YOGA Butterluxe U Back Sports Bra", price: "$28.00", url: amz("B09ZP9VXLJ") },
-  kitsch: { name: "Kitsch 5\" Large Claw Clips (Black & Tort)", price: "$9.99", url: amz("B09GYPV213") },
+  kitsch: { name: "Kitsch 5\" Large Claw Clips (Black & Tort)", price: "$11.99", url: amz("B09GYPV213") },
   shandali: { name: "Shandali Stickyfiber Yoga Towel (Mat-Size)", price: "$19.99", url: amz("B011IU43WG") },
   grid: { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: amz("B006GUC9KC") },
-  waveRoller: { name: "Therabody WaveRoller (Vibrating)", price: "$179.99", url: amz("B08HW7GXSQ") },
-  theragun: { name: "Therabody TheraGun Relief Massage Gun", price: "$159.99", url: amz("B0CNS894RH") },
-  windfoot: { name: "WINDFOOT Foldable Pilates Reformer", price: "$295.99", url: amz("B0D31767J1") },
-  aero: { name: "AeroPilates Reformer by Stamina", price: "$555.99", url: amz("B07G5J3SKS") },
+  waveRoller: { name: "Therabody WaveRoller (Vibrating)", price: "$149.99", url: amz("B08HW7GXSQ") },
+  theragun: { name: "Therabody TheraGun Relief Massage Gun", price: "$119.99", url: amz("B0CNS894RH") },
+  windfoot: { name: "WINDFOOT Foldable Pilates Reformer", price: "$289.99", url: amz("B0D31767J1") },
+  aero: { name: "AeroPilates Reformer by Stamina", price: "$550.99", url: amz("B07G5J3SKS") },
   spx: { name: "Merrithew At Home SPX Reformer Package", price: "$3,349.00", url: amz("B004FGT0TM") },
   arc: { name: "Balanced Body Pilates Arc", price: "$189.99", url: amz("B002XVSNRG") },
 };
@@ -129,7 +129,7 @@ const STAGES: Stage[] = [
           "You do not need a mat for most reformer classes, so a reformer bag is less about carrying bulk and more about organization: a spot for shoes you take off at the door, a pocket for damp socks after class, and room for a layer.",
         items: [
           { tier: "Best", ...P.sportsnewTote, description: "A 20L tote with a separate shoe compartment and a wet pocket: exactly the two features a reformer bag needs. Shoes go in their own section at check-in, used grip socks go in the wet pocket afterwards, and nothing damp touches your post-class layer. It also has room for a mat on days you do a mat class instead." },
-          { tier: "Budget", ...P.bagsmartDuffle, description: "If you commute to class from work or prefer a structured holdall, this BAGSMART duffle is one of the lowest-priced options in our pool at $21.43. It works as a gym bag and a weekender, so it earns its keep outside the studio too." },
+          { tier: "Budget", ...P.bagsmartDuffle, description: "If you commute to class from work or prefer a structured holdall, this BAGSMART duffle is one of the lowest-priced options in our pool at $24.21. It works as a gym bag and a weekender, so it earns its keep outside the studio too." },
           { tier: "Add-On", ...P.lululemonBelt, description: "Not a class bag, but a small crossbody for the essentials you want on you rather than in a cubby: phone, keys, card, a claw clip. Handy if your studio has open shelving instead of lockers." + directNote("lululemon.com") },
         ],
         guideHref: "/blog/best-pilates-bag",
@@ -165,7 +165,7 @@ const STAGES: Stage[] = [
           "Most studios require grip socks on the reformer for hygiene and safety. Look for grip across the whole sole, including the heel: in footwork your heels press into the bar, and a sock with dots only under the ball of the foot can slip.",
         items: [
           { tier: "Best", ...P.toesox, description: "toesox is the original studio grip-sock brand, and this low-rise 2-pack is its full-toe design, sold on Amazon by The Active Footwear Store, the official distributor. Two pairs means one to wear and one in the wash." },
-          { tier: "Budget", ...P.muezna, description: "Six pairs for $7.59 from seller UISIC. If you take three or more classes a week, a multi-pack means a fresh, dry pair every time. Ideal for a first month of classes before you know which style you prefer." },
+          { tier: "Budget", ...P.muezna, description: "Six pairs for $7.99 from seller UISIC. If you take three or more classes a week, a multi-pack means a fresh, dry pair every time. Ideal for a first month of classes before you know which style you prefer." },
           { tier: "Splurge", ...P.tavi, description: "TAVI's Stacy is a slouch-style Pilates sock, sold as a 2-pack by The Active Footwear Store. You are paying for the look more than extra function, but if you like a slouch sock over the ankle, this is the one." },
           { tier: "Best Toeless", ...P.tucketts, description: "Tucketts builds specifically for barre and Pilates. The Allegro is a toeless cut, which many people with wide feet or painted toenails prefer." },
         ],
@@ -340,7 +340,7 @@ const FAQS = [
   },
   {
     q: "Is a home reformer cheaper than reformer classes?",
-    a: "It can be, if you use it. Studio reformer classes in major US cities commonly cost $30–$40 or more each. At those prices, the WINDFOOT reformer ($295.99) costs about the same as 7–10 classes, the AeroPilates reformer ($555.99) about 14–19 classes, and the Merrithew At Home SPX package ($3,349.00) about 84–112 classes. A home machine works best alongside some instruction rather than as a total replacement for a teacher.",
+    a: "It can be, if you use it. Studio reformer classes in major US cities commonly cost $30–$40 or more each. At those prices, the WINDFOOT reformer ($289.99) costs about the same as 7–10 classes, the AeroPilates reformer ($550.99) about 14–19 classes, and the Merrithew At Home SPX package ($3,349.00) about 84–112 classes. A home machine works best alongside some instruction rather than as a total replacement for a teacher.",
   },
 ];
 
@@ -453,10 +453,10 @@ function GuideLink({ href, label }: { href: string; label: string }) {
 const QUICK_PICKS = [
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks from the original studio brand" },
   { name: "TAVI Half Finger Gym Gloves (Full-Coverage Grips)", price: "$31.99", url: "https://www.amazon.com/dp/B09GPVMF86?tag=pilatescollective-20", note: "Half-finger grip gloves" },
-  { name: "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz (Cream)", price: "$39.99", url: "https://www.amazon.com/dp/B0CP9Y3152?tag=pilatescollective-20", note: "40 oz tumbler that fits most cup holders" },
-  { name: "Sportsnew Tote Yoga Mat Gym Bag 20L", price: "$24.35", url: "https://www.amazon.com/dp/B0BHP38PNG?tag=pilatescollective-20", note: "20L tote that carries a mat" },
+  { name: "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz (Cream)", price: "$42.50", url: "https://www.amazon.com/dp/B0CP9Y3152?tag=pilatescollective-20", note: "40 oz tumbler that fits most cup holders" },
+  { name: "Sportsnew Tote Yoga Mat Gym Bag 20L", price: "$29.99", url: "https://www.amazon.com/dp/B0BHP38PNG?tag=pilatescollective-20", note: "20L tote that carries a mat" },
   { name: "TAVI Stacy Slouch Pilates Socks, 2-Pack", price: "$40.00", url: "https://www.amazon.com/dp/B0GFPGMWWS?tag=pilatescollective-20", note: "Premium slouch grip socks" },
-  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.59", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
+  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
 ];
 
 export default function ReformerPilatesEssentialsPage() {
@@ -478,7 +478,7 @@ export default function ReformerPilatesEssentialsPage() {
             <h1 className="mb-6 r-d r-h1">
               Reformer Pilates Essentials<br /><span style={{ color: "#a98a5f" }}>(2026): What to Bring &amp; Wear</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 12 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>
@@ -569,7 +569,7 @@ export default function ReformerPilatesEssentialsPage() {
                     </ul>
                     <p className="text-base leading-relaxed mt-5" style={bodyText}>
                       For hair, a large claw clip at the nape is the reformer regulars&apos; trick: it holds everything without a bump at the back of your head. The{" "}
-                      <a href={P.kitsch.url} target="_blank" rel={/amazon\./i.test(P.kitsch.url) ? "noopener noreferrer nofollow sponsored" : "noopener noreferrer nofollow"} style={linkStyle}>Kitsch 5&quot; Large Claw Clips (Black &amp; Tort, $9.99)</a>{" "}
+                      <a href={P.kitsch.url} target="_blank" rel={/amazon\./i.test(P.kitsch.url) ? "noopener noreferrer nofollow sponsored" : "noopener noreferrer nofollow"} style={linkStyle}>Kitsch 5&quot; Large Claw Clips (Black &amp; Tort, $11.99)</a>{" "}
                       are big enough for thick hair. More on clothing in our guide to{" "}
                       <Link href="/blog/what-to-wear-to-pilates" style={linkStyle}>what to wear to Pilates</Link>.
                     </p>

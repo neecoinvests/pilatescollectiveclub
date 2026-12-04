@@ -95,9 +95,9 @@ const GUIDE: DealsGuideProps = {
           "badge": "Best bag",
           "note": "A tote with space for shoes and a change of clothes.",
           "price": "$26.97",
-          "wasPrice": "$28.49",
+          "wasPrice": "$37.99",
           "wasLabel": "List",
-          "pctOff": 5
+          "pctOff": 29
         },
         {
           "asin": "B0BJ2G3JNW",
@@ -153,10 +153,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Hyperice Hypersphere Go Vibrating Massage Ball",
           "badge": "Best for feet and hips",
           "note": "A vibrating massage ball.",
-          "price": "$69.00",
+          "price": "$89.00",
           "wasPrice": "$109.00",
           "wasLabel": "List",
-          "pctOff": 37
+          "pctOff": 18
         },
         {
           "asin": "B0CNS894RH",

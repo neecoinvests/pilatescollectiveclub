@@ -195,7 +195,7 @@ const GEAR = [
   {
     name: "Home Pilates Reformer",
     note: "Our pick: PAETA Wooden Foldable Reformer. A home reformer extends your studio practice: AeroPilates and Align entry models deliver a genuine full-body session.",
-    price: "$699.98",
+    price: "$699.99",
     url: "https://www.amazon.com/dp/B0D7M7JNFV?tag=pilatescollective-20",
   },
 ];

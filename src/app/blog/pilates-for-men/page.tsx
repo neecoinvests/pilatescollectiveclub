@@ -69,7 +69,7 @@ const jsonLd = {
 const PRODUCTS = [
   { name: "Manduka PRO Yoga Mat (71-inch)", description: "The standard 68-inch mat is too short for most men over six foot: your head or heels end up on the floor during roll-downs and supine leg work. The 71-inch and 85-inch versions solve it, and the dense surface handles heavier body weight without bottoming out.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "CoolMate Men's Grip Socks (4 Pairs)", description: "Required at most reformer studios. Buy men's sizing rather than unisex: the grip pattern is placed for a larger foot, and a sock that slides on the carriage defeats the purpose entirely.", price: "$14.99", affiliateUrl: "https://www.amazon.com/dp/B0F626LL9W?tag=pilatescollective-20" },
-  { name: "TriggerPoint GRID Foam Roller", description: "Thoracic extension and hip flexor release are the two limitations that hold most male beginners back. Ten minutes on the roller before a session buys range that would otherwise take months of stretching.", price: "$28.99", affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20" },
+  { name: "TriggerPoint GRID Foam Roller", description: "Thoracic extension and hip flexor release are the two limitations that hold most male beginners back. Ten minutes on the roller before a session buys range that would otherwise take months of stretching.", price: "$39.95", affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20" },
   { name: "Arena Strength Fabric Glute Bands (3-Pack)", description: "Heavier fabric loops suit stronger athletes better than light latex bands, which are too easy to be useful for glute medius work once you have any training history behind you.", price: "$29.00", affiliateUrl: "https://www.amazon.com/dp/B07VYK14JC?tag=pilatescollective-20" },
   { name: "Men's Moisture-Wicking Training Top", description: "Fitted rather than loose matters more than it sounds: an instructor needs to see your ribcage and spine position to correct you, and a baggy shirt hides exactly the thing being cued.", price: "From $28", affiliateUrl: "https://www.amazon.com/s?k=mens+fitted+moisture+wicking+training+top&tag=pilatescollective-20" },
 ];
@@ -95,7 +95,7 @@ export default function PilatesForMenPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Men:<br /><span style={{ color: "#a98a5f" }}>What It Actually Delivers</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

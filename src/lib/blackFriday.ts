@@ -13,8 +13,8 @@ export const BF_PRICES_CHECKED_ISO = "2026-11-28";
 
 // After the event: date every deal page was re-priced at Amazon's regular prices.
 // BF_PRICES_CHECKED above stays as the date of the in-sale snapshot quoted in the copy.
-export const POST_SALE_CHECKED = "December 1, 2026";
-export const POST_SALE_CHECKED_ISO = "2026-12-01";
+export const POST_SALE_CHECKED = "December 4, 2026";
+export const POST_SALE_CHECKED_ISO = "2026-12-04";
 
 // Amazon's Black Friday event (deals badged "Cyber Monday Deal" in the Creators API):
 // November 19 to November 30, 2026, 11:59 PM Pacific.

@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Theraband Resistance Band Set",
-    price: "$11.99",
+    price: "$9.78",
     verdict: "Best resistance bands for postnatal rehab",
     description:
       "Theraband's color-coded resistance bands are the standard in physiotherapy clinics for postnatal rehabilitation and are equally effective for home Pilates practice. The flat band format allows a wider range of grip positions than loop bands: wrapping around the foot for supine leg exercises, anchored under the mat for arm work, or held for standing exercises. The progressive resistance system (yellow through black, lightest to heaviest) allows the safe incremental progression that postnatal recovery demands: starting with minimal resistance and advancing as core and whole-body strength returns over months. Each band is long enough to create multiple exercise setups from a single cut.",
@@ -139,7 +139,7 @@ export default function PostnatalPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Postnatal Pilates:<br /><span style={{ color: "#a98a5f" }}>When, What & How to Progress</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

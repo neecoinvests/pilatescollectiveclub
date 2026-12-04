@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Crostice Bike Mat",
-    price: "$29.99",
+    price: "$32.98",
     verdict: "Best Peloton-compatible mid-tier pick",
     description:
       "Crostice Home's mat matches the Cycleclub in thickness at 6mm and is specifically noted as Peloton compatible, sized to fit the Bike and Bike+ footprint. It sits at a similar price to our top pick, making it a strong alternative if the Cycleclub is unavailable.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Marcy Fitness Equipment Mat",
-    price: "$42.29",
+    price: "$24.49",
     verdict: "Best from an established brand",
     description:
       "Marcy is a long-standing name in home fitness equipment, and this mat is sold directly by Amazon.com, which some buyers prefer for the added confidence in fulfillment and returns. It's a solid, no-surprises floor protector from a brand many practitioners already recognize from other gym equipment.",
@@ -151,7 +151,7 @@ export default function BestFloorMatSpinBikePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Floor Mat<br /><span style={{ color: "#a98a5f" }}>for Spin Bike (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

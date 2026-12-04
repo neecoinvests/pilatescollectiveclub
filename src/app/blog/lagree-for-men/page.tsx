@@ -70,7 +70,7 @@ const SHORTS: Pick[] = [
     id: "pudolla",
     role: "Best Budget Shorts",
     name: "Pudolla Men's 2-in-1 Running Shorts 5\"",
-    price: "$19.74",
+    price: "$24.99",
     url: amz("B08BNFYKXR"),
     description:
       "A 5-inch 2-in-1 short: a lightweight outer layer over a breathable compression liner, with a phone pocket and a back zip pocket, plus an elastic waistband with internal drawcord. The liner is the point: it keeps you covered in wheelbarrow, bear and wide lunges.",
@@ -88,7 +88,7 @@ const SHORTS: Pick[] = [
     id: "ua-heatgear-leggings",
     role: "Best Tights",
     name: "Under Armour Men's HeatGear Armour Leggings",
-    price: "$28.25",
+    price: "$25.93",
     url: amz("B0874W7Z7R"),
     description:
       "Compression-fit, super-light HeatGear leggings with a 28\" inseam, ergonomic seams and a side drop-in pocket. Wear them alone or under shorts: full coverage for kneeling on the carriage, and nothing rides up. Sold by Amazon.com.",
@@ -100,7 +100,7 @@ const TOPS: Pick[] = [
     id: "ua-tech-2",
     role: "Best Budget Tee",
     name: "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt",
-    price: "$19.60",
+    price: "$16.80",
     url: amz("B07D126W6P"),
     description:
       "UA Tech fabric that is quick-drying, ultra-soft, wicks sweat and has anti-odor technology, in a streamlined fit with a shaped hem. Sold by Amazon.com. Size down if you want it to stay put on all fours.",
@@ -109,7 +109,7 @@ const TOPS: Pick[] = [
     id: "ua-compression",
     role: "Best Fitted Tee",
     name: "Under Armour Men's HeatGear Compression T-Shirt",
-    price: "$24.99",
+    price: "$24.50",
     url: amz("B0874X72WP"),
     description:
       "An ultra-tight, second-skin compression tee in super-light HeatGear fabric, with mesh underarm and back panels for ventilation and hybrid raglan sleeves for range of motion. Compression is the surest way to keep a top in place upside down. Sold by Amazon.com.",
@@ -264,9 +264,9 @@ function Divider({ label }: { label: string }) {
 const QUICK_PICKS = [
   { name: "Rhone Men's 5\" Pursuit Shorts (Lined)", price: "$84.00", url: "https://www.amazon.com/dp/B0F5YC8SKL?tag=pilatescollective-20", note: "Lined 5-inch shorts that stay put" },
   { name: "Rhone Reign Men's Workout Shirt", price: "$54.40", url: "https://www.amazon.com/dp/B0CKC5XTNT?tag=pilatescollective-20", note: "Fitted training shirt from Rhone" },
-  { name: "Under Armour Men's HeatGear Armour Leggings", price: "$28.25", url: "https://www.amazon.com/dp/B0874W7Z7R?tag=pilatescollective-20", note: "Compression leggings under shorts" },
+  { name: "Under Armour Men's HeatGear Armour Leggings", price: "$25.93", url: "https://www.amazon.com/dp/B0874W7Z7R?tag=pilatescollective-20", note: "Compression leggings under shorts" },
   { name: "CoolMate Men's Grip Socks (4 Pairs)", price: "$14.99", url: "https://www.amazon.com/dp/B0F626LL9W?tag=pilatescollective-20", note: "Men's grip socks, 4 pairs" },
-  { name: "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt", price: "$19.60", url: "https://www.amazon.com/dp/B07D126W6P?tag=pilatescollective-20", note: "Lightweight training tee" },
+  { name: "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt", price: "$16.80", url: "https://www.amazon.com/dp/B07D126W6P?tag=pilatescollective-20", note: "Lightweight training tee" },
 ];
 
 export default function LagreeForMenPage() {
@@ -285,7 +285,7 @@ export default function LagreeForMenPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree for Men<br /><span style={{ color: "#a98a5f" }}>(2026): What to Wear &amp; What to Expect</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

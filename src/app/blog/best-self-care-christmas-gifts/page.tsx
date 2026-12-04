@@ -37,7 +37,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Sleep · Massage and heat · Bath and shower · Pilates",
   intro: [
     "Self-care gifts work when they are things a person wants and would not buy for themselves. That mostly means better sleep, a bit of heat on a tight back and a reason to spend twenty minutes doing nothing.",
-    "Below are 19 gifts from $9.95 to $549, covering sleep, massage, the bath and the weekly Pilates class. Every one was in stock on Amazon when we checked, and most are best sellers in their category.",
+    "Below are 19 gifts from $7.95 to $549, covering sleep, massage, the bath and the weekly Pilates class. Every one was in stock on Amazon when we checked, and most are best sellers in their category.",
   ],
   quickPicks: [
     { label: "Best overall", itemId: "hatch-restore-3" },
@@ -58,7 +58,7 @@ const GUIDE: EquipmentGuideProps = {
         ["Dr Teal's Epsom Salt Soak Trio (3 x 3 lbs)", "$19.99", "Bath"],
         ["Body Restore Shower Steamers, 15 Pack", "$29.99", "Shower"],
         ["Pure Enrichment PureRelief XL Heating Pad", "$37.99", "Back and cramps"],
-        ["Cottonblue Sherpa Weighted Blanket, 15 lbs", "$52.99", "Sofa"],
+        ["Cottonblue Sherpa Weighted Blanket, 15 lbs", "$44.99", "Sofa"],
         ["Renpho Eyeris 1 Eye Massager with Heat", "$59.99", "Tired eyes"],
         ["Theragun Relief Massage Gun", "$159.99", "Sore muscles"],
         ["Hatch Restore 3", "$169.99", "Sleep"],

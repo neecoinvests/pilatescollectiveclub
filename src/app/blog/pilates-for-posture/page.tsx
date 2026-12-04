@@ -130,9 +130,9 @@ const postureIssues = [
 
 const QUICK_PICKS = [
   { name: "OPTP PRO-ROLLER Foam Roller (36-inch)", price: "$62.99", url: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20", note: "Full-length roller to open the chest and upper back" },
-  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$11.99", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Bands for upper-back and shoulder strength" },
+  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$9.78", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Bands for upper-back and shoulder strength" },
   { name: "Manduka PRO Yoga Mat (6mm)", price: "$144.00", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "A dense mat for daily posture work" },
-  { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$19.78", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Ring work for shoulder and core control" },
+  { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$19.06", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Ring work for shoulder and core control" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: Pilates for Posture (2026): Best Exercises for Alignment", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -152,7 +152,7 @@ export default function PilatesForPosturePage() {
           title={<>Pilates for Posture<br /><span style={{ color: "#0a0a0a" }}>The Exercises That Work</span></>}
           date="Updated May 2026"
           readTime="9 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

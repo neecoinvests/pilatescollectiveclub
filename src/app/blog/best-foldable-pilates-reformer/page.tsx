@@ -30,27 +30,27 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board",
-    price: "$295.99",
+    price: "$289.99",
     verdict: "Cheapest genuinely folding full reformer we could verify",
     description:
-      "Worth knowing up front: you'll see a \"Balanced Body Allegro 2\" described as a premium folding reformer in some searches, but we could not find a live Amazon listing for that model, and several premium spring machines are described as folding without that being confirmed on their listings. WINDFOOT, by contrast, is a real, currently-sold, genuine carriage-and-rail spring reformer at $295.99, sold by YIWU MUZHU. The listing explicitly describes it as pre-assembled roughly 90% out of the box (a 5–10 minute setup), with a padded rebounder for cardio work and a non-slip leather surface with high-density padding, and it folds for storage. It's a generic, dropship-style brand rather than an established Pilates equipment maker (no brand track record, no instructor-recognized certification, and unclear long-term durability or warranty support) but it is a real, live, currently-folding reformer at a genuinely low price, which is worth knowing about even with those caveats.",
+      "Worth knowing up front: you'll see a \"Balanced Body Allegro 2\" described as a premium folding reformer in some searches, but we could not find a live Amazon listing for that model, and several premium spring machines are described as folding without that being confirmed on their listings. WINDFOOT, by contrast, is a real, currently-sold, genuine carriage-and-rail spring reformer at $289.99, sold by YIWU MUZHU. The listing explicitly describes it as pre-assembled roughly 90% out of the box (a 5–10 minute setup), with a padded rebounder for cardio work and a non-slip leather surface with high-density padding, and it folds for storage. It's a generic, dropship-style brand rather than an established Pilates equipment maker (no brand track record, no instructor-recognized certification, and unclear long-term durability or warranty support) but it is a real, live, currently-folding reformer at a genuinely low price, which is worth knowing about even with those caveats.",
     affiliateUrl: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20",
     tag: "Best Budget Fold",
   },
   {
     rank: "02",
     name: "DWKWE Gray Metal Frame Foldable Reformer, 88\"",
-    price: "$284.99",
+    price: "$299.99",
     verdict: "Dual spring-and-latex resistance, genuinely folds",
     description:
-      "DWKWE's 88\" reformer, sold by Jun's Wonderful Store, is another real, live Amazon listing in the same budget-generic-brand tier as WINDFOOT, at $284.99. Its listing describes a height-adjustable footbar, a dual resistance system combining springs and latex resistance bands, a jump board and headrest included, and a reinforced metal frame, and it explicitly folds for storage. As with WINDFOOT, this is a generic brand rather than an established name like Balanced Body or Merrithew: treat the dual spring-plus-latex system, the frame's long-term rigidity, and any warranty support as unverified beyond what the listing states, and read current owner reviews before ordering. But the underlying machine is a genuine carriage-and-rail reformer, not a toy, and it folds, which is more than we can confirm for several premium spring machines.",
+      "DWKWE's 88\" reformer, sold by Jun's Wonderful Store, is another real, live Amazon listing in the same budget-generic-brand tier as WINDFOOT, at $299.99. Its listing describes a height-adjustable footbar, a dual resistance system combining springs and latex resistance bands, a jump board and headrest included, and a reinforced metal frame, and it explicitly folds for storage. As with WINDFOOT, this is a generic brand rather than an established name like Balanced Body or Merrithew: treat the dual spring-plus-latex system, the frame's long-term rigidity, and any warranty support as unverified beyond what the listing states, and read current owner reviews before ordering. But the underlying machine is a genuine carriage-and-rail reformer, not a toy, and it folds, which is more than we can confirm for several premium spring machines.",
     affiliateUrl: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20",
     tag: "Best Dual Resistance",
   },
   {
     rank: "03",
     name: "AeroPilates Reformer 287",
-    price: "$349.99",
+    price: "$356.99",
     verdict: "Established brand's own fold-flat design, budget tier",
     description:
       "The AeroPilates 287 is the most accessible entry point into reformer Pilates from an established, recognized brand, and, like the rest of the AeroPilates range, is marketed by the brand around fold-flat storage. It uses elastic cord resistance rather than coil springs, which feels genuinely different from a spring-based machine like WINDFOOT, DWKWE, or the PAETA models below. We could not independently verify exact folded dimensions, weight, or fold time for the current listing: confirm those against your specific storage space on the Amazon product page before buying on the strength of this feature. If brand track record and support matter more to you than spring-based resistance, this is the safer, more established folding choice at a similar price to the generic-brand spring options above.",
@@ -158,11 +158,11 @@ export default function BestFoldablePilatesReformerPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Foldable Pilates Reformer (2026):<br /><span style={{ color: "#a98a5f" }}>Which Folding Claims Actually Hold Up</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              This category is where fabricated folding claims turn up most often: a &quot;Balanced Body Allegro 2&quot; that isn&apos;t a real Amazon listing, and a Merrithew SPX fold-flat claim we could not verify on the current listing. Set those aside and there are still genuinely folding reformers worth buying: the live Amazon catalog includes a real tier of budget, generic-brand full reformers (WINDFOOT, DWKWE, and PAETA) that are genuine carriage-and-rail spring machines whose current listings explicitly describe folding for storage. They&apos;re not established Pilates equipment brands, and we say so plainly below, but they are real, live, currently-sold folding reformers. Combined with AeroPilates&apos; own established fold-flat line, this guide covers six genuinely folding machines across every price tier from $295.99 to $1,329.99.
+              This category is where fabricated folding claims turn up most often: a &quot;Balanced Body Allegro 2&quot; that isn&apos;t a real Amazon listing, and a Merrithew SPX fold-flat claim we could not verify on the current listing. Set those aside and there are still genuinely folding reformers worth buying: the live Amazon catalog includes a real tier of budget, generic-brand full reformers (WINDFOOT, DWKWE, and PAETA) that are genuine carriage-and-rail spring machines whose current listings explicitly describe folding for storage. They&apos;re not established Pilates equipment brands, and we say so plainly below, but they are real, live, currently-sold folding reformers. Combined with AeroPilates&apos; own established fold-flat line, this guide covers six genuinely folding machines across every price tier from $289.99 to $1,329.99.
             </p>
           </div>
         </section>

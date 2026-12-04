@@ -43,7 +43,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Under Armour Infinity Mid Support Bra",
-    price: "$45.00",
+    price: "$31.50",
     verdict: "Best for Reformer & Spin",
     description: "If your training spans both Pilates reformer and spin sessions, the Under Armour Infinity Mid is designed to handle both. The seamless construction transitions from low-impact reformer work to medium-impact spin without adjustment. The UA SmartForm technology contours to your shape and maintains structure through washes: a reliable dual-purpose choice.",
     affiliateUrl: "https://www.amazon.com/dp/B0CJVPKTY3?tag=pilatescollective-20",
@@ -52,7 +52,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Amazon Essentials Seamless Medium-Support Bra",
-    price: "$14.90",
+    price: "$15.90",
     verdict: "Best Budget",
     description: "Amazon's Essentials seamless sports bra is a remarkably functional option at under $20. The seamless construction prevents pressure point chafing during mat work, the medium support is appropriate for Pilates intensity, and the wide straps stay in place through reformer sequences. Stock up in multiple colors for daily training without laundry anxiety.",
     affiliateUrl: "https://www.amazon.com/dp/B08JLF7N8G?tag=pilatescollective-20",
@@ -155,7 +155,7 @@ export default function BestPilatesSeamlessSportsBraPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Seamless Sports Bras for Pilates<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

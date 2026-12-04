@@ -185,11 +185,11 @@ const jsonLd = {
 };
 
 const QUICK_PICKS = [
-  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$39.99", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "A cushioned 6mm mat to start on" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.49", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "A cushioned 6mm mat to start on" },
   { name: "Byrex Pilates Kit (Ring, Ball, Bands & Sliders)", price: "$24.99", url: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20", note: "The small props beginner classes use" },
-  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$11.99", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Gentle resistance for first home sessions" },
+  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$9.78", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Gentle resistance for first home sessions" },
   { name: "Trideer 9-Inch Pilates Ball", price: "$7.99", url: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20", note: "Small ball for core and inner-thigh work" },
-  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.59", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Grip socks for your first studio class" },
+  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Grip socks for your first studio class" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: Pilates Exercises for Beginners (2026): 10 Moves to Start", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -209,7 +209,7 @@ export default function PilatesExercisesForBeginnersPage() {
           title={<>10 Pilates Exercises<br /><span style={{ color: "#0a0a0a" }}>for Beginners</span></>}
           date="Updated May 2026"
           readTime="11 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

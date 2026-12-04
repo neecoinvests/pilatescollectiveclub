@@ -68,7 +68,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Theraband Professional Resistance Band Set",
-    price: "$19.47",
+    price: "$19.80",
     verdict: "Best Training Accessory",
     description: "Theraband is the clinical standard in physical therapy and Pilates training: the brand that actual physiotherapists prescribe and the bands most certified Pilates instructors keep in their kit. The professional set includes six resistance levels from yellow (light) to black (extra-heavy). Perfect for at-home pilates practice, pre-class warm-up, and post-class stretching. At $26, this is the highest-value-per-dollar gift on this list: she'll use these for years.",
     affiliateUrl: "https://www.amazon.com/dp/B07RF9FYM6?tag=pilatescollective-20",
@@ -166,7 +166,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Gifts<br />for Your Girlfriend
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

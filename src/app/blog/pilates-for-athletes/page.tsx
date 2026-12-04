@@ -106,8 +106,8 @@ const jsonLd = {
   ],
 };
 const PRODUCTS = [
-  { name: "TriggerPoint GRID Foam Roller", description: "The standard recovery and myofascial release tool for athletes using Pilates as a complement to their primary sport. Used pre-session for tissue preparation and post-session for recovery.", price: "$28.99", affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Sport-specific strength work between Pilates sessions. Resistance bands allow targeted hip, shoulder, and rotator cuff work that translates directly to athletic performance.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TriggerPoint GRID Foam Roller", description: "The standard recovery and myofascial release tool for athletes using Pilates as a complement to their primary sport. Used pre-session for tissue preparation and post-session for recovery.", price: "$39.95", affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Sport-specific strength work between Pilates sessions. Resistance bands allow targeted hip, shoulder, and rotator cuff work that translates directly to athletic performance.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "A high-density mat built for athletes who practice with intensity. The PRO handles repeated high-load exercises and provides consistent surface quality across years of use.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "The magic circle adds loading to hip adductor and glute work: muscle groups that directly support athletic power and reduce injury risk in lateral movement sports.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
   { name: "Balanced Body Pilates Arc", description: "The arc barrel supports spinal extension and hip flexor lengthening: the mobility work most athletes need but most training programs neglect.", price: "$189.99", affiliateUrl: "https://www.amazon.com/dp/B002XVSNRG?tag=pilatescollective-20" },
@@ -134,7 +134,7 @@ export default function PilatesForAthletesPage() {
           title={<>Pilates for Athletes:<br /><span style={{ color: "#0a0a0a" }}>Strength, Longevity, and the Competitive Edge</span></>}
           date="May 2026"
           readTime="7 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />}
         />
 

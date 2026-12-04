@@ -177,7 +177,7 @@ export default function BestPilatesMatCleanerPage() {
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
               Best Pilates Mat Cleaner (2026): Sprays &amp; Wipes for Every Mat
             </h1>
-            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked October 20, 2026 · 6 min read</p>
+            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <hr style={{ borderColor: "#e8e0db" }} className="mb-8" />
             <p className="text-lg leading-relaxed" style={{ color: "#5c4a3d" }}>

@@ -111,10 +111,10 @@ const GUIDE: DealsGuideProps = {
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Best mini ball",
           "note": "A soft 9-inch ball.",
-          "price": "$9.95",
+          "price": "$7.95",
           "wasPrice": "$13.95",
           "wasLabel": "List",
-          "pctOff": 29
+          "pctOff": 43
         },
         {
           "asin": "B01A58FHQ8",
@@ -152,7 +152,10 @@ const GUIDE: DealsGuideProps = {
           "name": "ProBody Pilates Circle (14\")",
           "badge": "Best ring",
           "note": "A 14 inch Pilates ring with a fiberglass core, about 30 lb of resistance and latex-free foam grips. Carry pouch included.",
-          "price": "$23.95"
+          "price": "$21.56",
+          "wasPrice": "$23.95",
+          "wasLabel": "List",
+          "pctOff": 10
         }
       ]
     },
@@ -173,8 +176,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Gaiam Grippy Yoga Gloves",
           "badge": "Best grip gloves",
           "note": "Grippy gloves for planks and holds.",
-          "price": "$7.65",
-          "lowStock": true
+          "price": "$7.65"
         },
         {
           "asin": "B01K1TX77W",
@@ -188,7 +190,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Dr Teal's Relax & Relief Epsom Salt Soak",
           "badge": "Best treat",
           "note": "A eucalyptus and spearmint Epsom salt soak for after a hard class.",
-          "price": "$5.87",
+          "price": "$5.89",
           "wasPrice": "$6.99",
           "wasLabel": "List",
           "pctOff": 16

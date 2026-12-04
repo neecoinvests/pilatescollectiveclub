@@ -87,7 +87,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Varley Freesoft Piped Full Leggings (Marina)",
-        price: "$98.00",
+        price: "$49.00",
         url: amz("B0FXN378H8"),
         description:
           "Varley is a studio-favorite label, and the Freesoft line is its soft, brushed-feel fabric. This full-length, piped pair is sold through Shopbop, an Amazon company, and the listing is shown in Marina. It is the one to buy if you want a single pair that looks as good on the walk to class as it does on the carriage.",
@@ -160,10 +160,10 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "Muezna Pilates Grip Socks (6 Pairs)",
-        price: "$7.59",
+        price: "$7.99",
         url: amz("B0DQ53GSP5"),
         description:
-          "Six pairs for $7.59, sold by UISIC. A multi-pack means you always have a clean pair in your bag, which matters more than most people expect once you are going to class several times a week.",
+          "Six pairs for $7.99, sold by UISIC. A multi-pack means you always have a clean pair in your bag, which matters more than most people expect once you are going to class several times a week.",
       },
       {
         tier: "Splurge",
@@ -224,7 +224,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Splurge",
         name: "STANLEY Quencher H2.0 Flow State Tumbler 40 oz (Cream)",
-        price: "$39.99",
+        price: "$42.50",
         url: amz("B0CP9Y3152"),
         description:
           "The 40 oz Quencher holds far more than you need for one class, which makes it better for all-day desk-to-studio use. Note that a straw tumbler is not a fully sealed bottle, so keep it upright. Sold by Amazon.com.",
@@ -244,7 +244,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Sportsnew Tote Yoga Mat Gym Bag 20L",
-        price: "$24.35",
+        price: "$29.99",
         url: amz("B0BHP38PNG"),
         description:
           "A 20L tote with a separate shoe compartment and a wet pocket for used socks and towels, sold by Sportsnew. It is built around the studio routine: clothes, bottle, socks and a mat in one bag.",
@@ -252,7 +252,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "BAGSMART Duffle Bag",
-        price: "$21.43",
+        price: "$24.21",
         url: amz("B0CSYNW3X3"),
         description:
           "A gym and weekender duffle from BAGSMART. It is less Pilates-specific than the tote, but it holds a full change of clothes and works for travel as well as class.",
@@ -292,7 +292,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Kitsch 5\" Large Claw Clips (Black & Tort)",
-        price: "$9.99",
+        price: "$11.99",
         url: amz("B09GYPV213"),
         description:
           "Large claw clips in black and tortoiseshell, sold by Kitsch. The 5\" size holds thick or long hair in one twist.",
@@ -321,7 +321,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "Gaiam Premium Yoga Mat 6mm",
-        price: "$39.99",
+        price: "$28.49",
         url: amz("B09WF4GPPC"),
         description:
           "The same 6mm thickness at a fraction of the price, from an established brand and sold by Amazon.com. It is the right mat if you are just starting home practice and want to find out whether it will stick.",
@@ -357,7 +357,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "Gaiam Pilates Ring Fitness Circle 15\"",
-        price: "$18.24",
+        price: "$19.06",
         url: amz("B086HNGNFZ"),
         description:
           "A full-size 15\" ring at about half the price, sold by Amazon.com. A sensible first ring if you are trying out home Pilates.",
@@ -413,7 +413,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "THERABAND Resistance Bands Beginner Kit",
-        price: "$11.99",
+        price: "$9.78",
         url: amz("B01A58FHQ8"),
         description:
           "THERABAND is the band brand physiotherapists use, and this beginner kit is sold by Amazon.com. Long flat bands suit the leg and arm work that mimics the reformer.",
@@ -441,7 +441,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Step Up",
         name: "Bala Bangles Wrist & Ankle Weights 2 lb (Pair)",
-        price: "$65.00",
+        price: "$64.50",
         url: amz("B0BQCG9VMY"),
         description:
           "The same design at 2 lb each. Buy this once 1 lb feels easy, or if you mainly want them for ankles, where legs can handle more load than arms.",
@@ -490,7 +490,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Splurge",
         name: "Therabody WaveRoller",
-        price: "$179.99",
+        price: "$149.99",
         url: amz("B08HW7GXSQ"),
         description:
           "A vibrating roller from Therabody, sold by TheraGun. You pay for the vibration, so it is only worth it if you already roll regularly and want more from each session.",
@@ -510,7 +510,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Therabody TheraGun Relief",
-        price: "$159.99",
+        price: "$119.99",
         url: amz("B0CNS894RH"),
         description:
           "The TheraGun Relief is Therabody's entry-level massage gun, sold by TheraGun. It is simpler than the brand's pro models, which suits general soreness after class.",
@@ -531,7 +531,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "WINDFOOT Foldable Pilates Reformer",
-        price: "$295.99",
+        price: "$289.99",
         url: amz("B0D31767J1"),
         description:
           "A foldable spring reformer at under $300. WINDFOOT is a newer brand with less of a track record than the names below, so treat it as an entry point rather than a lifetime machine. See our reformers-under-$500 guide for how it compares.",
@@ -539,7 +539,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "AeroPilates Reformer by Stamina",
-        price: "$555.99",
+        price: "$550.99",
         url: amz("B07G5J3SKS"),
         description:
           "AeroPilates is the established home reformer brand. It uses cord resistance rather than springs, which feels different from a studio machine but is smooth and quiet, and it folds for storage. The safest first reformer for most homes.",
@@ -592,7 +592,7 @@ const FAQS = [
   },
   {
     q: "How much does Pilates equipment cost?",
-    a: `Using the verified prices on this page, a budget kit covering clothing, studio accessories, home props and recovery comes to ${fmt(BUDGET_TOTAL)}, and the best pick in every category comes to ${fmt(BEST_TOTAL)}. A home reformer is extra: from $295.99 for the WINDFOOT foldable to $3,349.00 for the Merrithew At Home SPX package.`,
+    a: `Using the verified prices on this page, a budget kit covering clothing, studio accessories, home props and recovery comes to ${fmt(BUDGET_TOTAL)}, and the best pick in every category comes to ${fmt(BEST_TOTAL)}. A home reformer is extra: from $289.99 for the WINDFOOT foldable to $3,349.00 for the Merrithew At Home SPX package.`,
   },
   {
     q: "Do I need special clothes for Pilates?",
@@ -600,7 +600,7 @@ const FAQS = [
   },
   {
     q: "Is a home reformer worth it?",
-    a: "Studio reformer classes in major US cities commonly cost $30–$40 or more each. At those prices, the $555.99 AeroPilates reformer costs roughly the same as 14–19 classes, so if you currently go several times a week, a home machine can pay for itself within a few months. It will not replace an instructor's feedback, so many people combine the two.",
+    a: "Studio reformer classes in major US cities commonly cost $30–$40 or more each. At those prices, the $550.99 AeroPilates reformer costs roughly the same as 14–19 classes, so if you currently go several times a week, a home machine can pay for itself within a few months. It will not replace an instructor's feedback, so many people combine the two.",
   },
   {
     q: "What is the single most important Pilates purchase?",
@@ -684,12 +684,12 @@ const h2Style = { color: "#0a0a0a" };
 const inlineLinkStyle = { color: "#0a0a0a", textDecoration: "underline" };
 
 const QUICK_PICKS = [
-  { name: "Varley Freesoft Piped Full Leggings (Marina)", price: "$98.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Premium leggings from a studio-favorite brand" },
+  { name: "Varley Freesoft Piped Full Leggings (Marina)", price: "$49.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Premium leggings from a studio-favorite brand" },
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks from the original studio brand" },
   { name: "TAVI Half Finger Gym Gloves", price: "$31.99", url: "https://www.amazon.com/dp/B09GPVMF86?tag=pilatescollective-20", note: "Half-finger grip gloves" },
   { name: "CRZ YOGA Butterluxe Leggings 25\"", price: "$32.00", url: "https://www.amazon.com/dp/B09P1G2952?tag=pilatescollective-20", note: "Budget leggings that stay opaque" },
   { name: "Varley Freesoft Harley Bralette (Marina)", price: "$66.00", url: "https://www.amazon.com/dp/B0FXN42JWR?tag=pilatescollective-20", note: "Soft bralette to match the leggings" },
-  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.59", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
+  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
 ];
 
 export default function PilatesEssentialsPage() {
@@ -708,7 +708,7 @@ export default function PilatesEssentialsPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates Essentials<br /><span style={{ color: "#a98a5f" }}>(2026): Every Must-Have in One List</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 12 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>
@@ -886,7 +886,7 @@ export default function PilatesEssentialsPage() {
                       ))}
                     </div>
                     <p className="text-base leading-relaxed mt-6" style={bodyStyle}>
-                      Most of the gap between the two kits comes from the clothing (Varley vs CRZ YOGA) and the mat (Manduka PRO vs Gaiam). Both totals include a $159.99 massage gun, $74.99 foam roller and $55.00 ankle weights, so if you only go to studio classes and skip recovery and home props, the budget clothing and studio accessories alone come to {fmt(STUDIO_BUDGET_TOTAL)}. Home reformers are priced separately below: WINDFOOT $295.99, AeroPilates $555.99, Merrithew At Home SPX $3,349.00.
+                      Most of the gap between the two kits comes from the clothing (Varley vs CRZ YOGA) and the mat (Manduka PRO vs Gaiam). Both totals include a $119.99 massage gun, $74.99 foam roller and $55.00 ankle weights, so if you only go to studio classes and skip recovery and home props, the budget clothing and studio accessories alone come to {fmt(STUDIO_BUDGET_TOTAL)}. Home reformers are priced separately below: WINDFOOT $289.99, AeroPilates $550.99, Merrithew At Home SPX $3,349.00.
                     </p>
                   </div>
                 )}

@@ -70,7 +70,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Eunzel Hot Yoga Towel with Grip Dots (2-Pack)",
-    price: "$25.49",
+    price: "$25.99",
     verdict: "Best 2-pack grip towel",
     description: "Lagree regulars who go three or four times a week run into a laundry problem before they run into a grip problem: a sweat-soaked grip towel needs washing after every class. The Eunzel listing is a 2-pack of hot yoga towels with grip dots on the underside, so one can be in the wash while the other is in your bag. Grip dots are a different design from a fully silicone-backed towel, the dots give traction at contact points rather than across the whole back, but the purpose is the same: keep the towel from sliding on a sweaty carriage or mat. For the price of two, it is the best way to cover a full week of classes without doing laundry daily.",
     affiliateUrl: "https://www.amazon.com/dp/B0F5QSYZW8?tag=pilatescollective-20",
@@ -184,7 +184,7 @@ export default function BestSweatTowelForLagreePage() {
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
               Best Sweat Towel for Lagree (2026): Grip Towels &amp; Hand Towels
             </h1>
-            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <hr style={{ borderColor: "#e8e0db" }} className="mb-8" />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#5c4a3d" }}>

@@ -67,7 +67,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Stamina AeroPilates Reformer", description: "The usual entry point for home reformer practice. Cord-based resistance rather than springs, but it delivers genuine full-body reformer work and pays for itself against studio class prices inside about four months of twice-weekly use.", price: "$349.99", affiliateUrl: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20" },
+  { name: "Stamina AeroPilates Reformer", description: "The usual entry point for home reformer practice. Cord-based resistance rather than springs, but it delivers genuine full-body reformer work and pays for itself against studio class prices inside about four months of twice-weekly use.", price: "$356.99", affiliateUrl: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "The single purchase that makes home mat practice viable. At 6mm it protects the spine during roll-downs and the hips in side-lying work, and it outlasts cheap foam mats by years rather than months.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "toesox Low Rise Full-Toe Grip Socks (2-Pack)", description: "A required purchase at most reformer studios rather than an optional one: budget for them before your first class, since studio-branded pairs at reception are usually double the price.", price: "$30.00", affiliateUrl: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20" },
   { name: "Arena Strength Fabric Glute Bands (3-Pack)", description: "Adds progressive load to home mat work for the price of a fraction of one class. Fabric loops hold position on the thighs far better than latex bands, which matters for the glute work that carries most of the benefit.", price: "$29.00", affiliateUrl: "https://www.amazon.com/dp/B07VYK14JC?tag=pilatescollective-20" },
@@ -95,7 +95,7 @@ export default function HowMuchDoesPilatesCostPage() {
             <h1 className="mb-6 r-d r-h1">
               How Much Does Pilates Cost?<br /><span style={{ color: "#a98a5f" }}>The 2026 Price Guide</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 12 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

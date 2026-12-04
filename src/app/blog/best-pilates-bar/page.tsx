@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Bbtops Pilates Bar Kit",
-    price: "$17.00",
+    price: "$21.99",
     verdict: "Widest resistance range",
     description:
       "Four latex bands (two 30lb pairs, two 40lb pairs) that stack for combined resistance, connected to the bar with reinforced nylon rather than bare hooks. This is the widest stackable resistance range of the group, which makes it the pick if you're planning to progress the load over months rather than staying at one setting.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Goocrun Pilates Bar Kit with Resistance Bands",
-    price: "$22.99",
+    price: "$19.99",
     verdict: "Best all-rounder",
     description:
       "Three detachable steel pipes that assemble into a full-length bar, plus three pairs of resistance bands adding up to 180lb of total resistance, and a storage bag to keep it together between sessions. It covers footwork, arm pull, and abdominal patterns, with resistance that builds through the range the way a reformer spring does, and the sectioned bar makes it genuinely portable for travel or a small apartment.",
@@ -125,7 +125,7 @@ const jsonLd = {
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "What is the best Pilates bar on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on priorities. The RENRANRING kit ($19.99) is the budget pick with the most complete accessory set. The COFOF kit ($20.99) assembles fastest via threaded connections. The Goocrun kit ($20.99) is the best all-rounder. The Bbtops kit ($17.00) has the widest stackable resistance range. The Ayombo kit ($26.97) is the premium pick, with 360° rotating lugs that prevent band tangling." } },
+        { "@type": "Question", "name": "What is the best Pilates bar on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on priorities. The RENRANRING kit ($19.99) is the budget pick with the most complete accessory set. The COFOF kit ($20.99) assembles fastest via threaded connections. The Goocrun kit ($20.99) is the best all-rounder. The Bbtops kit ($21.99) has the widest stackable resistance range. The Ayombo kit ($26.97) is the premium pick, with 360° rotating lugs that prevent band tangling." } },
         { "@type": "Question", "name": "What does a Pilates bar actually do?", "acceptedAnswer": { "@type": "Answer", "text": "A bar with attached resistance bands keeps the hands a fixed distance apart and the load symmetrical, letting you load footwork, arm pull and abdominal patterns with resistance that increases through range similarly to a reformer spring. It does not reproduce a reformer's moving carriage or the balance demand that comes with it." } },
         { "@type": "Question", "name": "Do Pilates bar kits normally include resistance bands?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, every Pilates bar kit in this roundup bundles a sectioned bar with resistance bands as standard, since the bands are what provide the loadable resistance against the bar's fixed hand position. This is the normal format for the category, not a compromise." } },
         { "@type": "Question", "name": "What should I look for in a Pilates bar kit?", "acceptedAnswer": { "@type": "Answer", "text": "Bands that clip to the bar ends rather than the center keep the load symmetrical; rotating attachment lugs, like the Ayombo kit has, prevent bands from twisting during use; stitched foot loops generally outlast molded ones; and a bar gauge matched to the band strength you intend to use avoids flex. A storage bag and a sectioned, detachable bar also make a kit meaningfully easier to store and travel with." } },
@@ -152,7 +152,7 @@ export default function BestPilatesBarPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Bar<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -212,7 +212,7 @@ export default function BestPilatesBarPage() {
               <h2 className="mb-8 r-d r-h2">Frequently asked questions</h2>
               <div className="space-y-6">
                 {[
-                  { q: "What is the best Pilates bar on Amazon?", a: "It depends on priorities. The RENRANRING kit ($19.99) is the budget pick with the most complete accessory set. The COFOF kit ($20.99) assembles fastest via threaded connections. The Goocrun kit ($20.99) is the best all-rounder. The Bbtops kit ($17.00) has the widest stackable resistance range. The Ayombo kit ($26.97) is the premium pick, with 360° rotating lugs that prevent band tangling." },
+                  { q: "What is the best Pilates bar on Amazon?", a: "It depends on priorities. The RENRANRING kit ($19.99) is the budget pick with the most complete accessory set. The COFOF kit ($20.99) assembles fastest via threaded connections. The Goocrun kit ($20.99) is the best all-rounder. The Bbtops kit ($21.99) has the widest stackable resistance range. The Ayombo kit ($26.97) is the premium pick, with 360° rotating lugs that prevent band tangling." },
                   { q: "What does a Pilates bar actually do?", a: "A bar with attached resistance bands keeps the hands a fixed distance apart and the load symmetrical, letting you load footwork, arm pull and abdominal patterns with resistance that increases through range similarly to a reformer spring. It does not reproduce a reformer's moving carriage or the balance demand that comes with it." },
                   { q: "Do Pilates bar kits normally include resistance bands?", a: "Yes, every Pilates bar kit in this roundup bundles a sectioned bar with resistance bands as standard, since the bands are what provide the loadable resistance against the bar's fixed hand position. This is the normal format for the category, not a compromise." },
                   { q: "What should I look for in a Pilates bar kit?", a: "Bands that clip to the bar ends rather than the center keep the load symmetrical; rotating attachment lugs, like the Ayombo kit has, prevent bands from twisting during use; stitched foot loops generally outlast molded ones; and a bar gauge matched to the band strength you intend to use avoids flex. A storage bag and a sectioned, detachable bar also make a kit meaningfully easier to store and travel with." },

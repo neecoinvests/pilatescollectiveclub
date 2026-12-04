@@ -63,7 +63,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "WINDFOOT Pilates Reformer Box",
-    price: "$57.99",
+    price: "$55.99",
     verdict: "Real budget pick, 800lb load rating and a carry handle",
     description: "Sold by YIWU MUZHU on Amazon. A second genuine budget-tier option at a similar price to the VEVOR box, with a claimed 800lb load-bearing capacity and a built-in carry handle for portability between a home studio and storage. As with every box in this guide, confirm dimensions against your reformer's carriage before ordering: a box that rocks during rollback work is a real safety issue regardless of price tier.",
     affiliateUrl: "https://www.amazon.com/dp/B0D1C8D8G5?tag=pilatescollective-20",
@@ -134,7 +134,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "Is there a budget alternative to the Balanced Body Sitting Box Lite?",
-          acceptedAnswer: { "@type": "Answer", text: "Yes. The Balanced Body Sitting Box Lite, at $150, is the professional tier. VEVOR ($54.80, sold directly by Amazon.com), WINDFOOT ($57.99, 800lb load rating) and Murago ($59.99) are real, currently-sold budget boxes in the same roughly $55-60 range: a genuine budget option, not a compromise, for anyone who just needs a box that supports the short-box repertoire." },
+          acceptedAnswer: { "@type": "Answer", text: "Yes. The Balanced Body Sitting Box Lite, at $150, is the professional tier. VEVOR ($54.80, sold directly by Amazon.com), WINDFOOT ($55.99, 800lb load rating) and Murago ($59.99) are real, currently-sold budget boxes in the same roughly $55-60 range: a genuine budget option, not a compromise, for anyone who just needs a box that supports the short-box repertoire." },
         },
         {
           "@type": "Question",
@@ -163,7 +163,7 @@ export default function BestPilatesReformerShortBoxPage() {
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
               Best Pilates Reformer Short Box (2026): Professional to Budget
             </h1>
-            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked October 20, 2026 · 7 min read</p>
+            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 4, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <hr style={{ borderColor: "#e8e0db" }} className="mb-8" />
             <p className="text-lg leading-relaxed" style={{ color: "#5c4a3d" }}>

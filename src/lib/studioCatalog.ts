@@ -37,7 +37,7 @@ export const STUDIO_ITEMS = {
     pros: ["Readable from across the room", "Interval mode"], cons: ["Needs a wall outlet nearby"],
   },
   trahomeMirror: {
-    id: "trahome-gym-mirror-3-pack", name: "TRAHOME Frameless Gym Mirror, 48 x 24 inch (3 Pack)", brand: "TRAHOME", price: "$139.99", url: amz("B0DFTYP5HR"),
+    id: "trahome-gym-mirror-3-pack", name: "TRAHOME Frameless Gym Mirror, 48 x 24 inch (3 Pack)", brand: "TRAHOME", price: "$149.99", url: amz("B0DFTYP5HR"),
     availability: "in-stock", soldBy: "TRAHOME DECOR",
     specs: ["Three 48 x 24 inch mirror tiles", "HD float glass with polished edges", "Wall mounted; needs a flat wall"],
     body: "Three tiles make a 6 x 4 foot mirror. A low-cost way to mirror one wall; for a full mirrored wall in a commercial unit, get a glazier to quote.",
@@ -59,14 +59,14 @@ export const STUDIO_ITEMS = {
   },
   sharkCordless: {
     id: "shark-powerpro-plus-cordless", name: "Shark PowerPro Plus Cordless Vacuum", brand: "Shark", price: "$318.50", url: amz("B0F2GRSBY2"),
-    availability: "in-stock", wasPrice: "$349.99", wasLabel: "List", pctOff: 9, soldBy: "Amazon.com",
+    availability: "low-stock", wasPrice: "$349.99", wasLabel: "List", pctOff: 9, soldBy: "Amazon.com",
     specs: ["Up to 50 minutes of runtime (measured at the hand vac in standard mode)", "Detects carpet or hard floor and adjusts", "Converts to a hand vac"],
     body: "A cordless vacuum for a quick pass between classes. Grip-sock lint and hair build up fast on a studio floor.",
     pros: ["No cord around machines", "Quick to grab"], cons: ["A household machine, not a commercial one"],
   },
   utopiaTowels: {
-    id: "utopia-cotton-towels-24", name: "Utopia Towels Cotton Salon Towels, 24 Pack", brand: "Utopia Towels", price: "$46.99", url: amz("B008R51V94"),
-    availability: "in-stock", soldBy: "Utopia Brands",
+    id: "utopia-cotton-towels-24", name: "Utopia Towels Cotton Salon Towels, 24 Pack", brand: "Utopia Towels", price: "$44.49", url: amz("B008R51V94"),
+    availability: "in-stock", wasPrice: "$46.99", wasLabel: "List", pctOff: 5, soldBy: "Utopia Brands",
     specs: ["24 white towels, 16 x 27 inches", "100% ring-spun cotton"],
     body: "Hand-size cotton towels for clients. White shows when a towel needs replacing.",
     pros: ["Low cost per towel", "Cotton"], cons: ["Small: a sweat towel, not a shower towel"],
@@ -114,8 +114,8 @@ export const STUDIO_ITEMS = {
     pros: ["Lockable", "Steel"], cons: ["Needs assembly"],
   },
   cubeStorage: {
-    id: "cahome-16-cube-organizer", name: "C&AHOME 16 Cube Storage Organizer", brand: "C&AHOME", price: "$59.99", url: amz("B085ZG27N1"),
-    availability: "in-stock", soldBy: "C&AHOME",
+    id: "cahome-16-cube-organizer", name: "C&AHOME 16 Cube Storage Organizer", brand: "C&AHOME", price: "$56.99", url: amz("B085ZG27N1"),
+    availability: "in-stock", wasPrice: "$59.99", wasLabel: "List", pctOff: 5, soldBy: "C&AHOME",
     specs: ["16 cubes, each 11.8 inches", "48.4 x 12.4 x 48 inches overall", "Plastic panels on a metal frame"],
     body: "Open cubbies for props, towels or client bags where lockers are not needed.",
     pros: ["Very low price", "Modular"], cons: ["Plastic: a starter fix, not a forever fixture"],
@@ -128,8 +128,8 @@ export const STUDIO_ITEMS = {
     pros: ["Quiet", "Covers a large room"], cons: ["Filters need replacing"],
   },
   brioCooler: {
-    id: "brio-water-cooler", name: "Brio Bottom Loading Water Cooler", brand: "Brio", price: "$149.99", url: amz("B07T6C64BX"),
-    availability: "in-stock", wasPrice: "$199.99", wasLabel: "List", pctOff: 25, soldBy: "Amazon.com",
+    id: "brio-water-cooler", name: "Brio Bottom Loading Water Cooler", brand: "Brio", price: "$199.99", url: amz("B07T6C64BX"),
+    availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Takes 5 gallon bottles, loaded at the bottom", "Hot, cold and room-temperature spouts", "Child safety lock on the hot spout"],
     body: "A water station for refilling bottles. Bottom loading saves lifting a 40 lb bottle onto the top.",
     pros: ["No plumbing needed", "Three temperatures"], cons: ["Bottle deliveries are an ongoing cost"],
@@ -192,7 +192,7 @@ export const STUDIO_ITEMS = {
   },
   gaiamSliders: {
     id: "gaiam-core-sliding-discs", name: "Gaiam Core Sliding Discs, Set of 2", brand: "Gaiam", price: "$10.99", url: amz("B0964G1N18"),
-    availability: "in-stock", wasPrice: "$12.55", wasLabel: "List", pctOff: 12, soldBy: "Amazon.com",
+    availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Dual sided for carpet and hard floors", "Set of two"],
     body: "Sliding discs for lunges and plank work off the machine: warm-ups, overflow stations and floor classes.",
     pros: ["Very low price", "Work on any floor"], cons: ["Easy to lose: buy spares"],
@@ -205,8 +205,8 @@ export const STUDIO_ITEMS = {
     pros: ["Look the part", "Easy to hold"], cons: ["Cost more than plain dumbbells"],
   },
   sportneerAnkle: {
-    id: "sportneer-ankle-weights", name: "Sportneer Adjustable Ankle Weights (2 to 10 lb per Pair)", brand: "Sportneer", price: "$29.44", url: amz("B07F25L7QK"),
-    availability: "in-stock", wasPrice: "$30.99", wasLabel: "List", pctOff: 5, soldBy: "Sportneer Direct",
+    id: "sportneer-ankle-weights", name: "Sportneer Adjustable Ankle Weights (2 to 10 lb per Pair)", brand: "Sportneer", price: "$33.99", url: amz("B07F25L7QK"),
+    availability: "in-stock", soldBy: "Sportneer Direct",
     specs: ["Each weight adjusts from 1 to 5 lb", "Fits ankles from 7.5 to 12.5 inches", "Neoprene"],
     body: "Adjustable ankle weights for leg work. One pair covers several levels of difficulty.",
     pros: ["Adjustable", "Low price"], cons: ["Take a moment to put on"],
@@ -227,7 +227,7 @@ export const STUDIO_ITEMS = {
   },
   proBodyYogaBall: {
     id: "probody-yoga-ball-65", name: "ProBody Pilates Yoga Ball, 65 cm", brand: "ProBody Pilates", price: "$19.95", url: amz("B01DVHNRVM"),
-    availability: "in-stock", soldBy: "ProBody Pilates",
+    availability: "low-stock", soldBy: "ProBody Pilates",
     specs: ["65 cm anti-burst PVC stability ball", "Static load tested to 660 lb; for users up to 270 lb, per the listing", "Pump, two plugs and an exercise guide included", "Also sold in 55 cm and 75 cm"],
     body: "A full-size stability ball for core, balance and prenatal work. The 65 cm suits most adults; smaller and taller clients need the 55 cm and 75 cm.",
     pros: ["Pump included", "Three sizes on the listing"], cons: ["Bulky to store inflated"],

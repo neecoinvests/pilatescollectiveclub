@@ -76,7 +76,7 @@ const DESK_PRODUCTS = [
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "For the home practice that desk workers need between studio sessions. A high-quality mat makes the 20-minute morning routine sustainable: the surface quality affects the practice quality.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "The single most effective tool for undoing the damage of 8 hours at a desk. 10 minutes of thoracic mobilization on a full-length foam roller restores range of motion that sitting removes.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Desk-break resistance band exercises for the rhomboids, lower trapezius, and rotator cuff: the muscles most weakened by sustained forward-arm posture. 10 reps per side, twice a day, makes a measurable difference.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Desk-break resistance band exercises for the rhomboids, lower trapezius, and rotator cuff: the muscles most weakened by sustained forward-arm posture. 10 reps per side, twice a day, makes a measurable difference.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Quick desk-side exercises for hip flexor and adductor activation: the muscles that switch off during prolonged sitting and contribute directly to lower back and hip pain in office workers.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
   { name: "Posture Corrector Back Brace", description: "Worn for 1-2 hours during desk work to reinforce the scapular retraction that Pilates builds. Not a substitute for the practice: a reminder during the hours between sessions.", price: "From $25", affiliateUrl: "https://www.amazon.com/s?k=posture+corrector+back+brace+adjustable&tag=pilatescollective-20" },
 ];
@@ -102,7 +102,7 @@ export default function PilatesForOfficeWorkersPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for<br />Office Workers:<br /><span style={{ color: "#a98a5f" }}>The Antidote to Sitting</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

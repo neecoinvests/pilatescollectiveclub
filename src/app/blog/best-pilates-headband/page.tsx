@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Lululemon Fly Away Tamer Headband",
-    price: "$26.90",
+    price: "$35.99",
     verdict: "Best overall Pilates headband",
     description:
       "The Lululemon Fly Away Tamer is the most recommended headband in reformer studios, and the reasons are straightforward. The silicone grip strips on the interior hold the band in place through inversions, leg circles, and any position that puts your head at an angle, without requiring the band to be so tight it creates pressure. The fabric is stretchy enough to sit comfortably for a full 60-minute session without tightening or shifting, and sweat-wicking enough to keep hair off your face at the point where it matters most. The low-profile design does not add bulk at the back of the head, which matters for exercises in a supine position on the reformer carriage.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Kitsch Soft Ribbed Spa Headband",
-    price: "$9.99",
+    price: "$11.99",
     verdict: "Best value headband",
     description:
       "Kitsch's Soft Ribbed Headband punches above its price bracket for Pilates use. The plush ribbed fabric is gentler against the scalp than performance-fabric alternatives, making it comfortable for practitioners who find workout headbands too tight or abrasive. The stretch is appropriate for mat Pilates and lower-intensity reformer work: less grippy than the Lululemon Fly Away Tamer in extreme inversions, but entirely adequate for standard class positions. Available in packs of multiple colorways, which suits practitioners who want a fresh headband for each session without the cost of buying premium options individually.",
@@ -161,7 +161,7 @@ export default function BestPilatesHeadbandPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Headbands<br /><span style={{ color: "#a98a5f" }}>(2026): Non-Slip & Ranked</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -363,6 +363,7 @@
   .r-pc-price { font-size: 17px; font-weight: 800; color: var(--black); }
   .r-pc-tx > p { font-size: 14.5px; line-height: 1.5; color: var(--dark); margin: 10px 0 18px; flex: 1; }
   .r-pc-tx > p a { text-decoration: underline; text-underline-offset: 3px; }
+  .r-pc-tx > p.r-pc-status { flex: none; margin: 8px 0 0; font-size: 13px; font-weight: 700; color: var(--muted); }
   @container (min-width: 34rem) {
     .r-pc-in { flex-direction: row; align-items: stretch; }
     .r-pc-im { width: 220px; aspect-ratio: auto; min-height: 220px; }

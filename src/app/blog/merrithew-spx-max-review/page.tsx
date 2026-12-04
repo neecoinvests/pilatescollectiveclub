@@ -66,7 +66,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Eccentfit Pilates Grip Pads (4-Pack)",
-    price: "$7.99",
+    price: "$6.49",
     verdict: "Cheap insurance for standing and kneeling work",
     description: "A grip pad makes the carriage feel secure for standing and kneeling exercises and protects the upholstery, which is the first thing to look tired on any reformer. Check the pad dimensions against your carriage width before ordering.",
     affiliateUrl: "https://www.amazon.com/dp/B0GGR4QXNH?tag=pilatescollective-20",
@@ -163,7 +163,7 @@ export default function MerrithewSPXMaxReviewPage() {
             <h1 className="mb-6 r-d r-h1">
               Merrithew At Home SPX Review (2026):<br /><span style={{ color: "#a98a5f" }}>The Real Amazon-Sold SPX, Honestly Assessed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

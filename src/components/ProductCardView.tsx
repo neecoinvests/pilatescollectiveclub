@@ -11,9 +11,11 @@ interface ProductCardProps {
   ctaLabel?: string;
   /** Description containing inline HTML (bold, links) from the page's own copy. */
   descriptionHtml?: string;
+  /** Stock note from the last Amazon check, e.g. "Currently unavailable on Amazon". */
+  statusNote?: string;
 }
 
-export default function ProductCardView({ name, description, price, affiliateUrl = "#", imageUrl, productImageUrl, ctaLabel, descriptionHtml }: ProductCardProps) {
+export default function ProductCardView({ name, description, price, affiliateUrl = "#", imageUrl, productImageUrl, ctaLabel, descriptionHtml, statusNote }: ProductCardProps) {
   const buttonLabel = ctaLabel ?? (/amazon\.[a-z.]+\//.test(affiliateUrl) ? "Shop on Amazon" : "Shop Direct");
   const linkRel = /amazon\./i.test(affiliateUrl) ? "noopener noreferrer nofollow sponsored" : "noopener noreferrer nofollow";
   return (
@@ -34,6 +36,7 @@ export default function ProductCardView({ name, description, price, affiliateUrl
             <h3>{name}</h3>
             {price && <span className="r-pc-price">{price}</span>}
           </div>
+          {statusNote && <p className="r-pc-status">{statusNote}</p>}
           <p dangerouslySetInnerHTML={descriptionHtml ? { __html: descriptionHtml } : undefined}>
             {descriptionHtml ? null : description}
           </p>

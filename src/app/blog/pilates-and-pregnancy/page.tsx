@@ -107,9 +107,9 @@ const jsonLd = {
 };
 const PRODUCTS = [
   { name: "Trideer Pregnancy Ball", description: "A 65cm stability ball is the most versatile piece of prenatal Pilates equipment, used for seated pelvic circles, supported squats, and gentle core work throughout all trimesters.", price: "$27.99", affiliateUrl: "https://www.amazon.com/dp/B0C5R1S9D1?tag=pilatescollective-20" },
-  { name: "Manduka eKO Pilates Mat", description: "Natural rubber construction provides grip without chemical off-gassing: relevant during pregnancy. The 5mm thickness balances cushioning with stability for prenatal floor work.", price: "$114.00", affiliateUrl: "https://www.amazon.com/dp/B00DJQF9D0?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Light and medium resistance bands for arm, shoulder, and back strengthening during pregnancy. Maintains upper body strength when reformer access is limited.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
-  { name: "Gaiam Pilates Ring", description: "Gentle inner thigh and pelvic floor resistance work throughout pregnancy. The magic circle is one of the few pieces of equipment appropriate across all three trimesters.", price: "$19.78", affiliateUrl: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20" },
+  { name: "Manduka eKO Pilates Mat", description: "Natural rubber construction provides grip without chemical off-gassing: relevant during pregnancy. The 5mm thickness balances cushioning with stability for prenatal floor work.", price: "$86.00", affiliateUrl: "https://www.amazon.com/dp/B00DJQF9D0?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Light and medium resistance bands for arm, shoulder, and back strengthening during pregnancy. Maintains upper body strength when reformer access is limited.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "Gaiam Pilates Ring", description: "Gentle inner thigh and pelvic floor resistance work throughout pregnancy. The magic circle is one of the few pieces of equipment appropriate across all three trimesters.", price: "$19.06", affiliateUrl: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20" },
   { name: "Pregnancy Wedge Pillow", description: "A positioning wedge for side-lying Pilates exercises in the second and third trimesters: supports the abdomen and pelvis in the positions recommended for safe prenatal movement.", price: "From $30", affiliateUrl: "https://www.amazon.com/s?k=pregnancy+wedge+pillow+exercise+support&tag=pilatescollective-20" },
 ];
 
@@ -134,7 +134,7 @@ export default function PilatesAndPregnancyPage() {
           title={<>Pilates and Pregnancy:<br /><span style={{ color: "#0a0a0a" }}>A Complete Guide</span></>}
           date="May 2026"
           readTime="8 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />}
         />
 

@@ -40,7 +40,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "LeisureKing 3-in-1 Reformer + Cadillac Trapeze + Tower",
-    price: "$1,994.99",
+    price: "$1,895.24",
     verdict: "Real budget combo: one frame, reformer and Cadillac/tower modes",
     description:
       "Sold by LeisureKing on Amazon. This is not a standalone Cadillac, it's a genuine, currently-sold 2-in-1 unit: a stainless-steel-frame reformer on a wood base with a quick-install conversion board that switches the same machine between Reformer mode and Cadillac/Tower mode. For someone who wants tower and trapeze work without buying and housing two separate large pieces of apparatus, this is a real, functional way to get both in one footprint, but it's a different product category from Balanced Body's dedicated studio Cadillac above, with a smaller overhead structure and none of the certification pedigree. Confirm ceiling clearance and assembly requirements on the current listing before ordering.",
@@ -60,7 +60,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "PAETA Wooden Reformer w/ Cadillac Trapeze Table",
-    price: "$1,299.99",
+    price: "$1,234.99",
     verdict: "Real mid-budget combo: wood-frame reformer with Cadillac trapeze",
     description:
       "Sold by PAETA US on Amazon. A wooden-frame reformer with an integrated Cadillac trapeze table, priced between the sub-$1,000 combo units above and the LeisureKing unit: a genuine, currently-sold middle option in this budget category. As with the other combo units in this guide, it's a home 2-in-1 machine rather than a standalone professional Cadillac, and the wood build is a different construction approach from the stainless-steel LeisureKing frame, so factor that into your choice if long-term durability under daily studio use matters to you.",
@@ -169,7 +169,7 @@ export default function BestPilatesCadillaPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Cadillac &amp; Trapeze Table (2026):<br /><span style={{ color: "#a98a5f" }}>The Complete Apparatus Guide</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

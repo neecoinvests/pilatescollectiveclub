@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "TriggerPoint GRID Foam Roller",
-    price: "$28.99",
+    price: "$39.95",
     verdict: "Best recovery tool between Pilates and cardio",
     description:
       "The TriggerPoint GRID is the most commonly used foam roller for pre-run and post-Pilates tissue preparation. The multi-density surface mimics the pressure of a massage therapist's fingers more accurately than flat foam rollers, releasing the iliotibial band, hip flexors, and thoracic spine before cardio without the deep tissue fatigue that aggressive manual massage creates. Used for 5-10 minutes between a Pilates session and a run, it maintains the mobility gains from the Pilates work while preparing the legs for repetitive impact. The hollow core construction makes it more durable than solid foam alternatives: it does not compress and lose density with regular use.",
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Theraband Resistance Band Set",
-    price: "$11.99",
+    price: "$9.78",
     verdict: "Best for Pilates activation before cardio",
     description:
       "A short glute and hip activation sequence using light resistance bands before cardio (typically 5-10 minutes of clam shells, lateral band walks, and glute bridges) is one of the most evidence-supported warm-up protocols for runners and cyclists. This activation sequence is identical to Pilates hip work, meaning a brief Pilates mini-session before cardio serves a functional warm-up role rather than competing with it. Theraband's color-coded flat band set provides the light resistance appropriate for activation work: light enough to perform with full neuromuscular control, heavy enough to create the proprioceptive feedback that switches on underactive glutes before impact loading begins.",
@@ -139,7 +139,7 @@ export default function PilatesBeforeOrAfterCardioPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates Before or<br /><span style={{ color: "#a98a5f" }}>After Cardio?</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

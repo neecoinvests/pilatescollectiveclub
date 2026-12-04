@@ -67,7 +67,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "TheraBand Resistance Bands Set", description: "Light resistance is the whole point for rotator cuff work: the cuff is an endurance stabilizer, not a prime mover. A graded set lets you start at genuinely low load for external rotation and progress in small increments.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Light resistance is the whole point for rotator cuff work: the cuff is an endurance stabilizer, not a prime mover. A graded set lets you start at genuinely low load for external rotation and progress in small increments.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "Used lengthwise under the spine, it lets the shoulders fall into extension under gravity: the single most effective way to restore the thoracic mobility that overhead reach depends on.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
   { name: "Tune Up Fitness Therapy Balls (in Tote)", description: "For pectoral and posterior cuff release against a wall. Wall work gives you fine control over pressure, which matters far more here than on the glutes or back.", price: "$19.99", affiliateUrl: "https://www.amazon.com/dp/B00ERFBX9G?tag=pilatescollective-20" },
   { name: "Trideer Cork Yoga Blocks (2-Pack)", description: "Used under the hands in quadruped and modified front support to reduce the range the shoulder has to control, and under the head in supine work to keep the neck neutral while the shoulders release.", price: "$26.99", affiliateUrl: "https://www.amazon.com/dp/B0B154V8LM?tag=pilatescollective-20" },
@@ -95,7 +95,7 @@ export default function PilatesForShoulderPainPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Shoulder Pain:<br /><span style={{ color: "#a98a5f" }}>Fix the Scapula, Not the Sore Spot</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "CooSpo BK467 Speed & Cadence Sensor",
-    price: "$15.74",
+    price: "$20.99",
     verdict: "Best overall cadence sensor",
     description:
       "The CooSpo BK467 is built for both indoor and outdoor cycling, which makes it a sensible default if the same rider also takes the bike outside occasionally. It mounts to the crank arm and reports cadence data to any paired app or head unit. At under $16 it undercuts most name-brand sensors while covering the core job, accurate RPM data streamed live, without asking you to pay for features a spin-bike rider will not use. For anyone who wants one dependable sensor and does not need niche extras, the BK467 is the easiest recommendation.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "GEOID CS600 Cadence/Speed Sensor",
-    price: "$14.99",
+    price: "$16.99",
     verdict: "Best budget pick",
     description:
       "The GEOID CS600 is the least expensive option here, offering both ANT+ and Bluetooth connectivity, which covers the vast majority of training apps and head units. It's a straightforward choice for riders who want to add cadence tracking to a non-connected spin bike without spending much to find out whether they'll use the data regularly. There's nothing exotic about it: it does the core job of reporting cadence and speed at the lowest price in this lineup.",
@@ -151,7 +151,7 @@ export default function BestCadenceSensorPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Cadence Sensor<br /><span style={{ color: "#a98a5f" }}>for Indoor Cycling (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

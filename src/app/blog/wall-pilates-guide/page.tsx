@@ -103,7 +103,7 @@ const EQUIPMENT = [
 
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "Wall Pilates exercises combine mat positioning with wall support: a quality mat is still the primary surface. The PRO provides the grip and density that wall-assisted exercises require.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Resistance bands anchored to a door or attached to the wall add the spring resistance that makes wall Pilates closer to studio reformer work: the most meaningful equipment upgrade.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Resistance bands anchored to a door or attached to the wall add the spring resistance that makes wall Pilates closer to studio reformer work: the most meaningful equipment upgrade.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Trideer 9-inch Pilates Ball", description: "Used between the knees or feet during wall exercises for adductor activation and proprioceptive feedback. A small ball enhances the effectiveness of wall squat, bridge, and standing balance exercises.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20" },
   { name: "Trideer Cork Yoga Blocks (2-Pack)", description: "Used in wall Pilates for modified standing exercises and to prop the body when wall space is limited. Cork blocks provide stable, non-slip support for the range of positions wall Pilates uses.", price: "$26.99", affiliateUrl: "https://www.amazon.com/dp/B0B154V8LM?tag=pilatescollective-20" },
   { name: "ToeSox Grip Socks", description: "Non-slip grip socks are more important for wall Pilates than for studio reformer work: standing exercises against a wall on a mat benefit significantly from foot grip.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B00A6YUEEW?tag=pilatescollective-20" },
@@ -130,7 +130,7 @@ export default function WallPilatesGuidePage() {
             <h1 className="mb-6 r-d r-h1">
               Wall Pilates:<br /><span style={{ color: "#a98a5f" }}>The Complete 2026 Guide</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 12 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

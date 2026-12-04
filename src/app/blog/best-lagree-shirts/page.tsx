@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Lagree Shirts & Hoodies (2026)",
-    description: "Fitted tees for class and Lagree fan tees and hoodies, from $19.97.",
+    description: "Fitted tees for class and Lagree fan tees and hoodies, from $17.50.",
     images: [HERO_IMAGE],
   },
   keywords: [
@@ -90,7 +90,7 @@ const CLASS_TEES: Pick[] = [
     badge: "Best Budget Tee",
     shortName: "UA Tech Twist",
     name: "Under Armour Women's Tech Twist Short-Sleeve Crew",
-    price: "$19.97",
+    price: "$17.50",
     url: amz("B0C12FMNZN"),
     verdict: "Quick-dry and soft, sold by Amazon",
     description:
@@ -137,7 +137,7 @@ const FAN_MERCH: Pick[] = [
     badge: "Fan Hoodie",
     shortName: "I Love Lagree hoodie",
     name: "I Love Lagree Pullover Hoodie",
-    price: "$31.99",
+    price: "$28.79",
     url: amz("B0CY821PTP"),
     verdict: "The after-class pullover",
     description:
@@ -274,10 +274,10 @@ function Divider({ label }: { label: string }) {
 const QUICK_PICKS = [
   { name: "CRZ YOGA Seamless T-Shirt (Hip Length)", price: "$24.00", url: "https://www.amazon.com/dp/B0CCS5S8MP?tag=pilatescollective-20", note: "Seamless fitted tee that stays put" },
   { name: "CRZ YOGA Seamless Crop T-Shirt", price: "$24.00", url: "https://www.amazon.com/dp/B0D1GDXHT5?tag=pilatescollective-20", note: "Seamless crop tee" },
-  { name: "Under Armour Women's Tech Twist Short-Sleeve Crew", price: "$19.97", url: "https://www.amazon.com/dp/B0C12FMNZN?tag=pilatescollective-20", note: "Breathable twist-knit training tee" },
+  { name: "Under Armour Women's Tech Twist Short-Sleeve Crew", price: "$17.50", url: "https://www.amazon.com/dp/B0C12FMNZN?tag=pilatescollective-20", note: "Breathable twist-knit training tee" },
   { name: "Dalavch Compression Crop Workout Shirts (4-Pack)", price: "$24.99", url: "https://www.amazon.com/dp/B0DQ84CJV9?tag=pilatescollective-20", note: "Four compression crop tops" },
   { name: "Women's I Love Lagree V-Neck T-Shirt", price: "$18.99", url: "https://www.amazon.com/dp/B0CY81GT5X?tag=pilatescollective-20", note: "Lagree fan V-neck tee" },
-  { name: "I Love Lagree Pullover Hoodie", price: "$31.99", url: "https://www.amazon.com/dp/B0CY821PTP?tag=pilatescollective-20", note: "Lagree fan pullover hoodie" },
+  { name: "I Love Lagree Pullover Hoodie", price: "$28.79", url: "https://www.amazon.com/dp/B0CY821PTP?tag=pilatescollective-20", note: "Lagree fan pullover hoodie" },
 ];
 
 export default function LagreeShirtsPage() {
@@ -296,7 +296,7 @@ export default function LagreeShirtsPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Shirts &amp; Hoodies<br /><span style={{ color: "#a98a5f" }}>(2026): Fitted Tees &amp; Fan Merch</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

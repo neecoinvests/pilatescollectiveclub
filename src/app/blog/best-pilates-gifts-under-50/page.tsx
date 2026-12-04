@@ -52,9 +52,9 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Theraband Professional Resistance Band Set",
-    price: "$19.47",
+    price: "$19.80",
     verdict: "Best Value Gift",
-    description: "For $19.47, the Theraband Professional Set is the most value-dense pilates gift that exists at any budget. Six resistance levels, from yellow (very light) through black (extra heavy), cover the full spectrum of pilates and physiotherapy applications. Theraband is the brand that hospital physiotherapy departments use; their bands are more durable, more precisely graded, and more consistently calibrated than alternatives. The set comes pre-cut to exercise length and color-coded. For a beginner or experienced practitioner alike, this is a gift she'll reach for constantly.",
+    description: "For $19.80, the Theraband Professional Set is the most value-dense pilates gift that exists at any budget. Six resistance levels, from yellow (very light) through black (extra heavy), cover the full spectrum of pilates and physiotherapy applications. Theraband is the brand that hospital physiotherapy departments use; their bands are more durable, more precisely graded, and more consistently calibrated than alternatives. The set comes pre-cut to exercise length and color-coded. For a beginner or experienced practitioner alike, this is a gift she'll reach for constantly.",
     affiliateUrl: "https://www.amazon.com/dp/B07RF9FYM6?tag=pilatescollective-20",
   },
   {
@@ -68,7 +68,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Lululemon Everywhere Belt Bag (1L)",
-    price: "$46.00",
+    price: "$45.99",
     verdict: "Best Studio Accessory",
     description: "The Lululemon belt bag has become so embedded in pilates studio culture that it borders on uniform. The 1L version is the compact option: small enough to clip to a larger bag or wear crossbody during class, with enough space for a phone, keys, and cards. Made from water-repellent ripstop fabric with a quick-access zip. Available in a rotating range of seasonal colors. At $38 this is a genuinely thoughtful gift at an accessible price: she'll carry it every day.",
     affiliateUrl: "https://www.amazon.com/dp/B0945QT74T?tag=pilatescollective-20",
@@ -84,7 +84,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Hydro Flask 21oz Standard Mouth Water Bottle",
-    price: "$30.00",
+    price: "$26.20",
     verdict: "Best Everyday Studio Gift",
     description: "Hydro Flask is the water bottle that the pilates and wellness community has collectively adopted, and for good reason. The 21oz standard mouth is the ideal size for a pilates class: large enough to last a 55-minute session, compact enough to fit in a belt bag or small studio tote. The double-wall vacuum insulation keeps water cold for 24 hours, still ice-cold at the end of class. Available in a wide palette of muted tones that complement studio aesthetics. A practical, beautiful gift she'll carry every day.",
     affiliateUrl: "https://www.amazon.com/dp/B0DG34PXZT?tag=pilatescollective-20",
@@ -113,11 +113,11 @@ const CRITERIA = [
 const FAQ = [
   {
     q: "What is the best pilates gift under $50?",
-    a: "The best pilates gift under $50 is ToeSox grip socks ($18–42 depending on pack size): required at every reformer studio and genuinely appreciated by all practitioners. The Theraband Resistance Set ($19.47) is the best value for money at any price in pilates gifting. Both together cost around $44 and make an excellent paired gift.",
+    a: "The best pilates gift under $50 is ToeSox grip socks ($18–42 depending on pack size): required at every reformer studio and genuinely appreciated by all practitioners. The Theraband Resistance Set ($19.80) is the best value for money at any price in pilates gifting. Both together cost around $44 and make an excellent paired gift.",
   },
   {
     q: "What are good pilates stocking stuffers?",
-    a: "The best pilates stocking stuffers are: ToeSox grip socks ($16), Theraband resistance bands ($19.47), a Trideer pilates ball ($7.99), and a Manduka cork block ($26). All are practical, compact, and genuinely useful in every class. A single ToeSox pair at $18 is the classic stocking stuffer: small, needed, and from a brand practitioners recognize.",
+    a: "The best pilates stocking stuffers are: ToeSox grip socks ($16), Theraband resistance bands ($19.80), a Trideer pilates ball ($7.99), and a Manduka cork block ($26). All are practical, compact, and genuinely useful in every class. A single ToeSox pair at $18 is the classic stocking stuffer: small, needed, and from a brand practitioners recognize.",
   },
   {
     q: "Is a Lululemon belt bag a good pilates gift?",
@@ -125,7 +125,7 @@ const FAQ = [
   },
   {
     q: "Can you make a good pilates gift basket under $50?",
-    a: "Yes, the best under-$50 pilates gift basket combines three small items: ToeSox grip socks ($16), a Trideer pilates ball ($7.99), and a Theraband set ($19.47). That's about $44 total for three genuinely useful items, or you can pick any two to stay under $50. Present them in a simple white box or drawstring bag rather than a traditional gift basket.",
+    a: "Yes, the best under-$50 pilates gift basket combines three small items: ToeSox grip socks ($16), a Trideer pilates ball ($7.99), and a Theraband set ($19.80). That's about $44 total for three genuinely useful items, or you can pick any two to stay under $50. Present them in a simple white box or drawstring bag rather than a traditional gift basket.",
   },
 ];
 
@@ -195,7 +195,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Gifts Under $50
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

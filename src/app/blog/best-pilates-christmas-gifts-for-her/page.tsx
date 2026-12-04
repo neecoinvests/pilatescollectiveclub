@@ -72,10 +72,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
           "badge": "Best high-waisted leggings",
           "note": "Beyond Yoga's high-waisted midi leggings.",
-          "price": "$49.97",
+          "price": "$68.79",
           "wasPrice": "$99.00",
           "wasLabel": "List",
-          "pctOff": 50,
+          "pctOff": 31,
           "lowStock": true
         },
         {
@@ -105,9 +105,9 @@ const GUIDE: DealsGuideProps = {
           "badge": "Best bag",
           "note": "A roomy tote with space for a mat and shoes.",
           "price": "$26.97",
-          "wasPrice": "$28.49",
+          "wasPrice": "$37.99",
           "wasLabel": "List",
-          "pctOff": 5
+          "pctOff": 29
         },
         {
           "asin": "B002YQW3IU",

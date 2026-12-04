@@ -4,8 +4,8 @@ import type { GuideItem } from "@/components/EquipmentGuide";
 // Contents, prices and sellers come from each listing. Pages spread an entry and
 // override badge/body/pros/cons for their own context.
 
-export const ADVENT_CHECKED = "December 2, 2026";
-export const ADVENT_CHECKED_ISO = "2026-12-02";
+export const ADVENT_CHECKED = "December 4, 2026";
+export const ADVENT_CHECKED_ISO = "2026-12-04";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -14,14 +14,14 @@ type Base = Omit<GuideItem, "badge">;
 export const ADVENT = {
   // Pilates & yoga
   movinpePilates: {
-    id: "movinpe-pilates-advent-calendar", name: "MOVINPE Pilates Advent Calendar 2026", brand: "MOVINPE", price: "$24.99", url: amz("B0HF7C48QX"),
-    availability: "in-stock", wasPrice: "$29.99", wasLabel: "List", pctOff: 17, soldBy: "URANUS-US",
+    id: "movinpe-pilates-advent-calendar", name: "MOVINPE Pilates Advent Calendar 2026", brand: "MOVINPE", price: "$19.99", url: amz("B0HF7C48QX"),
+    availability: "in-stock", wasPrice: "$29.99", wasLabel: "List", pctOff: 33, soldBy: "URANUS-US",
     specs: ["24 different workout accessories, one per day", "Includes a Pilates ring, Pilates ball, grip socks, sliding discs, resistance bands, jump rope, workout gloves and exercise cards", "Drawstring storage bag", "Pink gift box"],
     body: "The most complete Pilates-specific calendar we found: behind the doors are the classic small props, a Pilates ring, a small ball, grip socks and sliders, rather than generic gym gear. MOVINPE is an Amazon brand that makes advent calendars for many hobbies, so expect starter-level props, not studio-grade equipment.",
   },
   jazoztYogaPilates: {
     id: "jazozt-yoga-pilates-advent-calendar", name: "JAZOZT 24-Day Yoga & Pilates Advent Calendar 2026", brand: "JAZOZT", price: "$23.99", url: amz("B0H6BZYZ1W"),
-    availability: "in-stock", wasPrice: "$39.99", wasLabel: "List", pctOff: 40, soldBy: "MaySin Direct",
+    availability: "low-stock", wasPrice: "$39.99", wasLabel: "List", pctOff: 40, soldBy: "MaySin Direct",
     specs: ["8\" and 6\" Pilates balls", "Resistance band, fabric exercise band and stretching yoga strap", "Core sliders", "Instruction guide with routines for beginners"],
     body: "Two Pilates balls, a fabric booty band and a stretching strap make this one of the better-equipped mat Pilates calendars, and the instruction guide helps a beginner put each piece to use. A good pick for someone who practices at home between classes.",
   },
@@ -39,13 +39,13 @@ export const ADVENT = {
   },
   imnbestYoga: {
     id: "imnbest-yoga-self-care-advent-calendar", name: "ImnBest Yoga & Self-Care Fitness Advent Calendar 2026", brand: "ImnBest", price: "$25.99", url: amz("B0HCMWTN4D"),
-    availability: "back-order", soldBy: "OUYI-TECHNOLOGY",
+    availability: "unavailable", soldBy: "OUYI-TECHNOLOGY",
     specs: ["Yoga ball, figure-8 resistance exerciser, resistance bands and a 5-piece band set", "Yoga strap, fitness towel, sweat headbands and non-slip yoga socks", "Self-care extras: candle, lava stone bracelet, massage ball, meditation wind chime, toe separator", "Pink countdown box"],
     body: "Half workout kit, half wind-down kit. Next to the bands, socks and strap are a candle, a massage ball and a meditation chime, which suits someone whose practice is as much about switching off as getting stronger.",
   },
   sunninoFitness: {
     id: "sunnino-fitness-advent-calendar", name: "SUNNINO Fitness Advent Calendar 2026", brand: "SUNNINO", price: "$18.80", url: amz("B0HBR8PRV9"),
-    availability: "in-stock", wasPrice: "$25.99", wasLabel: "List", pctOff: 28, soldBy: "jycmaoyi",
+    availability: "in-stock", wasPrice: "$39.99", wasLabel: "List", pctOff: 53, soldBy: "jycmaoyi",
     specs: ["Five resistance bands from extra light to extra heavy", "Jump rope, massage balls, workout gloves, non-slip yoga socks", "Headband, wrist supports, kinesiology tape, hand grip, sweat towel", "Instruction card and drawstring bag"],
     body: "The budget pick, and it is not short on contents: a graded five-band set, grip socks, kinesiology tape and a towel for under $20. More general fitness than Pilates, but every piece is usable on the mat.",
   },
@@ -56,14 +56,14 @@ export const ADVENT = {
     body: "A practice calendar rather than a box of props: three poses for each day of December. Light, cheap to post and ideal as a stocking filler for someone who already owns a mat.",
   },
   chairYogaBook: {
-    id: "chair-yoga-advent-calendar-book", name: "Chair Yoga Advent Calendar (Scott Hamrick)", brand: "", price: "$24.78", url: amz("B0HMTTP5BC"),
+    id: "chair-yoga-advent-calendar-book", name: "Chair Yoga Advent Calendar (Scott Hamrick)", brand: "", price: "$24.75", url: amz("B0HMTTP5BC"),
     availability: "in-stock", wasPrice: "$29.99", wasLabel: "List", pctOff: 17, soldBy: "Amazon.com",
     specs: ["Book, 95 pages, published October 2026", "24 short seated routines, one per day", "Written for seniors"],
     body: "Gentle seated routines for each day of the countdown, written for older adults. A thoughtful gift for a parent or grandparent who is curious about mindful movement but not ready for the mat.",
   },
   mindfulnessCards: {
     id: "embracing-mindfulness-advent-calendar", name: "Embracing Mindfulness Advent Calendar (24 Cards)", brand: "Embracing Mindfulness", price: "$4.95", url: amz("B0CKL8T7ZJ"),
-    availability: "back-order", wasPrice: "$8.95", wasLabel: "List", pctOff: 45, soldBy: "Square One Enterprises USA",
+    availability: "low-stock", wasPrice: "$7.95", wasLabel: "List", pctOff: 38, soldBy: "Square One Enterprises USA",
     specs: ["24 thick cards, each dated", "A Christmas mindfulness exercise on the back of every card", "Wooden easel to display the card of the day"],
     body: "One small mindfulness task a day instead of a chocolate. It pairs naturally with a breath-focused practice like Pilates and costs less than a coffee.",
   },
@@ -71,7 +71,7 @@ export const ADVENT = {
   // Fitness & gym
   bearhugFitness: {
     id: "bearhug-fitness-advent-calendar", name: "Bearhug Fitness Advent Calendar 2026", brand: "Bearhug", price: "$32.99", url: amz("B0H4FFB2PG"),
-    availability: "in-stock", wasPrice: "$39.49", wasLabel: "List", pctOff: 16, soldBy: "Bearhug Official",
+    availability: "in-stock", wasPrice: "$37.79", wasLabel: "List", pctOff: 13, soldBy: "Bearhug Official",
     specs: ["Resistance bands, jump rope, knee pads, grip trainer, wrist wraps", "Exercise guidance card and fitness dice", "Measurement tools to track progress", "Drawstring bag"],
     body: "Built as a home-gym starter kit, with an exercise card, fitness dice and measuring tools so the 24 days feel like a challenge rather than a pile of gadgets. Marketed at teens and men, but nothing in it is gendered.",
   },
@@ -83,7 +83,7 @@ export const ADVENT = {
   },
   kelumiFitness: {
     id: "kelumi-fitness-advent-calendar", name: "KELUMI Fitness Advent Calendar 2026", brand: "KELUMI", price: "$39.99", url: amz("B0HHM82Y33"),
-    availability: "in-stock", soldBy: "KELUMI",
+    availability: "back-order", soldBy: "KELUMI",
     specs: ["A guide card in every box: what it is, how to use it, a beginner goal, safety tips", "Three tube bands, three loop bands, D-ring handles, carabiners, door anchor, ankle strap", "24-day check-in card and body measurement record"],
     body: "The best-explained calendar we found. Every box comes with a card telling a beginner what the item is for and a goal for the day, and a check-in tracker turns December into a simple 24-day challenge.",
   },
@@ -95,13 +95,13 @@ export const ADVENT = {
   },
   gleemoriaFitness: {
     id: "gleemoria-fitness-advent-calendar", name: "Gleemoria Fitness Gear Advent Calendar 2026", brand: "Gleemoria", price: "$41.99", url: amz("B0HBWL9JNJ"),
-    availability: "in-stock", soldBy: "Gleemoria US",
+    availability: "low-stock", soldBy: "Gleemoria US",
     specs: ["Resistance bands, workout gloves, jump rope, grip strengtheners", "Sports socks, wrist wraps, lifting straps, headbands", "Gym towel and massage ball"],
     body: "Leans toward lifting, with wrist wraps, lifting straps and grip strengtheners alongside the usual bands and rope. A good fit for someone who spends more time under a bar than on a mat.",
   },
   luneetyaFitness: {
-    id: "luneetya-fitness-gear-advent-calendar", name: "Luneetya Fitness Gear Advent Calendar 2026", brand: "Luneetya", price: "$25.99", url: amz("B0HC6TD58M"),
-    availability: "back-order", wasPrice: "$35.99", wasLabel: "List", pctOff: 28, soldBy: "Luneetya",
+    id: "luneetya-fitness-gear-advent-calendar", name: "Luneetya Fitness Gear Advent Calendar 2026", brand: "Luneetya", price: "$24.99", url: amz("B0HC6TD58M"),
+    availability: "back-order", wasPrice: "$35.99", wasLabel: "List", pctOff: 31, soldBy: "Luneetya",
     specs: ["Sports socks, half-finger gloves, arm sleeve, jump rope", "Massage ball, grip ring, multi-level resistance bands", "Quick-dry towel, knee braces, drawstring bag", "Instruction manual"],
     body: "The lowest-priced gear calendar we would recommend, with an instruction manual for each accessory. Fine as a stocking filler or office secret Santa for the colleague who never misses a run.",
   },
@@ -163,7 +163,7 @@ export const ADVENT = {
   },
   venobatSoccer: {
     id: "venobat-soccer-advent-calendar", name: "VENOBAT Soccer Building Advent Calendar 2026", brand: "VENOBAT", price: "$49.99", url: amz("B0H2YS86VF"),
-    availability: "unavailable", soldBy: "IECHANG TRADING",
+    availability: "low-stock", soldBy: "IECHANG TRADING",
     specs: ["24 small building kits: players, referee, trophy, goal and accessories", "Includes a soccer field map to build two rival teams", "Each build has a hanging cord", "ABS bricks with instructions in every box"],
     body: "A building-block calendar for young soccer fans: a new player or piece each day, ending with two full teams on a printed pitch. Screen-free and good for kids who like to build.",
   },
@@ -175,13 +175,13 @@ export const ADVENT = {
   },
   fonmangFishing: {
     id: "fonmang-fishing-advent-calendar", name: "FONMANG Fishing Advent Calendar 2026", brand: "FONMANG", price: "$29.99", url: amz("B0H9D674XJ"),
-    availability: "unavailable", soldBy: "FONMANG",
+    availability: "low-stock", soldBy: "FONMANG",
     specs: ["24 assorted lures and matched tackle", "Rigs for Ned, jig head, drop shot, Texas, wacky and split shot setups", "Includes glow-in-the-dark lures for ice fishing", "Made for freshwater species such as bass, crappie, perch, walleye, pike and trout"],
     body: "Made by a fishing-tackle brand rather than a gift company, with real rigging variety instead of 24 near-identical spoons. The best choice for a freshwater angler.",
   },
   bearhugSurvival: {
     id: "bearhug-survival-kit-advent-calendar", name: "Bearhug Survival Kit Advent Calendar", brand: "Bearhug", price: "$63.99", url: amz("B0GXDW53ZW"),
-    availability: "back-order", soldBy: "Bearhug Official",
+    availability: "unavailable", soldBy: "Bearhug Official",
     specs: ["Folding knife, magnesium fire starter, 20 m paracord, compass, mini flashlight", "Emergency blanket, survival whistle, signal mirror, wire saw", "LED knit hat, tactical pen, waterproof notebook, raincoat, waterproof phone pouch", "Gift box with 24 compartments"],
     body: "For hikers and campers: navigation, fire, light and emergency gear in 24 compartments. It includes a folding knife and fire starter, so it is a gift for adults.",
   },
@@ -224,14 +224,14 @@ export const ADVENT = {
     body: "Kitsch hair and skin favorites: shampoo and conditioner bars, a satin pillowcase and bonnet, and claw clips for tying hair back in class. Twelve days rather than 24, so start it on December 13.",
   },
   bodyEarth: {
-    id: "body-and-earth-spa-advent-calendar", name: "BODY & EARTH 24-Day Spa Advent Calendar 2026", brand: "BODY & EARTH", price: "$31.99", url: amz("B094ZVLM3X"),
-    availability: "in-stock", wasPrice: "$39.99", wasLabel: "List", pctOff: 20, soldBy: "CZWC SHOP",
+    id: "body-and-earth-spa-advent-calendar", name: "BODY & EARTH 24-Day Spa Advent Calendar 2026", brand: "BODY & EARTH", price: "$29.99", url: amz("B094ZVLM3X"),
+    availability: "in-stock", wasPrice: "$39.99", wasLabel: "List", pctOff: 25, soldBy: "CZWC SHOP",
     specs: ["4 hand lotions, 2 shower gels, 2 foot creams, 2 soaps, 2 bath bombs", "Bath salts, body scrub, 2 body lotions and a loofah", "7 festive accessories, including a plush sock and pocket mirror"],
     body: "A bath-and-body countdown at a gift-exchange price: lotions, foot creams and bath treats for tired feet after class.",
   },
   esprayCandle: {
     id: "espray-healing-candle-advent-calendar", name: "ESPRAY Healing Candle Advent Calendar 2026", brand: "ESPRAY", price: "$69.99", url: amz("B0H3NDMXTY"),
-    availability: "low-stock", soldBy: "ESPRAY",
+    availability: "unavailable", soldBy: "ESPRAY",
     specs: ["24 soy wax candles, a different scent each day", "Each decorated with dried flowers and a crystal, with an affirmation on the label", "Scents include cinnamon, pine forest, lavender, vanilla, rose and sandalwood", "Double-door gift box"],
     body: "A small candle for every evening, made for a wind-down ritual after a session, journaling or a home stretch. Very giftable packaging.",
   },

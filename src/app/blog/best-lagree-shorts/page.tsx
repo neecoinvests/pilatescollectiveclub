@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "baleaf Women's High Waist Biker Shorts with 3 Pockets",
-    price: "$16.99",
+    price: "$19.99",
     verdict: "Best with pockets",
     description:
       "Pockets are not something Lagree needs, but plenty of people want one pair of shorts that works for class and for the walk or run either side of it, and this is the pick for that. It is a high-waist biker short with three pockets. Pockets on a fitted biker short sit flat against the leg, which is a very different thing from the loose side pockets on gym shorts that catch on handles and straps. The rule for class is simple: empty them. A phone or keys in a thigh pocket will press into you in side-lying work and get in the way on the carriage. Check the inseam options on the listing, and pick the longest one you are comfortable with for carriage contact. At $16.99, it is also a good value way to add a pair to the rotation.",
@@ -85,7 +85,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Surenow Men's 2-in-1 Workout Shorts 7\" (with Liner)",
-    price: "$16.99",
+    price: "$12.39",
     verdict: "Best option for men",
     description:
       "Men arriving at Lagree in loose basketball shorts find out quickly why they do not work: loose fabric rides up in a lunge, can catch on springs and straps, and leaves bare thigh on vinyl in kneeling positions. A 2-in-1 short is the practical middle ground for men who do not want to wear a biker short on its own. The built-in liner is the part doing the work on the carriage, keeping the thigh covered and the fit secure, while the 7-inch outer short gives you a conventional look. Be honest with yourself about the trade-off: the outer layer is still looser than a biker short, so in deep folds and inversions it can shift, and you should keep it clear of the handles and straps. If that bothers you, a fitted legging such as the Under Armour pick in our leggings guide removes the problem entirely.",
@@ -175,7 +175,7 @@ export default function BestLagreeShortsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Lagree Shorts<br /><span style={{ color: "#a98a5f" }}>for Class (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

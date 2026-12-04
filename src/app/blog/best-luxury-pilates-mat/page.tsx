@@ -80,7 +80,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Manduka eKO Yoga Mat 5mm",
-    price: "$114.00",
+    price: "$86.00",
     verdict: "Best Eco Natural Rubber",
     description: "The eKO is Manduka's natural-rubber mat: biodegradable tree rubber with no PVC, foaming agents or plasticizers, per the listing. The rippled, textured surface grips well in dry conditions and the latest version adds a wet-grip finish, while 5mm of cushioning is enough for rolling and kneeling work. It is 71 inches long and weighs about 7 lbs. Manduka describes its manufacturing process as latex-free, but natural rubber has a characteristic smell that fades with use. Clean it with a spray and a wipe, never by soaking. Sold by Amazon.com.",
     affiliateUrl: "https://www.amazon.com/dp/B00DJQF9D0?tag=pilatescollective-20",
@@ -165,7 +165,7 @@ export default function BestLuxuryPilatesMatPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Luxury Pilates Mats<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked November 16, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p style={{ fontSize: "17px", color: "#3a3530", lineHeight: 1.55, marginBottom: "16px" }}>

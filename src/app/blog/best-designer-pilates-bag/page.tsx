@@ -62,7 +62,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Varley Montlake Club Duffle",
-    price: "$163.50",
+    price: "$209.00",
     verdict: "Best Studio-to-Street Duffle",
     description: "Varley's Montlake Club Duffle is the studio bag from the brand that dresses so many reformer regulars: structured, with leather trim, gold-tone hardware and retro contrast stripes, sized at 17.25 × 15 × 7 inches to hold a full Pilates kit plus shoes. It is currently out of stock on Amazon, so this link searches Amazon for the Varley bags that are available; the Montlake can also be bought direct from Varley.",
     affiliateUrl: "https://www.amazon.com/dp/B0GGGLLGG1?tag=pilatescollective-20",
@@ -71,7 +71,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Herschel Novel Duffle (43L)",
-    price: "$109.99",
+    price: "$110.00",
     verdict: "Best Accessible Luxury",
     description: "The Novel is Herschel's signature duffle, and its best feature for Pilates is the separate zippered shoe compartment in the end panel, which keeps trainers and damp kit away from clean clothes. The 43-liter body (20.5 × 11.75 × 11 inches) is roomy enough for a weekend, the 600D fabric is made from recycled polyester, and the zips are waterproof. Clean, low-key styling with vegan leather handles. Sold and shipped by Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B0C3B2TWFN?tag=pilatescollective-20",
@@ -164,7 +164,7 @@ export default function BestDesignerPilatesBagPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Designer &amp; Luxury<br /><span style={{ color: "#a98a5f" }}>Pilates Bags (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-4" style={{ color: "#3a3530" }}>

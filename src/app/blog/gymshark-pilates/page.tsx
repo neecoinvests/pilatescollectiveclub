@@ -37,7 +37,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gymshark Vital Seamless 2.0 Sports Bra",
-    price: "$17.50",
+    price: "$21.90",
     verdict: "Best Bra",
     description:
       "The matching piece to the Vital Seamless 2.0 Legging, and the stronger of the two. The seamless construction matters most here: there are no underwire channels, no rigid seaming, and no hardware to press against the reformer headrest during supine work or against the mat during prone exercises. The light-to-medium support level is appropriate for the low-impact demands of Pilates; practitioners who need more hold during jump board or vigorous reformer work should layer a second bra or choose a higher-support option. The wide band sits below the ribcage without digging into the spine during bridge work. Buying the Vital Seamless set is sensible: the tonal color match is exact and the combined cost is around $85–100.",
@@ -142,7 +142,7 @@ export default function GymsharkPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Gymshark for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

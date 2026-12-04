@@ -353,7 +353,7 @@ const PRODUCT_CATEGORIES = [
       {
         name: "Stamina AeroPilates 287 Reformer",
         description: "AeroPilates' compact home reformer with cord resistance, a padded footbar and an adjustable headrest. An accessible entry point to home reformer work.",
-        price: "$349.99",
+        price: "$356.99",
         affiliateUrl: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20",
         imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",
       },

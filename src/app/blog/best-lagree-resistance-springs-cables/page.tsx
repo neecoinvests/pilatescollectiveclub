@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Colaxi 5-Piece Pilates Reformer Spring Set",
-    price: "$65.54",
+    price: "$65.99",
     verdict: "Best overall replacement set",
     description:
       "This is a five-spring, color-coded stainless steel set built for standard reformer and Megaformer-style spring systems: a third-party, universal replacement rather than an official Lagree Fitness part (Lagree does not sell springs directly through Amazon). The color-coding across the five tensions makes it easy to identify the right spring at a glance mid-class, and stainless steel construction resists the corrosion that plain steel springs develop from sweat exposure over time. Always confirm hook spacing against your specific machine before ordering, since spring mounting hardware varies between reformer brands.",
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "ERJGIKL Pilates Reformer Springs",
-    price: "$88.98",
+    price: "$103.98",
     verdict: "Best for heavier tension needs",
     description:
       "Built from music wire steel, a material chosen specifically for high-tension spring applications, this set is aimed at practitioners who need more resistance headroom than entry-level sets provide. Like the rest of this list, it's a generic replacement compatible with standard spring-based reformer and Megaformer-style systems, not an official Lagree Fitness product. The higher price reflects the tension range on offer rather than any brand premium.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Aibogiter 5-Pack Reformer Springs",
-    price: "$42.74",
+    price: "$39.99",
     verdict: "Best budget pick",
     description:
       "A five-pack of alloy resistance springs covering two tension levels, this is the most affordable option here for someone who just needs a working replacement set without paying for a wider tension spread. It's a universal, third-party set for standard spring-based reformers, not an official Lagree Fitness part, so check that the hook geometry matches your machine before buying. A sensible choice for a first replacement or a backup set kept on hand.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "5-Piece Reformer Spring Set with Stated Dimensions",
-    price: "$73.74",
+    price: "$90.57",
     verdict: "Best for matching spring length",
     description:
       "A five-spring steel set (two yellow, two green, one red) whose listing states exact dimensions: 18.58 inches long including hooks, with wire diameters given for each color. That makes it easier to check against the springs on your machine before ordering. As with every product here, it's a generic third-party replacement for standard reformer/Megaformer-style springs, not a Lagree Fitness branded part.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "AZKVEUI Pilates Reformer Spring",
-    price: "$53.60",
+    price: "$50.60",
     verdict: "Best heavy-duty single spring",
     description:
       "Made from heavy-duty music wire steel, this listing is suited to practitioners who need to replace a single high-wear spring rather than buy a full set: a practical option if only one spring in your system has degraded. It's a universal replacement compatible with standard spring/Megaformer-style resistance systems, not an official Lagree Fitness product, so verify fit against your machine's mounting hardware before ordering.",
@@ -151,7 +151,7 @@ export default function BestLagreeResistanceSpringsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Lagree Resistance<br /><span style={{ color: "#a98a5f" }}>Springs & Cables (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

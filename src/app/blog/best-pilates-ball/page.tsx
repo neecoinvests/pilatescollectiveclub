@@ -59,7 +59,7 @@ const PRODUCTS = [
     rank: "03",
     name: "ProBody Pilates Ball Small (9-inch)",
     type: "Mini Ball",
-    price: "$9.95",
+    price: "$7.95",
     tag: "Best Budget Mini Ball",
     description:
       "A 9-inch mini ball for under $10, sold by ProBody Pilates. It covers the same core uses as the pricier picks above (inner-thigh squeezes, ball-supported bridges and thoracic extension) at a third of the price. If you just want to try small-ball work at home before spending more, start here.",
@@ -104,7 +104,7 @@ const EXERCISES = [
 ];
 
 const FAQS = [
-  { q: "What is the best Pilates ball?", a: "For most people, the Balanced Body Inflatable Workout Ball (12-inch, $30.00) is our top pick: it comes from an established studio-equipment brand and is sold on Amazon by the manufacturer. On a budget, the ProBody 9-inch mini ball ($9.95) does the same core jobs for much less." },
+  { q: "What is the best Pilates ball?", a: "For most people, the Balanced Body Inflatable Workout Ball (12-inch, $30.00) is our top pick: it comes from an established studio-equipment brand and is sold on Amazon by the manufacturer. On a budget, the ProBody 9-inch mini ball ($7.95) does the same core jobs for much less." },
   { q: "What is the difference between a mini Pilates ball and a stability ball?", a: "A mini Pilates ball (roughly 8–12 inches) is a prop for tactile feedback and precision cueing: squeezed between the knees, placed behind the back or under the upper spine. A stability ball (roughly 55–75cm) is used for seated balance, roll-outs, pikes and supported stretches. Our mini ball picks are the Balanced Body, Bala and ProBody 9-inch balls; our stability ball pick is the ProBody 65cm." },
   { q: "How inflated should a Pilates mini ball be?", a: "As a general rule, firm enough to maintain shape but soft enough to compress under pressure. Check the specific product's instructions, since inflation guidance varies by model." },
   { q: "Does the Byrex Pilates Prop Kit include a large stability ball?", a: "No. It bundles a Pilates ring, a 10-inch mini ball, resistance bands and sliding discs for $24.99. If you also want a full-size stability ball, the ProBody 65cm ball ($19.95) is our pick." },
@@ -187,7 +187,7 @@ export default function BestPilatesBallPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Ball<br /><span style={{ color: "#a98a5f" }}>(2026): 6 Picks, Mini to Stability</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -268,7 +268,7 @@ export default function BestPilatesBallPage() {
               body="A ball, a ring and a mat cover the mat repertoire. The next step, the one that most changes results, is spring resistance. These are the two upgrades worth considering once props become routine."
               picks={[
                 { name: "Manduka PRO Yoga Mat (6mm)", price: "$144", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "Sold by Amazon.com. Dense and stable: the studio-standard surface for ball work." },
-                { name: "WINDFOOT Foldable Pilates Reformer", price: "$295.99", url: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20", note: "A budget spring reformer from a newer brand: one of the lowest-priced real spring reformers we have verified." },
+                { name: "WINDFOOT Foldable Pilates Reformer", price: "$289.99", url: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20", note: "A budget spring reformer from a newer brand: one of the lowest-priced real spring reformers we have verified." },
               ]}
               guideHref="/blog/best-pilates-reformer-under-500"
               guideLabel="See every home reformer under $500"

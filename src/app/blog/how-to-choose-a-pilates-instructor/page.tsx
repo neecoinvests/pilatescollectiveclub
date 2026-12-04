@@ -108,9 +108,9 @@ const jsonLd = {
 const PRODUCTS = [
   { name: "ToeSox Grip Socks", description: "The first equipment purchase before trialling a new instructor. Arriving with your own grip socks signals preparation and allows you to focus the introductory session on assessing the instructor, not logistics.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B00A6YUEEW?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "For the home sessions your instructor recommends between studio visits. A mat at home enables the practice continuity that makes the instructor relationship most productive.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "Return to Life Through Contrology", description: "Reading the original Pilates text gives you a reference point for evaluating whether an instructor is grounded in the method or merely using the name. Useful context for any serious student.", price: "$17.90", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "For the home exercises your instructor prescribes. Most good instructors provide between-session exercises: having resistance bands at home allows you to follow through on the program.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
-  { name: "Under Armour Studio Lite Tote", description: "A dedicated bag for your instructor sessions: grip socks, mat, water, and whatever props your instructor recommends bringing. Being organized demonstrates commitment and respects the instructor's time.", price: "$40.64", affiliateUrl: "https://www.amazon.com/dp/B0D1W4RK7S?tag=pilatescollective-20" },
+  { name: "Return to Life Through Contrology", description: "Reading the original Pilates text gives you a reference point for evaluating whether an instructor is grounded in the method or merely using the name. Useful context for any serious student.", price: "$17.95", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "For the home exercises your instructor prescribes. Most good instructors provide between-session exercises: having resistance bands at home allows you to follow through on the program.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "Under Armour Studio Lite Tote", description: "A dedicated bag for your instructor sessions: grip socks, mat, water, and whatever props your instructor recommends bringing. Being organized demonstrates commitment and respects the instructor's time.", price: "$31.50", affiliateUrl: "https://www.amazon.com/dp/B0D1W4RK7S?tag=pilatescollective-20" },
 ];
 
 const QP_NOTES = ["Buy before you trial a new instructor", "For the home sessions your instructor suggests", "A reference for judging an instructor's grounding", "For the exercises your instructor prescribes", "Carries socks, mat, water and props"];
@@ -134,7 +134,7 @@ export default function HowToChoosePilatesInstructorPage() {
           title={<>How to Choose<br /><span style={{ color: "#0a0a0a" }}>the Right Pilates Instructor</span></>}
           date="May 2026"
           readTime="6 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />}
         />
 

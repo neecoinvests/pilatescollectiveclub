@@ -108,7 +108,7 @@ const QUICK_PICKS = [
   { name: "Manduka PRO Yoga and Pilates Mat (71\")", price: "$144.00", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "The dense studio-standard mat" },
   { name: "OPTP PRO-ROLLER Foam Roller (36\")", price: "$62.99", url: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20", note: "Full-length roller for recovery" },
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Grip socks most retreats ask for" },
-  { name: "Gaiam Cargo Yoga Mat Bag", price: "$19.99", url: "https://www.amazon.com/dp/B079W416C6?tag=pilatescollective-20", note: "Full-zip carrier for travel" },
+  { name: "Gaiam Cargo Yoga Mat Bag", price: "$18.64", url: "https://www.amazon.com/dp/B079W416C6?tag=pilatescollective-20", note: "Full-zip carrier for travel" },
 ];
 
 const FAQS = faqsFromJsonLd(jsonLd);
@@ -130,7 +130,7 @@ export default function BestPilatesRetreatsEuropePage() {
           title={<>The Best Pilates Retreats<br /><span style={{ color: "#0a0a0a" }}>in Europe</span></>}
           date="May 2026"
           readTime="8 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

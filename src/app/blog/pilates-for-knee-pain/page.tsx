@@ -67,11 +67,11 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Gaiam Premium Yoga Mat (6mm)", description: "6mm cushioning protects the knees during floor-based Pilates work, particularly important for exercises involving kneeling or side-lying leg series.", price: "$39.99", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", description: "6mm cushioning protects the knees during floor-based Pilates work, particularly important for exercises involving kneeling or side-lying leg series.", price: "$28.49", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
   { name: "TriggerPoint GRID 2.0 Foam Roller", description: "Used before Pilates to release IT band, quad, and calf tension that commonly aggravates knee pain. The textured GRID pattern provides deeper tissue access than smooth rollers.", price: "$74.99", affiliateUrl: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20" },
-  { name: "THERABAND Resistance Bands Set (Beginner Kit)", description: "Light-to-medium resistance bands for glute and hip strengthening: the key upstream intervention for most knee pain presentations.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
-  { name: "ProBody Pilates Ball, Small (9-inch)", description: "Used for inner thigh activation and knee alignment cues throughout the mat repertoire: a staple in clinical Pilates for knee conditions.", price: "$9.95", affiliateUrl: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20" },
-  { name: "Gaiam Pilates Ring Fitness Circle (15\")", description: "Provides resistance for hip adductor and abductor work: muscles that directly influence knee tracking and stability.", price: "$19.78", affiliateUrl: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20" },
+  { name: "THERABAND Resistance Bands Set (Beginner Kit)", description: "Light-to-medium resistance bands for glute and hip strengthening: the key upstream intervention for most knee pain presentations.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "ProBody Pilates Ball, Small (9-inch)", description: "Used for inner thigh activation and knee alignment cues throughout the mat repertoire: a staple in clinical Pilates for knee conditions.", price: "$7.95", affiliateUrl: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20" },
+  { name: "Gaiam Pilates Ring Fitness Circle (15\")", description: "Provides resistance for hip adductor and abductor work: muscles that directly influence knee tracking and stability.", price: "$19.06", affiliateUrl: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20" },
 ];
 
 const KIT_NOTES = [
@@ -101,7 +101,7 @@ export default function PilatesForKneePainPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Knee Pain:<br /><span style={{ color: "#a98a5f" }}>What Helps, What to Avoid</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[1].name} price={PRODUCTS[1].price} note="Releases IT band, quad and calf tension before class" url={PRODUCTS[1].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

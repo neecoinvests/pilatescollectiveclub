@@ -40,7 +40,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Colaxi 5-Piece Reformer Spring Set (Aftermarket)",
-    price: "$65.54",
+    price: "$65.99",
     verdict: "A real aftermarket spring set, not Gratz's original classical springs",
     description:
       "Classical Pilates apparatus springs are heavier and have a different tension profile than contemporary springs, and Gratz sells its own original replacement springs directly to match. We could not find that original spring for sale on Amazon. This Colaxi 5-piece set is a real, currently-sold aftermarket reformer spring set, but it is built for contemporary coil-spring reformers rather than to Gratz's classical specification: verify spring weight and fit before ordering, and if you own genuine Gratz apparatus, buying the matched replacement direct from Gratz is the safer choice for exercise feel and safety.",
@@ -164,7 +164,7 @@ export default function GratzPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Gratz Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>The Classical Apparatus Standard, Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

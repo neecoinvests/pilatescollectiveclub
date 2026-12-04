@@ -6,10 +6,10 @@ import { gift } from "@/lib/giftCatalog";
 const SLUG = "best-reformer-for-lagree-at-home";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-hands-on-carriage.png";
-const CHECKED = "October 20, 2026";
-const CHECKED_ISO = "2026-10-20";
+const CHECKED = "December 4, 2026";
+const CHECKED_ISO = "2026-12-04";
 const TITLE = "Best Reformer for Lagree at Home (2026): 9 Machines Compared";
-const DESCRIPTION = "The best machines for Lagree-style workouts at home, from the $990 Lagree Micro to reformers from $295.99 to $3,349, compared on length, springs and capacity.";
+const DESCRIPTION = "The best machines for Lagree-style workouts at home, from the $990 Lagree Micro to reformers from $289.99 to $3,349, compared on length, springs and capacity.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -21,7 +21,7 @@ const buytime: Omit<GuideItem, "badge"> = {
 };
 
 const windfoot: Omit<GuideItem, "badge"> = {
-  id: "windfoot-foldable-reformer", name: "WINDFOOT Foldable Pilates Reformer with Jump Board", brand: "WINDFOOT", price: "$295.99", url: amz("B0D31767J1"),
+  id: "windfoot-foldable-reformer", name: "WINDFOOT Foldable Pilates Reformer with Jump Board", brand: "WINDFOOT", price: "$289.99", url: amz("B0D31767J1"),
   availability: "in-stock", soldBy: "YIWU MUZHU",
   specs: ["4 × 22 lb springs plus 5 × 11 lb resistance cords", "Padded rebounder (jump board) included", "Height-adjustable pulley system", "Folds; wheels for moving", "Supports up to 300 lb", "77 lb; about 90% pre-assembled"],
   body: "The cheapest way to put a sliding carriage under your feet. It mixes springs with cords, so the resistance feels less like a studio machine, and the 300 lb capacity is the lowest here. Fine for trying slow, Lagree-style tempo work before you spend more.",
@@ -35,7 +35,7 @@ const balanceFrom: Omit<GuideItem, "badge"> = {
 };
 
 const vevorFold: Omit<GuideItem, "badge"> = {
-  id: "vevor-foldable-maple-reformer", name: "VEVOR Foldable Wooden Pilates Reformer", brand: "VEVOR", price: "$779.31", url: amz("B0F43L49KC"),
+  id: "vevor-foldable-maple-reformer", name: "VEVOR Foldable Wooden Pilates Reformer", brand: "VEVOR", price: "$999.90", url: amz("B0F43L49KC"),
   availability: "in-stock", soldBy: "Amazon.com",
   specs: ["Solid maple frame", "5 springs: 1 strong, 3 medium, 1 light", "Supports up to 400 lb", "Jump board and Pilates box included", "Folds to 48 × 18 × 27 in"],
   body: "A maple reformer sold and shipped by Amazon.com that folds to 48 × 18 × 27 inches. A good choice if you want wood, easy returns and a machine that disappears after the workout.",
@@ -59,7 +59,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Lagree Micro · Home reformers · Studio-grade",
   intro: [
     "Lagree is built around a machine: the Megaformer. Studios use it for slow, high-intensity, low-impact strength and cardio, and once you are hooked it is natural to want that burn at home without a class pass.",
-    "There are two routes. The Lagree Micro is Lagree Fitness' own compact home machine. The other is a Pilates reformer, which shares the sliding carriage and springs and can handle a lot of Lagree-style work if you pick one with the right length, springs and weight rating. Below are nine machines on Amazon, from $295.99 to $3,349, with the price and stock we checked today.",
+    "There are two routes. The Lagree Micro is Lagree Fitness' own compact home machine. The other is a Pilates reformer, which shares the sliding carriage and springs and can handle a lot of Lagree-style work if you pick one with the right length, springs and weight rating. Below are nine machines on Amazon, from $289.99 to $3,349, with the price and stock we checked today.",
   ],
   quickPicks: [
     { label: "The real Lagree machine", itemId: "lagree-micro" },
@@ -75,11 +75,11 @@ const GUIDE: EquipmentGuideProps = {
       heading: "The nine machines compared",
       columns: ["Machine", "Price", "Length", "Max user weight", "Folds"],
       rows: [
-        ["WINDFOOT Foldable", "$295.99", "Not listed", "300 lb", "Yes"],
+        ["WINDFOOT Foldable", "$289.99", "Not listed", "300 lb", "Yes"],
         ["BalanceFrom Foldable", "$319.99", "89\"", "500 lb", "Yes"],
         ["Buytime 96\" Wooden", "$529.99", "95.7\"", "500 lb", "Yes, vertically"],
         ["PAETA Wooden Foldable", "$699.98", "See listing", "500 lb", "Yes"],
-        ["VEVOR Foldable Maple", "$779.31", "See listing", "400 lb", "Yes"],
+        ["VEVOR Foldable Maple", "$999.90", "See listing", "400 lb", "Yes"],
         ["Lagree Micro", "$990.00", "81.5\" with rear platform", "See listing", "Stores flat or upright"],
         ["VEVOR Maple", "$1,309.90", "See listing", "400 lb", "See listing"],
         ["Align-Pilates C8-PRO", "$2,750.00", "239.5 cm (94.3\")", "150 kg (330 lb)", "Stacks"],
@@ -160,7 +160,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Can you do Lagree on a Pilates reformer?", a: "You can do a lot of Lagree-style work on a reformer: slow, high-tension lunges, planks and squats on the carriage. It will not copy a Megaformer class exactly, because the Megaformer has platforms at both ends. A long reformer with heavy springs and a sitting box gets you closest." },
     { q: "What is the best machine for Lagree at home?", a: `For Lagree itself, the Lagree Micro ($990 on ${CHECKED}), Lagree Fitness' own home machine. For a reformer you can use for Lagree-style and Pilates workouts, the Buytime 96" wooden reformer ($529.99) is the best value, with a 95.7" frame and a 500 lb rating.` },
     { q: "Is the Lagree Micro the same as a Megaformer?", a: "No. The Megaformer is Lagree Fitness' studio machine. The Micro is its compact home machine, designed for the same style of workout in a smaller format that stores away." },
-    { q: "How much does a Lagree machine cost for home?", a: `The Lagree Micro was $990 on Amazon on ${CHECKED}; with the rear platform ($290) and handlebars ($190) it comes to $1,470. Reformers in this guide start at $295.99.` },
+    { q: "How much does a Lagree machine cost for home?", a: `The Lagree Micro was $990 on Amazon on ${CHECKED}; with the rear platform ($290) and handlebars ($190) it comes to $1,470. Reformers in this guide start at $289.99.` },
     { q: "What should I look for in a reformer for Lagree-style workouts?", a: "A long frame (around 89 inches or more), several springs including a heavy one, a high maximum user weight (400 to 500 lb), and a sitting box or standing platform to lunge from." },
   ],
   related: [

@@ -88,9 +88,9 @@ const SECTIONS: Section[] = [
         tier: "Best",
         tag: "Best: the set",
         name: "Varley Freesoft Piped Full Leggings (Marina)",
-        price: "$98.00",
+        price: "$49.00",
         description:
-          "Varley is a studio-favorite label, and the Freesoft Piped Full Legging is the half of this edit that makes it a genuine set: it is listed in the Marina colorway, the same shade as the Harley Bralette below, so you are buying a true match rather than a near-miss. The piping detail gives it a polished, tailored look off the carriage. It is sold on Amazon via Shopbop, an Amazon company, at $98.00 when we verified the listing.",
+          "Varley is a studio-favorite label, and the Freesoft Piped Full Legging is the half of this edit that makes it a genuine set: it is listed in the Marina colorway, the same shade as the Harley Bralette below, so you are buying a true match rather than a near-miss. The piping detail gives it a polished, tailored look off the carriage. It is sold on Amazon via Shopbop, an Amazon company, at $49.00 when we verified the listing.",
         url: amazon("B0FXN378H8"),
         glance: "Leggings",
       },
@@ -169,9 +169,9 @@ const SECTIONS: Section[] = [
         tier: "Budget",
         tag: "Budget",
         name: "Muezna Pilates Grip Socks (6 pairs)",
-        price: "$7.59",
+        price: "$7.99",
         description:
-          "Six pairs for $7.59, sold by UISIC. Not the prettiest, but a multi-pack means a fresh pair is always clean when you have back-to-back classes, which is its own kind of luxury.",
+          "Six pairs for $7.99, sold by UISIC. Not the prettiest, but a multi-pack means a fresh pair is always clean when you have back-to-back classes, which is its own kind of luxury.",
         url: amazon("B0DQ53GSP5"),
       },
     ],
@@ -198,16 +198,16 @@ const SECTIONS: Section[] = [
         tier: "Splurge",
         tag: "Step up, 2 lb",
         name: "Bala Bangles Wrist & Ankle Weights, 2 lb (pair)",
-        price: "$65.00",
+        price: "$64.50",
         description:
-          "The same design at 2 lb per bangle. A good second pair once 1 lb feels easy for leg work, while you keep the lighter pair for arms. $65.00, sold by Bala Bangles.",
+          "The same design at 2 lb per bangle. A good second pair once 1 lb feels easy for leg work, while you keep the lighter pair for arms. $64.50, sold by Bala Bangles.",
         url: amazon("B0BQCG9VMY"),
       },
       {
         tier: "Splurge",
         tag: "The aesthetic bottle",
         name: "STANLEY Quencher H2.0 Flow State Tumbler 40 oz (Cream)",
-        price: "$39.99",
+        price: "$42.50",
         description:
           "The tumbler that became shorthand for the whole wellness aesthetic, here in a soft Cream. At 40 oz it covers a long class plus the walk home, and the handle makes it easy to carry alongside a mat. The trade-off is size: it is tall, and a tumbler with a straw lid is designed for sipping upright rather than tossing on its side in a bag. Sold by Stelli Products at $39.99.",
         url: amazon("B0CP9Y3152"),
@@ -226,9 +226,9 @@ const SECTIONS: Section[] = [
         tier: "Best",
         tag: "Best, hair",
         name: "Kitsch 5\" Large Claw Clips (Black & Tort)",
-        price: "$9.99",
+        price: "$11.99",
         description:
-          "The claw clip is the signature detail of the look, and it is also the most functional: long hair tied up and off your neck stays out of the way for rolling, spine stretch and anything on the reformer. A large 5\" clip holds thick hair; the black and tortoiseshell pair covers every set. $9.99, sold by Kitsch LLC.",
+          "The claw clip is the signature detail of the look, and it is also the most functional: long hair tied up and off your neck stays out of the way for rolling, spine stretch and anything on the reformer. A large 5\" clip holds thick hair; the black and tortoiseshell pair covers every set. $11.99, sold by Kitsch LLC.",
         url: amazon("B09GYPV213"),
         glance: "Claw clip",
       },
@@ -236,9 +236,9 @@ const SECTIONS: Section[] = [
         tier: "Best",
         tag: "Best: the tote",
         name: "Sportsnew Tote Yoga Mat Gym Bag 20L",
-        price: "$24.35",
+        price: "$29.99",
         description:
-          "A tote that actually works as a Pilates bag: 20L of space, a separate shoe compartment so trainers stay away from your set, and a wet pocket for used grip socks. It is the functional answer to carrying a whole kit without looking like you are headed to the gym. $24.35, sold by Sportsnew.",
+          "A tote that actually works as a Pilates bag: 20L of space, a separate shoe compartment so trainers stay away from your set, and a wet pocket for used grip socks. It is the functional answer to carrying a whole kit without looking like you are headed to the gym. $29.99, sold by Sportsnew.",
         url: amazon("B0BHP38PNG"),
         glance: "Tote bag",
       },
@@ -312,7 +312,7 @@ const SECTIONS: Section[] = [
         tier: "Budget",
         tag: "Budget: the mat",
         name: "Gaiam Premium Yoga Mat 6mm",
-        price: "$39.99",
+        price: "$28.49",
         description:
           "The honest budget alternative. A 6mm mat is on the thicker side for yoga mats, which is welcome for Pilates rolling work, and Gaiam is a long-established brand. $39.99, sold by Amazon.com.",
         url: amazon("B09WF4GPPC"),
@@ -341,9 +341,9 @@ const SECTIONS: Section[] = [
         tier: "Budget",
         tag: "Budget: the ring",
         name: "Gaiam Pilates Ring Fitness Circle 15\"",
-        price: "$18.24",
+        price: "$19.06",
         description:
-          "A 15\" ring from Gaiam for about half the price. Perfectly fine for learning ring work at home. $18.24, sold by Amazon.com.",
+          "A 15\" ring from Gaiam for about half the price. Perfectly fine for learning ring work at home. $19.06, sold by Amazon.com.",
         url: amazon("B086HNGNFZ"),
       },
     ],
@@ -364,9 +364,9 @@ const SECTIONS: Section[] = [
         tier: "Splurge",
         tag: "The recovery splurge",
         name: "Therabody TheraGun Relief Massage Gun",
-        price: "$159.99",
+        price: "$119.99",
         description:
-          "The TheraGun Relief is Therabody's more approachable massage gun, from one of the best-known names in percussive therapy. Use it on large muscle groups such as calves, quads, glutes and the upper back, and keep it away from the neck, spine and bony areas. $159.99, sold by TheraGun.",
+          "The TheraGun Relief is Therabody's more approachable massage gun, from one of the best-known names in percussive therapy. Use it on large muscle groups such as calves, quads, glutes and the upper back, and keep it away from the neck, spine and bony areas. $119.99, sold by TheraGun.",
         url: amazon("B0CNS894RH"),
         glance: "Massage gun",
       },
@@ -390,18 +390,18 @@ const DREAM: Item[] = [
     tier: "Best",
     tag: "The established middle",
     name: "AeroPilates Reformer by Stamina",
-    price: "$555.99",
+    price: "$550.99",
     description:
-      "An established home brand with a long track record. It uses cord resistance rather than springs, so it feels different from a studio reformer, and it folds for storage. A sensible middle ground at $555.99.",
+      "An established home brand with a long track record. It uses cord resistance rather than springs, so it feels different from a studio reformer, and it folds for storage. A sensible middle ground at $550.99.",
     url: amazon("B07G5J3SKS"),
   },
   {
     tier: "Budget",
     tag: "The accessible option",
     name: "WINDFOOT Foldable Pilates Reformer",
-    price: "$295.99",
+    price: "$289.99",
     description:
-      "A budget spring reformer that folds away. WINDFOOT is a newer brand with less track record than the names above, so treat it as an accessible way to try reformer work at home rather than a studio replacement. At $295.99 it costs roughly what 7 to 10 studio classes commonly cost.",
+      "A budget spring reformer that folds away. WINDFOOT is a newer brand with less track record than the names above, so treat it as an accessible way to try reformer work at home rather than a studio replacement. At $289.99 it costs roughly what 7 to 10 studio classes commonly cost.",
     url: amazon("B0D31767J1"),
   },
 ];
@@ -465,7 +465,7 @@ const FAQS = [
   },
   {
     q: "What does a pilates princess wear to class?",
-    a: "Usually a matching legging-and-bralette set in a soft color, grip socks, and hair up in a claw clip, with a knit or sweatshirt for after class. Our pick is the Varley Freesoft Piped Full Leggings ($98.00) with the Harley Bralette ($66.00), both in Marina, so they genuinely match. The budget version is the CRZ YOGA Butterluxe leggings ($32.00) and U Back bra ($28.00).",
+    a: "Usually a matching legging-and-bralette set in a soft color, grip socks, and hair up in a claw clip, with a knit or sweatshirt for after class. Our pick is the Varley Freesoft Piped Full Leggings ($49.00) with the Harley Bralette ($66.00), both in Marina, so they genuinely match. The budget version is the CRZ YOGA Butterluxe leggings ($32.00) and U Back bra ($28.00).",
   },
   {
     q: "How much does the pilates princess aesthetic cost?",
@@ -473,7 +473,7 @@ const FAQS = [
   },
   {
     q: "Are Bala Bangles worth it for Pilates?",
-    a: "They are worth it if you will actually use them: light wrist and ankle weights add real challenge to mat arm series and leg work, and Bala's design is easy to take on and off. Start with the 1 lb pair ($55.00); the 2 lb pair ($65.00) is a good step up for leg work. Keep the load light and the form precise.",
+    a: "They are worth it if you will actually use them: light wrist and ankle weights add real challenge to mat arm series and leg work, and Bala's design is easy to take on and off. Start with the 1 lb pair ($55.00); the 2 lb pair ($64.50) is a good step up for leg work. Keep the load light and the form precise.",
   },
   {
     q: "Stanley or Owala for Pilates?",
@@ -481,7 +481,7 @@ const FAQS = [
   },
   {
     q: "Is a home reformer worth it for the pilates princess lifestyle?",
-    a: "Only if you already practice regularly. Studio reformer classes in major US cities commonly cost $30–$40 or more each. The WINDFOOT Foldable Reformer ($295.99) costs roughly 7 to 10 classes; the Merrithew At Home SPX Reformer Package ($3,349.00) is a long-term investment for someone practicing several times a week.",
+    a: "Only if you already practice regularly. Studio reformer classes in major US cities commonly cost $30–$40 or more each. The WINDFOOT Foldable Reformer ($289.99) costs roughly 7 to 10 classes; the Merrithew At Home SPX Reformer Package ($3,349.00) is a long-term investment for someone practicing several times a week.",
   },
 ];
 
@@ -595,12 +595,12 @@ function KitList({ title, subtitle, items, total }: { title: string; subtitle: s
 }
 
 const QUICK_PICKS = [
-  { name: "Varley Freesoft Piped Full Leggings (Marina)", price: "$98.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Soft, opaque leggings from a studio-favorite brand" },
+  { name: "Varley Freesoft Piped Full Leggings (Marina)", price: "$49.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Soft, opaque leggings from a studio-favorite brand" },
   { name: "Liforme Original Yoga Mat (alignment design)", price: "$165.00", url: "https://www.amazon.com/dp/B01CGLCGRA?tag=pilatescollective-20", note: "Alignment-marked mat with real grip" },
   { name: "Bala Bangles Wrist & Ankle Weights, 1 lb (pair)", price: "$55.00", url: "https://www.amazon.com/dp/B0BQCJRL6Q?tag=pilatescollective-20", note: "1 lb wearable weights for mat and barre" },
-  { name: "STANLEY Quencher H2.0 Flow State Tumbler 40 oz (Cream)", price: "$39.99", url: "https://www.amazon.com/dp/B0CP9Y3152?tag=pilatescollective-20", note: "40 oz tumbler in cream" },
+  { name: "STANLEY Quencher H2.0 Flow State Tumbler 40 oz (Cream)", price: "$42.50", url: "https://www.amazon.com/dp/B0CP9Y3152?tag=pilatescollective-20", note: "40 oz tumbler in cream" },
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks from the original studio brand" },
-  { name: "Therabody TheraGun Relief Massage Gun", price: "$159.99", url: "https://www.amazon.com/dp/B0CNS894RH?tag=pilatescollective-20", note: "Massage gun for after class" },
+  { name: "Therabody TheraGun Relief Massage Gun", price: "$119.99", url: "https://www.amazon.com/dp/B0CNS894RH?tag=pilatescollective-20", note: "Massage gun for after class" },
 ];
 
 export default function PilatesPrincessEssentialsPage() {
@@ -619,7 +619,7 @@ export default function PilatesPrincessEssentialsPage() {
             <h1 className="mb-6 r-d r-h1" style={h2Style}>
               Pilates Princess Essentials<br /><span style={{ color: "#a98a5f" }}>(2026): The Aesthetic Edit</span>
             </h1>
-            <p className="text-base mb-6" style={mutedStyle}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={mutedStyle}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ ...bodyStyle }}>

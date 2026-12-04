@@ -200,7 +200,7 @@ export default function BlogEquipmentPage() {
               <ProductCard
                 name="Gaiam Premium Yoga Mat (6mm)"
                 description="Gaiam's Premium mat meets the 6mm minimum, measures 68 x 24 inches, and has a textured, sticky non-slip surface, per the listing. It is lightweight PVC made free of the seven phthalates Gaiam lists, wipes clean easily, and is sold by Amazon.com, from a long-established yoga and Pilates accessories brand. Unroll it and let it air for a couple of days before the first session, as the listing advises."
-                price="$39.99"
+                price="$28.49"
                 affiliateUrl="https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20"
               />
             </section>

@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Lamicall Tablet Floor Stand",
-    price: "$34.99",
+    price: "$27.99",
     verdict: "Best for adjustable screen height",
     description:
       "The overlooked problem with handlebar mounts is neck position: a tablet on the bars sits low, so you spend 45 minutes looking down with the neck flexed, which is the same posture the rest of this site spends its time correcting. A gooseneck arm clamped to the frame or a floor stand lets you place the screen at eye level, where your neck stays neutral. That makes it the right choice for anyone who already has neck or upper back complaints. The trade-off is stability: a long flexible arm is the format most prone to bouncing during sprints, so choose the shortest arm that reaches eye level and a clamp with a genuinely wide jaw. Set it up once, mark the position, and avoid re-adjusting it constantly, which is what loosens gooseneck joints.",
@@ -162,7 +162,7 @@ export default function BestTabletHolderForSpinBikePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Tablet Holders<br /><span style={{ color: "#a98a5f" }}>for Spin Bikes (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked November 7, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

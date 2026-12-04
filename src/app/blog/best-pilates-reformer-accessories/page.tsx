@@ -37,7 +37,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Eccentfit Pilates Grip Pads (4-Pack)",
-    price: "$7.99",
+    price: "$6.49",
     verdict: "Best low-cost upgrade for immediate impact",
     description:
       "Grip pads are one of the most useful low-cost reformer accessories. They add grip on the carriage platform and help the feet and hands stay secure during standing work, kneeling exercises, and any movement where grip on the carriage matters. This Eccentfit 4-pack is a real, currently-sold listing: check the pad dimensions against your carriage width before ordering, since fit is not universal across brands. For home reformer owners especially, this is a near-essential, inexpensive addition.",
@@ -87,10 +87,10 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "HPYGN Exercise Handles (Pair)",
-    price: "$14.97",
+    price: "$9.98",
     verdict: "A cheap replacement for worn handles",
     description:
-      "Handles are the part of a reformer your hands wear out first. HPYGN's replacements are braided nylon straps with a wide rubber grip, which the brand rates to hold 260 kg, and the listing names Pilates reformers alongside cable machines among the equipment they fit. They are not a branded part for any one reformer, so check that your rope clips will take them before ordering. $14.97 is the list price; on November 24, 2026 they were $9.47 on an Amazon Black Friday Deal. Sold by HPYGN Store.",
+      "Handles are the part of a reformer your hands wear out first. HPYGN's replacements are braided nylon straps with a wide rubber grip, which the brand rates to hold 260 kg, and the listing names Pilates reformers alongside cable machines among the equipment they fit. They are not a branded part for any one reformer, so check that your rope clips will take them before ordering. $9.98 is the list price; on November 24, 2026 they were $9.47 on an Amazon Black Friday Deal. Sold by HPYGN Store.",
     affiliateUrl: "https://www.amazon.com/dp/B09VGPRVCJ?tag=pilatescollective-20",
     tag: "Replacement Part",
   },
@@ -152,7 +152,7 @@ export default function BestReformerAccessoriesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>Accessories (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

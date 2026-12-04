@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Brightech Halo Split LED Torchiere Floor Lamp",
-    price: "$84.99",
+    price: "$89.99",
     verdict: "Best indirect lighting and best for renters",
     description:
       "An uplighter aims its entire output at the ceiling and lets the room receive only the bounce, which produces genuinely glare-free illumination: there is no bright source anywhere in your field of view, whichever way you are facing. For a room used mostly in the evening, or for anyone who has found every ceiling fixture uncomfortable during supine work, this is the most comfortable lighting solution on the list. It also requires no wiring, no drilling and no landlord conversation, which makes it the default recommendation for rented flats. Two things to check. Bounce lighting depends entirely on a pale ceiling, so it performs poorly under dark or heavily beamed ceilings. And output matters more than for a direct fixture, since you lose a good deal of light in the bounce: look for at least 2,000 lumens for a room-sized effect, with a dimmer built in.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Govee Smart LED Bulbs (4-Pack)",
-    price: "$39.99",
+    price: "$36.99",
     verdict: "Best upgrade for existing fixtures",
     description:
       "If the room already has fittings you are not going to replace, tunable smart bulbs are the cheapest route to most of the benefit. They give you dimming and color-temperature control from a phone or voice assistant without touching the wiring, which means a morning session can run at 5000K and an evening one at 2700K from the same fixture. The scene function is the genuinely useful part rather than a gimmick: setting one preset for practice and another for the room's other uses removes the friction of fiddling with settings when you would rather be starting. Two caveats worth knowing. Smart bulbs in an enclosed fixture run hot and fail early, so check the fixture is rated for them. And a bulb inside a bare shade is still a point source: pair them with a diffused fitting, or you have made a glare problem adjustable rather than solved it.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "PASSICA DECOR Rechargeable Wall Sconces (2-Pack)",
-    price: "$79.99",
+    price: "$85.99",
     verdict: "Best no-wiring option for a rented space",
     description:
       "Battery-powered sconces and puck lights are the answer when the room's existing lighting is a single harsh ceiling bulb, you cannot change it, and a floor lamp will not fit. Mounted at wall height with adhesive pads or a single small screw, they wash light sideways across the room rather than down onto you, which is precisely the direction you want. A set of three or four along one wall produces surprisingly even, low-glare illumination for very little money, and remote or app dimming is standard even at this price. Being honest about the limits: battery models need recharging or new cells every few months depending on use, the output is modest so they work best as a supplement to daylight or another source, and adhesive mounts do fail on textured or freshly painted walls. Rechargeable USB versions are worth the small premium over disposable batteries.",
@@ -162,7 +162,7 @@ export default function BestLightingForHomePilatesStudioPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Lighting for a<br /><span style={{ color: "#a98a5f" }}>Home Pilates Studio</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

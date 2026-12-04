@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "SPRI Wall-Mounted Mat Rack",
-    price: "$24.91",
+    price: "$29.98",
     verdict: "Best overall storage for mats",
     description:
       "A wall-mounted horizontal rack is the highest-value storage purchase in a home studio, because a mat is the item you use every session and therefore the one whose storage friction matters most. Rolled mats stood in a corner slump, unroll themselves, and gather dust on the end that touches the floor; a wall rack holds two to four mats horizontally, off the ground, visible and reachable in one movement. The visibility is doing real work here: equipment you can see gets used, and equipment in a cupboard quietly stops being part of your week. Look for a rack with a depth of at least 5 inches to take a 6mm mat plus a rolled towel, and mount into studs or use proper cavity anchors, since a loaded rack carries more weight than the bracket alone suggests. Many models double as a shelf on top, which is where the small props end up living.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Amazon Basics Collapsible Storage Bins",
-    price: "$17.99",
+    price: "$24.97",
     verdict: "Best budget and best for renters",
     description:
       "Fabric bins are the least interesting option here and the most broadly useful. A set of two or three under a bed, on a shelf, or in the base of a wardrobe holds every small prop you own for the price of a single studio class, requires no mounting, no tools and no landlord conversation, and collapses flat when not needed. For anyone whose home practice consists of a mat and a handful of props, this is genuinely all the storage required, and buying a rack system instead would be solving a problem you do not have. Label them or choose bins with a clear window, because the drawback of opaque soft storage is that props become invisible and forgotten. Look for reinforced sides that hold shape when loaded: the very cheapest bins collapse inward under any weight and become impossible to pack neatly.",
@@ -162,7 +162,7 @@ export default function BestPilatesEquipmentStoragePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates<br /><span style={{ color: "#a98a5f" }}>Equipment Storage</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

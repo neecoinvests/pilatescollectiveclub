@@ -127,7 +127,7 @@ const jsonLd = {
 };
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "A mat you're proud to own makes home practice easier to maintain. The quality signals commitment, and the non-degrading foam means it performs identically in session 500 as in session 1.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Resistance bands make meaningful home sessions possible in 15-20 minutes: the minimum viable practice length for maintaining consistency between studio classes.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Resistance bands make meaningful home sessions possible in 15-20 minutes: the minimum viable practice length for maintaining consistency between studio classes.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "A full-length foam roller stays out of the way when not in use but enables a 10-minute spinal opening session at any time. Low barrier to entry makes it the consistency tool of choice.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
   { name: "Gorilla Fit Gym Workout Journal", description: "Tracking Pilates sessions, progress, and how each session feels builds the self-awareness that sustains long-term practice. Even brief notes create the feedback loop that habit formation requires.", price: "$19.99", affiliateUrl: "https://www.amazon.com/dp/B0CNW2F8YC?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Compact, immediately available, and instantly challenging. A magic circle on the living room floor is more likely to get used than equipment that requires assembly or setup.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
@@ -153,7 +153,7 @@ export default function ConsistentPracticePage() {
           title={<>How to Build a Consistent<br /><span style={{ color: "#0a0a0a" }}>Pilates Practice</span></>}
           date="Updated May 2026"
           readTime="7 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />}
         />
 

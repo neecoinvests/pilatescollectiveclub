@@ -60,7 +60,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Return to Life Through Contrology", description: "The 1945 original text: Joseph Pilates' complete mat program with photographs. The historical foundation of every contemporary Pilates class. Essential reading for understanding where the method came from.", price: "$17.90", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
+  { name: "Return to Life Through Contrology", description: "The 1945 original text: Joseph Pilates' complete mat program with photographs. The historical foundation of every contemporary Pilates class. Essential reading for understanding where the method came from.", price: "$17.95", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
   { name: "Your Health by Joseph Pilates", description: "Pilates' first published book (1934), predating Return to Life. Contains his philosophical framework and the theoretical basis for Contrology: the original name for what we now call Pilates.", price: "$18.59", affiliateUrl: "https://www.amazon.com/dp/096149378X?tag=pilatescollective-20" },
   { name: "Pilates Anatomy by Rael Isacowitz", description: "The definitive modern anatomy reference for Pilates practitioners. Written by BASI Systems founder Rael Isacowitz: bridges the historical method with contemporary anatomical understanding.", price: "$17.81", affiliateUrl: "https://www.amazon.com/dp/1492567701?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "The mat where the original 34 exercises are performed. Return to Life is a mat-only program: a high-quality mat is the only equipment required to practice Pilates exactly as Joseph Pilates taught it.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
@@ -88,7 +88,7 @@ export default function PilatesHistoryPage() {
             <h1 className="mb-6 r-d r-h1">
               The History of Pilates:<br /><span style={{ color: "#a98a5f" }}>From Joseph Pilates to Today</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 14 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 14 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

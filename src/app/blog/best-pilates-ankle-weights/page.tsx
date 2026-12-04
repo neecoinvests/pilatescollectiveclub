@@ -37,7 +37,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Sportneer Adjustable Ankle Weights (2-10lb per pair)",
-    price: "$29.77",
+    price: "$33.99",
     verdict: "Best for progressive loading across a wide range",
     description:
       "Each weight adjusts from 1 to 5lb in 1lb increments using removable sand bags, giving a 2-10lb range across the pair. That range covers everything from light Pilates standing series work up to more demanding conditioning, without buying multiple sets. Fits ankles from 7.5 to 12.5 inches, and the sand-bag design keeps the profile relatively low against the leg.",
@@ -57,7 +57,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "nooncrazy Pilates Wrist/Ankle Weights (Set of 2, 1lb each)",
-    price: "$16.96",
+    price: "$19.97",
     verdict: "Best waterproof, dual-purpose pick",
     description:
       "Steel weight plates wrapped in a waterproof silicone shell, so this set doubles as a wrist weight for arm work and an ankle weight for leg work without soaking through during a sweaty session. At 1lb each, it sits right in the range Pilates typically calls for, and the fully sealed silicone is easier to wipe down and disinfect than a fabric-covered weight.",
@@ -77,7 +77,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "GALLIA Wrist/Ankle Weights (2-Pack, 2lb adjustable)",
-    price: "$16.99",
+    price: "$17.99",
     verdict: "Best adjustable bangle-style fit",
     description:
       "A silicone bangle-style design with an adjustable velcro closure, so the fit tightens down on a smaller ankle rather than relying on stretch alone to stay put. The 2lb pair sits at the upper end of what's typically recommended for Pilates work, making it a reasonable step-up option once the lighter sets in this roundup stop feeling like resistance.",
@@ -89,7 +89,7 @@ const PRODUCTS = [
 const FAQS = [
   {
     q: "Is there a real ankle weight sold on Amazon that you can verify?",
-    a: "Yes. The Sportneer Adjustable Ankle Weights ($29.77, 2-10lb per pair), the BECOJADDE Ankle Weights ($20.69, set of 2, 1lb each and expandable), the nooncrazy set ($16.96, 1lb each), the BAGAIL set ($9.99, 1lb each), and the GALLIA set ($16.99, 2lb adjustable pair) are all live, currently-sold Amazon listings.",
+    a: "Yes. The Sportneer Adjustable Ankle Weights ($33.99, 2-10lb per pair), the BECOJADDE Ankle Weights ($20.69, set of 2, 1lb each and expandable), the nooncrazy set ($19.97, 1lb each), the BAGAIL set ($9.99, 1lb each), and the GALLIA set ($17.99, 2lb adjustable pair) are all live, currently-sold Amazon listings.",
   },
   {
     q: "What weight ankle weights should I use for Pilates?",
@@ -101,7 +101,7 @@ const FAQS = [
   },
   {
     q: "Which of these five should I actually buy?",
-    a: "For budget: the BAGAIL set ($9.99). For most people: the nooncrazy waterproof set ($16.96) or the GALLIA adjustable bangle set ($16.99). For a wider load range or a premium build: the Sportneer ($29.77) or BECOJADDE ($20.69), both of which adjust across a broader weight range than the simpler fixed sets.",
+    a: "For budget: the BAGAIL set ($9.99). For most people: the nooncrazy waterproof set ($19.97) or the GALLIA adjustable bangle set ($17.99). For a wider load range or a premium build: the Sportneer ($33.99) or BECOJADDE ($20.69), both of which adjust across a broader weight range than the simpler fixed sets.",
   },
 ];
 
@@ -190,11 +190,11 @@ export default function BestPilatesAnkleWeightsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Ankle Weights<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Adjustable 2 to 10 lb per pair for progressive loading" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              A prior version of this article named brands (Bala, BWSS, Lululemon, Alo Yoga) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that five real ankle weight options are in stock and ready to buy today: the Sportneer Adjustable Ankle Weights (2-10lb per pair, $29.77), the BECOJADDE Ankle Weights (set of 2, 1lb each and expandable, $20.69), the nooncrazy set (1lb each, waterproof silicone, $16.96), the BAGAIL set (1lb each, budget pick, $9.99), and the GALLIA set (2lb adjustable pair, $16.99).
+              A prior version of this article named brands (Bala, BWSS, Lululemon, Alo Yoga) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that five real ankle weight options are in stock and ready to buy today: the Sportneer Adjustable Ankle Weights (2-10lb per pair, $33.99), the BECOJADDE Ankle Weights (set of 2, 1lb each and expandable, $20.69), the nooncrazy set (1lb each, waterproof silicone, $19.97), the BAGAIL set (1lb each, budget pick, $9.99), and the GALLIA set (2lb adjustable pair, $17.99).
             </p>
           </div>
         </section>

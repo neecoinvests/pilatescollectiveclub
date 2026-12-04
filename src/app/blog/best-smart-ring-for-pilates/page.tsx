@@ -35,30 +35,30 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Oura Ring 5",
-    price: "$499.00",
+    price: "$399.00",
     verdict: "Best premium smart ring for Pilates practitioners",
     description:
-      "Oura is the name every conversation about smart rings for recovery tracking starts with, and the Ring 5 is the current flagship in that lineup. At $499 it's by far the most expensive ring on this list, and it should be treated as the premium pick rather than the default choice: buy it if you want the category-leading platform for sleep and fitness tracking and you're prepared to pay for that pedigree. Sold directly by Amazon.com, it's the one ring here backed by an established major brand with a long track record, which matters if you value years of consistent app and firmware support over the lower upfront cost of a newer, smaller-brand ring.",
+      "Oura is the name every conversation about smart rings for recovery tracking starts with, and the Ring 5 is the current flagship in that lineup. At $399 it's by far the most expensive ring on this list, and it should be treated as the premium pick rather than the default choice: buy it if you want the category-leading platform for sleep and fitness tracking and you're prepared to pay for that pedigree. Sold directly by Amazon.com, it's the one ring here backed by an established major brand with a long track record, which matters if you value years of consistent app and firmware support over the lower upfront cost of a newer, smaller-brand ring.",
     affiliateUrl: "https://www.amazon.com/dp/B0GRK9KZ2P?tag=pilatescollective-20",
     tag: "Premium Pick",
   },
   {
     rank: "02",
     name: "Mirlray Smart Ring",
-    price: "$39.99",
+    price: "$23.28",
     verdict: "Best budget entry point",
     description:
-      "Mirlray's ring is the cheapest option on this list at $39.99, and it focuses on the two metrics most Pilates practitioners actually check day to day: blood oxygen and heart rate. It won't match the depth or brand pedigree of the Oura Ring 5, but for anyone who wants a basic read on resting heart rate and SpO2 without spending anywhere near premium-ring money, it's a low-risk way to find out whether a ring-form tracker fits into your routine at all.",
+      "Mirlray's ring is the cheapest option on this list at $23.28, and it focuses on the two metrics most Pilates practitioners actually check day to day: blood oxygen and heart rate. It won't match the depth or brand pedigree of the Oura Ring 5, but for anyone who wants a basic read on resting heart rate and SpO2 without spending anywhere near premium-ring money, it's a low-risk way to find out whether a ring-form tracker fits into your routine at all.",
     affiliateUrl: "https://www.amazon.com/dp/B0HCTNZ2WN?tag=pilatescollective-20",
     tag: "Best Budget Pick",
   },
   {
     rank: "03",
     name: "IIXWUQ Smart Ring Fitness Tracker",
-    price: "$59.99",
+    price: "$49.99",
     verdict: "Best budget option for sleep tracking",
     description:
-      "IIXWUQ builds this ring around heart rate and sleep tracking specifically, at $59.99: a step up in price from the cheapest options here but still a fraction of the Oura Ring 5's cost. For practitioners whose main interest is understanding sleep quality alongside daily heart rate, without needing a full premium-ring ecosystem, this sits in a sensible middle ground between the Mirlray and the pricier picks.",
+      "IIXWUQ builds this ring around heart rate and sleep tracking specifically, at $49.99: a step up in price from the cheapest options here but still a fraction of the Oura Ring 5's cost. For practitioners whose main interest is understanding sleep quality alongside daily heart rate, without needing a full premium-ring ecosystem, this sits in a sensible middle ground between the Mirlray and the pricier picks.",
     affiliateUrl: "https://www.amazon.com/dp/B0GTZYVHFH?tag=pilatescollective-20",
     tag: "Best for Sleep Tracking",
   },
@@ -126,7 +126,7 @@ const jsonLd = {
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Can you wear a smart ring during Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Smart rings are significantly better suited to Pilates than smartwatches: they create no wrist bulk, do not catch on reformer straps or carriage edges, and sit comfortably through all hand and foot placements. The finger is also a superior measurement site for photoplethysmography (optical heart rate and HRV) compared to the wrist, because the digital arteries provide a stronger, cleaner signal with less motion artifact." } },
-        { "@type": "Question", "name": "Is the Oura Ring worth it for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, if you want the most established smart ring platform and are willing to pay premium pricing: the Oura Ring 5 costs $499. For practitioners who want core heart rate, sleep and SpO2 tracking without that price tag, budget rings like the Mirlray, IIXWUQ, ZBNMY or VIYONA cover the fundamentals for a fraction of the cost and with no subscription." } },
+        { "@type": "Question", "name": "Is the Oura Ring worth it for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, if you want the most established smart ring platform and are willing to pay premium pricing: the Oura Ring 5 costs $399. For practitioners who want core heart rate, sleep and SpO2 tracking without that price tag, budget rings like the Mirlray, IIXWUQ, ZBNMY or VIYONA cover the fundamentals for a fraction of the cost and with no subscription." } },
         { "@type": "Question", "name": "Does a smart ring interfere with reformer work?", "acceptedAnswer": { "@type": "Answer", "text": "No. Smart rings have been worn through reformer, mat, and apparatus Pilates without interference. Ring widths of a few millimeters are narrow enough that straps, springs and footbar work proceed without modification, whether you're wearing a premium ring like the Oura Ring 5 or one of the lighter budget alternatives." } },
       ],
     },
@@ -151,7 +151,7 @@ export default function BestSmartRingForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Smart Ring<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -192,9 +192,9 @@ export default function BestSmartRingForPilatesPage() {
               <h2 className="mb-4 r-d r-h2">Smart ring vs smartwatch for Pilates</h2>
               <div className="space-y-4 text-sm leading-relaxed" style={{ color: "#3a3530" }}>
                 <p><strong>Physical compatibility.</strong> Smart rings are only a few millimeters wide and create no wrist presence. For reformer footbar work, strap exercises, and all hand placements, a ring disappears in a way that no watch can. This is the primary reason reformer practitioners are migrating to rings.</p>
-                <p><strong>Heart rate measurement.</strong> The finger arteries produce a stronger, less variable optical signal than the wrist, especially during the deliberate, low-heart-rate conditions of Pilates work where wrist sensors struggle. That&apos;s true whether the ring is a $499 flagship or a $40 budget model, since the advantage comes from the sensor&apos;s position on the body, not from any one brand&apos;s software.</p>
+                <p><strong>Heart rate measurement.</strong> The finger arteries produce a stronger, less variable optical signal than the wrist, especially during the deliberate, low-heart-rate conditions of Pilates work where wrist sensors struggle. That&apos;s true whether the ring is a $399 flagship or a $40 budget model, since the advantage comes from the sensor&apos;s position on the body, not from any one brand&apos;s software.</p>
                 <p><strong>What you lose.</strong> Smart rings have no display, cannot show notifications, and do not run apps independently. They are passive monitors. If real-time heart rate feedback during a session is important to you, a smartwatch is the correct choice. If overnight sleep and heart rate tracking are your primary interest, a ring is the more comfortable option to wear continuously.</p>
-                <p><strong>Cost structure.</strong> The Oura Ring 5 sits in premium territory at $499 and is the one ring on this list backed by a major, established brand. The Mirlray, IIXWUQ, ZBNMY and VIYONA rings are all one-time purchases under $60 with no subscription required: the trade-off for that price is a newer, less established brand behind each one.</p>
+                <p><strong>Cost structure.</strong> The Oura Ring 5 sits in premium territory at $399 and is the one ring on this list backed by a major, established brand. The Mirlray, IIXWUQ, ZBNMY and VIYONA rings are all one-time purchases under $60 with no subscription required: the trade-off for that price is a newer, less established brand behind each one.</p>
               </div>
             </div>
 
@@ -203,7 +203,7 @@ export default function BestSmartRingForPilatesPage() {
               <div className="space-y-6">
                 {[
                   { q: "Can you wear a smart ring during Pilates?", a: "Yes. Smart rings are significantly better suited to Pilates than smartwatches: they create no wrist bulk, do not catch on reformer straps or carriage edges, and sit comfortably through all hand and foot placements. The finger is also a superior measurement site for photoplethysmography (optical heart rate and HRV) compared to the wrist, because the digital arteries provide a stronger, cleaner signal with less motion artifact." },
-                  { q: "Is the Oura Ring worth it for Pilates?", a: "Yes, if you want the most established smart ring platform and are willing to pay premium pricing: the Oura Ring 5 costs $499. For practitioners who want core heart rate, sleep and SpO2 tracking without that price tag, budget rings like the Mirlray, IIXWUQ, ZBNMY or VIYONA cover the fundamentals for a fraction of the cost and with no subscription." },
+                  { q: "Is the Oura Ring worth it for Pilates?", a: "Yes, if you want the most established smart ring platform and are willing to pay premium pricing: the Oura Ring 5 costs $399. For practitioners who want core heart rate, sleep and SpO2 tracking without that price tag, budget rings like the Mirlray, IIXWUQ, ZBNMY or VIYONA cover the fundamentals for a fraction of the cost and with no subscription." },
                   { q: "Does a smart ring interfere with reformer work?", a: "No. Smart rings have been worn through reformer, mat, and apparatus Pilates without interference. Ring widths of a few millimeters are narrow enough that straps, springs and footbar work proceed without modification, whether you're wearing a premium ring like the Oura Ring 5 or one of the lighter budget alternatives." },
                 ].map((item) => (
                   <div key={item.q} className="rounded-2xl p-6" style={{ backgroundColor: "#ede9e3" }}>

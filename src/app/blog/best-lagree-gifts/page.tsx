@@ -76,7 +76,7 @@ const TIERS: Tier[] = [
         badge: "Stocking Stuffer",
         shortName: "Bath soak",
         name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)",
-        price: "$5.87",
+        price: "$5.89",
         url: amz("B0092MG5JW"),
         description:
           "An Epsom salt (magnesium sulfate) soak scented with eucalyptus and spearmint essential oils, marketed for easing aches and relaxing. The science on soaking magnesium through skin is thin, but a 20-minute warm bath after the Lagree shakes is its own reward. Sold by Amazon.com. Pair it with any gift below.",
@@ -96,7 +96,7 @@ const TIERS: Tier[] = [
         badge: "For Home Workouts",
         shortName: "Core sliders",
         name: "Gaiam Core Sliding Discs (Set of 2)",
-        price: "$16.59",
+        price: "$10.99",
         url: amz("B0964G1N18"),
         description:
           "Sliders are the closest a floor gets to a moving carriage, which is why they are the backbone of Lagree-inspired home workouts. Dual-sided for carpet and hard floors, light enough to pack. Sold by Amazon.com.",
@@ -134,7 +134,7 @@ const TIERS: Tier[] = [
         badge: "Everyone Needs One",
         shortName: "Water bottle",
         name: "Owala FreeSip Insulated Water Bottle 32 oz",
-        price: "$29.99",
+        price: "$27.99",
         url: amz("B085DVHQ57"),
         description:
           "A 32 oz double-wall insulated bottle that keeps drinks cold for up to 24 hours. The FreeSip spout lets you sip through the built-in straw or tilt and swig, and the push-button lid locks closed for the gym bag. Sold by Amazon.com, in many colors.",
@@ -184,7 +184,7 @@ const TIERS: Tier[] = [
         badge: "Studio-to-Street",
         shortName: "Designer tank",
         name: "Varley Marla Button Placket Tank",
-        price: "$89.60",
+        price: "$76.80",
         url: amz("B0FP3MWK1Z"),
         description:
           "A lightweight, super-stretch jersey tank with a crew neck, sold by Shopbop (an Amazon company). Varley is a favorite for the boutique-fitness crowd, and a fitted tank stays put during planks. This listing is size M, so check sizing or include a gift receipt.",
@@ -212,7 +212,7 @@ const TIERS: Tier[] = [
         badge: "Pocket Recovery",
         shortName: "Vibrating ball",
         name: "Hyperice Hypersphere Go Vibrating Massage Ball",
-        price: "$109.00",
+        price: "$89.00",
         url: amz("B07T13X1BD"),
         description:
           "A palm-sized vibrating massage ball with three speeds, TSA carry-on approved. It reaches glutes, calves and feet that a foam roller struggles with, the very spots Lagree lunges hammer. Sold by Hyperice.",
@@ -222,7 +222,7 @@ const TIERS: Tier[] = [
         badge: "Best Value Massage Gun",
         shortName: "Massage gun",
         name: "Hyperice Hypervolt Go 3 Massage Gun",
-        price: "$149.00",
+        price: "$129.00",
         url: amz("B0G82W9ZZK"),
         description:
           "A 1.6 lb travel massage gun with 5 speeds, 2 heads (flat and wedge), up to 4 hours of battery, USB-C charging and QuietGlide technology, in a carry case. It is light enough to live in a gym bag. Sold by Hyperice.",
@@ -232,7 +232,7 @@ const TIERS: Tier[] = [
         badge: "The Gift Upgrade",
         shortName: "Premium massage gun",
         name: "TheraGun Mini (3rd Gen) Massage Gun",
-        price: "$219.99",
+        price: "$154.99",
         url: amz("B0DV7JN7ZD"),
         description:
           "The name most people recognize. It has three attachments, one-button control with three speeds, and Bluetooth for guided routines in the Therabody app. Compact enough for travel, and it comes in several colors. Sold by TheraGun.",
@@ -250,7 +250,7 @@ const TIERS: Tier[] = [
         badge: "Wear It Everywhere",
         shortName: "Smart ring",
         name: "OURA Ring 4 Smart Ring",
-        price: "$349.00",
+        price: "$249.00",
         url: amz("B0D9WWB3WX"),
         description:
           "Tracks sleep, activity, stress and heart health with no screen and up to 8 days of battery, so it can stay on during class. Two important gifting notes from the listing: Oura uses its own sizing, so use the Oura sizing kit before you buy, and after the first month the membership costs $5.99 a month. This listing is Silver, size 9.",
@@ -270,7 +270,7 @@ const TIERS: Tier[] = [
         badge: "Ultimate Recovery",
         shortName: "Compression hips",
         name: "Hyperice Normatec Elite Hips",
-        price: "$599.00",
+        price: "$549.00",
         url: amz("B0FHBZCGDC"),
         description:
           "Cordless dynamic air compression for the hips, glutes, IT bands and lower back, with 7 compression levels, two overlapping zones and up to 4 hours of battery. Those are the areas Lagree lunges and squats load hardest. Sold by Hyperice.",
@@ -299,7 +299,7 @@ const FAQS = [
   },
   {
     q: "What is a good Lagree gift under $50?",
-    a: "Grip socks are the safest choice: TAVI Savvy socks are $16.00 a pair and the toesox 2-pack is $30.00. The Owala FreeSip 32 oz bottle ($29.99) and the Shandali grip towel ($19.99) are also excellent. Add a Dr Teal's Epsom salt soak ($5.87) to round it out.",
+    a: "Grip socks are the safest choice: TAVI Savvy socks are $16.00 a pair and the toesox 2-pack is $30.00. The Owala FreeSip 32 oz bottle ($27.99) and the Shandali grip towel ($19.99) are also excellent. Add a Dr Teal's Epsom salt soak ($5.89) to round it out.",
   },
   {
     q: "Are grip socks a good gift for Lagree?",
@@ -311,7 +311,7 @@ const FAQS = [
   },
   {
     q: "What is the best recovery gift for Lagree?",
-    a: "A massage gun. The Hyperice Hypervolt Go 3 ($149.00) is the value pick and the TheraGun Mini 3rd Gen ($219.99) is the premium pick. For an under-$110 option, the Hyperice Hypersphere Go vibrating ball reaches glutes and calves well. See our guide to recovering after Lagree for more.",
+    a: "A massage gun. The Hyperice Hypervolt Go 3 ($129.00) is the value pick and the TheraGun Mini 3rd Gen ($154.99) is the premium pick. For an under-$110 option, the Hyperice Hypersphere Go vibrating ball reaches glutes and calves well. See our guide to recovering after Lagree for more.",
   },
   {
     q: "What gift avoids sizing problems?",
@@ -401,8 +401,8 @@ const QUICK_PICKS = [
   { name: "TAVI Stacy Slouch Grip Socks 2-Pack", price: "$40.00", url: "https://www.amazon.com/dp/B0GFPGMWWS?tag=pilatescollective-20", note: "Premium slouch grip socks, 2-pack" },
   { name: "Bala Bangles Wrist & Ankle Weights (1 lb, pair)", price: "$55.00", url: "https://www.amazon.com/dp/B0BQCJRL6Q?tag=pilatescollective-20", note: "1 lb wrist and ankle weights for home work" },
   { name: "Manduka Yogitoes Hot Yoga Mat Towel 71\"", price: "$72.00", url: "https://www.amazon.com/dp/B0D5ZR3R1M?tag=pilatescollective-20", note: "Non-slip mat towel for sweaty classes" },
-  { name: "Owala FreeSip Insulated Water Bottle 32 oz", price: "$29.99", url: "https://www.amazon.com/dp/B085DVHQ57?tag=pilatescollective-20", note: "Insulated 32 oz bottle for class" },
-  { name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)", price: "$5.87", url: "https://www.amazon.com/dp/B0092MG5JW?tag=pilatescollective-20", note: "A post-class Epsom soak" },
+  { name: "Owala FreeSip Insulated Water Bottle 32 oz", price: "$27.99", url: "https://www.amazon.com/dp/B085DVHQ57?tag=pilatescollective-20", note: "Insulated 32 oz bottle for class" },
+  { name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)", price: "$5.89", url: "https://www.amazon.com/dp/B0092MG5JW?tag=pilatescollective-20", note: "A post-class Epsom soak" },
 ];
 
 export default function BestLagreeGiftsPage() {
@@ -421,7 +421,7 @@ export default function BestLagreeGiftsPage() {
             <h1 className="mb-6 r-d r-h1">
               The Best Lagree Gifts<br /><span style={{ color: "#a98a5f" }}>(2026): 18 Ideas for Every Budget</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>
@@ -526,10 +526,10 @@ export default function BestLagreeGiftsPage() {
               <h2 className="mb-4 r-d r-h2" style={h2Style}>Three gift sets that always land</h2>
               <ul className="space-y-3">
                 <li className="text-base leading-relaxed" style={bodyStyle}>
-                  <span className="font-semibold" style={{ color: "#0a0a0a" }}>The class bag refill (about $66):</span> TAVI Savvy socks ($16.00) + Shandali towel ($19.99) + Owala bottle ($29.99) = $65.98.
+                  <span className="font-semibold" style={{ color: "#0a0a0a" }}>The class bag refill (about $66):</span> TAVI Savvy socks ($16.00) + Shandali towel ($19.99) + Owala bottle ($27.99) = $65.98.
                 </li>
                 <li className="text-base leading-relaxed" style={bodyStyle}>
-                  <span className="font-semibold" style={{ color: "#0a0a0a" }}>The day-after kit (about $155):</span> Hypervolt Go 3 ($149.00) + Dr Teal&apos;s soak ($5.87) = $154.87.
+                  <span className="font-semibold" style={{ color: "#0a0a0a" }}>The day-after kit (about $155):</span> Hypervolt Go 3 ($129.00) + Dr Teal&apos;s soak ($5.89) = $154.87.
                 </li>
                 <li className="text-base leading-relaxed" style={bodyStyle}>
                   <span className="font-semibold" style={{ color: "#0a0a0a" }}>The home studio ($1,280):</span> The Micro ($990.00) + Rear Platform ($290.00) = $1,280.00. See the full setup in our{" "}

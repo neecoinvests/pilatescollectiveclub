@@ -50,7 +50,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Gaiam Premium Yoga Mat (6mm)",
-    price: "$39.99",
+    price: "$28.49",
     verdict: "A real, verified kneeling-comfort option",
     description:
       "We could not find a genuine, chair-specific kneeling pad or knee cushion as a live Amazon listing, so instead of inventing one, here is a real, verified accessory that does a comparable job: a standard 6mm yoga mat folded or cut to size adds cushioning for kneeling exercises like the Pumping series. It is not purpose-built for the Chair, so check the thickness and grip suit your needs before relying on it for long sessions.",
@@ -146,7 +146,7 @@ export default function BestPilatesChairPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Wunda Chair (2026):<br /><span style={{ color: "#a98a5f" }}>A Guide to the Original Apparatus</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -57,7 +57,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "TheraBand Resistance Band Set (3 levels)",
-    price: "$11.99",
+    price: "$9.78",
     verdict: "Best band set for home practice",
     description:
       "A set of TheraBand long flat bands in light, medium, and heavy resistance opens up a significant range of mat-based Pilates exercises that bridge between bodyweight work and reformer-level challenge. Wrap the light band around your feet for leg press and footwork variations; use the medium for arm work and stretching; progress to heavy as your strength develops. This is the piece of equipment that most closely mimics reformer spring resistance during home mat practice.",
@@ -142,7 +142,7 @@ export default function BestStarterKitPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Starter Kit<br /><span style={{ color: "#a98a5f" }}>(2026): What to Buy First</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

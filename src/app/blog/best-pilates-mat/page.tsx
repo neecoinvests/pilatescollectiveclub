@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Best Pilates Mat (2026): 5 Verified Picks",
-  description: "5 verified, in-stock Pilates mats on Amazon, from thickness tiers to alignment lines and eco-friendlier TPE: led by the Gaiam Premium Yoga Mat, 6mm ($39.99).",
+  description: "5 verified, in-stock Pilates mats on Amazon, from thickness tiers to alignment lines and eco-friendlier TPE: led by the Gaiam Premium Yoga Mat, 6mm ($28.49).",
   keywords: ["best pilates mat", "pilates mat 2026", "best mat for pilates", "gaiam premium yoga mat pilates", "6mm pilates mat", "10mm yoga mat", "TPE yoga mat", "yoga mat alignment lines", "non-slip pilates mat", "pilates mat vs yoga mat", "best pilates mat buy"],
   openGraph: {
     title: "Best Pilates Mat (2026): 5 Verified Picks",
@@ -37,20 +37,20 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Premium Yoga Mat (6mm)",
-    price: "$39.99",
+    price: "$28.49",
     verdict: "Our long-standing anchor pick, sold by Amazon.com",
     description:
-      "Sold directly by Amazon.com, this is the mat this guide has recommended and verified before: a 6mm mat from Gaiam at $39.99. It sits at the commonly cited sweet spot for Pilates (firm enough for spinal feedback, with enough cushioning for sustained floor contact) and remains our default overall pick.",
+      "Sold directly by Amazon.com, this is the mat this guide has recommended and verified before: a 6mm mat from Gaiam at $28.49. It sits at the commonly cited sweet spot for Pilates (firm enough for spinal feedback, with enough cushioning for sustained floor contact) and remains our default overall pick.",
     affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20",
     tag: "Best Overall",
   },
   {
     rank: "02",
     name: "Gaiam Essentials Thick Yoga Mat (10mm)",
-    price: "$25.07",
+    price: "$22.48",
     verdict: "More cushioning, same brand, sold by Amazon.com",
     description:
-      "Also from Gaiam and sold by Amazon.com, this version steps up to 10mm: roughly two-thirds thicker than the Premium pick above. If you find 6mm too firm on your spine or joints during floor work, this is the same brand's answer at a moderately higher price, $25.07.",
+      "Also from Gaiam and sold by Amazon.com, this version steps up to 10mm: roughly two-thirds thicker than the Premium pick above. If you find 6mm too firm on your spine or joints during floor work, this is the same brand's answer at a moderately higher price, $22.48.",
     affiliateUrl: "https://www.amazon.com/dp/B07H9PZ6MH?tag=pilatescollective-20",
     tag: "Best Extra Cushioning",
   },
@@ -67,7 +67,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "KEEP TPE Yoga Mat (6mm)",
-    price: "$24.99",
+    price: "$29.99",
     verdict: "TPE material for a lighter, eco-friendlier mat",
     description:
       "Sold by Keep Official Store, this 6mm mat is made from TPE (thermoplastic elastomer) rather than PVC: generally considered a lighter and more eco-friendly material choice. At $24.99, it's a reasonable option if material composition matters to your buying decision.",
@@ -129,7 +129,7 @@ const jsonLd = {
     "mainEntity": [
       { "@type": "Question", "name": "Can I use a yoga mat for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "Yes: a yoga mat works for beginners and casual practice. The limitation becomes apparent as your practice develops: softer yoga mats reduce the proprioceptive feedback that makes Pilates articulation exercises effective. If you're practicing Pilates more than twice a week, a firmer mat generally improves the quality of your sessions." } },
       { "@type": "Question", "name": "What thickness mat is best for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "6mm is a commonly cited sweet spot: firm enough for spinal feedback, with enough cushioning for sustained floor contact. Practitioners with sensitive spines or vertebral conditions may prefer thicker mats. This is general guidance; check the exact thickness on any specific listing before buying." } },
-      { "@type": "Question", "name": "What's the best overall Pilates mat?", "acceptedAnswer": { "@type": "Answer", "text": "The Gaiam Premium Yoga Mat (6mm, $39.99) is our top overall pick: it sits at the commonly cited 6mm sweet spot for Pilates and is sold directly by Amazon.com. If you want more cushioning, the Gaiam Essentials Thick Yoga Mat (10mm, $25.07) from the same brand is a step up." } },
+      { "@type": "Question", "name": "What's the best overall Pilates mat?", "acceptedAnswer": { "@type": "Answer", "text": "The Gaiam Premium Yoga Mat (6mm, $28.49) is our top overall pick: it sits at the commonly cited 6mm sweet spot for Pilates and is sold directly by Amazon.com. If you want more cushioning, the Gaiam Essentials Thick Yoga Mat (10mm, $22.48) from the same brand is a step up." } },
       { "@type": "Question", "name": "How long should a Pilates mat last?", "acceptedAnswer": { "@type": "Answer", "text": "As a general rule, a well-cared-for mat should last several years of regular practice, while budget mats typically need replacement sooner. We don't have verified longevity data for a specific product to cite here, so treat this as general guidance rather than a claim about any single mat." } }
     ]
   },
@@ -152,7 +152,7 @@ export default function BestPilatesMatPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Mat<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Verified Picks</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Gaiam's 6mm Premium mat, sold by Amazon.com" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -234,7 +234,7 @@ export default function BestPilatesMatPage() {
                 {[
                   { q: "Can I use a yoga mat for Pilates?", a: "Yes: a yoga mat works for beginners and casual practice. The limitation becomes apparent as your practice develops: softer yoga mats reduce the proprioceptive feedback that makes Pilates articulation exercises effective. If you're practicing Pilates more than twice a week, a firmer mat generally improves the quality of your sessions." },
                   { q: "What thickness mat is best for Pilates?", a: "6mm is a commonly cited sweet spot: firm enough for spinal feedback, with enough cushioning for sustained floor contact. Practitioners with sensitive spines or vertebral conditions may prefer thicker mats. This is general guidance; check the exact thickness on any specific listing before buying." },
-                  { q: "What's the best overall Pilates mat?", a: "The Gaiam Premium Yoga Mat (6mm, $39.99) is our top overall pick: it sits at the commonly cited 6mm sweet spot for Pilates and is sold directly by Amazon.com. If you want more cushioning, the Gaiam Essentials Thick Yoga Mat (10mm, $25.07) from the same brand is a step up." },
+                  { q: "What's the best overall Pilates mat?", a: "The Gaiam Premium Yoga Mat (6mm, $28.49) is our top overall pick: it sits at the commonly cited 6mm sweet spot for Pilates and is sold directly by Amazon.com. If you want more cushioning, the Gaiam Essentials Thick Yoga Mat (10mm, $22.48) from the same brand is a step up." },
                   { q: "How long should a Pilates mat last?", a: "As a general rule, a well-cared-for mat should last several years of regular practice, while budget mats typically need replacement sooner. We don't have verified longevity data for a specific product to cite here, so treat this as general guidance rather than a claim about any single mat." },
                 ].map((item) => (
                   <div key={item.q} className="rounded-2xl p-6" style={{ backgroundColor: "#ede9e3" }}>

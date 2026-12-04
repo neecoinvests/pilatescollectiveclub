@@ -45,7 +45,7 @@ const ITEMS = [
   {
     rank: "02",
     name: "Hydro Flask 21 oz Standard Mouth Bottle",
-    price: "$30.00",
+    price: "$26.20",
     verdict: "Cold water, 50 minutes in",
     tag: "Practical",
     description:
@@ -123,7 +123,7 @@ const jsonLd = {
 
 const QUICK_PICKS = [
   { name: "toesox Low Rise Half-Toe Grip Socks (2-Pack)", price: "$30.00", url: "https://www.amazon.com/dp/B08ZGNC7X6?tag=pilatescollective-20", note: "Half-toe grip socks, 2-pack" },
-  { name: "Hydro Flask 21 oz Standard Mouth Bottle", price: "$30.00", url: "https://www.amazon.com/dp/B0DG34PXZT?tag=pilatescollective-20", note: "21 oz insulated bottle" },
+  { name: "Hydro Flask 21 oz Standard Mouth Bottle", price: "$26.20", url: "https://www.amazon.com/dp/B0DG34PXZT?tag=pilatescollective-20", note: "21 oz insulated bottle" },
 ];
 
 export default function PilatesStudioBagEssentialsPage() {
@@ -142,7 +142,7 @@ export default function PilatesStudioBagEssentialsPage() {
             <h1 className="mb-6 r-d r-h1">
               What to Pack in Your<br /><span style={{ color: "#a98a5f" }}>Pilates Studio Bag (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

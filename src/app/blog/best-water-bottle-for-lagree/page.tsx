@@ -4,8 +4,8 @@ import EquipmentGuide, { type EquipmentGuideProps, type GuideItem } from "@/comp
 const SLUG = "best-water-bottle-for-lagree";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-water-towel-bench.png";
-const CHECKED = "October 20, 2026";
-const CHECKED_ISO = "2026-10-20";
+const CHECKED = "December 4, 2026";
+const CHECKED_ISO = "2026-12-04";
 const TITLE = "Best Water Bottle for Lagree (2026): 5 Bottles Ranked";
 const DESCRIPTION = "The best water bottles for sweaty Lagree classes: LARQ, YETI, Owala and Stanley, compared on one-handed drinking and cold, plus LMNT electrolytes.";
 
@@ -31,7 +31,7 @@ const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
     body: "Tough, leakproof and dishwasher safe. The Chug Cap opens with a half twist for big gulps between sets.",
   },
   owala: {
-    id: "owala-freesip-32", name: "Owala FreeSip 32 oz Insulated Bottle", brand: "Owala", price: "$29.99", url: amz("B085DVHQ57"),
+    id: "owala-freesip-32", name: "Owala FreeSip 32 oz Insulated Bottle", brand: "Owala", price: "$27.99", url: amz("B085DVHQ57"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["32 oz", "FreeSip spout: sip through the straw or swig", "Push-button lid with lock", "Cold up to 24 hours", "Not compatible with standard car cup holders, per the listing"],
     body: "The best one-handed bottle for class: press the button, sip, and get back on the machine. 32 oz is enough for a sweaty class and the walk home.",
@@ -70,7 +70,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "LARQ · YETI · Owala · Stanley · LMNT",
   intro: [
     "Lagree leaves most people soaked. Transitions are short, so you want a bottle you can open with one hand, drink from fast and put down without a spill, then something cold for the walk home.",
-    "Here are five bottles on Amazon, from $29.99 to a $129 self-cleaning LARQ, plus an electrolyte mix for the sweatiest classes. Prices and stock were checked today.",
+    "Here are five bottles on Amazon, from $27.99 to a $129 self-cleaning LARQ, plus an electrolyte mix for the sweatiest classes. Prices and stock were checked today.",
   ],
   quickPicks: [
     { label: "Best overall", itemId: "owala-freesip-32" },
@@ -86,7 +86,7 @@ const GUIDE: EquipmentGuideProps = {
       heading: "The five bottles compared",
       columns: ["Bottle", "Price", "Size", "Opens one-handed", "Cold"],
       rows: [
-        ["Owala FreeSip", "$29.99", "32 oz", "Yes, push button", "Up to 24 h"],
+        ["Owala FreeSip", "$27.99", "32 oz", "Yes, push button", "Up to 24 h"],
         ["Stanley IceFlow 2.0 Flip Straw", "$35.00", "30 oz", "Yes, flip straw", "20 h"],
         ["YETI Rambler with Chug Cap", "$40.00", "26 oz", "Half twist", "Insulated"],
         ["LARQ PureVis", "$99.00", "17 oz", "Screw cap", "24 h"],
@@ -130,7 +130,7 @@ const GUIDE: EquipmentGuideProps = {
     },
   ],
   faqs: [
-    { q: "What is the best water bottle for Lagree?", a: `The Owala FreeSip 32 oz ($29.99 on ${CHECKED}): it opens one-handed with a push button and lets you sip through a straw or swig, so you lose little time between exercises.` },
+    { q: "What is the best water bottle for Lagree?", a: `The Owala FreeSip 32 oz ($27.99 on ${CHECKED}): it opens one-handed with a push button and lets you sip through a straw or swig, so you lose little time between exercises.` },
     { q: "How much water should I bring to Lagree?", a: "Most people find 26 to 32 oz covers a 45 to 50 minute class and the trip home. Drink before class too, and bring more if you sweat heavily." },
     { q: "Do I need electrolytes for Lagree?", a: "Not for most classes. If you sweat heavily, take back-to-back classes or train in a hot room, an electrolyte mix such as LMNT can help. Check with your doctor if you watch your sodium intake." },
     { q: "Is a self-cleaning LARQ bottle worth it?", a: "If your bottle lives in a gym bag, the UV-C cap helps keep it fresh between washes. It costs more and the cap needs charging, so it is a nice upgrade rather than a must-have." },

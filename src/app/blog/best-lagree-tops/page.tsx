@@ -47,7 +47,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Varley Marla Button Placket Tank (Black)",
-    price: "$89.60",
+    price: "$76.80",
     verdict: "Premium pick: studio to street",
     description:
       "For the person whose Lagree class sits between a commute and brunch. Varley is a studio staple, and the Marla is its button-placket tank: the placket gives it more of a going-out look than a standard training tank, which is the point, you can walk out of class and not look like you just walked out of class. In black it pairs with almost anything, including the Varley Freesoft leggings and bralette in our Lagree leggings and bra guides. The Lagree-specific notes are about the buttons and fit. A front placket stays clear of the carriage in supine work, but check how the buttons feel in kneeling and face-down sequences before you commit to it as a class top. And size so it sits close to the body; a top that hangs away will ride up in plank. It is sold on Amazon through Shopbop, an Amazon company. It is a style choice more than a performance one, and priced accordingly.",
@@ -157,7 +157,7 @@ export default function BestLagreeTopsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Lagree Tops<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

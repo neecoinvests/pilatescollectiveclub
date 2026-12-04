@@ -62,11 +62,11 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "DWKWE Gray Metal Frame Foldable Reformer, 88\"",
-    price: "$284.99",
+    price: "$299.99",
     verdict: "Best value genuine spring reformer under $300",
     tag: "Budget Pick",
     description:
-      "A real, currently-sold Amazon listing at $284.99: a reinforced metal frame reformer with a height-adjustable footbar, a dual resistance system combining springs and latex, and a jump board and headrest included. Sold by a third-party seller rather than an established brand, so treat build-quality and longevity claims with appropriate caution, but it's a genuine carriage-and-rail machine with real spring resistance, not a cord-only unit.",
+      "A real, currently-sold Amazon listing at $299.99: a reinforced metal frame reformer with a height-adjustable footbar, a dual resistance system combining springs and latex, and a jump board and headrest included. Sold by a third-party seller rather than an established brand, so treat build-quality and longevity claims with appropriate caution, but it's a genuine carriage-and-rail machine with real spring resistance, not a cord-only unit.",
     affiliateUrl: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20",
     pros: ["Genuine spring-plus-latex resistance", "Height-adjustable footbar", "Jump board and headrest included"],
     cons: ["Generic third-party seller", "No instructor recognition or track record", "Unclear long-term durability"],
@@ -74,11 +74,11 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board",
-    price: "$295.99",
+    price: "$289.99",
     verdict: "Easiest setup among the genuine spring reformers",
     tag: "Easiest Setup",
     description:
-      "One of the two lowest-priced genuine spring-based full reformers we could verify as a live Amazon listing, at $295.99. Ships roughly 90% pre-assembled with a stated 5–10 minute setup, includes a padded rebounder for a cardio option, and has a non-slip leather surface with high-density padding. Like the DWKWE, it's a generic dropship brand, so long-term durability and after-sale support are unverified, but the machine itself is a real spring reformer.",
+      "One of the two lowest-priced genuine spring-based full reformers we could verify as a live Amazon listing, at $289.99. Ships roughly 90% pre-assembled with a stated 5–10 minute setup, includes a padded rebounder for a cardio option, and has a non-slip leather surface with high-density padding. Like the DWKWE, it's a generic dropship brand, so long-term durability and after-sale support are unverified, but the machine itself is a real spring reformer.",
     affiliateUrl: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20",
     pros: ["Genuine spring resistance", "Ships ~90% pre-assembled, fast setup", "Includes padded rebounder for cardio"],
     cons: ["Generic brand, no track record", "Lightest-duty frame of the group", "No verified long-term durability data"],
@@ -86,11 +86,11 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "AeroPilates 701 Premier Reformer",
-    price: "$555.99",
+    price: "$550.99",
     verdict: "Best established-brand cord reformer",
     tag: "Established Brand",
     description:
-      "For readers who'd rather have brand track record than spring resistance, the 701 Premier is a genuine, live Amazon listing at $555.99 from AeroPilates, an established home-fitness brand. It uses elastic cord resistance rather than coil springs, a real and meaningful difference from the spring reformers above, but comes with a longer history and more predictable after-sale support than the generic brands in this bracket.",
+      "For readers who'd rather have brand track record than spring resistance, the 701 Premier is a genuine, live Amazon listing at $550.99 from AeroPilates, an established home-fitness brand. It uses elastic cord resistance rather than coil springs, a real and meaningful difference from the spring reformers above, but comes with a longer history and more predictable after-sale support than the generic brands in this bracket.",
     affiliateUrl: "https://www.amazon.com/dp/B07G5J3SKS?tag=pilatescollective-20",
     pros: ["Established brand with a long track record", "Genuine, live Amazon listing well within budget", "More predictable after-sale support than generic brands"],
     cons: ["Cord resistance, not springs", "Costs more than any of the genuine spring options here", "Not a substitute for spring resistance in advanced programming"],
@@ -98,11 +98,11 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "AeroPilates 287 Reformer",
-    price: "$349.99",
+    price: "$356.99",
     verdict: "Best true entry point for an established brand",
     tag: "Budget Champion",
     description:
-      "The AeroPilates 287 is a genuine, live Amazon listing at $349.99 and the lowest-cost established-brand reformer we could verify in this category. It uses elastic cord resistance, which the brand markets around a fold-flat design, though we could not independently verify exact folded dimensions or weight for the current listing. For beginners who want brand reliability over spring feel, it remains an honest, verified starting point.",
+      "The AeroPilates 287 is a genuine, live Amazon listing at $356.99 and the lowest-cost established-brand reformer we could verify in this category. It uses elastic cord resistance, which the brand markets around a fold-flat design, though we could not independently verify exact folded dimensions or weight for the current listing. For beginners who want brand reliability over spring feel, it remains an honest, verified starting point.",
     affiliateUrl: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20",
     pros: ["Genuine, live Amazon listing", "Lowest-cost established-brand option in this guide", "Brand markets a fold-flat design"],
     cons: ["Cord resistance only", "We could not verify exact folded dimensions or weight capacity", "Rail length shorter than premium AeroPilates models"],
@@ -220,7 +220,7 @@ export default function BestPilatesReformerUnder1000Page() {
             <h1 className="r-d r-h1">
               Best Pilates Reformer<br /><span className="r-gold">Under $1,000 (2026)</span>
             </h1>
-            <p className="r-ah-meta mb-6"><span>Prices checked October 20, 2026</span> · <span>9 min read</span></p>
+            <p className="r-ah-meta mb-6"><span>Prices checked December 4, 2026</span> · <span>9 min read</span></p>
             <div className="max-w-3xl">
               <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             </div>

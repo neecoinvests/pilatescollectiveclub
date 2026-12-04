@@ -178,7 +178,7 @@ export default function BestLagreeCarriageHandlesPage() {
             <h1 className="mb-6 r-d r-h1" style={h2Style}>
               Lagree Handles<br /><span style={{ color: "#a98a5f" }}>& Grip Aids (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ ...bodyStyle }}>

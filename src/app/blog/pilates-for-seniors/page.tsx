@@ -102,11 +102,11 @@ const jsonLd = {
 };
 
 const QUICK_PICKS = [
-  { name: "Gaiam Essentials Thick Yoga Mat (10mm)", price: "$25.07", url: "https://www.amazon.com/dp/B07H9PZ6MH?tag=pilatescollective-20", note: "Extra 10mm cushioning for joints" },
-  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$11.99", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Light, adjustable resistance" },
-  { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$19.78", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Gentle resistance for arms and legs" },
+  { name: "Gaiam Essentials Thick Yoga Mat (10mm)", price: "$22.48", url: "https://www.amazon.com/dp/B07H9PZ6MH?tag=pilatescollective-20", note: "Extra 10mm cushioning for joints" },
+  { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$9.78", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Light, adjustable resistance" },
+  { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$19.06", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Gentle resistance for arms and legs" },
   { name: "Black Mountain High Density Foam Roller (36-inch)", price: "$29.99", url: "https://www.amazon.com/dp/B00DL7BH2O?tag=pilatescollective-20", note: "Firm roller for gentle extension work" },
-  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.59", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Non-slip socks for safer footing" },
+  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Non-slip socks for safer footing" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: Pilates for Seniors (2026): Safe Exercises & Beginner Guide", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -126,7 +126,7 @@ export default function PilatesForSeniorsPage() {
           title={<>Pilates for Seniors<br /><span style={{ color: "#0a0a0a" }}>Safe, Effective & Evidence-Based</span></>}
           date="Updated May 2026"
           readTime="10 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

@@ -79,17 +79,20 @@ const GUIDE: DealsGuideProps = {
           "name": "ProBody Pilates Circle (14\")",
           "badge": "Best classic prop",
           "note": "A 14 inch Pilates ring with a fiberglass core, about 30 lb of resistance and latex-free foam grips. Carry pouch included.",
-          "price": "$23.95"
+          "price": "$21.56",
+          "wasPrice": "$23.95",
+          "wasLabel": "List",
+          "pctOff": 10
         },
         {
           "asin": "B010TJC4IM",
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Best small prop",
           "note": "A soft 9-inch Pilates ball.",
-          "price": "$9.95",
+          "price": "$7.95",
           "wasPrice": "$13.95",
           "wasLabel": "List",
-          "pctOff": 29
+          "pctOff": 43
         },
         {
           "asin": "B01A58FHQ8",
@@ -113,7 +116,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Amazon Basics High-Density Foam Roller (18\")",
           "badge": "Best roller",
           "note": "A firm, compact 18-inch foam roller for post-class release that is easy to store.",
-          "price": "$15.29"
+          "price": "$13.49",
+          "wasPrice": "$15.29",
+          "wasLabel": "List",
+          "pctOff": 12
         }
       ]
     },
@@ -141,8 +147,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Shandali Stickyfiber Yoga Towel",
           "badge": "Best mat towel",
           "note": "A grippy, mat-sized towel for sweaty classes.",
-          "price": "$19.99",
-          "lowStock": true
+          "price": "$19.99"
         },
         {
           "asin": "B011NQZBAI",
@@ -177,7 +182,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Dr Teal's Relax & Relief Epsom Salt Soak",
           "badge": "Best treat",
           "note": "A eucalyptus and spearmint Epsom salt soak for after class.",
-          "price": "$5.87",
+          "price": "$5.89",
           "wasPrice": "$6.99",
           "wasLabel": "List",
           "pctOff": 16

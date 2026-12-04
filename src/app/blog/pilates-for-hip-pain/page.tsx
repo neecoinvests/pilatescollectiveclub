@@ -68,8 +68,8 @@ const jsonLd = {
 
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "Adequate density for hip and glute work in side-lying and supine positions. A firm, stable surface matters more than cushioning when hip mobility is the goal.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "TriggerPoint GRID Foam Roller", description: "For hip flexor, glute, and IT band release before Pilates sessions. Rolling the glute medius and piriformis before practice significantly improves the quality of hip-focused exercises.", price: "$28.99", affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20" },
-  { name: "TheraBand Mini Loop Resistance Bands", description: "Mini loops for hip abductor strengthening: clamshells, side-lying leg lifts, and standing hip work. Light resistance builds the glute medius strength that reduces hip pain long-term.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B07RG81MVD?tag=pilatescollective-20" },
+  { name: "TriggerPoint GRID Foam Roller", description: "For hip flexor, glute, and IT band release before Pilates sessions. Rolling the glute medius and piriformis before practice significantly improves the quality of hip-focused exercises.", price: "$39.95", affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20" },
+  { name: "TheraBand Mini Loop Resistance Bands", description: "Mini loops for hip abductor strengthening: clamshells, side-lying leg lifts, and standing hip work. Light resistance builds the glute medius strength that reduces hip pain long-term.", price: "$14.00", affiliateUrl: "https://www.amazon.com/dp/B07RG81MVD?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Inner thigh and adductor resistance to complement the abductor work, both sides of the hip need loading for balanced function.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "Full-length roller for spinal mobilization and thoracic work that complements hip-focused Pilates. Thoracic stiffness often contributes to hip restriction.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
 ];
@@ -95,7 +95,7 @@ export default function PilatesForHipPainPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Hip Pain:<br /><span style={{ color: "#a98a5f" }}>What Helps, What to Avoid</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

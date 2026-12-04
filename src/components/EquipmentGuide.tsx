@@ -121,7 +121,7 @@ function ItemCard({ item, rank }: { item: GuideItem; rank: number }) {
         <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={{ backgroundColor: "#ede9e3", color: "#0a0a0a" }}>{item.badge}</span>
         {dealLabel(item) && <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={{ backgroundColor: "#0a0a0a", color: "#ffffff" }}>{dealLabel(item)}</span>}
       </div>
-      <ProductCard name={item.name} description={item.body} price={priceLabel(item)} affiliateUrl={item.url} ctaLabel={item.ctaLabel} />
+      <ProductCard name={item.name} description={item.body} price={priceLabel(item)} affiliateUrl={item.url} ctaLabel={item.ctaLabel} showStatus={false} />
       <div className="rounded-2xl p-4" style={{ backgroundColor: "#f9f6f5", border: "1px solid #ddd6cc" }}>
         <p className="text-[12.5px] font-bold mb-2" style={{ color: "#0a0a0a" }}>Key specs (from the listing)</p>
         <ul className="space-y-1">

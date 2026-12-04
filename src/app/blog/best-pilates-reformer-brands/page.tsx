@@ -290,7 +290,7 @@ const AMAZON_PICKS = [
   { tag: "Best for STOTT trainees", name: "Merrithew At Home SPX Reformer Package", price: "$3,349.00", note: "Sold by Amazon.com", url: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20" },
   { tag: "Best value pro springs", name: "Align-Pilates C8-Pro Reformer", price: "$2,750.00", note: null, url: "https://www.amazon.com/dp/B099ZJ4C25?tag=pilatescollective-20" },
   { tag: "Best foldable premium", name: "PersonalHour Janet La Force Plus Foldable Reformer", price: "$2,555.00", note: "Low stock", url: "https://www.amazon.com/dp/B0GNDHZXZK?tag=pilatescollective-20" },
-  { tag: "Best beginner budget", name: "AeroPilates Premier 701 Reformer", price: "$555.99", note: null, url: "https://www.amazon.com/dp/B07G5J3SKS?tag=pilatescollective-20" },
+  { tag: "Best beginner budget", name: "AeroPilates Premier 701 Reformer", price: "$550.99", note: null, url: "https://www.amazon.com/dp/B07G5J3SKS?tag=pilatescollective-20" },
 ];
 
 const QUICK_MATCH = [
@@ -354,7 +354,7 @@ export default function BestReformerBrandsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Reformer Pilates Brands<br /><span style={{ color: "#a98a5f" }}>(2026): All 10 Ranked</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 18 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 18 min read</p>
             <TopPick label="Top pick for most homes" name={AMAZON_PICKS[2].name} price={AMAZON_PICKS[2].price} note="Professional springs at a home-reformer price; in stock" url={AMAZON_PICKS[2].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -128,9 +128,9 @@ const jsonLd = {
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "Your mat practice between reformer sessions is as important as the sessions themselves. A high-quality mat makes home practice sustainable: the regularity that actually builds the strength reformer classes demand.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "ToeSox Grip Socks", description: "Non-negotiable for reformer class: grip socks prevent sliding on the footbar and carriage. Individual toe pockets improve proprioception and are required by most studios for hygiene.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B00A6YUEEW?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Resistance bands allow beginners to practice reformer-style movements at home between classes. Many foundational reformer exercises can be replicated with bands during the early weeks of practice.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Resistance bands allow beginners to practice reformer-style movements at home between classes. Many foundational reformer exercises can be replicated with bands during the early weeks of practice.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Introduced in most beginner reformer progressions by the third or fourth session. Having your own allows home reinforcement of the inner thigh and arm activation patterns learned in class.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
-  { name: "Under Armour Studio Lite Tote", description: "A dedicated bag for grip socks, mat, water, and a change of clothes keeps studio logistics simple: removing friction from the habit of getting to class consistently.", price: "$40.64", affiliateUrl: "https://www.amazon.com/dp/B0D1W4RK7S?tag=pilatescollective-20" },
+  { name: "Under Armour Studio Lite Tote", description: "A dedicated bag for grip socks, mat, water, and a change of clothes keeps studio logistics simple: removing friction from the habit of getting to class consistently.", price: "$31.50", affiliateUrl: "https://www.amazon.com/dp/B0D1W4RK7S?tag=pilatescollective-20" },
 ];
 
 const QP_NOTES = ["A quality mat for home practice between classes", "Required at reformer class to stop sliding", "Practice reformer-style moves at home", "Usually introduced by your third or fourth class", "Keeps socks, water and a change of clothes together"];
@@ -153,7 +153,7 @@ export default function BeginnerGuideReformerPage() {
           title={<>The Beginner&apos;s Guide to<br /><span style={{ color: "#0a0a0a" }}>Reformer Pilates</span></>}
           date="Updated May 2026"
           readTime="8 min read"
-          dateLabel="Prices checked October 20, 2026"
+          dateLabel="Prices checked December 4, 2026"
           topPick={<TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />}
         />
 

@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Best Exercise Sliders for Pilates (2026): 5 Picks Compared",
-  description: "Five purpose-built core sliders for Pilates mat work from Gaiam, A AZURELIFE, Elite Sportz and more, compared on surface, size and price from $7.09.",
+  description: "Five purpose-built core sliders for Pilates mat work from Gaiam, A AZURELIFE, Elite Sportz and more, compared on surface, size and price from $6.99.",
   keywords: ["best exercise sliders pilates", "pilates sliders 2026", "exercise gliders pilates mat", "best gliding discs pilates", "core sliders pilates", "gaiam core sliding discs", "azurelife exercise sliders"],
   openGraph: {
     title: "Best Exercise Sliders for Pilates (2026): 5 Real Options Compared",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best Exercise Sliders for Pilates (2026)",
-    description: "Five real, purpose-built core sliders compared, from $7.09 to $19.99.",
+    description: "Five real, purpose-built core sliders compared, from $6.99 to $19.99.",
     images: ["https://pilatescollectiveclub.com/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg"],
   },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/best-exercise-sliders-for-pilates" },
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Gaiam Core Sliding Discs (Set of 2)",
-    price: "$16.59",
+    price: "$10.99",
     verdict: "Best all-rounder",
     description:
       "Sold directly by Amazon.com, this Gaiam pair is dual-sided for both carpet and hard floors, purpose-built for core and ab engagement work: lunges, squats, mountain climbers, and the same hamstring-curl and pike patterns that translate directly from reformer footwork. The Gaiam name carries a level of build consistency that's reassuring for anyone building this into a regular routine.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "ZILLEEN Exercise Sliders (2pcs)",
-    price: "$7.09",
+    price: "$6.99",
     verdict: "Most travel-friendly",
     description:
       "Dual-sided discs combining ABS plastic and EVA foam, at 6.9 inches: the smallest and lightest pair in this roundup. That smaller footprint makes them the easiest set to toss in a carry-on or gym bag without adding meaningful weight or bulk.",
@@ -125,7 +125,7 @@ const jsonLd = {
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "What is the best exercise slider for Pilates on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "The Gaiam Core Sliding Discs ($16.59) are the best all-rounder. The ZILLEEN set ($7.09) is the cheapest and most travel-friendly. The A AZURELIFE ($6.76) and Elite Sportz ($9.89) sets are near-identical budget options. The Gliding 9in pair ($19.99) is the only set that bundles streaming workout videos." } },
+        { "@type": "Question", "name": "What is the best exercise slider for Pilates on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "The Gaiam Core Sliding Discs ($10.99) are the best all-rounder. The ZILLEEN set ($6.99) is the cheapest and most travel-friendly. The A AZURELIFE ($6.76) and Elite Sportz ($9.89) sets are near-identical budget options. The Gliding 9in pair ($19.99) is the only set that bundles streaming workout videos." } },
         { "@type": "Question", "name": "Do I need sliders for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "No, but a gliding disc under the foot or hand can meaningfully expand a mat repertoire: hamstring curls, lunges, pike and plank variations that standard mat work cannot replicate without equipment." } },
         { "@type": "Question", "name": "Do sliders work on both carpet and hardwood?", "acceptedAnswer": { "@type": "Answer", "text": "All five sets here are dual-sided by design: one side (typically foam) for carpet and one side (typically smooth plastic) for hard floors. Flip the disc to match your practice surface." } },
       ],
@@ -151,7 +151,7 @@ export default function BestExerciseSlidersForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Exercise Sliders<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -203,7 +203,7 @@ export default function BestExerciseSlidersForPilatesPage() {
               <h2 className="mb-8 r-d r-h2">Frequently asked questions</h2>
               <div className="space-y-6">
                 {[
-                  { q: "What is the best exercise slider for Pilates on Amazon?", a: "The Gaiam Core Sliding Discs ($16.59) are the best all-rounder. The ZILLEEN set ($7.09) is the cheapest and most travel-friendly. The A AZURELIFE ($6.76) and Elite Sportz ($9.89) sets are near-identical budget options. The Gliding 9in pair ($19.99) is the only set that bundles streaming workout videos." },
+                  { q: "What is the best exercise slider for Pilates on Amazon?", a: "The Gaiam Core Sliding Discs ($10.99) are the best all-rounder. The ZILLEEN set ($6.99) is the cheapest and most travel-friendly. The A AZURELIFE ($6.76) and Elite Sportz ($9.89) sets are near-identical budget options. The Gliding 9in pair ($19.99) is the only set that bundles streaming workout videos." },
                   { q: "Do I need sliders for Pilates?", a: "No, but a gliding disc under the foot or hand can meaningfully expand a mat repertoire: hamstring curls, lunges, pike and plank variations that standard mat work cannot replicate without equipment." },
                   { q: "Do sliders work on both carpet and hardwood?", a: "All five sets here are dual-sided by design: one side (typically foam) for carpet and one side (typically smooth plastic) for hard floors. Flip the disc to match your practice surface." },
                 ].map((item) => (

@@ -110,8 +110,8 @@ const criteria = [
 const PRODUCTS = [
   { name: "ToeSox Grip Socks", description: "Required for all Club Pilates classes. Grip socks are mandatory for reformer and equipment sessions: ToeSox are the most widely used brand across studios globally.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B00A6YUEEW?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "For home practice between Club Pilates sessions. A mat at home makes the consistency between studio classes achievable, and consistency is what produces results.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "Under Armour Studio Lite Tote", description: "A dedicated bag for your Club Pilates kit: grip socks, mat, water, and a change of clothes. Simple organizational tools are underrated for making studio attendance a sustainable habit.", price: "$40.64", affiliateUrl: "https://www.amazon.com/dp/B0D1W4RK7S?tag=pilatescollective-20" },
-  { name: "TheraBand Resistance Bands Set", description: "Club Pilates uses resistance-based reformer work extensively. A set of resistance bands at home allows you to replicate many of the class exercises on rest days.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "Under Armour Studio Lite Tote", description: "A dedicated bag for your Club Pilates kit: grip socks, mat, water, and a change of clothes. Simple organizational tools are underrated for making studio attendance a sustainable habit.", price: "$31.50", affiliateUrl: "https://www.amazon.com/dp/B0D1W4RK7S?tag=pilatescollective-20" },
+  { name: "TheraBand Resistance Bands Set", description: "Club Pilates uses resistance-based reformer work extensively. A set of resistance bands at home allows you to replicate many of the class exercises on rest days.", price: "$9.78", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Used in many Club Pilates class formats. Having your own magic circle allows home reinforcement of the adductor and arm activation work that appears regularly in group classes.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },
 ];
 
@@ -136,7 +136,7 @@ export default function ClubPilatesReviewPage() {
             <h1 className="mb-6 r-d r-h1">
               Club Pilates Review (2026):<br /><span style={{ color: "#a98a5f" }}>Is It Worth It?</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

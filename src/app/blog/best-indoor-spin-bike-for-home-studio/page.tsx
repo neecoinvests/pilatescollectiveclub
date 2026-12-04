@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Peloton Bike+",
-    price: "$2,695.00",
+    price: "$1,795.00",
     verdict: "Best overall connected spin bike",
     description:
       "The Peloton Bike+ remains the benchmark for connected indoor cycling, pairing magnetic resistance with a rotating 23.8-inch HD touchscreen and access to live and on-demand instructor-led classes. The auto-follow resistance feature adjusts the knob automatically to match instructor cues, which is genuinely useful for riders who want a structured class experience rather than free-ride training. Build quality is excellent: the frame is rated for riders up to 297 lbs, and the belt-drive system is near-silent, an important consideration for home studios in shared or multi-floor housing. The toe-cage pedals are SPD and Delta compatible out of the box. The subscription cost ($44/month for All-Access) is the main ongoing expense to weigh against the hardware price, but for practitioners who want studio-quality cycling instruction at home, the Bike+ is the most complete package available.",
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Schwinn IC4 Indoor Cycling Bike",
-    price: "$899.00",
+    price: "$799.00",
     verdict: "Best value connected bike",
     description:
       "The Schwinn IC4 delivers the core experience of a premium connected bike (magnetic resistance, a 40-lb flywheel, dual-link pedals (SPD and toe cage), and Bluetooth connectivity to Peloton, Zwift, and the Schwinn Trainer app) without requiring a proprietary screen or locking riders into one ecosystem. The console displays cadence, resistance, heart rate, and power output, and riders can mount their own tablet for class streaming. The resistance knob is a simple friction-based dial rather than auto-follow, which some riders prefer for precise manual control. The frame and flywheel feel comparable to bikes costing twice as much. For home studio builders who want flexibility across multiple training apps rather than a single subscription ecosystem, the IC4 is the strongest value proposition in the category.",
@@ -161,7 +161,7 @@ export default function BestIndoorSpinBikePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Indoor Spin Bike<br /><span style={{ color: "#a98a5f" }}>for Home Studios (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

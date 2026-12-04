@@ -116,7 +116,7 @@ const SETUP_KIT: Pick[] = [
     badge: "Floor Mat: Micro Only",
     shortName: "Floor mat (78\")",
     name: "Marcy Equipment Mat & Floor Protector (78\" x 36\")",
-    price: "$42.29",
+    price: "$24.49",
     url: amz("B0041GQH3S"),
     description:
       "A 1/4-inch EVA foam equipment mat with a non-slip matte layer that steadies machines and absorbs impact. At 78\" long it covers the Micro's 72\" length with room to spare, but not the 81.5\" of a Micro with the rear platform. Sold by Amazon.com.",
@@ -126,7 +126,7 @@ const SETUP_KIT: Pick[] = [
     badge: "Floor Mat, With Platform",
     shortName: "Floor mat (4 x 7 ft)",
     name: "Rubber-Cal Diamond-Plate Rubber Flooring Roll (4 x 7 ft, 3mm)",
-    price: "$49.50",
+    price: "$49.88",
     url: amz("B005SUKZJ8"),
     description:
       "A 3mm synthetic-rubber protector roll, 4 ft x 7 ft: that is 84\" long, enough for the 81.5\" Micro-plus-platform footprint, and wide enough to step around the machine. Sold by Amazon.com.",
@@ -146,7 +146,7 @@ const SETUP_KIT: Pick[] = [
     badge: "Kneeling",
     shortName: "Knee pad",
     name: "Impulse Yoga Knee Pad Cushion (1\")",
-    price: "$20.72",
+    price: "$21.99",
     url: amz("B06WV6XVV9"),
     description:
       "One inch of foam for kneeling moves on the carriage or floor work beside the machine.",
@@ -326,7 +326,7 @@ const QUICK_PICKS = [
   { name: "Lagree Fitness Micro Rear Platform", price: "$290.00", url: "https://www.amazon.com/dp/B0BKN2LSWD?tag=pilatescollective-20", note: "Rear platform that unlocks more moves" },
   { name: "Lagree Fitness Micro Handlebars (Pair)", price: "$190.00", url: "https://www.amazon.com/dp/B0BKMP89SH?tag=pilatescollective-20", note: "Handlebars for The Micro, sold as a pair" },
   { name: "Lagree Fitness Micro Pulley Cables", price: "$230.00", url: "https://www.amazon.com/dp/B0BYMD4S91?tag=pilatescollective-20", note: "Pulley cables for upper-body work" },
-  { name: "Marcy Equipment Mat & Floor Protector (78\" x 36\")", price: "$42.29", url: "https://www.amazon.com/dp/B0041GQH3S?tag=pilatescollective-20", note: "Floor protector under the machine" },
+  { name: "Marcy Equipment Mat & Floor Protector (78\" x 36\")", price: "$24.49", url: "https://www.amazon.com/dp/B0041GQH3S?tag=pilatescollective-20", note: "Floor protector under the machine" },
 ];
 
 export default function LagreeMicroReviewPage() {
@@ -345,7 +345,7 @@ export default function LagreeMicroReviewPage() {
             <h1 className="mb-6 r-d r-h1">
               The Lagree Micro<br /><span style={{ color: "#a98a5f" }}>(2026): Specs, Springs &amp; Real Cost</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 12 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

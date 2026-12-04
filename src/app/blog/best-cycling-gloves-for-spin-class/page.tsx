@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Lamicall Bike Gloves",
-    price: "$13.99",
+    price: "$13.98",
     verdict: "Best simple, secure grip",
     description:
       "Lamicall's bike gloves combine an anti-slip palm surface with a shock-absorbing pad, focused on keeping your grip secure through sweaty, high-tempo intervals without the handlebar pressure translating straight into your palms. A straightforward, no-frills option for riders who just want reliable grip and cushioning.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "ATERCEL Workout/Cycling Gloves",
-    price: "$11.86",
+    price: "$13.95",
     verdict: "Best crossover glove for gym and spin",
     description:
       "ATERCEL's gloves are built as a breathable, snug-fitting crossover pick for both general gym workouts and spin class, which makes them a good choice for anyone who doesn't want a glove that only comes out for cycling. If you lift or do other gym work alongside your spin sessions, this is the pick that covers both without needing a second pair.",
@@ -151,7 +151,7 @@ export default function BestCyclingGlovesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Cycling Gloves<br /><span style={{ color: "#a98a5f" }}>for Spin Class (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

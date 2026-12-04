@@ -91,7 +91,7 @@ const PICKS: Pick[] = [
     badge: "Best Fitted Zip",
     shortName: "IUGA zip jacket",
     name: "IUGA Women's Lightweight Full-Zip Workout Jacket",
-    price: "$18.04",
+    price: "$42.99",
     url: amz("B0FGXVD8XD"),
     verdict: "Slim, breathable, with pockets that actually zip",
     description:
@@ -247,7 +247,7 @@ const QUICK_PICKS = [
   { name: "CRZ YOGA Fleece-Lined Half-Zip Sweatshirt", price: "$48.00", url: "https://www.amazon.com/dp/B0FVDKBQKQ?tag=pilatescollective-20", note: "Fleece-lined half-zip for cold studios" },
   { name: "90 Degree By Reflex Full-Zip Track Jacket", price: "$39.99", url: "https://www.amazon.com/dp/B0799P3C61?tag=pilatescollective-20", note: "Classic full-zip track jacket" },
   { name: "Dalavch Cropped Full-Zip Workout Jacket (3-Pack)", price: "$32.99", url: "https://www.amazon.com/dp/B0GXBJSY47?tag=pilatescollective-20", note: "Three cropped full-zips for the price of one" },
-  { name: "IUGA Women's Lightweight Full-Zip Workout Jacket", price: "$18.04", url: "https://www.amazon.com/dp/B0FGXVD8XD?tag=pilatescollective-20", note: "Lightweight full-zip on a budget" },
+  { name: "IUGA Women's Lightweight Full-Zip Workout Jacket", price: "$42.99", url: "https://www.amazon.com/dp/B0FGXVD8XD?tag=pilatescollective-20", note: "Lightweight full-zip on a budget" },
   { name: "THE GYM PEOPLE Fleece-Lined Full-Zip Crop Hoodie", price: "$19.99", url: "https://www.amazon.com/dp/B0BD51NP2R?tag=pilatescollective-20", note: "Fleece-lined cropped hoodie" },
 ];
 
@@ -267,7 +267,7 @@ export default function LagreeJacketPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Jacket<br /><span style={{ color: "#a98a5f" }}>(2026): The Define Jacket &amp; 6 Fitted Layers</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>
@@ -333,7 +333,7 @@ export default function LagreeJacketPage() {
                 <a href={LULULEMON} target="_blank" rel={/amazon\./i.test(LULULEMON) ? "noopener noreferrer sponsored" : "noopener noreferrer"} style={inlineLinkStyle}>lululemon.com</a>.
               </p>
               <p className="text-base leading-relaxed" style={bodyStyle}>
-                <span className="font-semibold" style={strongStyle}>Buy the alternative</span> if it is mostly a studio layer. The CRZ YOGA Butterluxe Jacket ($48) shares the slim fit, thumbholes and zip pockets; the IUGA ($18.04) and 90 Degree ($39.99) add a sportier, more breathable finish. Spend the difference on{" "}
+                <span className="font-semibold" style={strongStyle}>Buy the alternative</span> if it is mostly a studio layer. The CRZ YOGA Butterluxe Jacket ($48) shares the slim fit, thumbholes and zip pockets; the IUGA ($42.99) and 90 Degree ($39.99) add a sportier, more breathable finish. Spend the difference on{" "}
                 <Link href="/blog/best-lagree-grip-socks" style={inlineLinkStyle}>better grip socks</Link>, which matter far more during class.
               </p>
             </div>

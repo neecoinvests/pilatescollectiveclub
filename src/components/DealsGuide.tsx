@@ -273,7 +273,7 @@ export default function DealsGuide(props: DealsGuideProps) {
                         {saleRecord(p) && <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={{ border: "1px solid #c9c0b4", color: "#3a3530" }}>{saleRecord(p)}</span>}
                         {stockNote(p) && <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={{ border: "1px solid #c9c0b4", color: "#6f6964" }}>{stockNote(p)}</span>}
                       </div>
-                      <ProductCard name={p.name} description={p.note} price={priceLabel(p)} affiliateUrl={amz(p.asin)} ctaLabel={season.ended ? "Check price →" : "Shop Now →"} />
+                      <ProductCard name={p.name} description={p.note} price={priceLabel(p)} affiliateUrl={amz(p.asin)} ctaLabel={season.ended ? "Check price →" : "Shop Now →"} showStatus={false} />
                     </div>
                   ))}
                 </div>

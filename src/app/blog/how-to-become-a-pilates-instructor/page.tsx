@@ -67,8 +67,8 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Trail Guide to the Body", description: "The palpation and anatomy reference most training programs assign or assume. Worth buying before your course starts: the anatomy module moves quickly and arriving with the landmarks already familiar changes how much you absorb.", price: "$84.95", affiliateUrl: "https://www.amazon.com/dp/0998785075?tag=pilatescollective-20" },
-  { name: "Return to Life Through Contrology", description: "Joseph Pilates' own 1945 text. Short, opinionated, and still the primary source every lineage argues about. Any program with a history module will expect you to have read it.", price: "$17.90", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
+  { name: "Trail Guide to the Body", description: "The palpation and anatomy reference most training programs assign or assume. Worth buying before your course starts: the anatomy module moves quickly and arriving with the landmarks already familiar changes how much you absorb.", price: "$84.92", affiliateUrl: "https://www.amazon.com/dp/0998785075?tag=pilatescollective-20" },
+  { name: "Return to Life Through Contrology", description: "Joseph Pilates' own 1945 text. Short, opinionated, and still the primary source every lineage argues about. Any program with a history module will expect you to have read it.", price: "$17.95", affiliateUrl: "https://www.amazon.com/dp/1928564909?tag=pilatescollective-20" },
   { name: "Anatomy of Movement", description: "The functional anatomy text that explains movement rather than naming parts. The reference teachers keep long after the exam, because it answers the questions clients actually ask.", price: "$34.95", affiliateUrl: "https://www.amazon.com/dp/0939616815?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "You will spend several hundred hours on a mat during training: self-practice, observation, and practice teaching. A 6mm mat that does not compress is the difference between finishing a long module comfortable or sore.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "Pilates Props Set (Ring, Bands & Ball)", description: "Practice-teaching hours usually have to happen outside studio time, and most programs expect you to own the small apparatus. A bundled ring, band and ball set covers the mat syllabus.", price: "From $35", affiliateUrl: "https://www.amazon.com/s?k=pilates+props+set+magic+circle+bands+ball&tag=pilatescollective-20" },
@@ -95,7 +95,7 @@ export default function HowToBecomeAPilatesInstructorPage() {
             <h1 className="mb-6 r-d r-h1">
               How to Become a<br /><span style={{ color: "#a98a5f" }}>Pilates Instructor</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked October 20, 2026 · 13 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 13 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
