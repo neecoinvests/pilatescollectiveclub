@@ -102,7 +102,7 @@ const TRACKING: Pick[] = [
     price: "$23.99",
     url: amz("B095YJW56C"),
     description:
-      "Weight, body fat and BMI estimates for under $20, syncing with Apple Health and other popular fitness apps through the VeSync app. Like all bathroom-scale body fat readings, the number shifts with hydration, so watch the weekly trend, not the daily figure. Sold by Amazon.com.",
+      "Weight, body fat and BMI estimates for under $25, syncing with Apple Health and other popular fitness apps through the VeSync app. Like all bathroom-scale body fat readings, the number shifts with hydration, so watch the weekly trend, not the daily figure. Sold by Amazon.com.",
   },
   {
     id: "perfect-tape",

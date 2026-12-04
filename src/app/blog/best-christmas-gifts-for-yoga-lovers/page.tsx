@@ -54,8 +54,8 @@ const GUIDE: EquipmentGuideProps = {
       heading: "Yoga mats compared",
       columns: ["Mat", "Price", "Thickness", "Stands out for"],
       rows: [
-        ["Gaiam Premium Print Yoga Mat, 6 mm", "$34.99", "6 mm", "Cushioning and prints"],
-        ["Gaiam Dry-Grip Yoga Mat", "$49.94", "See listing", "Grip when damp"],
+        ["Gaiam Premium Print Yoga Mat, 6 mm", "$29.74", "6 mm", "Cushioning and prints"],
+        ["Gaiam Dry-Grip Yoga Mat", "$34.96", "See listing", "Grip when damp"],
         ["Manduka PRO Yoga Mat, 6 mm", "$144.00", "6 mm", "Lifetime guarantee"],
         ["Liforme Classic Yoga Mat", "$165.00", "4.2 mm", "Alignment markings"],
       ],

@@ -40,9 +40,9 @@ const SETS = [
   {
     rank: "01",
     name: "The Complete Beginner Set",
-    price: "$55 total",
+    price: "$64 total",
     verdict: "Best First Pilates Gift Bundle",
-    description: "For someone just starting pilates, assemble: a Gaiam Premium Mat ($19.29), ToeSox Half-Toe Grip Socks ($16), and a Theraband Resistance Band Set ($19.58). Together these three items cover everything a beginner needs for their first reformer class and at-home practice: a mat to work on, socks the studio requires, and bands for supplementary conditioning. Total cost: around $55, and every item gets immediate use from day one. Wrap them together with a note explaining each piece and why it matters.",
+    description: "For someone just starting pilates, assemble: a Gaiam Premium Mat ($28.49), ToeSox Half-Toe Grip Socks ($16), and a Theraband Resistance Band Set ($19.80). Together these three items cover everything a beginner needs for their first reformer class and at-home practice: a mat to work on, socks the studio requires, and bands for supplementary conditioning. Total cost: around $64, and every item gets immediate use from day one. Wrap them together with a note explaining each piece and why it matters.",
     affiliateUrl: "https://www.amazon.com/s?k=gaiam+premium+pilates+mat+beginners+kit&tag=pilatescollective-20",
   },
   {
@@ -56,9 +56,9 @@ const SETS = [
   {
     rank: "03",
     name: "The Recovery Set",
-    price: "$57 total",
+    price: "$68 total",
     verdict: "Best Wellness Gift Bundle",
-    description: "For the practitioner who trains hard and needs to recover well: TriggerPoint GRID Foam Roller ($28.99) plus a Theraband Resistance Band Set ($19.58) for active recovery and mobility work, and a Trideer Pilates Ball ($7.99) for targeted spinal mobility and stretching. Together these three pieces cover myofascial release, resistance mobility, and ball work: a complete recovery and maintenance kit for any level of practitioner. Approximately $57 total, presented in a simple basket with a handwritten card.",
+    description: "For the practitioner who trains hard and needs to recover well: TriggerPoint GRID Foam Roller ($39.95) plus a Theraband Resistance Band Set ($19.80) for active recovery and mobility work, and a Trideer Pilates Ball ($7.99) for targeted spinal mobility and stretching. Together these three pieces cover myofascial release, resistance mobility, and ball work: a complete recovery and maintenance kit for any level of practitioner. Approximately $68 total, presented in a simple basket with a handwritten card.",
     affiliateUrl: "https://www.amazon.com/s?k=triggerpoint+grid+foam+roller+recovery+set&tag=pilatescollective-20",
   },
   {
@@ -109,7 +109,7 @@ const CRITERIA = [
 const FAQ = [
   {
     q: "What is a good pilates gift set?",
-    a: "The best pilates gift set for a beginner is: Gaiam mat ($19.29) + ToeSox grip socks ($16) + Theraband set ($19.58) = about $55 total. For an experienced practitioner: Lululemon Align Legging ($98) + Lululemon Belt Bag ($48) = $146 total. Both bundles feel complete and intentional, every item has a clear purpose in her daily practice.",
+    a: "The best pilates gift set for a beginner is: Gaiam mat ($28.49) + ToeSox grip socks ($16) + Theraband set ($19.80) = about $64 total. For an experienced practitioner: Lululemon Align Legging ($98) + Lululemon Belt Bag ($48) = $146 total. Both bundles feel complete and intentional, every item has a clear purpose in her daily practice.",
   },
   {
     q: "How do I make a pilates gift basket?",
@@ -121,7 +121,7 @@ const FAQ = [
   },
   {
     q: "What is the best pilates gift bundle under $100?",
-    a: "The best pilates gift bundle under $100 is: ToeSox grip socks ($44 for a 3-pack) + TriggerPoint GRID Foam Roller ($28.99) = about $73 total. This covers studio essentials and daily recovery in two items, both from brands practitioners recognize and trust. The Gaiam mat ($35) + ToeSox ($18) + Theraband set ($26) = $79 is the best beginner-specific bundle under $100.",
+    a: "The best pilates gift bundle under $100 is: ToeSox grip socks ($44 for a 3-pack) + TriggerPoint GRID Foam Roller ($39.95) = about $73 total. This covers studio essentials and daily recovery in two items, both from brands practitioners recognize and trust. The Gaiam mat ($35) + ToeSox ($18) + Theraband set ($26) = $79 is the best beginner-specific bundle under $100.",
   },
 ];
 
@@ -183,7 +183,7 @@ export default function Page() {
             Best Pilates Gift Sets & Bundles
           </h1>
           <p style={{ fontSize: "1.05rem", color: "#6f6964", lineHeight: 1.55, marginBottom: "28px" }}>
-            A single great gift is good. A curated set of two or three items that work together (covering training, recovery, and every daily ritual around her practice) is better. This guide builds six complete pilates gift bundles across every budget tier, from a $55 beginner kit to a $428 high-performance recovery set. Each bundle is designed so every item in it earns its place, with guidance on how to choose the right bundle for the practitioner you're gifting.
+            A single great gift is good. A curated set of two or three items that work together (covering training, recovery, and every daily ritual around her practice) is better. This guide builds six complete pilates gift bundles across every budget tier, from a $64 beginner kit to a $428 high-performance recovery set. Each bundle is designed so every item in it earns its place, with guidance on how to choose the right bundle for the practitioner you're gifting.
           </p>
           <div style={{ display: "flex", gap: "24px", flexWrap: "wrap" }}>
             <span style={{ fontSize: "11px", color: "#9a9490" }}>✓ Curated bundles at every budget</span>

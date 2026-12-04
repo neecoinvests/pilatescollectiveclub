@@ -58,7 +58,7 @@ const PRODUCTS = [
     price: "$19.99",
     verdict: "Best budget entry point",
     description:
-      "At under $15, this is the cheapest way to find out whether a weighted vest is something you will actually use before spending more on one. It comes fixed at 12lb, which sits within the range most beginners are advised to build toward rather than start at, so it is worth easing into gradually: wear it unweighted or for shorter walks at first if 12lb feels like a jump from nothing. There is no adjustability here, which is the trade-off for the price: once you have it, that is the load, so anyone likely to want to progress upward should expect to eventually replace it rather than grow with it. As a low-commitment way to trial the category, it does the job.",
+      "At under $20, this is the cheapest way to find out whether a weighted vest is something you will actually use before spending more on one. It comes fixed at 12lb, which sits within the range most beginners are advised to build toward rather than start at, so it is worth easing into gradually: wear it unweighted or for shorter walks at first if 12lb feels like a jump from nothing. There is no adjustability here, which is the trade-off for the price: once you have it, that is the load, so anyone likely to want to progress upward should expect to eventually replace it rather than grow with it. As a low-commitment way to trial the category, it does the job.",
     affiliateUrl: "https://www.amazon.com/dp/B0DP8FQD18?tag=pilatescollective-20",
     tag: "Best Budget",
   },

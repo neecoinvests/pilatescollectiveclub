@@ -58,7 +58,7 @@ const PRODUCTS = [
     price: "$21.99",
     verdict: "Best for Bluetooth calling",
     description:
-      "The STECEi Smart Watch adds Bluetooth calling on top of 110+ sport modes, letting you answer or make calls directly from the wrist: useful if you keep your phone in a locker or bag during class and don't want to miss a call while working through a reformer sequence. At under $20, it undercuts most of the category while still covering the sport-mode range a Pilates practitioner would actually use, from general cardio settings to yoga-adjacent modes. It's a straightforward, no-frills tracker for anyone who wants call functionality without stepping up to a full smartwatch price point.",
+      "The STECEi Smart Watch adds Bluetooth calling on top of 110+ sport modes, letting you answer or make calls directly from the wrist: useful if you keep your phone in a locker or bag during class and don't want to miss a call while working through a reformer sequence. At under $25, it undercuts most of the category while still covering the sport-mode range a Pilates practitioner would actually use, from general cardio settings to yoga-adjacent modes. It's a straightforward, no-frills tracker for anyone who wants call functionality without stepping up to a full smartwatch price point.",
     affiliateUrl: "https://www.amazon.com/dp/B0HCNY8Y79?tag=pilatescollective-20",
     tag: "Best Bluetooth Calling",
   },

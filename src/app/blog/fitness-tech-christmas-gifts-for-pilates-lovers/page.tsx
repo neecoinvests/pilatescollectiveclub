@@ -54,9 +54,9 @@ const GUIDE: EquipmentGuideProps = {
       rows: [
         ["Apple Watch SE 3", "$199.00", "Watch", "18 hours", "Not required"],
         ["Samsung Galaxy Watch 8", "$296.67", "Watch", "See listing", "Not required"],
-        ["Apple Watch Series 12", "$329.99", "Watch", "See listing", "Not required"],
-        ["Garmin Venu 4", "$549.99", "Watch", "Up to 10 days", "Not required"],
-        ["Garmin Forerunner 970", "$749.99", "Watch", "Up to 15 days", "Not required"],
+        ["Apple Watch Series 12", "$329.00", "Watch", "See listing", "Not required"],
+        ["Garmin Venu 4", "$449.99", "Watch", "Up to 10 days", "Not required"],
+        ["Garmin Forerunner 970", "$649.99", "Watch", "Up to 15 days", "Not required"],
         ["Apple Watch Ultra 4", "$774.00", "Watch", "Up to 45 hours (Max Extended)", "Not required"],
         ["Oura Ring 5", "$299.00", "Ring", "See listing", "$5.99/month after first month"],
         ["WHOOP 5.0 (One)", "$199.00", "Band", "14+ days", "12 months included in price"],

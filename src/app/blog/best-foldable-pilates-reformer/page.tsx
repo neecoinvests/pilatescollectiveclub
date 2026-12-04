@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Best Foldable Pilates Reformer (2026): 6 Verified Picks",
-  description: "Six carriage-and-rail reformers that fold for storage, from a $295 budget model to AeroPilates' fold-flat line. Live Amazon listings and prices only.",
+  description: "Six carriage-and-rail reformers that fold for storage, from a $290 budget model to AeroPilates' fold-flat line. Live Amazon listings and prices only.",
   keywords: ["best foldable pilates reformer", "foldable pilates reformer 2026", "folding pilates reformer review", "pilates reformer small space", "compact folding reformer", "best portable pilates reformer", "aeropilates folding reformer", "budget folding reformer"],
   openGraph: {
     title: "Best Foldable Pilates Reformer (2026): 6 Real Picks, Verified",
@@ -95,7 +95,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "headline": "Best Foldable Pilates Reformer (2026): 6 Real Picks, Verified",
-      "description": "Six genuine carriage-and-rail reformers that actually fold for storage: real, live Amazon listings and prices only, from a $295 budget generic-brand tier to AeroPilates' established fold-flat line.",
+      "description": "Six genuine carriage-and-rail reformers that actually fold for storage: real, live Amazon listings and prices only, from a $290 budget generic-brand tier to AeroPilates' established fold-flat line.",
       "url": "https://pilatescollectiveclub.com/blog/best-foldable-pilates-reformer",
       "datePublished": "2026-05-16",
       "dateModified": "2026-10-20",

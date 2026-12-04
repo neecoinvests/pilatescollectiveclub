@@ -57,11 +57,11 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Varley Callie Knit Top",
-    price: "$55.00",
+    price: "$49.49",
     verdict: "Best Varley top for studio-to-street",
     description:
-      "The Callie Knit Top is built for the transition between studio and the rest of the day, not a technical class top, but the kind of piece that makes a Pilates wardrobe work outside the studio too. Shown here in Porcelain Blue, a pale, soft blue in keeping with Varley&apos;s understated color sensibility. At $55.00 it&apos;s one of the more wallet-friendly ways into the brand.",
-    affiliateUrl: "https://www.amazon.com/dp/B0FP46RRCG?tag=pilatescollective-20",
+      "The Callie Knit Top is built for the transition between studio and the rest of the day, not a technical class top, but the kind of piece that makes a Pilates wardrobe work outside the studio too. Shown here in Porcelain Blue, a pale, soft blue in keeping with Varley&apos;s understated color sensibility. At $49.49 it&apos;s one of the more wallet-friendly ways into the brand.",
+    affiliateUrl: "https://www.amazon.com/dp/B0FP3NF9WH?tag=pilatescollective-20",
     tag: "Studio-to-Street",
   },
   {

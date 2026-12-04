@@ -209,7 +209,7 @@ const SECTIONS: Section[] = [
         name: "STANLEY Quencher H2.0 Flow State Tumbler 40 oz (Cream)",
         price: "$42.50",
         description:
-          "The tumbler that became shorthand for the whole wellness aesthetic, here in a soft Cream. At 40 oz it covers a long class plus the walk home, and the handle makes it easy to carry alongside a mat. The trade-off is size: it is tall, and a tumbler with a straw lid is designed for sipping upright rather than tossing on its side in a bag. Sold by Stelli Products at $39.99.",
+          "The tumbler that became shorthand for the whole wellness aesthetic, here in a soft Cream. At 40 oz it covers a long class plus the walk home, and the handle makes it easy to carry alongside a mat. The trade-off is size: it is tall, and a tumbler with a straw lid is designed for sipping upright rather than tossing on its side in a bag. Sold on Amazon at $42.50.",
         url: amazon("B0CP9Y3152"),
       },
       {
@@ -270,10 +270,10 @@ const SECTIONS: Section[] = [
         tier: "Best",
         tag: "Best: the light layer",
         name: "Varley Callie Knit Top (Porcelain Blue)",
-        price: "$55.00",
+        price: "$49.49",
         description:
           "A knit top in a soft Porcelain Blue that sits well over a bralette for the in-between seasons. It is the lighter, more versatile of the two layers. $55.00, sold via Shopbop (an Amazon company).",
-        url: amazon("B0FP46RRCG"),
+        url: amazon("B0FP3NF9WH"),
         glance: "Knit top",
       },
       {
@@ -314,7 +314,7 @@ const SECTIONS: Section[] = [
         name: "Gaiam Premium Yoga Mat 6mm",
         price: "$28.49",
         description:
-          "The honest budget alternative. A 6mm mat is on the thicker side for yoga mats, which is welcome for Pilates rolling work, and Gaiam is a long-established brand. $39.99, sold by Amazon.com.",
+          "The honest budget alternative. A 6mm mat is on the thicker side for yoga mats, which is welcome for Pilates rolling work, and Gaiam is a long-established brand. $28.49, sold by Amazon.com.",
         url: amazon("B09WF4GPPC"),
       },
       {
@@ -477,7 +477,7 @@ const FAQS = [
   },
   {
     q: "Stanley or Owala for Pilates?",
-    a: "For performance, the Owala FreeSip 24 oz ($29.99) is more practical: it is compact and fits a bag pocket or studio cubby easily. The Stanley Quencher 40 oz in Cream ($39.99) holds more and is the more aesthetic choice, but it is tall and best carried upright.",
+    a: "For performance, the Owala FreeSip 24 oz ($29.99) is more practical: it is compact and fits a bag pocket or studio cubby easily. The Stanley Quencher 40 oz in Cream ($42.50) holds more and is the more aesthetic choice, but it is tall and best carried upright.",
   },
   {
     q: "Is a home reformer worth it for the pilates princess lifestyle?",

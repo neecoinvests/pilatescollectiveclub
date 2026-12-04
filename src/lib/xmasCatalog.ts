@@ -66,8 +66,8 @@ export const XMAS_ITEMS = {
     pros: ["Slim and light", "Built-in GPS"], cons: ["Some features need a Google Health Premium membership after the trial"],
   },
   fitbitInspire3: {
-    id: "fitbit-inspire-3", name: "Google Fitbit Inspire 3", brand: "Fitbit", price: "$68.95", url: amz("B0B5F9SZW7"),
-    availability: "unavailable", soldBy: "Amazon.com",
+    id: "fitbit-inspire-3", name: "Google Fitbit Inspire 3", brand: "Fitbit", price: "$88.99", url: amz("B0B5FGP237"),
+    availability: "low-stock", soldBy: "Chartleader",
     specs: ["24/7 heart rate and all-day activity tracking", "40+ exercise modes with automatic exercise tracking", "Daily Stress Management Score and sleep tracking", "Works with iOS 16.4 or higher and Android 11 or higher"],
     body: "The simplest tracker in the Fitbit range, and the easiest fitness tech gift under $100.",
     pros: ["Small and discreet", "Works with iPhone and Android"], cons: ["No built-in GPS"],

@@ -7,7 +7,7 @@ const HERO = "/pictures/stitch-retail-activewear.png";
 const CHECKED = "December 4, 2026";
 const CHECKED_ISO = "2026-12-04";
 const TITLE = "Best Lagree Workout Sets (2026): 5 Matching Outfits";
-const DESCRIPTION = "Matching legging and bra sets for Lagree: Beyond Yoga, Varley, Sweaty Betty, CRZ YOGA and SUUKSESS, with set prices from $39.95 to $183.96 on Amazon.";
+const DESCRIPTION = "Matching legging and bra sets for Lagree: Beyond Yoga, Varley, Sweaty Betty, CRZ YOGA and SUUKSESS, with set prices from $39.95 to $170.00 on Amazon.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -88,7 +88,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Beyond Yoga · Varley · Sweaty Betty · CRZ YOGA",
   intro: [
     "Matching sets are the unofficial uniform of the Lagree studio, and for good reason: a high-waisted legging and a bra cut from the same fabric stay in place, feel the same against the carriage, and look put-together when you walk out drenched.",
-    "Here are five legging-and-bra sets on Amazon, from a $39.95 two-piece to a $183.96 Sweaty Betty set, with the price and stock we checked today. Set prices add the legging and the bra.",
+    "Here are five legging-and-bra sets on Amazon, from a $39.95 two-piece to a $170.00 Varley set, with the price and stock we checked today. Set prices add the legging and the bra.",
   ],
   quickPicks: [
     { label: "Best overall set", itemId: "beyond-yoga-spacedye-caught-in-the-midi" },
@@ -104,9 +104,9 @@ const GUIDE: EquipmentGuideProps = {
       heading: "The five sets compared",
       columns: ["Set", "Legging", "Bra", "Set price"],
       rows: [
-        ["Beyond Yoga Spacedye", "$68.79", "$48.60", "$167.00"],
+        ["Beyond Yoga Spacedye", "$68.79", "$48.60", "$117.39"],
         ["Varley FreeSoft", "$98.00", "$72.00", "$170.00"],
-        ["Sweaty Betty Power", "$107.20", "$29.16", "$183.96"],
+        ["Sweaty Betty Power", "$107.20", "$29.16", "$136.36"],
         ["CRZ YOGA Butterluxe", "$32.00", "$28.00", "$60.00"],
         ["SUUKSESS two-piece", "Included", "Built-in-bra tank", "$39.95"],
       ],

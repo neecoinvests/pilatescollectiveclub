@@ -98,7 +98,7 @@ const CRITERIA = [
   },
   {
     heading: "Match the machine to their experience",
-    body: "A beginner who has never used a reformer is well-served by an AeroPilates elastic-cord machine ($359–$556). Someone who has trained regularly in a studio for a year or more will feel the difference between cord and coil-spring resistance immediately, and will appreciate an Align-Pilates or Merrithew machine. Don't under-gift a serious practitioner.",
+    body: "A beginner who has never used a reformer is well-served by an AeroPilates elastic-cord machine ($359–$551). Someone who has trained regularly in a studio for a year or more will feel the difference between cord and coil-spring resistance immediately, and will appreciate an Align-Pilates or Merrithew machine. Don't under-gift a serious practitioner.",
   },
   {
     heading: "Coil springs vs. elastic cord resistance",

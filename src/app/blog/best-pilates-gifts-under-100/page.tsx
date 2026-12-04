@@ -54,7 +54,7 @@ const PRODUCTS = [
     name: "TriggerPoint GRID Foam Roller",
     price: "$39.95",
     verdict: "Best Recovery Gift",
-    description: "The TriggerPoint GRID is the foam roller that physical therapists recommend and pilates instructors keep in their own kit. Its multi-density surface, three distinct patterns that replicate the pressure of a therapist's hand, targets muscle tissue with a precision that flat-surface rollers cannot match. The hollow core is reinforced to support up to 500 lbs and will never compress over years of use. At $36, it's the single most impactful recovery tool she can own for under $40.",
+    description: "The TriggerPoint GRID is the foam roller that physical therapists recommend and pilates instructors keep in their own kit. Its multi-density surface, three distinct patterns that replicate the pressure of a therapist's hand, targets muscle tissue with a precision that flat-surface rollers cannot match. The hollow core is reinforced to support up to 500 lbs and will never compress over years of use. At $39.95, it's the single most impactful recovery tool she can own for under $40.",
     affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20",
   },
   {

@@ -339,7 +339,7 @@ export default function BestGripSocksPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Leggings" excerpt="Five leggings for reformer and mat, from $26 to $134." href="/blog/best-pilates-leggings" category="Apparel" readTime="9 min read" date="October 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings" excerpt="Five leggings for reformer and mat, from $26 to $107." href="/blog/best-pilates-leggings" category="Apparel" readTime="9 min read" date="October 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
                 <ArticleCard title="Best Home Pilates Reformer" excerpt="Ready to train at home? Reformers at every budget." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="12 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-morning-light.png" />
                 <ArticleCard title="Pilates Essentials: The Complete List" excerpt="The best, budget and splurge pick in every category: clothing, props, recovery and a home reformer, all on one page." href="/blog/pilates-essentials" category="Equipment" readTime="14 min read" date="September 2026" />
                 <ArticleCard title="Reformer Pilates Essentials" excerpt="What to wear, bring and buy for reformer class, and when a home reformer starts paying for itself." href="/blog/reformer-pilates-essentials" category="Equipment" readTime="12 min read" date="September 2026" />

@@ -51,10 +51,10 @@ const GUIDE: EquipmentGuideProps = {
       heading: "Normatec vs JetBoots",
       columns: ["Boots", "Price", "Wireless", "Settings"],
       rows: [
-        ["Therabody JetBoots Prime", "$549.99", "Yes", "Built-in control panel; 4 overlapping chambers"],
-        ["Hyperice Normatec 3 Legs", "$899.00", "No (control unit)", "7 compression levels, 5 zones"],
+        ["Therabody JetBoots Prime", "$439.99", "Yes", "Built-in control panel; 4 overlapping chambers"],
+        ["Hyperice Normatec 3 Legs", "$799.00", "No (control unit)", "7 compression levels, 5 zones"],
         ["Hyperice Normatec Elite", "$1,099.00", "Yes, hose-free", "7 levels; legs synchronized"],
-        ["Therabody JetBoots PRO Plus", "$1,149.99", "Yes", "8 presets; compression, vibration and light"],
+        ["Therabody JetBoots PRO Plus", "$919.99", "Yes", "8 presets; compression, vibration and light"],
       ],
       note: "Details from each Amazon listing. JetBoots are sold by inseam size; the links open the Regular (30–34\") size.",
     },

@@ -137,7 +137,7 @@ const FAQ = [
   },
   {
     q: "What is the best cheap pilates reformer to gift?",
-    a: "The DWKWE ($299.99, springs plus latex bands) and the WINDFOOT ($289.99) are the lowest-priced genuine spring reformers we could verify as live Amazon listings. The AeroPilates 287 (about $256) is the safer established-brand pick if you'd rather not gift an unfamiliar name. If the recipient already owns a reformer, a Balanced Body accessory: a jumpboard ($280), sitting box ($150), or spine corrector ($189.99): is a well-priced, verifiable alternative gift.",
+    a: "The DWKWE ($299.99, springs plus latex bands) and the WINDFOOT ($289.99) are the lowest-priced genuine spring reformers we could verify as live Amazon listings. The AeroPilates 287 (about $357) is the safer established-brand pick if you'd rather not gift an unfamiliar name. If the recipient already owns a reformer, a Balanced Body accessory: a jumpboard ($280), sitting box ($150), or spine corrector ($189.99): is a well-priced, verifiable alternative gift.",
   },
   {
     q: "Will someone who does studio pilates be happy with a budget reformer?",
@@ -146,7 +146,7 @@ const FAQ = [
 ];
 
 const RELATED = [
-  { title: "Best Pilates Reformer to Gift", excerpt: "The full reformer gift guide, every budget from $296 to $2,500.", href: "/blog/best-pilates-reformer-gift", category: "Guide", readTime: "10 min", imageUrl: "/pictures/stitch-reformers-aerial-row.png" },
+  { title: "Best Pilates Reformer to Gift", excerpt: "The full reformer gift guide, every budget from $290 to $2,500.", href: "/blog/best-pilates-reformer-gift", category: "Guide", readTime: "10 min", imageUrl: "/pictures/stitch-reformers-aerial-row.png" },
   { title: "Best Home Pilates Reformer", excerpt: "The complete guide to choosing a reformer for home use.", href: "/blog/best-home-pilates-reformer", category: "Equipment", readTime: "10 min", imageUrl: "/pictures/stitch-reformer-morning-light.png" },
   { title: "Best Pilates Reformer Under $500", excerpt: "The best reformers at the accessible end of the budget, not gift-specific.", href: "/blog/best-pilates-reformer-under-500", category: "Equipment", readTime: "9 min", imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png" },
 ];

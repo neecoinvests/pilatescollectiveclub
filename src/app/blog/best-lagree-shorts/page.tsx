@@ -68,7 +68,7 @@ const PRODUCTS = [
     price: "$19.99",
     verdict: "Best with pockets",
     description:
-      "Pockets are not something Lagree needs, but plenty of people want one pair of shorts that works for class and for the walk or run either side of it, and this is the pick for that. It is a high-waist biker short with three pockets. Pockets on a fitted biker short sit flat against the leg, which is a very different thing from the loose side pockets on gym shorts that catch on handles and straps. The rule for class is simple: empty them. A phone or keys in a thigh pocket will press into you in side-lying work and get in the way on the carriage. Check the inseam options on the listing, and pick the longest one you are comfortable with for carriage contact. At $16.99, it is also a good value way to add a pair to the rotation.",
+      "Pockets are not something Lagree needs, but plenty of people want one pair of shorts that works for class and for the walk or run either side of it, and this is the pick for that. It is a high-waist biker short with three pockets. Pockets on a fitted biker short sit flat against the leg, which is a very different thing from the loose side pockets on gym shorts that catch on handles and straps. The rule for class is simple: empty them. A phone or keys in a thigh pocket will press into you in side-lying work and get in the way on the carriage. Check the inseam options on the listing, and pick the longest one you are comfortable with for carriage contact. At $19.99, it is also a good value way to add a pair to the rotation.",
     affiliateUrl: "https://www.amazon.com/dp/B074SK5229?tag=pilatescollective-20",
     tag: "Best with Pockets",
   },

@@ -45,7 +45,7 @@ const PRODUCTS = [
     name: "Nike Dri-FIT Legend Training Tee",
     price: "$29.38",
     verdict: "Best Budget",
-    description: "Nike's standard-issue Dri-FIT Legend is the workhorse pick for practitioners who train daily and don't want to think too hard about laundry. It wicks effectively, holds its shape through dozens of washes, and is available in an extensive color range. At $37, it's the most cost-effective option on this list.",
+    description: "Nike's standard-issue Dri-FIT Legend is the workhorse pick for practitioners who train daily and don't want to think too hard about laundry. It wicks effectively, holds its shape through dozens of washes, and is available in an extensive color range. At $29.38, it's the most cost-effective option on this list.",
     affiliateUrl: "https://www.amazon.com/dp/B0CR775CQR?tag=pilatescollective-20",
     tag: "Best Value",
   },
@@ -220,7 +220,7 @@ export default function BestPilatesTshirtsPage() {
                 <ArticleCard title="Best Pilates Tank Tops (2026)" excerpt="Racerbacks, strappy tanks, and studio styles compared for breathability, fit, and reformer-ready performance." href="/blog/best-pilates-tank-tops" category="Clothing" readTime="8 min" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Workout Tops" excerpt="Long-sleeve, short-sleeve, and layering tops compared for reformer and mat Pilates." href="/blog/best-pilates-workout-tops" category="Clothing" readTime="8 min" imageUrl="/pictures/stitch-retail-activewear.png" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 6 Verified Picks" excerpt="6 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $134: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
                 <ArticleCard title="Athleta for Pilates (2026): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>

@@ -53,9 +53,9 @@ const GUIDE: EquipmentGuideProps = {
       heading: "Running watches compared",
       columns: ["Watch", "Price", "Battery (per listing)", "Best for"],
       rows: [
-        ["Garmin Forerunner 165", "$249.99", "Up to 11 days", "Newer runners"],
-        ["Garmin Forerunner 265", "$449.99", "Up to 13 days", "Club runners"],
-        ["Garmin Forerunner 970", "$749.99", "Up to 15 days", "Marathon and trail"],
+        ["Garmin Forerunner 165", "$191.00", "Up to 11 days", "Newer runners"],
+        ["Garmin Forerunner 265", "$299.99", "Up to 13 days", "Club runners"],
+        ["Garmin Forerunner 970", "$649.99", "Up to 15 days", "Marathon and trail"],
       ],
       note: `Amazon prices checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.`,
     },

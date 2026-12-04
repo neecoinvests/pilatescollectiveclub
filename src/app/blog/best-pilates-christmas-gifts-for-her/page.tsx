@@ -68,17 +68,6 @@ const GUIDE: DealsGuideProps = {
       "intro": "Thoughtful gifts that do not need a big budget.",
       "items": [
         {
-          "asin": "B07663TDHG",
-          "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
-          "badge": "Best high-waisted leggings",
-          "note": "Beyond Yoga's high-waisted midi leggings.",
-          "price": "$68.79",
-          "wasPrice": "$99.00",
-          "wasLabel": "List",
-          "pctOff": 31,
-          "lowStock": true
-        },
-        {
           "asin": "B0GFPGMWWS",
           "name": "TAVI Stacy Slouch Pilates Socks (2-Pack)",
           "badge": "Best socks",
@@ -123,6 +112,17 @@ const GUIDE: DealsGuideProps = {
       "title": "$50 to $200",
       "intro": "Premium activewear and the kit studio regulars want.",
       "items": [
+        {
+          "asin": "B07663TDHG",
+          "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
+          "badge": "Best high-waisted leggings",
+          "note": "Beyond Yoga's high-waisted midi leggings.",
+          "price": "$68.79",
+          "wasPrice": "$99.00",
+          "wasLabel": "List",
+          "pctOff": 31,
+          "lowStock": true
+        },
         {
           "asin": "B0BQCG9VMY",
           "name": "Bala Bangles Wrist & Ankle Weights (2 lb pair)",

@@ -124,8 +124,8 @@ const PICKS: Pick[] = [
     badge: "Best Warm Cover-Up",
     shortName: "Fleece crop hoodie",
     name: "THE GYM PEOPLE Fleece-Lined Full-Zip Crop Hoodie",
-    price: "$19.99",
-    url: amz("B0BD51NP2R"),
+    price: "$32.99",
+    url: amz("B0HB3Z88DL"),
     verdict: "For the walk home in winter",
     description:
       "Fleece-lined, waist-length and full-zip, with thumbholes and a kangaroo pocket. Moderate stretch, so it is a cover-up for before and after class rather than something to train in. Sold by THE GYM PEOPLE.",
@@ -248,7 +248,7 @@ const QUICK_PICKS = [
   { name: "90 Degree By Reflex Full-Zip Track Jacket", price: "$39.99", url: "https://www.amazon.com/dp/B0799P3C61?tag=pilatescollective-20", note: "Classic full-zip track jacket" },
   { name: "Dalavch Cropped Full-Zip Workout Jacket (3-Pack)", price: "$32.99", url: "https://www.amazon.com/dp/B0GXBJSY47?tag=pilatescollective-20", note: "Three cropped full-zips for the price of one" },
   { name: "IUGA Women's Lightweight Full-Zip Workout Jacket", price: "$42.99", url: "https://www.amazon.com/dp/B0FGXVD8XD?tag=pilatescollective-20", note: "Lightweight full-zip on a budget" },
-  { name: "THE GYM PEOPLE Fleece-Lined Full-Zip Crop Hoodie", price: "$19.99", url: "https://www.amazon.com/dp/B0BD51NP2R?tag=pilatescollective-20", note: "Fleece-lined cropped hoodie" },
+  { name: "THE GYM PEOPLE Fleece-Lined Full-Zip Crop Hoodie", price: "$32.99", url: "https://www.amazon.com/dp/B0HB3Z88DL?tag=pilatescollective-20", note: "Fleece-lined cropped hoodie" },
 ];
 
 export default function LagreeJacketPage() {

@@ -70,7 +70,7 @@ const PRODUCTS = [
     name: "Lululemon Everywhere Belt Bag (1L)",
     price: "$45.99",
     verdict: "Best Studio Accessory",
-    description: "The Lululemon belt bag has become so embedded in pilates studio culture that it borders on uniform. The 1L version is the compact option: small enough to clip to a larger bag or wear crossbody during class, with enough space for a phone, keys, and cards. Made from water-repellent ripstop fabric with a quick-access zip. Available in a rotating range of seasonal colors. At $38 this is a genuinely thoughtful gift at an accessible price: she'll carry it every day.",
+    description: "The Lululemon belt bag has become so embedded in pilates studio culture that it borders on uniform. The 1L version is the compact option: small enough to clip to a larger bag or wear crossbody during class, with enough space for a phone, keys, and cards. Made from water-repellent ripstop fabric with a quick-access zip. Available in a rotating range of seasonal colors. At $45.99 this is a genuinely thoughtful gift at an accessible price: she'll carry it every day.",
     affiliateUrl: "https://www.amazon.com/dp/B0945QT74T?tag=pilatescollective-20",
   },
   {
@@ -78,7 +78,7 @@ const PRODUCTS = [
     name: "Manduka Cork Yoga Block (Single)",
     price: "$26.00",
     verdict: "Best Prop Gift",
-    description: "Most pilates practitioners have foam blocks, and most wish they'd bought cork instead. Manduka's cork block is made from sustainably harvested Portuguese cork, naturally antimicrobial, and provides a firm, unchanging surface that foam cannot replicate. Used for spine extension, lateral stretching, and alignment work in both mat and reformer practices. At $22 for a single block, it's one of the most cost-effective quality upgrades in pilates props. A gift she'll use for decades.",
+    description: "Most pilates practitioners have foam blocks, and most wish they'd bought cork instead. Manduka's cork block is made from sustainably harvested Portuguese cork, naturally antimicrobial, and provides a firm, unchanging surface that foam cannot replicate. Used for spine extension, lateral stretching, and alignment work in both mat and reformer practices. At $26 for a single block, it's one of the most cost-effective quality upgrades in pilates props. A gift she'll use for decades.",
     affiliateUrl: "https://www.amazon.com/dp/B000VUAGAS?tag=pilatescollective-20",
   },
   {

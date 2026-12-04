@@ -117,11 +117,11 @@ const FAQ = [
   },
   {
     q: "How much should you spend on a pilates instructor gift?",
-    a: "A thoughtful teacher appreciation gift for a pilates instructor typically falls in the $20–$65 range: ToeSox socks ($18–65), a Hydro Flask ($50), or a quality foam roller ($36). For a more significant gift (end of year, or from a group of students), the Theragun Pro ($529.99) or Lululemon leggings ($98) are outstanding choices. As an individual client, $50 is appropriate; a group can pool for something more substantial.",
+    a: "A thoughtful teacher appreciation gift for a pilates instructor typically falls in the $20–$65 range: ToeSox socks ($18–65), a Hydro Flask ($37.50), or a quality foam roller ($36). For a more significant gift (end of year, or from a group of students), the Theragun Pro ($529.99) or Lululemon leggings ($98) are outstanding choices. As an individual client, $50 is appropriate; a group can pool for something more substantial.",
   },
   {
     q: "Do pilates instructors like gift cards?",
-    a: "A gift card to Lululemon, Alo Yoga, or Amazon is a reasonable fallback when you're uncertain about sizes or preferences, but specific, considered gifts land better. A five-pack of ToeSox socks ($65) or a Hydro Flask 40oz ($50) demonstrates more thought than a gift card of the same value. If in doubt, socks or a water bottle are universally appreciated.",
+    a: "A gift card to Lululemon, Alo Yoga, or Amazon is a reasonable fallback when you're uncertain about sizes or preferences, but specific, considered gifts land better. A five-pack of ToeSox socks ($65) or a Hydro Flask 40oz ($37.50) demonstrates more thought than a gift card of the same value. If in doubt, socks or a water bottle are universally appreciated.",
   },
   {
     q: "What should you not give a pilates instructor?",

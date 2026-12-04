@@ -80,7 +80,7 @@ export const GUIDE: EquipmentGuideProps = {
         ["Under $15", "Gymreapers Lifting Wrist Straps", "$14.95"],
         ["Under $20", "Balega Hidden Comfort Running Socks", "$17.00"],
         ["Under $30", "Owala FreeSip Stainless Steel Water Bottle, 24 oz", "$29.99"],
-        ["Under $40", "TriggerPoint Grid Foam Roller, 13 inch", "$39.99"],
+        ["Under $40", "TriggerPoint Grid Foam Roller, 13 inch", "$28.96"],
         ["Under $50", "Hydro Flask Wide Mouth with Flex Straw Cap, 32 oz", "$36.99"],
       ],
       note: `Amazon prices checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.`,
@@ -97,6 +97,8 @@ export const GUIDE: EquipmentGuideProps = {
         xmas("blenderBottleClassic", "Best for Gym Goers"),
         xmas("toeSpacers", "Best for Tired Feet"),
         xmas("gymreapersStraps", "Best for Lifters"),
+        xmas("gaiamBlock", "Best for Yoga and Pilates"),
+        xmas("amazonBasicsRoller", "Best Budget Roller"),
       ],
     },
     {
@@ -107,14 +109,15 @@ export const GUIDE: EquipmentGuideProps = {
       items: [
         xmas("balegaHidden", "Best Under $20"),
         xmas("feeturesElite", "Best Snug Sock"),
-        xmas("amazonBasicsRoller", "Best Budget Roller"),
-        xmas("gaiamBlock", "Best for Yoga and Pilates"),
         xmas("tribeBands", "Best Bands"),
         xmas("petzlTikkina", "Best for Dark Mornings"),
         xmas("vinsguirAbWheel", "Best Core Gift"),
         xmas("airtag2", "Best Tech Gift"),
         xmas("owala24", "Best Under $30"),
         xmas("goodrOG", "Best Sunglasses"),
+        xmas("adidasDefender", "Best Seller"),
+        xmas("gaiamPremium", "Best Mat"),
+        xmas("triggerPointGrid", "Best Recovery Gift"),
       ],
     },
     {
@@ -123,12 +126,9 @@ export const GUIDE: EquipmentGuideProps = {
       eyebrow: "$30 to $50",
       heading: "Fitness gifts from $30 to $50",
       items: [
-        xmas("triggerPointGrid", "Best Recovery Gift"),
-        xmas("gaiamPremium", "Best Mat"),
         xmas("nathanZipster", "Best for Runners"),
         xmas("hydroFlask32", "Best Under $50"),
         xmas("uaUndeniable", "Best Gym Bag"),
-        xmas("adidasDefender", "Best Seller"),
       ],
     },
     {

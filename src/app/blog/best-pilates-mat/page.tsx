@@ -70,7 +70,7 @@ const PRODUCTS = [
     price: "$29.99",
     verdict: "TPE material for a lighter, eco-friendlier mat",
     description:
-      "Sold by Keep Official Store, this 6mm mat is made from TPE (thermoplastic elastomer) rather than PVC: generally considered a lighter and more eco-friendly material choice. At $24.99, it's a reasonable option if material composition matters to your buying decision.",
+      "Sold by Keep Official Store, this 6mm mat is made from TPE (thermoplastic elastomer) rather than PVC: generally considered a lighter and more eco-friendly material choice. At $29.99, it's a reasonable option if material composition matters to your buying decision.",
     affiliateUrl: "https://www.amazon.com/dp/B0GSRC3Z4Y?tag=pilatescollective-20",
     tag: "Best Eco-Friendlier Pick",
   },

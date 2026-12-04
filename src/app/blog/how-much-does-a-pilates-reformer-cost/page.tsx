@@ -12,16 +12,16 @@ import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "How Much Does a Pilates Reformer Cost? (2026 Price Guide)",
-  description: "How much does a Pilates reformer cost in 2026? Price tiers from $296 budget spring machines to $8,000+ professional and clinical reformers, compared.",
+  description: "How much does a Pilates reformer cost in 2026? Price tiers from $290 budget spring machines to $8,000+ professional and clinical reformers, compared.",
   keywords: ["how much does a pilates reformer cost", "pilates reformer price", "pilates reformer cost 2026", "how much is a pilates reformer", "pilates reformer price range", "cheap pilates reformer cost", "studio pilates reformer price", "pilates reformer budget", "pilates reformer investment", "cost of pilates reformer"],
   openGraph: {
     title: "How Much Does a Pilates Reformer Cost? (2026 Price Guide)",
-    description: "Every price tier from $296 to $8,200+: what you actually get at each level and the real total cost of ownership.",
+    description: "Every price tier from $290 to $8,200+: what you actually get at each level and the real total cost of ownership.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/how-much-does-a-pilates-reformer-cost",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg", width: 1200, height: 630, alt: "Pilates reformer cost guide: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "How Much Does a Pilates Reformer Cost? (2026)", description: "Every price tier from $296 to $8,200+: what you get at each level.", images: ["https://pilatescollectiveclub.com/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "How Much Does a Pilates Reformer Cost? (2026)", description: "Every price tier from $290 to $8,200+: what you get at each level.", images: ["https://pilatescollectiveclub.com/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/how-much-does-a-pilates-reformer-cost" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -133,7 +133,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "headline": "How Much Does a Pilates Reformer Cost? (2026 Complete Price Guide)",
-      "description": "The complete 2026 Pilates reformer price guide, from $296 budget machines to $8,200+ clinical/studio machines.",
+      "description": "The complete 2026 Pilates reformer price guide, from $290 budget machines to $8,200+ clinical/studio machines.",
       "url": "https://pilatescollectiveclub.com/blog/how-much-does-a-pilates-reformer-cost",
       "datePublished": "2026-05-16",
       "dateModified": "2026-10-20",

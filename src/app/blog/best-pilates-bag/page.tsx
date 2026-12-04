@@ -66,7 +66,7 @@ const PRODUCTS = [
     rank: "04",
     name: "Gaiam Cargo Yoga Mat Bag",
     price: "$19.99",
-    verdict: "Best mat bag under $20",
+    verdict: "Best mat bag under $25",
     description:
       "A full-zip mat carrier with a front cargo pocket for grip socks and a towel, a back pocket sized for your phone and keys, and an adjustable shoulder strap. If you bring your own mat to mat Pilates, this is the cheap, practical answer. Sold by Amazon.com.",
     affiliateUrl: "https://www.amazon.com/dp/B011NQZBAI?tag=pilatescollective-20",

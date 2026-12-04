@@ -64,7 +64,7 @@ const PRODUCTS = [
     name: "CRZ YOGA Naked Feeling High-Waist Legging",
     price: "$26.00",
     verdict: "Best Budget",
-    description: "The CRZ YOGA Naked Feeling legging has become a cult favorite for budget-conscious Pilates practitioners. The fabric is genuinely comparable to the Lululemon Align in softness and weight. The high waistband holds without rolling. Completely squat-proof. At $28, it's the most remarkable value on this list, and a credible alternative to leggings costing three times the price.",
+    description: "The CRZ YOGA Naked Feeling legging has become a cult favorite for budget-conscious Pilates practitioners. The fabric is genuinely comparable to the Lululemon Align in softness and weight. The high waistband holds without rolling. Completely squat-proof. At $26, it's the most remarkable value on this list, and a credible alternative to leggings costing three times the price.",
     affiliateUrl: "https://www.amazon.com/dp/B07DCSM69V?tag=pilatescollective-20",
     tag: "Best Value",
   },
