@@ -16,6 +16,9 @@ export const XMAS_HUB: { label: string; links: { label: string; href: string }[]
     label: "By person",
     links: [
       { label: "Gifts for her", href: "/blog/best-pilates-christmas-gifts-for-her" },
+      { label: "Gifts for mom", href: "/blog/best-christmas-gifts-for-mom" },
+      { label: "Gifts for your wife", href: "/blog/best-christmas-gifts-for-wife" },
+      { label: "Gifts for men", href: "/blog/best-christmas-gifts-for-men" },
       { label: "Luxury gifts for him", href: "/blog/luxury-fitness-christmas-gifts-for-him" },
       { label: "Gifts for fitness lovers", href: "/blog/best-christmas-gifts-for-fitness-lovers" },
       { label: "Gifts for yoga lovers", href: "/blog/best-christmas-gifts-for-yoga-lovers" },

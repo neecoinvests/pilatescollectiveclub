@@ -19,6 +19,9 @@ export const SHOP_CATEGORIES: MenuTab[] = [
         links: [
           { label: "All Christmas Gift Guides", href: "/blog/best-pilates-christmas-gifts" },
           { label: "Gifts for Her", href: "/blog/best-pilates-christmas-gifts-for-her" },
+          { label: "Gifts for Mom", href: "/blog/best-christmas-gifts-for-mom" },
+          { label: "Gifts for Your Wife", href: "/blog/best-christmas-gifts-for-wife" },
+          { label: "Gifts for Men", href: "/blog/best-christmas-gifts-for-men" },
           { label: "Stocking Stuffers", href: "/blog/pilates-christmas-stocking-stuffers" },
           { label: "Secret Santa Gifts", href: "/blog/pilates-secret-santa-christmas-gifts" },
           { label: "Fitness Gifts Under $50", href: "/blog/best-fitness-christmas-gifts-under-50" },
