@@ -16,11 +16,11 @@ const EMAIL_DOMAIN = "pilatescollectiveclub.com";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Pilates Collective Club about paid partnerships and advertising, suggesting a studio for a city guide, or correcting something we have published.",
+    "Contact Pilates Collective Club about advertising, suggesting a studio for a city guide, or correcting something we have published.",
   openGraph: {
     title: "Contact",
     description:
-      "Contact Pilates Collective Club about paid partnerships, studio suggestions, or corrections.",
+      "Contact Pilates Collective Club about advertising, studio suggestions, or corrections.",
     type: "website",
     url: `${BASE_URL}/contact`,
   },
@@ -37,7 +37,7 @@ const jsonLd = {
       "url": `${BASE_URL}/contact`,
       "name": "Contact",
       "description":
-        "Contact Pilates Collective Club about paid partnerships and advertising, suggesting a studio for a city guide, or correcting something we have published.",
+        "Contact Pilates Collective Club about advertising, suggesting a studio for a city guide, or correcting something we have published.",
       "isPartOf": { "@id": `${BASE_URL}/#website` },
       "about": { "@id": `${BASE_URL}/#organization` },
       "inLanguage": "en",
@@ -60,7 +60,7 @@ const jsonLd = {
         {
           "@type": "ContactPoint",
           "url": `${BASE_URL}/contact`,
-          "contactType": "editorial, advertising and paid partnership enquiries",
+          "contactType": "editorial and advertising enquiries",
           "availableLanguage": ["en"],
         },
       ],
