@@ -16,11 +16,11 @@ const EMAIL_DOMAIN = "pilatescollectiveclub.com";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Pilates Collective Club about advertising, suggesting a studio for a city guide, or correcting something we have published.",
+    "Contact Pilates Collective Club about paid partnerships and advertising, suggesting a studio for a city guide, or correcting something we have published.",
   openGraph: {
     title: "Contact",
     description:
-      "Contact Pilates Collective Club about advertising, studio suggestions, or corrections.",
+      "Contact Pilates Collective Club about paid partnerships, studio suggestions, or corrections.",
     type: "website",
     url: `${BASE_URL}/contact`,
   },
@@ -37,7 +37,7 @@ const jsonLd = {
       "url": `${BASE_URL}/contact`,
       "name": "Contact",
       "description":
-        "Contact Pilates Collective Club about advertising, suggesting a studio for a city guide, or correcting something we have published.",
+        "Contact Pilates Collective Club about paid partnerships and advertising, suggesting a studio for a city guide, or correcting something we have published.",
       "isPartOf": { "@id": `${BASE_URL}/#website` },
       "about": { "@id": `${BASE_URL}/#organization` },
       "inLanguage": "en",
@@ -60,7 +60,7 @@ const jsonLd = {
         {
           "@type": "ContactPoint",
           "url": `${BASE_URL}/contact`,
-          "contactType": "editorial and advertising enquiries",
+          "contactType": "editorial, advertising and paid partnership enquiries",
           "availableLanguage": ["en"],
         },
       ],
@@ -76,11 +76,12 @@ const s = { h2: { fontSize: "22px", fontWeight: 600, color: "#0a0a0a", marginTop
 
 const CARDS = [
   {
-    title: "Advertising",
+    title: "Paid partnerships",
     body: (
       <>
-        Sponsored pages and affiliate partnerships. Tell us what you sell and who
-        it is for. Details are on the{" "}
+        We are open to paid partnerships: featured placements in our guides,
+        sponsored articles and affiliate deals. Tell us what you sell and who it
+        is for. Details are on the{" "}
         <Link href="/advertise" style={{ color: "#0a0a0a", textDecoration: "underline" }}>
           advertise
         </Link>{" "}
@@ -122,7 +123,7 @@ export default function ContactPage() {
           <div className="max-w-2xl mx-auto">
             <p style={{ fontSize: "12.5px", fontWeight: 600, color: "#0a0a0a", marginBottom: "16px" }}>Contact</p>
             <h1 className="r-d r-h1" style={{ marginBottom: "12px" }}>Contact</h1>
-            <p style={{ fontSize: "15px", color: "#6f6964", marginBottom: "48px" }}>One address, read by a person.</p>
+            <p style={{ fontSize: "15px", color: "#6f6964", marginBottom: "48px" }}>One address, read by a person. We are open to paid partnerships with brands.</p>
 
             <div style={{ width: "48px", height: "2px", backgroundColor: "#ddd6cc", marginBottom: "48px" }} />
 
