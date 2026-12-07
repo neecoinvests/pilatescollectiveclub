@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Article from "./article";
+import Article from "@/app/blog/bodynam-grip-socks/article";
 
-// Private draft for Bodynam to review. Not indexed, not linked. Moves to /blog/bodynam-grip-socks once approved.
+// Partner preview link kept working after approval; the live article is /blog/bodynam-grip-socks. Not indexed.
 export const metadata: Metadata = {
   title: "Preview: Bodynam Grip Socks",
   description: "Private partner preview, not published.",

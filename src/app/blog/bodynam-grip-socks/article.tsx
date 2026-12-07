@@ -4,7 +4,7 @@ import PartnerBrandEntry from "@/components/PartnerBrandEntry";
 
 // Sponsored article for Bodynam (paid, evergreen). Facts come from Bodynam's brief and its
 // product and returns pages, checked on bodynam.com on December 1, 2026. Not tested by us.
-// While in draft it is served only from /partner-preview/bodynam/bodynam-grip-socks.
+// Live at /blog/bodynam-grip-socks since December 7, 2026. The partner preview URL shows the same article.
 
 const SLUG = "bodynam-grip-socks";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
@@ -12,7 +12,7 @@ const HERO = "/pictures/partners/bodynam-grip-socks.webp";
 const TITLE = "Bodynam Grip Socks: Why the Elevated Heel Matters on the Reformer";
 const DESCRIPTION = "Sponsored: Bodynam's premium grip socks for reformer Pilates, with an elevated heel for the footbar, grip pressed into the knit and silicone from heel to toe.";
 const LINK = "https://bodynam.com/collections/grip-socks?utm_source=pilatescollectiveclub&utm_medium=referral&utm_campaign=evergreen-article";
-const PUBLISHED = "2026-12-01";
+const PUBLISHED = "2026-12-07";
 
 export const metadata: Metadata = {
   title: TITLE,

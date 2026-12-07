@@ -623,6 +623,8 @@ main button { min-height: 44px; }
 .flex:not(.flex-col) > .r-btn-block { width: auto; flex-shrink: 0; }
 /* Tables inside a clipped panel scroll sideways instead of being cut off. */
 main .overflow-hidden:has(> table) { overflow-x: auto; }
+/* .r-glance rounds and clips its panel; a table panel must still scroll sideways on phones. */
+.r-glance.overflow-x-auto, .r-glance:has(> table) { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
 @media (max-width: 760px) {
   main table { font-size: 15px; }
   main th, main td { padding-left: 12px !important; padding-right: 12px !important; }

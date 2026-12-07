@@ -119,6 +119,14 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-water-towel-bench.png",
   },
   {
+    title: "Bodynam Grip Socks: Why the Elevated Heel Matters on the Reformer",
+    excerpt: "Sponsored: premium grip socks with an elevated heel for the footbar.",
+    href: "/blog/bodynam-grip-socks",
+    category: "Clothing",
+    readTime: "5 min",
+    imageUrl: "/pictures/partners/bodynam-grip-socks.webp",
+  },
+  {
     title: "Best Christmas Gifts for Mom (2026)",
     excerpt: "Comfort, sleep and wellness gifts for mom, from $19 to $700.",
     href: "/blog/best-christmas-gifts-for-mom",
