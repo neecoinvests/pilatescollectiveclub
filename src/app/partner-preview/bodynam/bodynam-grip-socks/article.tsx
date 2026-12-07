@@ -99,7 +99,7 @@ export const GUIDE: EquipmentGuideProps = {
       heading: "Silicone from heel to toe",
       paragraphs: [
         "Many grip socks put silicone on the middle of the sole and stop short of the toes and the heel. Bodynam runs dense, tessellated silicone across the whole sole, heel to toe and edge to edge, so there is no bare zone to slide on.",
-        "The rest of the sock is built to stay put: a closed, flexible toe that leaves room for the toes to spread, and a ribbed band that holds the sock in place through transitions.",
+        "The rest of the sock is built to stay put: a closed, flexible toe that leaves room for the toes to spread, and 360 compression: the whole sock hugs your foot, snug at the ankle by design, so it stays put through transitions.",
       ],
     },
     {
@@ -107,7 +107,7 @@ export const GUIDE: EquipmentGuideProps = {
       eyebrow: "Who is behind it",
       heading: "Started after one sock too many slipped",
       body: [
-        "“I started Bodynam in the US in 2024, after my socks kept slipping on the reformer,” says Ragan, who founded the brand.",
+        "“I started Bodynam in the US in 2024, after my socks kept slipping on the reformer,” says Ragan Mills, who founded the brand.",
       ],
     },
     {
@@ -121,7 +121,7 @@ export const GUIDE: EquipmentGuideProps = {
         ["The Ankle", "$24 a pair", "Low rise", "S, M"],
         ["The Crew", "$26 a pair", "Mid rise", "S, M"],
       ],
-      note: "Prices from bodynam.com on December 1, 2026. Both come in seven shades: Onyx Black, Cocoa Brown, Storm Blue, Terracotta Clay, Desert Sand, Blush Mauve and Oat Milk. Fabric: 50% combed cotton, 25% nylon, 20% polyester, 5% elastane.",
+      note: "Prices from bodynam.com on December 1, 2026. Both come in quiet neutral shades, including Onyx Black, Oat Milk and Desert Sand. Fabric: 55% cotton, 20% nylon, 15% polyester, 10% elastane.",
     },
     {
       kind: "cards",
