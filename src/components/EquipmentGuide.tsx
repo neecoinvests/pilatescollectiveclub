@@ -15,6 +15,20 @@ import ChristmasHub, { isChristmasGuide } from "@/components/ChristmasHub";
 // this renders the layout plus Article, Product ItemList, Breadcrumb and FAQ
 // structured data.
 
+/** An optional photo shown under a prose or cards block. */
+export type GuideFigure = { src: string; alt: string; caption?: string; aspect?: string; position?: string };
+
+function Figure({ f }: { f: GuideFigure }) {
+  return (
+    <figure className="mt-8">
+      <div className="relative w-full rounded-2xl overflow-hidden" style={{ aspectRatio: f.aspect ?? "3 / 2", backgroundColor: "#ede9e3" }}>
+        <Image src={f.src} alt={f.alt} fill sizes="(max-width: 768px) 100vw, 680px" className="object-cover" style={f.position ? { objectPosition: f.position } : undefined} />
+      </div>
+      {f.caption && <figcaption className="text-xs mt-3" style={{ color: "#6f6964" }}>{f.caption}</figcaption>}
+    </figure>
+  );
+}
+
 export type GuideItem = {
   id: string;
   badge: string;
@@ -40,10 +54,10 @@ export type GuideItem = {
 };
 
 export type GuideBlock =
-  | { kind: "prose"; id?: string; eyebrow?: string; heading: string; paragraphs: string[] }
+  | { kind: "prose"; id?: string; eyebrow?: string; heading: string; paragraphs: string[]; figure?: GuideFigure }
   | { kind: "products"; id: string; eyebrow?: string; heading: string; intro?: string; items: GuideItem[] }
   | { kind: "table"; id?: string; eyebrow?: string; heading: string; intro?: string; columns: string[]; rows: string[][]; note?: string }
-  | { kind: "cards"; id?: string; eyebrow?: string; heading: string; intro?: string; cards: { h: string; b: string }[] }
+  | { kind: "cards"; id?: string; eyebrow?: string; heading: string; intro?: string; cards: { h: string; b: string }[]; figure?: GuideFigure }
   | { kind: "callout"; eyebrow: string; heading: string; body: string[]; dark?: boolean }
   | { kind: "steps"; id?: string; eyebrow?: string; heading: string; intro?: string; steps: { h: string; b: string }[] };
 
@@ -288,6 +302,7 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
                       <Eyebrow text={b.eyebrow} />
                       <h2 className="mb-6 r-d r-h2" style={h2Style}>{b.heading}</h2>
                       {b.paragraphs.map((p, i) => <p key={i} className="text-base leading-relaxed mb-4" style={bodyStyle}>{p}</p>)}
+                      {b.figure && <Figure f={b.figure} />}
                     </div>
                   );
                 case "products":
@@ -344,6 +359,7 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
                           </div>
                         ))}
                       </div>
+                      {b.figure && <Figure f={b.figure} />}
                     </div>
                   );
                 case "steps":

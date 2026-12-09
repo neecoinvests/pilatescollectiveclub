@@ -31,6 +31,7 @@ const PARTNER_ENTRY = (
       brandName="Bodynam"
       label="Premium Grip Socks"
       imageSrc={HERO}
+      logoSrc="/pictures/partners/bodynam-logo.webp"
       imageAlt="Legs raised over a mat in Bodynam sage grip socks, holding a marbled yoga block between the calves"
       imagePosition="center 24%"
       imageHeight={400}
@@ -81,6 +82,7 @@ export const GUIDE: EquipmentGuideProps = {
         "Footwork on the reformer moves through the toes, the arches and the heels on the bar. In the heels position, the back of the heel presses into the footbar, and that is a spot where many grip socks are plain knit with no silicone at all.",
         "Bodynam carries the grip up onto the back of the heel. According to the brand, that elevated heel holds the back of the heel on footbar presses and on chair pedals, the two places where a sliding heel is most likely to break your focus.",
       ],
+      figure: { src: "/pictures/partners/bodynam-elevated-heel.webp", alt: "Close-up of a grey Bodynam grip sock with silicone grip running up the back of the heel", caption: "The grip continues up the back of the heel. Photo: Bodynam.", position: "center 40%" },
     },
     {
       kind: "prose",
@@ -101,6 +103,7 @@ export const GUIDE: EquipmentGuideProps = {
         "Many grip socks put silicone on the middle of the sole and stop short of the toes and the heel. Bodynam runs dense, tessellated silicone across the whole sole, heel to toe and edge to edge, so there is no bare zone to slide on.",
         "The rest of the sock is built to stay put: a closed, flexible toe that leaves room for the toes to spread, and 360 compression: the whole sock hugs your foot, snug at the ankle by design, so it stays put through transitions.",
       ],
+      figure: { src: "/pictures/partners/bodynam-crew-pilates-ring.webp", alt: "Legs in rust Bodynam crew grip socks pressing a Pilates ring, with grip visible across the soles", caption: "Silicone across the sole, heel to toe. Photo: Bodynam.", position: "center 62%" },
     },
     {
       kind: "callout",
@@ -135,6 +138,7 @@ export const GUIDE: EquipmentGuideProps = {
         { h: "Barre", b: "Relevés and floor work on studio floors." },
         { h: "Yoga", b: "Standing poses and balances, for anyone who prefers socks to bare feet." },
       ],
+      figure: { src: "/pictures/partners/bodynam-studio-bag.webp", alt: "A woman heading to class carrying a yoga mat, a tumbler and a pair of cream Bodynam grip socks", caption: "Photo: Bodynam.", aspect: "4 / 5", position: "center 35%" },
     },
   ],
   partnerEntry: PARTNER_ENTRY,
