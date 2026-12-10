@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Foldable Pilates Reformer (2026): 6 Verified Picks",
-  description: "Six carriage-and-rail reformers that fold for storage, from a $290 budget model to AeroPilates' fold-flat line. Live Amazon listings and prices only.",
+  title: "Best Foldable Pilates Reformer (2026): 9 Verified Picks",
+  description: "Nine carriage-and-rail reformers that fold for storage, from a $290 budget model to AeroPilates' fold-flat line. Live Amazon listings and prices only.",
   keywords: ["best foldable pilates reformer", "foldable pilates reformer 2026", "folding pilates reformer review", "pilates reformer small space", "compact folding reformer", "best portable pilates reformer", "aeropilates folding reformer", "budget folding reformer"],
   openGraph: {
-    title: "Best Foldable Pilates Reformer (2026): 6 Real Picks, Verified",
-    description: "Six reformers that genuinely fold for storage, from budget generic brands to AeroPilates: real Amazon listings and prices for each.",
+    title: "Best Foldable Pilates Reformer (2026): 9 Real Picks, Verified",
+    description: "Nine reformers that genuinely fold for storage, from budget generic brands to AeroPilates: real Amazon listings and prices for each.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-foldable-pilates-reformer",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg", width: 1200, height: 630, alt: "Best foldable Pilates reformer: Pilates Collective Club" }],
@@ -87,6 +87,36 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0012TJI8S?tag=pilatescollective-20",
     tag: "Best Established Brand",
   },
+  {
+    rank: "07",
+    name: "WNPANE 77\" Foldable Pilates Reformer",
+    price: "$289.99",
+    verdict: "Compact foldable under $300",
+    description:
+      "A 77-inch foldable reformer aimed at apartments and home gyms. The listing describes an adjustable resistance system, a smooth carriage and a folding frame for storage. It is a newer listing from a small brand, so read the current reviews and the return terms before you order. Sold by WNPANE-US.",
+    affiliateUrl: "https://www.amazon.com/dp/B0H9PTPMH3?tag=pilatescollective-20",
+    tag: "Compact Pick",
+  },
+  {
+    rank: "08",
+    name: "Buytime 91\" Foldable Reformer with Jump Board",
+    price: "$319.99",
+    verdict: "Longest frame at this price",
+    description:
+      "A 91-inch foldable reformer, which the listing says is 16 inches longer than typical 75-inch models. Resistance comes from 4 springs rated at 22 lb each plus 5 cords at 18 lb each, and a jump board is included. The headrest and padding are high-density foam with PU leather. The extra length is the reason to pick it if you are tall. Sold by Glory Universal Direct.",
+    affiliateUrl: "https://www.amazon.com/dp/B0FGJ5GGC8?tag=pilatescollective-20",
+    tag: "Best for Tall Users",
+  },
+  {
+    rank: "09",
+    name: "PAETA 92\" Aluminum Foldable Reformer",
+    price: "$799.99",
+    verdict: "Lightweight aluminum frame",
+    description:
+      "A 92-inch reformer with an aluminum frame that folds to 16 x 25 x 49 inches, per the listing. PAETA lists a 5-position pulley riser, an 8-level footbar, a 3-way headrest, color-coded springs and an 8-wheel carriage. It was $799.99 when we checked, against a list price of $999.99. Sold by PAETA US.",
+    affiliateUrl: "https://www.amazon.com/dp/B0G4HZCX6G?tag=pilatescollective-20",
+    tag: "Aluminum Pick",
+  },
 ];
 
 const jsonLd = {
@@ -94,8 +124,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Foldable Pilates Reformer (2026): 6 Real Picks, Verified",
-      "description": "Six genuine carriage-and-rail reformers that actually fold for storage: real, live Amazon listings and prices only, from a $290 budget generic-brand tier to AeroPilates' established fold-flat line.",
+      "headline": "Best Foldable Pilates Reformer (2026): 9 Real Picks, Verified",
+      "description": "Nine genuine carriage-and-rail reformers that actually fold for storage: real, live Amazon listings and prices only, from a $290 budget generic-brand tier to AeroPilates' established fold-flat line.",
       "url": "https://pilatescollectiveclub.com/blog/best-foldable-pilates-reformer",
       "datePublished": "2026-05-16",
       "dateModified": "2026-10-20",
@@ -139,7 +169,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Cheapest genuinely folding full reformer we could verify", "Dual spring-and-latex resistance, genuinely folds", "Established brand's own fold-flat design, budget tier", "Reinforced carbon steel frame, springs + cords, folds", "Genuine piano-wire springs, not elastic cord, folds", "Established brand's higher-end fold-flat design"];
+const QP_NOTES = ["Cheapest genuinely folding full reformer we could verify", "Dual spring-and-latex resistance, genuinely folds", "Established brand's own fold-flat design, budget tier", "Reinforced carbon steel frame, springs + cords, folds", "Genuine piano-wire springs, not elastic cord, folds", "Established brand's higher-end fold-flat design", "Compact foldable under $300", "Longest frame at this price", "Lightweight aluminum frame that folds"];
 
 export default function BestFoldablePilatesReformerPage() {
   return (

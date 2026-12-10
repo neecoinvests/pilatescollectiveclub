@@ -10,20 +10,20 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Foam Roller for Pilates (2026): 5 Verified Picks",
-  description: "Five verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24 Amazon Basics roller.",
+  title: "Best Foam Roller for Pilates (2026): 7 Verified Picks",
+  description: "Seven verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24 Amazon Basics roller.",
   keywords: ["best foam roller for pilates", "pilates foam roller 2026", "triggerpoint grid 2.0 pilates", "foam roller pilates review", "foam roller pilates exercises"],
   openGraph: {
-    title: "Best Foam Roller for Pilates (2026): 5 Verified Picks",
-    description: "Five real, currently-sold Amazon foam rollers for Pilates, ranked and compared, from premium textured rollers to budget-friendly options.",
+    title: "Best Foam Roller for Pilates (2026): 7 Verified Picks",
+    description: "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared, from premium textured rollers to budget-friendly options.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-foam-roller",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg", width: 1200, height: 630, alt: "Best Foam Roller for Pilates: Pilates Collective Club" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Foam Roller for Pilates (2026): 5 Verified Picks",
-    description: "Five real, currently-sold Amazon foam rollers for Pilates, ranked and compared.",
+    title: "Best Foam Roller for Pilates (2026): 7 Verified Picks",
+    description: "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg"],
   },
   alternates: {
@@ -83,6 +83,26 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B01BVACFAK?tag=pilatescollective-20",
     tag: "Compact Premium",
   },
+  {
+    rank: "06",
+    name: "Balanced Body Softie Roller (36\")",
+    price: "$64",
+    verdict: "Softest full-length roller",
+    description:
+      "A 6 x 36 inch closed-cell foam roller with what Balanced Body calls a supersoft outer skin, made for people who find a firm roller too much. The surface is non-skid and slightly textured, per the listing, so it stays put on a mat. At full length it supports the whole spine for the lying-along-the-roller exercises used in Pilates classes. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B0DH8MD2MC?tag=pilatescollective-20",
+    tag: "Softest Roller",
+  },
+  {
+    rank: "07",
+    name: "Balanced Body Magic Roller (36\")",
+    price: "$66",
+    verdict: "Soft outside, dense core",
+    description:
+      "Balanced Body's other full-length roller: 6 x 36 inches, closed-cell foam with a soft exterior and a dense core, per the listing. It sits between the Softie above and a firm high-density roller, with a non-skid, lightly textured surface. A good match for Pilates roller work where you lie along the roller and want some give. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B00YFTOUKS?tag=pilatescollective-20",
+    tag: "Studio Brand",
+  },
 ];
 
 const jsonLd = {
@@ -90,8 +110,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Foam Roller for Pilates (2026): 5 Verified Picks",
-      "description": "Five real, currently-sold Amazon foam rollers for Pilates, ranked and compared, from the premium TriggerPoint GRID 2.0 to budget-friendly options.",
+      "headline": "Best Foam Roller for Pilates (2026): 7 Verified Picks",
+      "description": "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared, from the premium TriggerPoint GRID 2.0 to budget-friendly options.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-foam-roller",
       "datePublished": "2026-05-14",
       "dateModified": "2026-10-04",
@@ -149,12 +169,12 @@ export default function BestFoamRollerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Recovery & Props</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Foam Roller for Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Verified Picks</span>
+              Best Foam Roller for Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): 7 Verified Picks</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated October 2026 · 7 min read</p>
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              We checked five foam rollers against live Amazon listings and confirmed all five as real, currently-sold, in-stock products, from the premium TriggerPoint GRID 2.0 at $74.99 down to a budget-friendly Amazon Basics roller at $25.10. Below is our honest, ranked comparison, with exact prices and what each roller is (and isn&apos;t) best suited for.
+              We checked seven foam rollers against live Amazon listings and confirmed all seven as real, currently-sold, in-stock products, from the premium TriggerPoint GRID 2.0 at $74.99 down to a budget-friendly Amazon Basics roller at $25.10. Below is our honest, ranked comparison, with exact prices and what each roller is (and isn&apos;t) best suited for.
             </p>
           </div>
         </section>
@@ -162,7 +182,7 @@ export default function BestFoamRollerPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" alt="Best foam roller for Pilates: 5 verified picks" fill className="object-cover" />
+              <Image src="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" alt="Best foam roller for Pilates: 7 verified picks" fill className="object-cover" />
             </div>
           </div>
         </section>

@@ -77,6 +77,56 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0CYM27QMZ?tag=pilatescollective-20",
     tag: "Maintenance",
   },
+  {
+    rank: "06",
+    name: "Balanced Body Oov",
+    price: "$190",
+    verdict: "Core and spine trainer",
+    description:
+      "A shaped foam trainer invented by Daniel Vladeta, D.O. You lie along it, and the listing says its shape follows the natural curves of the spine while the unstable base makes the core work. It comes in 3 sizes; the small measures 24 x 10 x 7 inches. It is used on the floor or on a reformer. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B015QCDIPU?tag=pilatescollective-20",
+    tag: "Core Trainer",
+  },
+  {
+    rank: "07",
+    name: "Balanced Body Foot Corrector",
+    price: "$240",
+    verdict: "Classic foot and arch apparatus",
+    description:
+      "A small spring-loaded apparatus for the feet. Per the listing it works the foot muscles, especially the arch, and comes with one set of heavy springs and one set of light springs so you can change the resistance. It has a no-pinch design. A specialist piece, mostly bought by teachers and by people working on foot strength. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B002XVUUW2?tag=pilatescollective-20",
+    tag: "Foot Work",
+  },
+  {
+    rank: "08",
+    name: "Balanced Body Pilates Springboard",
+    price: "$580",
+    verdict: "Wall-mounted spring unit",
+    description:
+      "A wall-mounted board that gives you spring work without a reformer or tower. The listing describes maple-faced laminate with a maple roll-down bar and a maple dowel footbar, 4 Balanced Body springs (2 yellow and 2 purple) and 2 cotton loops. It needs to be fixed to wall studs, so plan for installation. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B00FT2WU7K?tag=pilatescollective-20",
+    tag: "Wall Unit",
+  },
+  {
+    rank: "09",
+    name: "Balanced Body Flex Ring Toner (15-inch)",
+    price: "$67.99",
+    verdict: "The studio-brand ring",
+    description:
+      "The ring from the company that builds studio reformers. Balanced Body describes the Flex Ring Toner as a modern take on the Magic Circle: a 15-inch ring with a nonslip rubberized coating, slim handles with pads, and a rust-proof build with no sharp edges. It costs three times what the budget rings here do, so it makes most sense if you already use the ring every week and want the one your studio is likely to stock. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B0008IVJ7W?tag=pilatescollective-20",
+    tag: "Studio Brand",
+  },
+  {
+    rank: "10",
+    name: "Balanced Body Softie Roller (36\")",
+    price: "$64",
+    verdict: "Softest full-length roller",
+    description:
+      "A 6 x 36 inch closed-cell foam roller with what Balanced Body calls a supersoft outer skin, made for people who find a firm roller too much. The surface is non-skid and slightly textured, per the listing, so it stays put on a mat. At full length it supports the whole spine for the lying-along-the-roller exercises used in Pilates classes. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B0DH8MD2MC?tag=pilatescollective-20",
+    tag: "Softest Roller",
+  },
 ];
 
 const jsonLd = {
@@ -114,7 +164,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["The real Balanced Body flagship sold on Amazon", "The real, lower-priced Balanced Body reformer on Amazon", "The real Balanced Body spine corrector, sold on Amazon", "The genuine cardio add-on, sold on Amazon", "Keep a spare set on hand"];
+const QP_NOTES = ["The real Balanced Body flagship sold on Amazon", "The real, lower-priced Balanced Body reformer on Amazon", "The real Balanced Body spine corrector, sold on Amazon", "The genuine cardio add-on, sold on Amazon", "Keep a spare set on hand", "The real Balanced Body core trainer, sold on Amazon", "The real Balanced Body foot apparatus, sold on Amazon", "The real wall-mounted spring unit, sold on Amazon", "The real Balanced Body ring, sold on Amazon", "The real Balanced Body soft roller, sold on Amazon"];
 
 const ITEM_LIST = productItemList("Balanced Body Pilates (2026): Props to $4,700 Reformers", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 

@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Ring (2026): 5 Real Options Compared",
-  description: "Five real Pilates rings sold on Amazon, compared by price: Gaiam ($19.06), ProBody ($22.95), URBNFit ($14.99), LIONSCOOL ($22.99), JKSHMYT ($9.99).",
+  title: "Best Pilates Ring (2026): 6 Real Options Compared",
+  description: "Six real Pilates rings sold on Amazon, compared by price: Gaiam ($19.06), ProBody ($22.95), URBNFit ($14.99), LIONSCOOL ($22.99), JKSHMYT ($9.99) and the Balanced Body Flex Ring Toner ($67.99).",
   keywords: ["best pilates ring", "pilates magic circle 2026", "pilates ring review", "pilates ring resistance", "pilates ring exercises", "gaiam pilates ring", "probody pilates circle", "urbnfit pilates circle"],
   openGraph: {
-    title: "Best Pilates Ring / Magic Circle (2026): 5 Real Options Compared",
-    description: "Five real, currently-sold Pilates rings compared across budget, mid-range, and premium price points.",
+    title: "Best Pilates Ring / Magic Circle (2026): 6 Real Options Compared",
+    description: "Six real, currently-sold Pilates rings compared across budget, mid-range, and premium price points.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-ring",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg", width: 1200, height: 630, alt: "Best Pilates Ring Magic Circle: Pilates Collective Club" }],
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best Pilates Ring / Magic Circle (2026)",
-    description: "Three real, currently-sold Pilates rings compared across price points.",
+    description: "Six real, currently-sold Pilates rings compared across price points.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg"],
   },
   alternates: {
@@ -84,6 +84,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0GG7M141M?tag=pilatescollective-20",
     tag: "Cheapest Pick",
   },
+  {
+    rank: "06",
+    name: "Balanced Body Flex Ring Toner (15-inch)",
+    price: "$67.99",
+    verdict: "The studio-brand ring",
+    description:
+      "The ring from the company that builds studio reformers. Balanced Body describes the Flex Ring Toner as a modern take on the Magic Circle: a 15-inch ring with a nonslip rubberized coating, slim handles with pads, and a rust-proof build with no sharp edges. It costs three times what the budget rings here do, so it makes most sense if you already use the ring every week and want the one your studio is likely to stock. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B0008IVJ7W?tag=pilatescollective-20",
+    tag: "Studio Brand",
+  },
 ];
 
 const jsonLd = {
@@ -91,7 +101,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Ring / Magic Circle (2026): 5 Real Options Compared",
+      "headline": "Best Pilates Ring / Magic Circle (2026): 6 Real Options Compared",
       "description": "The best Pilates rings and magic circles actually sold on Amazon in 2026: Gaiam, ProBody, URBNFit, LIONSCOOL, and JKSHMYT compared across budget, all-rounder, bundle, and premium price points.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-ring",
       "datePublished": "2026-05-14",
@@ -137,7 +147,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best budget pick", "Best all-rounder", "Best premium pick", "Best bundle for starting a full mat-prop kit", "Cheapest genuine ring"];
+const QP_NOTES = ["Best budget pick", "Best all-rounder", "Best premium pick", "Best bundle for starting a full mat-prop kit", "Cheapest genuine ring", "The studio-brand ring"];
 
 export default function BestPilatesRingPage() {
   return (
@@ -153,13 +163,13 @@ export default function BestPilatesRingPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Props</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Ring &amp; Magic Circle<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Real Options Compared</span>
+              Best Pilates Ring &amp; Magic Circle<br /><span style={{ color: "#a98a5f" }}>(2026): 6 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              Joseph Pilates invented the magic circle, originally fashioned from the metal rim of a beer keg, and it remains one of the most versatile small props in the method. A quality ring adds isometric resistance to inner thigh work, lateral hip work, arm exercises, and lateral flexion sequences that bodyweight alone cannot sufficiently load. Pilates rings are also one of the most reliably well-stocked categories on Amazon: below are five real, currently-sold rings across budget, bundle, all-rounder, and premium price points, each a genuine, purpose-built magic circle.
+              Joseph Pilates invented the magic circle, originally fashioned from the metal rim of a beer keg, and it remains one of the most versatile small props in the method. A quality ring adds isometric resistance to inner thigh work, lateral hip work, arm exercises, and lateral flexion sequences that bodyweight alone cannot sufficiently load. Pilates rings are also one of the most reliably well-stocked categories on Amazon: below are six real, currently-sold rings across budget, bundle, all-rounder, and premium price points, each a genuine, purpose-built magic circle.
             </p>
           </div>
         </section>

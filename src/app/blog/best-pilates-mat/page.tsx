@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Mat (2026): 5 Verified Picks",
-  description: "5 verified, in-stock Pilates mats on Amazon, from thickness tiers to alignment lines and eco-friendlier TPE: led by the Gaiam Premium Yoga Mat, 6mm ($28.49).",
+  title: "Best Pilates Mat (2026): 7 Verified Picks",
+  description: "7 verified, in-stock Pilates mats on Amazon, from thickness tiers to alignment lines and eco-friendlier TPE: led by the Gaiam Premium Yoga Mat, 6mm ($28.49).",
   keywords: ["best pilates mat", "pilates mat 2026", "best mat for pilates", "gaiam premium yoga mat pilates", "6mm pilates mat", "10mm yoga mat", "TPE yoga mat", "yoga mat alignment lines", "non-slip pilates mat", "pilates mat vs yoga mat", "best pilates mat buy"],
   openGraph: {
-    title: "Best Pilates Mat (2026): 5 Verified Picks",
-    description: "Five Pilates mats we verified as real, in-stock Amazon listings: ranked and compared across thickness, material, and features.",
+    title: "Best Pilates Mat (2026): 7 Verified Picks",
+    description: "Seven Pilates mats we verified as real, in-stock Amazon listings: ranked and compared across thickness, material, and features.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-mat",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg", width: 1200, height: 630, alt: "Best Pilates Mat: Pilates Collective Club" }],
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best Pilates Mat (2026)",
-    description: "5 verified, in-stock picks: compared on thickness, material, and features.",
+    description: "7 verified, in-stock picks: compared on thickness, material, and features.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg"],
   },
   alternates: {
@@ -84,6 +84,26 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0GX7FSJ74?tag=pilatescollective-20",
     tag: "Also Great",
   },
+  {
+    rank: "06",
+    name: "Body By Yoga Performance Cork Yoga Mat",
+    price: "$89.99",
+    verdict: "Premium cork pick",
+    description:
+      "A cork mat designed by yoga instructors and the step up from the foam mats above. The listing says the natural cork surface grips better as it gets damp, that the cork layer is thicker than on standard cork mats, and that the mat is thicker, longer and wider than a standard one. Cork wipes clean with water. At $89.99 it costs about three times the other picks. Sold by Body By Yoga.",
+    affiliateUrl: "https://www.amazon.com/dp/B07J62NG81?tag=pilatescollective-20",
+    tag: "Premium Cork",
+  },
+  {
+    rank: "07",
+    name: "Mantra Yoga Travel PRO Mat (1.5mm) with Knee Pad and Bag",
+    price: "$64.00",
+    verdict: "Best travel mat",
+    description:
+      "A 1.5mm foldable travel mat made from natural rubber with an absorbent microfiber top, per the listing, sold with a knee pad and a carry bag. At 1.5mm it is too thin to be your only Pilates mat: use it on top of a studio mat or carpet, or with the included knee pad. It earns its place for hotel-room practice and for anyone who flies with a mat. Sold by Your MANTRA Yoga.",
+    affiliateUrl: "https://www.amazon.com/dp/B0BNLR6XMD?tag=pilatescollective-20",
+    tag: "Best for Travel",
+  },
 ];
 
 const jsonLd = {
@@ -91,8 +111,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Mat (2026): 5 Verified Picks",
-      "description": "Five Pilates mats verified as real, in-stock Amazon listings, compared across thickness, material, and features: led by the Gaiam Premium Yoga Mat, 6mm.",
+      "headline": "Best Pilates Mat (2026): 7 Verified Picks",
+      "description": "Seven Pilates mats verified as real, in-stock Amazon listings, compared across thickness, material, and features: led by the Gaiam Premium Yoga Mat, 6mm.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-mat",
       "datePublished": "2026-05-14",
       "dateModified": "2026-10-20",
@@ -150,13 +170,13 @@ export default function BestPilatesMatPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Essentials</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Mat<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Verified Picks</span>
+              Best Pilates Mat<br /><span style={{ color: "#a98a5f" }}>(2026): 7 Verified Picks</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Gaiam's 6mm Premium mat, sold by Amazon.com" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              We checked five Pilates mats against live, in-stock Amazon listings, from our long-standing Gaiam Premium pick to a thicker Gaiam option, a mat with printed alignment lines, and two TPE mats. Here&apos;s how they compare on thickness, material, and features.
+              We checked seven Pilates mats against live, in-stock Amazon listings, from our long-standing Gaiam Premium pick to a thicker Gaiam option, a mat with printed alignment lines, two TPE mats, a premium cork mat and a foldable travel mat. Here&apos;s how they compare on thickness, material, and features.
             </p>
           </div>
         </section>
@@ -196,7 +216,7 @@ export default function BestPilatesMatPage() {
             </div>
 
             <div className="mb-16">
-              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>Our Top 5 Picks</p>
+              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>Our Top 7 Picks</p>
               <div className="space-y-10">
                 {PRODUCTS.map((p) => (
                   <div key={p.name}>

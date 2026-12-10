@@ -84,6 +84,26 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/s?k=balanced+body+pilates+starter+set&tag=pilatescollective-20",
     tag: "Best Bundle",
   },
+  {
+    rank: "06",
+    name: "RitFit Pilates Kit (Ring, Ball, Bands, Strap)",
+    price: "$28.99",
+    verdict: "Best all-in-one prop kit",
+    description:
+      "A one-box kit: a 14-inch Pilates ring with a fiberglass core and EVA foam padding, a 9.8-inch Pilates ball, 4 resistance bands from 5 to 25 lb, a yoga strap and a wall poster of exercises, per the listing. At $28.99 it covers every small prop in this guide except the mat and the socks. Sold by H&L Direct.",
+    affiliateUrl: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20",
+    tag: "Best Kit",
+  },
+  {
+    rank: "07",
+    name: "HomeHarbor Foldable Pilates Board Set",
+    price: "$54.99",
+    verdict: "Budget board with mat",
+    description:
+      "A foldable Pilates board that the listing describes as a core trainer and resistance trainer in one, sold with a full-size mat, a phone holder and a timer. It folds flat for storage. It is not a reformer: think of it as a guided way to do plank, glide and band exercises at home. It was $54.99 when we checked, against a list price of $74.99. Sold by HomeHarbor Collections.",
+    affiliateUrl: "https://www.amazon.com/dp/B0FGJ6821V?tag=pilatescollective-20",
+    tag: "Board Set",
+  },
 ];
 
 const jsonLd = {
@@ -121,7 +141,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best mat for serious beginners", "Essential for studio attendance", "Best band set for home practice", "Best Pilates ring for beginners", "Best all-in-one beginner bundle"];
+const QP_NOTES = ["Best mat for serious beginners", "Essential for studio attendance", "Best band set for home practice", "Best Pilates ring for beginners", "Best all-in-one beginner bundle", "Best all-in-one prop kit", "Budget board with mat"];
 
 const ITEM_LIST = productItemList("Best Pilates Starter Kit (2026): Everything a Beginner Needs", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 

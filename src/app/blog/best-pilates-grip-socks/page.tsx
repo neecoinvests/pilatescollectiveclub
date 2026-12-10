@@ -11,11 +11,11 @@ import TopPick from "@/components/TopPick";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Grip Socks (2026): 6 Verified Picks",
-  description: "6 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton, Gaiam and a 6-pair multi-pack from $7.99.",
+  title: "Best Pilates Grip Socks (2026): 7 Verified Picks",
+  description: "7 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton, two Gaiam pairs and a 6-pair multi-pack from $7.99.",
   openGraph: {
-    title: "Best Pilates Grip Socks (2026): 6 Verified Picks",
-    description: "Six grip socks we verified as real, in-stock Amazon listings, from toesox and TAVI to budget picks, ranked and compared.",
+    title: "Best Pilates Grip Socks (2026): 7 Verified Picks",
+    description: "Seven grip socks we verified as real, in-stock Amazon listings, from toesox and TAVI to budget picks, ranked and compared.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-grip-socks",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg", width: 1200, height: 630, alt: "Best Pilates Grip Socks, Pilates Collective Club" }],
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best Pilates Grip Socks (2026)",
-    description: "6 verified, in-stock picks, from toesox and TAVI to budget multi-packs.",
+    description: "7 verified, in-stock picks, from toesox and TAVI to budget multi-packs.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
   keywords: ["best pilates grip socks", "pilates grip socks 2026", "toesox grip socks", "tavi pilates socks", "gaiam grippy studio socks", "tucketts grip socks pilates", "muezna grip socks pilates", "full toe grip socks pilates", "best non-slip socks pilates", "reformer pilates socks", "grip socks studio pilates"],
@@ -94,6 +94,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20",
     tag: "Best Multi-Pack Value",
   },
+  {
+    rank: "07",
+    name: "Gaiam Grippy Crew Socks",
+    price: "$9.99",
+    verdict: "Best budget crew sock",
+    description:
+      "A closed-toe crew sock from Gaiam with silicone grips on the sole, at $9.99 a pair. The listing gives the fabric as 47% polyester and 43% cotton, and the fit as one size for US women's 5 to 10 and men's 4 to 9. A crew cut covers the ankle, which some people prefer against reformer straps and a cold studio floor. Sold by Ecom Fitness LLC.",
+    affiliateUrl: "https://www.amazon.com/dp/B0F9LP2M5V?tag=pilatescollective-20",
+    tag: "Best Budget Crew",
+  },
 ];
 
 const jsonLd = {
@@ -102,8 +112,8 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-pilates-grip-socks/#article",
-      "headline": "Best Pilates Grip Socks (2026): 6 Verified Picks",
-      "description": "Six grip socks verified as real, in-stock Amazon listings: toesox and TAVI from their official distributor, Tucketts toeless socks, Ozaiic cotton socks, Gaiam and a budget multi-pack.",
+      "headline": "Best Pilates Grip Socks (2026): 7 Verified Picks",
+      "description": "Seven grip socks verified as real, in-stock Amazon listings: toesox and TAVI from their official distributor, Tucketts toeless socks, Ozaiic cotton socks, two Gaiam pairs and a budget multi-pack.",
       "image": {
         "@type": "ImageObject",
         "url": "https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
@@ -197,13 +207,13 @@ export default function BestGripSocksPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Grip Socks<br /><span style={{ color: "#a98a5f" }}>(2026): 6 Verified Picks</span>
+              Best Pilates Grip Socks<br /><span style={{ color: "#a98a5f" }}>(2026): 7 Verified Picks</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Full-toe 2-pack from the original studio grip-sock brand" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              We checked six grip sock options against live, in-stock Amazon listings: toesox, the original studio grip-sock brand, and TAVI (both sold by their official distributor), Tucketts, a label built specifically for barre and Pilates, Ozaiic&apos;s cushioned cotton socks, plus two budget picks from Gaiam and Muezna. Here&apos;s how they compare, ranked by what they actually offer.
+              We checked seven grip sock options against live, in-stock Amazon listings: toesox, the original studio grip-sock brand, and TAVI (both sold by their official distributor), Tucketts, a label built specifically for barre and Pilates, Ozaiic&apos;s cushioned cotton socks, plus three budget picks from Gaiam and Muezna. Here&apos;s how they compare, ranked by what they actually offer.
             </p>
           </div>
         </section>
@@ -276,7 +286,7 @@ export default function BestGripSocksPage() {
 
             {/* Products */}
             <div className="mb-16">
-              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>Our Top 6 Picks</p>
+              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>Our Top 7 Picks</p>
               <div className="space-y-10">
                 {PRODUCTS.map((p) => (
                   <div key={p.name}>

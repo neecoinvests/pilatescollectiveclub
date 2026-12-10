@@ -94,6 +94,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0BL8JFYFN?tag=pilatescollective-20",
     tag: "Best Ultralight",
   },
+  {
+    rank: "06",
+    name: "Yoga Drip Hot Yoga Mat Towel with Corner Pockets",
+    price: "$36.99",
+    verdict: "Best towel that stays put",
+    description:
+      "A mat-size towel from Body By Yoga with two things that stop it bunching: corner pockets that hook over the ends of your mat and silicone grip dots on the underside, per the listing. The printed design hides alignment lines. It costs more than the basic microfiber towels here; the corner pockets are the reason to pay it. Sold by Body By Yoga.",
+    affiliateUrl: "https://www.amazon.com/dp/B0DSN1GWF5?tag=pilatescollective-20",
+    tag: "Corner Pockets",
+  },
 ];
 
 const jsonLd = {
@@ -167,7 +177,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Premium pick for covering the carriage or mat", "Best value grip towel", "Best 2-pack grip towel", "Best hand and face sweat towel", "Best ultralight towel for your bag"];
+const QP_NOTES = ["Premium pick for covering the carriage or mat", "Best value grip towel", "Best 2-pack grip towel", "Best hand and face sweat towel", "Best ultralight towel for your bag", "Best towel that stays put"];
 
 export default function BestSweatTowelForLagreePage() {
   return (

@@ -94,6 +94,26 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B09VGPRVCJ?tag=pilatescollective-20",
     tag: "Replacement Part",
   },
+  {
+    rank: "07",
+    name: "Lights Mountain Double Loop Reformer Straps",
+    price: "$12.98",
+    verdict: "Padded replacement loops",
+    description:
+      "Thick, padded double loop straps with D-rings that clip onto reformer ropes. The listing describes them as thicker and longer than standard straps, with a textured surface for grip, and they come in two lengths: M for hand work and L for leg work and taller users. An inexpensive way to replace worn loops or to keep a personal pair for shared equipment. Sold by Lights Mountain.",
+    affiliateUrl: "https://www.amazon.com/dp/B09TW31XW9?tag=pilatescollective-20",
+    tag: "Best Straps",
+  },
+  {
+    rank: "08",
+    name: "POWLIF Pilates Reformer Mat Cover (39 x 24 in)",
+    price: "$25.99",
+    verdict: "Towel for the carriage",
+    description:
+      "A 39 x 24 inch cover that lies on the reformer carriage. Per the listing the top is a soft, breathable sea-island fiber, the underside has a non-slip coating, and the print is sublimated so it will not crack or peel. It gives you your own surface on a shared studio reformer and keeps sweat off the upholstery at home. Sold by POWLIF US.",
+    affiliateUrl: "https://www.amazon.com/dp/B0CCXTZ3XX?tag=pilatescollective-20",
+    tag: "Carriage Cover",
+  },
 ];
 
 const jsonLd = {
@@ -131,7 +151,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best low-cost upgrade for immediate impact", "The real Balanced Body jump board, genuinely sold on Amazon", "The real substitute for a Merrithew-branded box", "Best real maintenance upgrade", "A real, durable recovery accessory", "A cheap replacement for worn handles"];
+const QP_NOTES = ["Best low-cost upgrade for immediate impact", "The real Balanced Body jump board, genuinely sold on Amazon", "The real substitute for a Merrithew-branded box", "Best real maintenance upgrade", "A real, durable recovery accessory", "A cheap replacement for worn handles", "Padded replacement loops", "Towel-style cover for the carriage"];
 
 const ITEM_LIST = productItemList("Best Pilates Reformer Accessories (2026): Must-Have Add-Ons", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 

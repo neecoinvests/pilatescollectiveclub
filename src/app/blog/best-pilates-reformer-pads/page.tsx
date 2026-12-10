@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer Pads (2026): 4 Real Amazon Accessories",
+  title: "Best Pilates Reformer Pads (2026): 5 Real Amazon Accessories",
   description: "The best Pilates reformer pads: carriage grip pads and shoulder-block covers from Eccentfit, Lconvicely, Plantzia and COSHNIBI, all live on Amazon.",
   keywords: [
     "best pilates reformer pads",
@@ -77,6 +77,16 @@ const PRODUCTS = [
     description: "We could not find a genuine \"universal carriage pad cover\" from any of the brands or aftermarket names commonly searched for. This full protective cover is a real, currently-sold Amazon accessory that does a related but different job from the pads and shoulder-block covers above: it covers the reformer's existing upholstery when not in use, protecting it from dust and general wear rather than adding cushioning or a softer surface during a session. Confirm sizing against your specific reformer's dimensions before ordering, since it is not marketed as model-specific.",
     affiliateUrl: "https://www.amazon.com/dp/B0G2LHY784?tag=pilatescollective-20",
     tag: "Protection",
+  },
+  {
+    rank: "05",
+    name: "POWLIF Pilates Reformer Mat Cover (39 x 24 in)",
+    price: "$25.99",
+    verdict: "Towel for the carriage",
+    description:
+      "A 39 x 24 inch cover that lies on the reformer carriage. Per the listing the top is a soft, breathable sea-island fiber, the underside has a non-slip coating, and the print is sublimated so it will not crack or peel. It gives you your own surface on a shared studio reformer and keeps sweat off the upholstery at home. Sold by POWLIF US.",
+    affiliateUrl: "https://www.amazon.com/dp/B0CCXTZ3XX?tag=pilatescollective-20",
+    tag: "Carriage Cover",
   },
 ];
 
@@ -146,7 +156,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["The real, verified grip/comfort pad accessory for reformers", "Real, verified shoulder-block covers, a different accessory from grip pads", "Real, verified cotton shoulder-block covers, a sweat-absorbing alternative", "A real, verified way to protect carriage padding between sessions"];
+const QP_NOTES = ["The real, verified grip/comfort pad accessory for reformers", "Real, verified shoulder-block covers, a different accessory from grip pads", "Real, verified cotton shoulder-block covers, a sweat-absorbing alternative", "A real, verified way to protect carriage padding between sessions", "Towel-style cover for the carriage"];
 
 export default function BestPilatesReformerPadsPage() {
   return (

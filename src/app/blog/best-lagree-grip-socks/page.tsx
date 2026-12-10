@@ -133,6 +133,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B079VX3FBG?tag=pilatescollective-20",
     tag: "Budget Open-Toe",
   },
+  {
+    rank: "11",
+    name: "Gaiam Grippy Crew Socks",
+    price: "$9.99",
+    verdict: "Best budget crew sock",
+    description:
+      "A closed-toe crew sock from Gaiam with silicone grips on the sole, at $9.99 a pair. The listing gives the fabric as 47% polyester and 43% cotton, and the fit as one size for US women's 5 to 10 and men's 4 to 9. A crew cut covers the ankle, which some people prefer against reformer straps and a cold studio floor. Sold by Ecom Fitness LLC.",
+    affiliateUrl: "https://www.amazon.com/dp/B0F9LP2M5V?tag=pilatescollective-20",
+    tag: "Best Budget Crew",
+  },
 ];
 
 const FAQS = [
@@ -192,7 +202,7 @@ const jsonLd = {
 const h2Style = { color: "#0a0a0a" };
 const bodyStyle = { color: "#3a3530" };
 
-const QP_NOTES = ["Best overall Lagree socks", "Best single pair", "Premium pick", "Best closed-toe value", "Best toeless", "Best cushioned cotton sock", "Best multi-pack on a budget", "Best Lagree socks for men", "Best men's multi-pack", "Best open-toe budget option"];
+const QP_NOTES = ["Best overall Lagree socks", "Best single pair", "Premium pick", "Best closed-toe value", "Best toeless", "Best cushioned cotton sock", "Best multi-pack on a budget", "Best Lagree socks for men", "Best men's multi-pack", "Best open-toe budget option", "Best budget crew sock"];
 
 export default function BestLagreeGripSocksPage() {
   return (

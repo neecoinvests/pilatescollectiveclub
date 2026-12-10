@@ -39,6 +39,30 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     featured: true,
   },
   {
+    title: "Pilates New Year's Resolution (2027): A 4-Week Starter Plan",
+    excerpt: "A 4-week beginner plan, habits that last past February, and what to buy from $9.99 to $799.99.",
+    href: "/blog/pilates-new-years-resolution",
+    category: "Guide",
+    readTime: "10 min",
+    imageUrl: "/pictures/stitch-reformer-morning-light.png",
+  },
+  {
+    title: "Yoga New Year's Resolution (2027): A 4-Week Beginner Plan",
+    excerpt: "A 4-week beginner plan that starts at ten minutes a day, plus mats and props from $9.99 to $449.99.",
+    href: "/blog/yoga-new-years-resolution",
+    category: "Guide",
+    readTime: "10 min",
+    imageUrl: "/pictures/stitch-mats-corner-sunlit.png",
+  },
+  {
+    title: "Lagree New Year's Resolution (2027): A 4-Week Beginner Plan",
+    excerpt: "What a first class is like, a 4-week plan that builds safely, and what to buy from $9.99 to $990.",
+    href: "/blog/lagree-new-years-resolution",
+    category: "Guide",
+    readTime: "10 min",
+    imageUrl: "/pictures/stitch-studio-modern-row.png",
+  },
+  {
     title: "Best Pilates & Yoga Advent Calendars (2026)",
     excerpt: "9 Pilates and yoga advent calendars: prop kits from MOVINPE, JAZOZT and pidouzim, a $19.99 budget pick, practice books and mindfulness cards.",
     href: "/blog/best-pilates-yoga-advent-calendars",
@@ -1482,7 +1506,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
   },
   {
     title: "Best Pilates Grip Socks (2026): Compared & Ranked",
-    excerpt: "Required at virtually every reformer studio. Six options across every price point and preference.",
+    excerpt: "Required at virtually every reformer studio. Seven options across every price point and preference.",
     href: "/blog/best-pilates-grip-socks",
     category: "Equipment",
     readTime: "7 min",
@@ -1642,7 +1666,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
   },
   {
     title: "Best Pilates Mat (2026): Firmness, Grip & Durability Compared",
-    excerpt: "The Pilates mat is your most important equipment purchase. We compared five across firmness, grip, and spinal feedback, from Manduka PRO to travel options.",
+    excerpt: "The Pilates mat is your most important equipment purchase. We compared seven across firmness, grip, and spinal feedback, from Manduka PRO to travel options.",
     href: "/blog/best-pilates-mat",
     category: "Equipment",
     readTime: "9 min",
@@ -1658,7 +1682,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
   },
   {
     title: "Best Pilates Ring / Magic Circle (2026)",
-    excerpt: "Joseph Pilates invented it. We compared five versions, from STOTT to Balanced Body, for resistance, pad quality, and durability.",
+    excerpt: "Joseph Pilates invented it. We compared six versions, from budget rings to Balanced Body, for resistance, pad quality, and durability.",
     href: "/blog/best-pilates-ring",
     category: "Equipment",
     readTime: "8 min",

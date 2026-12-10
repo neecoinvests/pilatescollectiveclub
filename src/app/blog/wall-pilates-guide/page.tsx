@@ -107,9 +107,10 @@ const PRODUCTS = [
   { name: "Trideer 9-inch Pilates Ball", description: "Used between the knees or feet during wall exercises for adductor activation and proprioceptive feedback. A small ball enhances the effectiveness of wall squat, bridge, and standing balance exercises.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20" },
   { name: "Trideer Cork Yoga Blocks (2-Pack)", description: "Used in wall Pilates for modified standing exercises and to prop the body when wall space is limited. Cork blocks provide stable, non-slip support for the range of positions wall Pilates uses.", price: "$26.99", affiliateUrl: "https://www.amazon.com/dp/B0B154V8LM?tag=pilatescollective-20" },
   { name: "ToeSox Grip Socks", description: "Non-slip grip socks are more important for wall Pilates than for studio reformer work: standing exercises against a wall on a mat benefit significantly from foot grip.", price: "$16.00", affiliateUrl: "https://www.amazon.com/dp/B00A6YUEEW?tag=pilatescollective-20" },
+  { name: "Balanced Body Pilates Springboard", description: "A wall-mounted board that gives you spring work without a reformer or tower. The listing describes maple-faced laminate with a maple roll-down bar and a maple dowel footbar, 4 Balanced Body springs (2 yellow and 2 purple) and 2 cotton loops. It needs to be fixed to wall studs, so plan for installation. Sold by Balanced Body Inc.", price: "$580", affiliateUrl: "https://www.amazon.com/dp/B00FT2WU7K?tag=pilatescollective-20" },
 ];
 
-const QP_NOTES = ["Mat for wall-supported floor work", "Bands that add spring-style resistance", "Adductor work between the knees or feet", "Support for modified standing exercises", "Grip so your feet stay planted on the wall"];
+const QP_NOTES = ["Mat for wall-supported floor work", "Bands that add spring-style resistance", "Adductor work between the knees or feet", "Support for modified standing exercises", "Grip so your feet stay planted on the wall", "Wall-mounted springs for a full studio feel"];
 
 const ITEM_LIST = productItemList("Wall Pilates Guide (2026): Does It Work & What to Buy", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 

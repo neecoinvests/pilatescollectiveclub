@@ -97,6 +97,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0D7QB8PYM?tag=pilatescollective-20",
     tag: "Best Long Pad",
   },
+  {
+    rank: "06",
+    name: "Body By Yoga Premium Yoga Knee Pad Cushion",
+    price: "$29.99",
+    verdict: "Thickest reversible pad",
+    description:
+      "A 0.84-inch cushion made from high-density TPE with a cork surface, per the listing. It is reversible: a softer TPE side and a firmer cork side. The brand says the dense foam keeps its shape where softer foams compress. It is a flat pad, so it works for kneeling on the platform or floor and not as a sleeve you wear on the carriage. Sold by Body By Yoga.",
+    affiliateUrl: "https://www.amazon.com/dp/B09G959W47?tag=pilatescollective-20",
+    tag: "Thickest Pad",
+  },
 ];
 
 const FAQS = [
@@ -152,7 +162,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best overall, padding that moves with your knee", "Best value wearable sleeve", "Best floor cushion for home work", "Thickest cushion for sensitive knees", "Best long pad for two knees at once"];
+const QP_NOTES = ["Best overall, padding that moves with your knee", "Best value wearable sleeve", "Best floor cushion for home work", "Thickest cushion for sensitive knees", "Best long pad for two knees at once", "Thickest reversible pad"];
 
 export default function BestLagreeKneePadsPage() {
   return (

@@ -87,6 +87,26 @@ const PRODUCTS = [
     affiliateUrl: "https://www.gratzpilates.com/collections/chairs",
     tag: "Classical · Dealer-Direct",
   },
+  {
+    rank: "07",
+    name: "Balanced Body EXO Chair, Split Pedal",
+    price: "$1,400",
+    verdict: "The split-pedal EXO",
+    description:
+      "The split-pedal version of the EXO Chair above. Per the listing it has 2 springs, adjusts to 8 resistance levels, and is compact, portable and stackable; the split pedal lets each leg or arm work on its own. Balanced Body builds it to order, so check the delivery estimate on the listing before you buy. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B002WIXMHG?tag=pilatescollective-20",
+    tag: "Split Pedal",
+  },
+  {
+    rank: "08",
+    name: "Balanced Body EXO Chair Resistance Kit",
+    price: "$175",
+    verdict: "Bands and handles for the EXO Chair",
+    description:
+      "An add-on for EXO Chair owners. The kit includes light and heavy resistance bands, a pair of cotton single loops and a pair of rubber handles, per the listing, so you can add arm, leg and core work with band resistance to the chair's pedal exercises. It is designed for the Balanced Body EXO Chair, so skip it if you own another brand. Sold by Balanced Body Inc.",
+    affiliateUrl: "https://www.amazon.com/dp/B002YR0YE4?tag=pilatescollective-20",
+    tag: "EXO Add-On",
+  },
 ];
 
 const jsonLd = {
@@ -124,7 +144,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["The professional-grade single-pedal chair sold on Amazon", "A real, budget-tier split-pedal chair genuinely sold on Amazon", "A real, verified kneeling-comfort option", "A real, verified way to stabilize the floor under the Chair", "Not sold on Amazon, genuine clinical/rehab chair, dealer-direct", "Not sold on Amazon, the classical single-pedal original, dealer-direct"];
+const QP_NOTES = ["The professional-grade single-pedal chair sold on Amazon", "A real, budget-tier split-pedal chair genuinely sold on Amazon", "A real, verified kneeling-comfort option", "A real, verified way to stabilize the floor under the Chair", "Not sold on Amazon, genuine clinical/rehab chair, dealer-direct", "Not sold on Amazon, the classical single-pedal original, dealer-direct", "The split-pedal version of the EXO Chair", "Bands and handles for the EXO Chair"];
 
 const ITEM_LIST = productItemList("Best Pilates Chair (2026): Wunda & High Chairs Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 

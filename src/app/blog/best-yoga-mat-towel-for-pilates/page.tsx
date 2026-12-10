@@ -92,6 +92,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/s?k=manduka+equa+hand+towel+yoga&tag=pilatescollective-20",
     tag: "Best Hand Towel",
   },
+  {
+    rank: "07",
+    name: "Yoga Drip Hot Yoga Mat Towel with Corner Pockets",
+    price: "$36.99",
+    verdict: "Best towel that stays put",
+    description:
+      "A mat-size towel from Body By Yoga with two things that stop it bunching: corner pockets that hook over the ends of your mat and silicone grip dots on the underside, per the listing. The printed design hides alignment lines. It costs more than the basic microfiber towels here; the corner pockets are the reason to pay it. Sold by Body By Yoga.",
+    affiliateUrl: "https://www.amazon.com/dp/B0DSN1GWF5?tag=pilatescollective-20",
+    tag: "Corner Pockets",
+  },
 ];
 
 const jsonLd = {
@@ -143,7 +153,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best mid-price mat towel", "Best for heated Pilates and Lagree", "Best budget full-coverage towel", "Best overall mat towel for Pilates", "Best premium grippy mat towel", "Best equipment wipe-down towel"];
+const QP_NOTES = ["Best mid-price mat towel", "Best for heated Pilates and Lagree", "Best budget full-coverage towel", "Best overall mat towel for Pilates", "Best premium grippy mat towel", "Best equipment wipe-down towel", "Best towel that stays put"];
 
 export default function BestYogaMatTowelForPilatesPage() {
   return (

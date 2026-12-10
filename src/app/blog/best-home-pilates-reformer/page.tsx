@@ -83,6 +83,30 @@ const PRODUCTS = [
     pros: ["Solid rock maple frame built for daily professional use", "Revo footbar and springbar for quick, secure adjustments", "Full Balanced Body accessory compatibility"],
     cons: ["Premium price", "Doesn't fold: needs permanent floor space", "Overkill for casual practitioners"],
   },
+  {
+    rank: "05",
+    name: "PAETA 92\" Aluminum Foldable Reformer",
+    tier: "Mid-Range",
+    price: "$799.99",
+    verdict: "Lightweight aluminum frame",
+    description:
+      "A 92-inch reformer with an aluminum frame that folds to 16 x 25 x 49 inches, per the listing. PAETA lists a 5-position pulley riser, an 8-level footbar, a 3-way headrest, color-coded springs and an 8-wheel carriage. It was $799.99 when we checked, against a list price of $999.99. Sold by PAETA US.",
+    affiliateUrl: "https://www.amazon.com/dp/B0G4HZCX6G?tag=pilatescollective-20",
+    pros: ["Aluminum frame that folds upright", "5-position pulley riser and 8-level footbar", "Color-coded springs"],
+    cons: ["Newer listing than the AeroPilates and studio brands", "A big step up in price from the 287"],
+  },
+  {
+    rank: "06",
+    name: "LeisureKing Foldable Pilates Reformer",
+    tier: "Mid-Range",
+    price: "$999.99",
+    verdict: "Mid-range foldable with full accessories",
+    description:
+      "A foldable reformer that the listing says arrives 80% pre-assembled and goes together in 4 steps. It has 5 springs (3 red, 1 green, 1 yellow), adjustable foot bars and headrest, and comes with a sitting box, a jump board and a foot strap. It ships in two boxes of 120 lb and 79 lb. Stock was low when we checked, so confirm availability on the listing. Sold by LeisureKing.",
+    affiliateUrl: "https://www.amazon.com/dp/B0D8VSSW6V?tag=pilatescollective-20",
+    pros: ["Arrives 80% pre-assembled, per the listing", "5 springs", "Sitting box and jump board included"],
+    cons: ["Ships in two heavy boxes (120 lb and 79 lb)", "Stock was low when we checked"],
+  },
 ];
 
 const FAQS = [
@@ -180,7 +204,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best budget entry point", "Best mid-range reformer", "Best professional-brand home reformer on Amazon", "Best overall home reformer"];
+const QP_NOTES = ["Best budget entry point", "Best mid-range reformer", "Best professional-brand home reformer on Amazon", "Best overall home reformer", "Lightweight aluminum frame that folds", "Mid-range foldable with box and jump board"];
 
 export default function BestHomeReformerPage() {
   return (
