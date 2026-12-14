@@ -52,7 +52,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "AeroPilates 701 Premier Reformer",
-    price: "$550.99",
+    price: "$539.99",
     verdict: "Best Under-$600 Complete System",
     description: "The AeroPilates 701 Premier is a step up from the entry-level 287 at a real, currently-sold price point. Like other AeroPilates machines, it uses elastic cord resistance rather than traditional coil springs, which provides a gentler, more forgiving feel than a spring reformer, often a good fit for home practice and returning-to-movement practitioners. We could not verify specific carriage length, included accessories, or a fold mechanism for this exact listing beyond what the current Amazon page shows, so confirm those details before ordering rather than assuming.",
     affiliateUrl: "https://www.amazon.com/dp/B07G5J3SKS?tag=pilatescollective-20",
@@ -190,7 +190,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Reformer<br />to Gift<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

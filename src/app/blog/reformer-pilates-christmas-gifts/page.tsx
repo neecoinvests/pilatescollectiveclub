@@ -94,10 +94,10 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best bag",
           "note": "A tote with space for shoes and a change of clothes.",
-          "price": "$26.97",
-          "wasPrice": "$37.99",
-          "wasLabel": "List",
-          "pctOff": 29
+          "price": "$26.38",
+          "wasPrice": "$28.49",
+          "wasLabel": "Was",
+          "pctOff": 7
         },
         {
           "asin": "B0BJ2G3JNW",
@@ -132,7 +132,8 @@ const GUIDE: DealsGuideProps = {
           "name": "Balanced Body Pilates Arc",
           "badge": "Best home studio prop",
           "note": "A 4 lb foam barrel that works as a spine corrector on the floor or as a wedge on a reformer. From Balanced Body.",
-          "price": "$189.99"
+          "price": "$189.99",
+          "lowStock": true
         },
         {
           "asin": "B0BQCJRL6Q",
@@ -163,10 +164,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody TheraGun Relief Massage Gun",
           "badge": "Best massage gun",
           "note": "Therabody's three-speed massage gun.",
-          "price": "$119.99",
+          "price": "$99.99",
           "wasPrice": "$159.99",
           "wasLabel": "List",
-          "pctOff": 25
+          "pctOff": 38
         },
         {
           "asin": "B08HW7GXSQ",
@@ -204,7 +205,7 @@ const GUIDE: DealsGuideProps = {
           "name": "PAETA Wooden Foldable Reformer with Sitting Box",
           "badge": "Best wood reformer under $1,000",
           "note": "A wooden foldable reformer with a sitting box.",
-          "price": "$699.99",
+          "price": "$699.98",
           "wasPrice": "$899.99",
           "wasLabel": "List",
           "pctOff": 22
@@ -216,7 +217,7 @@ const GUIDE: DealsGuideProps = {
           "note": "Balanced Body's telescoping reformer.",
           "price": "$2,330.00",
           "wasPrice": "$2,524.00",
-          "wasLabel": "List",
+          "wasLabel": "Was",
           "pctOff": 8
         },
         {

@@ -72,37 +72,31 @@ const GUIDE: DealsGuideProps = {
           "name": "PhysKcal Pilates Kit (Ring, Ball and Bands)",
           "badge": "Best all-rounder",
           "note": "A 15 inch Pilates ring, a mini ball and five resistance bands in one box.",
-          "price": "$23.95"
+          "price": "$26.95"
         },
         {
           "asin": "B078KFF7ND",
           "name": "ProBody Pilates Circle (14\")",
           "badge": "Best classic prop",
           "note": "A 14 inch Pilates ring with a fiberglass core, about 30 lb of resistance and latex-free foam grips. Carry pouch included.",
-          "price": "$21.56",
-          "wasPrice": "$23.95",
-          "wasLabel": "List",
-          "pctOff": 10
+          "price": "$23.95"
         },
         {
           "asin": "B010TJC4IM",
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Best small prop",
           "note": "A soft 9-inch Pilates ball.",
-          "price": "$7.95",
+          "price": "$9.95",
           "wasPrice": "$13.95",
           "wasLabel": "List",
-          "pctOff": 43
+          "pctOff": 29
         },
         {
           "asin": "B01A58FHQ8",
           "name": "THERABAND Resistance Bands Set (Beginner Kit)",
           "badge": "Best bands",
           "note": "A three-band beginner set.",
-          "price": "$9.78",
-          "wasPrice": "$13.71",
-          "wasLabel": "List",
-          "pctOff": 29
+          "price": "$11.99"
         },
         {
           "asin": "B0BZYCJK89",
@@ -118,7 +112,7 @@ const GUIDE: DealsGuideProps = {
           "note": "A firm, compact 18-inch foam roller for post-class release that is easy to store.",
           "price": "$13.49",
           "wasPrice": "$15.29",
-          "wasLabel": "List",
+          "wasLabel": "Was",
           "pctOff": 12
         }
       ]
@@ -133,14 +127,17 @@ const GUIDE: DealsGuideProps = {
           "name": "Muezna Pilates Grip Socks (6 Pairs)",
           "badge": "Best socks",
           "note": "Six pairs of grip socks.",
-          "price": "$7.99"
+          "price": "$7.19"
         },
         {
           "asin": "B072F6QR84",
           "name": "Tucketts Toeless Grip Socks",
           "badge": "Best stylish socks",
           "note": "Toeless grip socks with a ballet look.",
-          "price": "$18.99"
+          "price": "$14.99",
+          "wasPrice": "$17.99",
+          "wasLabel": "List",
+          "pctOff": 17
         },
         {
           "asin": "B011IU43WG",
@@ -175,17 +172,20 @@ const GUIDE: DealsGuideProps = {
           "name": "Kitsch Large Claw Clips",
           "badge": "Best quick gift",
           "note": "Large claw clips that keep hair off the neck in class.",
-          "price": "$11.99"
+          "price": "$8.99",
+          "wasPrice": "$11.99",
+          "wasLabel": "List",
+          "pctOff": 25
         },
         {
           "asin": "B0092MG5JW",
           "name": "Dr Teal's Relax & Relief Epsom Salt Soak",
           "badge": "Best treat",
           "note": "A eucalyptus and spearmint Epsom salt soak for after class.",
-          "price": "$5.89",
+          "price": "$6.16",
           "wasPrice": "$6.99",
           "wasLabel": "List",
-          "pctOff": 16
+          "pctOff": 12
         },
         {
           "asin": "B0C1FWWZG3",

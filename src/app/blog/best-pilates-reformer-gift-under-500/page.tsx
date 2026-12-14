@@ -100,7 +100,7 @@ const PRODUCTS = [
   {
     rank: "08",
     name: "Colaxi 5-Piece Reformer Spring Set (Aftermarket)",
-    price: "$65.99",
+    price: "$66.59",
     verdict: "Best Practical Gift for a Reformer Owner",
     description: "For someone who already owns a coil-spring reformer, a spare or replacement spring set is a genuinely practical gift: springs lose tension gradually rather than failing visibly. This is a real, currently-sold aftermarket set built for contemporary coil-spring reformers; verify spring weight and fit against the recipient's specific machine before ordering, since it is not brand-matched to any single reformer manufacturer.",
     affiliateUrl: "https://www.amazon.com/dp/B0DC93JC3M?tag=pilatescollective-20",
@@ -212,7 +212,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Reformer Gift<br />Under $500
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

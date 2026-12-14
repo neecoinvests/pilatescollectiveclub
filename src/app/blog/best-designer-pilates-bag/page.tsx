@@ -46,17 +46,17 @@ const PRODUCTS = [
     name: "Tory Burch Ella Tote",
     price: "$260",
     verdict: "Best Designer Tote",
-    description: "The Ella is Tory Burch's lightweight nylon tote, and it has quietly become the bag of choice for people who go from reformer class to the office. At 17 × 13 × 5 inches it swallows a change of clothes, grip socks, a water bottle and a laptop, it weighs only 24 oz empty, and the nylon wipes clean if a bottle leaks. It won't hold a rolled mat, so pair it with a mat strap if you bring your own. Sold by Shopbop (an Amazon company).",
+    description: "The Ella is Tory Burch's lightweight nylon tote, and it has quietly become the bag of choice for people who go from reformer class to the office. At 17 × 13 × 5 inches it swallows a change of clothes, grip socks, a water bottle and a laptop, it weighs only 24 oz empty, and the nylon wipes clean if a bottle leaks. It won't hold a rolled mat, so pair it with a mat strap if you bring your own. It has two interior slip pockets, two exterior side pockets and a zip closure. This listing is the Cement colorway, sold by Zappos (an Amazon company).",
     affiliateUrl: "https://www.amazon.com/dp/B0FR9ZHQKF?tag=pilatescollective-20",
     tag: "Designer",
   },
   {
     rank: "02",
     name: "Marc Jacobs The Large Puffy Tote",
-    price: "$298.00",
+    price: "$278.00",
     verdict: "Best Statement Bag",
-    description: "Marc Jacobs' The Tote is one of the most recognizable carryalls of the decade, and the Puffy version is the light, padded-nylon take that suits a studio day. It measures 15 × 12.5 × 7 inches, deeper than most totes, so a folded towel, trainers and a change of clothes fit without a fight, and it weighs just 13 oz. The branding is unmistakable, which is either the point or not your style. Sold by Shopbop (an Amazon company).",
-    affiliateUrl: "https://www.amazon.com/dp/B0GXXH5KSV?tag=pilatescollective-20",
+    description: "Marc Jacobs' The Tote is one of the most recognizable carryalls of the decade, and the Puffy version is the light, padded-nylon take that suits a studio day. It measures 15 × 12.5 × 7 inches, deeper than most totes, so a folded towel, trainers and a change of clothes fit without a fight, and it weighs just 13 oz. The branding is unmistakable, which is either the point or not your style. It has two interior slip pockets, two exterior side pockets and a zip closure. This listing is the Cement colorway, sold by Zappos (an Amazon company).",
+    affiliateUrl: "https://www.amazon.com/dp/B0GMX15F1R?tag=pilatescollective-20",
     tag: "Statement",
   },
   {
@@ -164,7 +164,7 @@ export default function BestDesignerPilatesBagPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Designer &amp; Luxury<br /><span style={{ color: "#a98a5f" }}>Pilates Bags (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-4" style={{ color: "#3a3530" }}>

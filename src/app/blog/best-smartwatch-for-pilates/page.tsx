@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "MorePro Fitness Tracker",
-    price: "$44.99",
+    price: "$39.99",
     verdict: "Best for blood oxygen tracking",
     description:
       "The MorePro Fitness Tracker is the most feature-dense option here, combining 24/7 heart rate and blood pressure monitoring with blood oxygen (SpO2) tracking. SpO2 readings are a useful data point for practitioners curious about how breath-focused Pilates work affects their oxygen saturation over a session, and pairing that with continuous heart rate gives a more complete picture than heart rate alone. At the top of this list's price range, it's still well under what a mainstream smartwatch costs, making it the pick for anyone who wants the fullest health-metric set without committing to a premium device.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Choiknbo Smartwatch for Women",
-    price: "$21.99",
+    price: "$19.79",
     verdict: "Best budget pick",
     description:
       "The Choiknbo Smartwatch is the lowest-cost option on this list and still includes call functionality, making it a sensible entry point for anyone trying a fitness tracker for the first time or wanting a lightweight backup watch for the studio. It's built with a women's-fit case and band, so it stays comfortable through mat work, side planks, and reformer footwork without feeling bulky. It won't match the sensor depth of the pricier trackers above, but for basic step counts, workout logging, and staying reachable during class, it does the job at the lowest price in the category.",
@@ -151,7 +151,7 @@ export default function BestSmartwatchForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Smartwatch<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

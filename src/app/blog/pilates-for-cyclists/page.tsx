@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Tune Up Fitness Therapy Balls (in Tote)",
-    price: "$19.99",
+    price: "$16.99",
     verdict: "Best for targeted soft tissue release",
     description:
       "A lacrosse or massage ball is more effective than a foam roller for the targeted release cyclists need most: the piriformis (deep hip rotator, compressed during saddle time), the pectoral muscles and anterior shoulder (tightened by the forward lean of the riding position), and the plantar fascia (loaded by foot-intensive pedalling). Rolling the piriformis in a figure-four seated position and the pectorals against a wall before a Pilates spinal extension or shoulder mobility session produces better range of motion outcomes than foam rolling alone. A set of two balls allows bilateral hip release simultaneously, which is practical for time-constrained cyclists.",
@@ -139,7 +139,7 @@ export default function PilatesForCyclistsPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Cyclists:<br /><span style={{ color: "#a98a5f" }}>Power, Posture & Recovery</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

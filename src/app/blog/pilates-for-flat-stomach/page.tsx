@@ -113,8 +113,8 @@ const coreExercises = [
 const QUICK_PICKS = [
   { name: "Manduka PRO Yoga Mat (6mm)", price: "$144.00", url: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20", note: "Dense mat for core-focused floor work" },
   { name: "Gaiam Core Sliding Discs (Set of 2)", price: "$10.99", url: "https://www.amazon.com/dp/B0964G1N18?tag=pilatescollective-20", note: "Sliders that make core moves harder" },
-  { name: "ProBody Pilates Ball Small (9-inch)", price: "$7.95", url: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20", note: "Small ball for deep abdominal work" },
-  { name: "Byrex Pilates Kit (Ring, Ball, Bands & Sliders)", price: "$24.99", url: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20", note: "Ring, ball, bands and sliders in one kit" },
+  { name: "ProBody Pilates Ball Small (9-inch)", price: "$9.95", url: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20", note: "Small ball for deep abdominal work" },
+  { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", price: "$28.99", url: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20", note: "Ring, ball, bands and strap in one kit" },
   { name: "Sportneer Adjustable Ankle Weights (2-10 lb)", price: "$33.99", url: "https://www.amazon.com/dp/B07F25L7QK?tag=pilatescollective-20", note: "Adds load to leg and core series" },
 ];
 
@@ -135,7 +135,7 @@ export default function PilatesForFlatStomachPage() {
           title={<>Pilates for a Flat Stomach<br /><span style={{ color: "#0a0a0a" }}>What Works and What Doesn't</span></>}
           date="Updated May 2026"
           readTime="8 min read"
-          dateLabel="Prices checked December 4, 2026"
+          dateLabel="Prices checked December 14, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

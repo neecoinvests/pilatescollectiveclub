@@ -57,20 +57,20 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Varley Callie Knit Top",
-    price: "$49.49",
+    price: "$55.00",
     verdict: "Best Varley top for studio-to-street",
     description:
-      "The Callie Knit Top is built for the transition between studio and the rest of the day, not a technical class top, but the kind of piece that makes a Pilates wardrobe work outside the studio too. Shown here in Porcelain Blue, a pale, soft blue in keeping with Varley&apos;s understated color sensibility. At $49.49 it&apos;s one of the more wallet-friendly ways into the brand.",
+      "The Callie Knit Top is built for the transition between studio and the rest of the day, not a technical class top, but the kind of piece that makes a Pilates wardrobe work outside the studio too. Shown here in Porcelain Blue, a pale, soft blue in keeping with Varley&apos;s understated color sensibility. At $55.00 it&apos;s one of the more wallet-friendly ways into the brand.",
     affiliateUrl: "https://www.amazon.com/dp/B0FP3NF9WH?tag=pilatescollective-20",
     tag: "Studio-to-Street",
   },
   {
     rank: "04",
     name: "Varley Marla Button Placket Tank",
-    price: "$76.80",
+    price: "$62.72",
     verdict: "Best Varley tank",
     description:
-      "The Marla is a Varley tank with a button-placket front: a simple layer to wear over a sports bra or under the Davidson Sweat, with the placket adding a little polish for studio-to-street wear. This listing is in Black, sold via Shopbop (an Amazon company), which makes it the easiest Varley tank to pair with anything else on this list. At $76.80 it&apos;s a straightforward first tank to add to a Varley rotation.",
+      "The Marla is a Varley tank with a button-placket front: a simple layer to wear over a sports bra or under the Davidson Sweat, with the placket adding a little polish for studio-to-street wear. This listing is in Black, sold via Shopbop (an Amazon company), which makes it the easiest Varley tank to pair with anything else on this list. At $62.72 it&apos;s a straightforward first tank to add to a Varley rotation.",
     affiliateUrl: "https://www.amazon.com/dp/B0FP3MWK1Z?tag=pilatescollective-20",
     tag: "Best Tank",
   },
@@ -140,7 +140,7 @@ export default function VarleyPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Varley for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>The Boutique Studio Brand Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Varley's full-length Freesoft legging, sold by Shopbop on Amazon" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

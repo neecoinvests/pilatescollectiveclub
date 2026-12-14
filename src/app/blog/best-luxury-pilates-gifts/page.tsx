@@ -43,16 +43,16 @@ export const metadata: Metadata = {
 const PRODUCTS = [
   {
     rank: "01",
-    name: "Theragun PRO (5th Generation)",
-    price: "$529.99",
+    name: "Theragun PRO Plus",
+    price: "$519.99",
     verdict: "The Ultimate Recovery Gift",
-    description: "The Theragun PRO is Therabody's flagship percussive massager, and it's the one physios and serious athletes actually own. Its 16mm amplitude reaches deeper into the glutes, hip flexors and upper back than the cheap lookalikes, the patented triangle handle lets you reach your own back without straining your wrist, and it comes with six attachments (including a Supersoft head for bony areas). Built-in Warm Up, Post Workout, Sleep and Break routines run from the screen, or pair it with the Therabody app. Sold by Therabody on Amazon; at the moment it ships at a later date, so check the delivery estimate if it is a gift.",
-    affiliateUrl: "https://www.amazon.com/dp/B0B6RL7NQJ?tag=pilatescollective-20",
+    description: "The Theragun PRO Plus is the top of Therabody's range, and the one to give when price is no object. It combines deep-tissue percussive massage with heat and vibration therapy in one tool, so the same device warms up tight hips and shoulders before class and works on them afterwards. A cold therapy attachment is sold separately. Sold by Therabody on Amazon.",
+    affiliateUrl: "https://www.amazon.com/dp/B0CG2G7RQY?tag=pilatescollective-20",
   },
   {
     rank: "02",
     name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging",
-    price: "$68.79",
+    price: "$99.00",
     verdict: "Most Luxurious Leggings",
     description: "Ask a room of reformer regulars which leggings they reach for first and Beyond Yoga's Spacedye comes up again and again. The heathered space-dyed fabric is exceptionally soft, with enough stretch for full-range work on the carriage, and the 5-inch high waistband gives gentle, smoothing compression without digging in during roll-ups. They come in a wide, inclusive size range and a long list of colors, which makes them an easy gift to get right. Sold by Zappos on Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B07663TDHG?tag=pilatescollective-20",
@@ -60,7 +60,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Liforme Original Yoga Mat",
-    price: "$165",
+    price: "$140",
     verdict: "Best Luxury Mat",
     description: "Liforme is the mat that converts committed Manduka users. Its GripForMe eco-polyurethane top layer over rubber has exceptional grip even when your hands are damp, and the patented AlignForMe markings etched into the surface help you set up hands, feet and hips consistently, which is surprisingly useful for mat Pilates. At 4.2mm it balances cushioning with a stable feel, it's PVC-free, and it comes with Liforme's own carry bag. Sold by Liforme on Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B09X66N6GX?tag=pilatescollective-20",
@@ -92,17 +92,17 @@ const PRODUCTS = [
 ];
 
 const CRITERIA = [
-  { heading: "Her level of practice", body: "Luxury gear rewards practitioners who show up regularly. The Theragun Pro or Liforme mat make the most sense for someone training three or more times a week, not occasional practitioners." },
+  { heading: "Her level of practice", body: "Luxury gear rewards practitioners who show up regularly. The Theragun PRO Plus or Liforme mat make the most sense for someone training three or more times a week, not occasional practitioners." },
   { heading: "What she already owns", body: "Check before you gift. If she already has a Manduka PRO, gift the Liforme or the Theragun. If she already lives in one brand of leggings, the Beyond Yoga Spacedye or a Varley layer is a safe next-tier upgrade." },
-  { heading: "Category: clothing, recovery, or equipment?", body: "Beyond Yoga and Varley are the clothing picks. Theragun Pro and TriggerPoint GRID are recovery. Liforme and Manduka PRO are equipment. Each category serves a different practice need." },
-  { heading: "The durability test", body: "A genuine luxury pilates gift earns its price over years of daily use. Manduka PRO has a lifetime guarantee. The Theragun PRO is built for daily professional use. A Liforme mat lasts years with basic care." },
+  { heading: "Category: clothing, recovery, or equipment?", body: "Beyond Yoga and Varley are the clothing picks. Theragun PRO Plus and TriggerPoint GRID are recovery. Liforme and Manduka PRO are equipment. Each category serves a different practice need." },
+  { heading: "The durability test", body: "A genuine luxury pilates gift earns its price over years of daily use. Manduka PRO has a lifetime guarantee. The Theragun PRO Plus is built for daily professional use. A Liforme mat lasts years with basic care." },
 ];
 
 const FAQ = [
-  { q: "What is the best luxury pilates gift?", a: "The Theragun PRO ($529.99) is the most impactful luxury pilates gift: professional-grade percussive therapy that serious practitioners use daily for recovery. For a more accessible luxury gift, the Liforme mat ($165) or Beyond Yoga Spacedye leggings ($97) are gifts she'll use every week." },
-  { q: "What luxury pilates gifts are worth the money?", a: "Theragun PRO, Manduka PRO mat (lifetime guarantee), Liforme mat and TriggerPoint GRID 2.0 are all genuinely worth their premium price. The Manduka PRO in particular is among the best-value luxury gifts in pilates: it lasts for years and is guaranteed for life." },
-  { q: "Is the Theragun worth it for pilates practitioners?", a: "Yes: the Theragun Pro reaches muscle tissue that foam rollers and standard massage tools cannot. For practitioners training three or more times a week, it is the single most impactful recovery investment available. Its 16mm amplitude is deeper than most budget massage guns, which is what lets it work into the glutes, hip flexors and upper back." },
-  { q: "What is the most luxurious pilates mat?", a: "The Liforme Original ($165) is generally considered the highest-performing luxury mat: an eco-polyurethane and rubber mat with alignment markers built into the surface. The Manduka PRO ($144) is the professional standard and offers a lifetime guarantee that Liforme does not. Both are excellent; the choice depends on whether she values grip and alignment markers (Liforme) or lifetime durability (Manduka PRO)." },
+  { q: "What is the best luxury pilates gift?", a: "The Theragun PRO Plus ($519.99) is the most impactful luxury pilates gift: professional-grade percussive therapy that serious practitioners use daily for recovery. For a more accessible luxury gift, the Liforme mat ($140) or Beyond Yoga Spacedye leggings ($97) are gifts she'll use every week." },
+  { q: "What luxury pilates gifts are worth the money?", a: "Theragun PRO Plus, Manduka PRO mat (lifetime guarantee), Liforme mat and TriggerPoint GRID 2.0 are all genuinely worth their premium price. The Manduka PRO in particular is among the best-value luxury gifts in pilates: it lasts for years and is guaranteed for life." },
+  { q: "Is the Theragun worth it for pilates practitioners?", a: "Yes: the Theragun PRO Plus reaches muscle tissue that foam rollers and standard massage tools cannot. For practitioners training three or more times a week, it is the single most impactful recovery investment available. Its 16mm amplitude is deeper than most budget massage guns, which is what lets it work into the glutes, hip flexors and upper back." },
+  { q: "What is the most luxurious pilates mat?", a: "The Liforme Original ($140) is generally considered the highest-performing luxury mat: an eco-polyurethane and rubber mat with alignment markers built into the surface. The Manduka PRO ($144) is the professional standard and offers a lifetime guarantee that Liforme does not. Both are excellent; the choice depends on whether she values grip and alignment markers (Liforme) or lifetime durability (Manduka PRO)." },
 ];
 
 const RELATED = [
@@ -166,7 +166,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Luxury Pilates Gifts
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

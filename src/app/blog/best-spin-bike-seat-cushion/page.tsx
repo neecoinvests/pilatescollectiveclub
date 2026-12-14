@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Bikeroo Padded Replacement Saddle (Wide)",
-    price: "$19.99",
+    price: "$22.99",
     verdict: "Best overall: replace the saddle, do not cover it",
     description:
       "The most effective fix in this category is not a cushion at all. Stock spin bike saddles are narrow racing shapes chosen to look serious, and most riders' sit bones are wider than the saddle can support, so body weight lands on soft tissue instead of bone. A wider replacement saddle with a central relief channel moves the load back onto the sit bones where it belongs, which is what actually stops the pain. Bikeroo's wide model fits the standard rail clamp used by almost every indoor bike, so it is a ten-minute swap with one Allen key. The central cutout matters more than the padding depth: it relieves perineal pressure, which is the specific complaint most riders describe as numbness rather than soreness. Measure your sit bone width before buying: most bike shops will do it free, and it turns this from a guess into a fitting.",
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Zacro Gel Bike Seat Cushion Cover",
-    price: "$17.99",
+    price: "$14.90",
     verdict: "Best cover if you cannot change the saddle",
     description:
       "If the bike is shared, rented, or in a studio where swapping the saddle is not an option, a well-fitted gel cover is the right compromise. The two specifications that separate a usable cover from a frustrating one are the fixing and the thickness. A drawstring plus an underside strap keeps the cover from rotating, which is the standard failure mode: a cover that creeps sideways mid-class concentrates pressure worse than the bare saddle did. And keep the gel layer under about 15mm: thicker covers feel plush for five minutes, then you sink through and the pressure lands on soft tissue again while your effective saddle height drops. Fit the cover taut rather than loose, check it after your warm-up, and accept that it is a mitigation rather than a cure.",
@@ -162,7 +162,7 @@ export default function BestSpinBikeSeatCushionPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Spin Bike<br /><span style={{ color: "#a98a5f" }}>Seat Cushions (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

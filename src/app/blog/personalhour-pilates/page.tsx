@@ -55,10 +55,10 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "PersonalHour Luraush Reformer",
-    price: "$1,897",
+    price: "$1,690",
     verdict: "Aluminum-frame mid-tier with the fullest accessory bundle",
     description:
-      "The Luraush is PersonalHour's aluminum-frame option, sitting in the middle of the real Amazon range at $1,897 and currently in stock through PilatesUS. It runs on six springs, has an adjustable headrest, and its padded jumpboard is rated to a 400lb capacity: worth noting if that's a consideration for your household. It ships with the most complete accessory bundle in the lineup: box, foot extender, foot strap, shoulder rests, and loops included, which meaningfully changes the value calculation versus buying those separately.",
+      "The Luraush is PersonalHour's aluminum-frame option, sitting in the middle of the real Amazon range at $1,690 and currently in stock through PilatesUS. It runs on six springs, has an adjustable headrest, and its padded jumpboard is rated to a 400lb capacity: worth noting if that's a consideration for your household. It ships with the most complete accessory bundle in the lineup: box, foot extender, foot strap, shoulder rests, and loops included, which meaningfully changes the value calculation versus buying those separately.",
     affiliateUrl: "https://www.amazon.com/dp/B0FH7MXR1R?tag=pilatescollective-20",
     tag: "Fullest Accessory Bundle",
   },
@@ -136,7 +136,7 @@ const jsonLd = {
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Is PersonalHour a good reformer brand?", "acceptedAnswer": { "@type": "Answer", "text": "PersonalHour has built a reputation in the home reformer market for using solid wood in its frames rather than aluminum alone. We verified six genuine, currently-sold Amazon listings spanning $1,415.51 (Zous Pro) to $2,690 (Nano Elite Plus), all sold by PilatesUS, covering entry, mid-range, and luxury tiers." } },
-        { "@type": "Question", "name": "Which PersonalHour reformer should I buy?", "acceptedAnswer": { "@type": "Answer", "text": "For most home buyers, the Luraush ($1,897) or Janet 2.0 ($1,753.34) offer the best balance of price and accessories. Budget-conscious buyers should look at the Zous Pro ($1,415.51). Buyers who want the most rigid, studio-grade build should look at the Nano Elite Plus ($2,690), and those who want the brand's signature walnut-frame flagship should choose the Janet La Force Plus ($2,555)." } },
+        { "@type": "Question", "name": "Which PersonalHour reformer should I buy?", "acceptedAnswer": { "@type": "Answer", "text": "For most home buyers, the Luraush ($1,690) or Janet 2.0 ($1,753.34) offer the best balance of price and accessories. Budget-conscious buyers should look at the Zous Pro ($1,415.51). Buyers who want the most rigid, studio-grade build should look at the Nano Elite Plus ($2,690), and those who want the brand's signature walnut-frame flagship should choose the Janet La Force Plus ($2,555)." } },
         { "@type": "Question", "name": "Does PersonalHour make a foldable reformer?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Both the Janet 2.0 and the Zous Pro use a quick-fold mechanism, and the Janet La Force Plus is also foldable. Confirm exact folded dimensions on the current Amazon listing before buying if storage space is a constraint." } },
         { "@type": "Question", "name": "How does PersonalHour compare to Elina Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "PersonalHour has six confirmed, live Amazon listings across its range. We could not verify a live Amazon listing for any genuine Elina-branded reformer at the time of writing: Elina is sold direct or through dealers. If Amazon purchase with buyer protection matters to you, PersonalHour is the verified option between the two." } },
       ],
@@ -162,7 +162,7 @@ export default function PersonalHourPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               PersonalHour Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): Equipment Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -221,7 +221,7 @@ export default function PersonalHourPilatesPage() {
               <div className="space-y-6">
                 {[
                   { q: "Is PersonalHour a good reformer brand?", a: "PersonalHour has built a reputation in the home reformer market for its wood-forward construction. We verified six genuine, currently-sold Amazon listings spanning $1,415.51 to $2,690, all sold by PilatesUS, covering entry, mid-range, and luxury tiers." },
-                  { q: "Which PersonalHour reformer should I buy?", a: "For most home buyers, the Luraush ($1,897) or Janet 2.0 ($1,753.34) offer the best balance of price and accessories. Budget-conscious buyers should look at the Zous Pro ($1,415.51). Buyers who want the most rigid, studio-grade build should choose the Nano Elite Plus ($2,690), and those who want the brand's signature walnut-frame flagship should pick the Janet La Force Plus ($2,555)." },
+                  { q: "Which PersonalHour reformer should I buy?", a: "For most home buyers, the Luraush ($1,690) or Janet 2.0 ($1,753.34) offer the best balance of price and accessories. Budget-conscious buyers should look at the Zous Pro ($1,415.51). Buyers who want the most rigid, studio-grade build should choose the Nano Elite Plus ($2,690), and those who want the brand's signature walnut-frame flagship should pick the Janet La Force Plus ($2,555)." },
                   { q: "Does PersonalHour make a foldable reformer?", a: "Yes. The Janet 2.0 and Zous Pro both use a quick-fold mechanism, and the Janet La Force Plus also folds for storage. Confirm exact folded dimensions on the current Amazon listing before buying if storage space is tight." },
                   { q: "How does PersonalHour compare to Elina Pilates?", a: "PersonalHour has six confirmed, live Amazon listings across its range. We could not verify a live Amazon listing for any genuine Elina-branded reformer: Elina is sold direct or through dealers instead. If buying through Amazon matters to you, PersonalHour is the verified option between the two." },
                 ].map((item) => (

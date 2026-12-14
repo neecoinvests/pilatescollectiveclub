@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Best Pilates Ring (2026): 6 Real Options Compared",
-  description: "Six real Pilates rings sold on Amazon, compared by price: Gaiam ($19.06), ProBody ($22.95), URBNFit ($14.99), LIONSCOOL ($22.99), JKSHMYT ($9.99) and the Balanced Body Flex Ring Toner ($67.99).",
+  description: "Six real Pilates rings sold on Amazon, compared by price: Gaiam ($18.04), ProBody ($22.95), URBNFit ($17.05), LIONSCOOL ($21.99), JKSHMYT ($9.99) and the Balanced Body Flex Ring Toner ($67.99).",
   keywords: ["best pilates ring", "pilates magic circle 2026", "pilates ring review", "pilates ring resistance", "pilates ring exercises", "gaiam pilates ring", "probody pilates circle", "urbnfit pilates circle"],
   openGraph: {
     title: "Best Pilates Ring / Magic Circle (2026): 6 Real Options Compared",
@@ -37,17 +37,17 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "URBNFit Pilates Circle (12-inch)",
-    price: "$14.99",
+    price: "$17.05",
     verdict: "Best budget pick",
     description:
       "A true fiberglass-core ring at the lowest price point in this roundup. The 12-inch diameter suits upper body and smaller-frame lower body work particularly well, and the sweat-resistant dual-sided foam pads hold up to repeated sessions without breaking down quickly. Under a pound and packs flat, so it's an easy add to a gym bag or a small home setup.",
-    affiliateUrl: "https://www.amazon.com/dp/B07BJH8TLN?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B07GPL2PDT?tag=pilatescollective-20",
     tag: "Budget Pick",
   },
   {
     rank: "02",
     name: "Gaiam Pilates Ring Fitness Circle (15-inch)",
-    price: "$19.06",
+    price: "$18.04",
     verdict: "Best all-rounder",
     description:
       "Sold directly by Amazon.com, the Gaiam ring is the most widely stocked option in the category for a reason: padded, non-slip foam handles, a lightweight build, and a 15-inch diameter that gives a bit more room for inner-thigh, lateral hip, and full-arm sequences than the smaller options here. A sensible default if you just want one reliable ring.",
@@ -57,7 +57,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "ProBody Pilates Circle (14-inch)",
-    price: "$21.56",
+    price: "$23.95",
     verdict: "Best premium pick",
     description:
       "Sold by ProBody Pilates, this is the ring instructors reach for. A real continuous fiberglass core delivers roughly 30lb of squeezable resistance with a progressive, accommodating curve rather than a spring's stiffer feel: useful for building strength through a full range of motion. It's also a commonly recommended postpartum option, since the resistance is smooth and controllable rather than jumpy.",
@@ -67,7 +67,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "LIONSCOOL Pilates Ring Set (14-inch + Mini Ball + Bands)",
-    price: "$22.99",
+    price: "$21.99",
     verdict: "Best bundle for starting a full mat-prop kit",
     description:
       "A bundle format rather than a ring alone: a 14-inch fiberglass Pilates ring, a 9-inch mini stability ball, and a set of resistance bands, all in one purchase. Useful if you're building a home mat-prop kit from scratch and want the ring plus a couple of complementary small props without ordering three separate items.",
@@ -137,9 +137,9 @@ const jsonLd = {
   {
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "What is the best Pilates ring on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "The Gaiam Pilates Ring Fitness Circle (15-inch, $19.06) is the most versatile all-rounder. The JKSHMYT Fitness Circle ($9.99) is the cheapest genuine ring, the URBNFit Pilates Circle ($14.99) is a step-up budget option, the LIONSCOOL Ring Set ($22.99) bundles a ring with a mini ball and bands, and the ProBody Pilates Circle ($21.56) is the instructor-grade premium pick with a real fiberglass core and roughly 30lb of squeezable resistance." } },
+      { "@type": "Question", "name": "What is the best Pilates ring on Amazon?", "acceptedAnswer": { "@type": "Answer", "text": "The Gaiam Pilates Ring Fitness Circle (15-inch, $18.04) is the most versatile all-rounder. The JKSHMYT Fitness Circle ($9.99) is the cheapest genuine ring, the URBNFit Pilates Circle ($17.05) is a step-up budget option, the LIONSCOOL Ring Set ($21.99) bundles a ring with a mini ball and bands, and the ProBody Pilates Circle ($23.95) is the instructor-grade premium pick with a real fiberglass core and roughly 30lb of squeezable resistance." } },
       { "@type": "Question", "name": "What resistance level should I start with?", "acceptedAnswer": { "@type": "Answer", "text": "Medium resistance is appropriate for most beginners as a general rule. The common mistake is buying light resistance assuming it's 'for beginners'light rings are often too easy for lower body work to provide a training stimulus, though genuinely useful for rehabilitation contexts and upper body exercises where arm strength is the limiting factor. Check the resistance level on the specific listing before buying." } },
-      { "@type": "Question", "name": "Which of these five should I actually buy?", "acceptedAnswer": { "@type": "Answer", "text": "For budget: the JKSHMYT ($9.99) or URBNFit ($14.99). For most people: the Gaiam ($19.06) as a reliable all-rounder, or the LIONSCOOL bundle ($22.99) if you also want a mini ball and bands. For premium: the ProBody ($21.56), the instructor-grade pick with the most controllable resistance curve." } },
+      { "@type": "Question", "name": "Which of these five should I actually buy?", "acceptedAnswer": { "@type": "Answer", "text": "For budget: the JKSHMYT ($9.99) or URBNFit ($17.05). For most people: the Gaiam ($18.04) as a reliable all-rounder, or the LIONSCOOL bundle ($21.99) if you also want a mini ball and bands. For premium: the ProBody ($23.95), the instructor-grade pick with the most controllable resistance curve." } },
       { "@type": "Question", "name": "Can I do a full Pilates workout with just a ring?", "acceptedAnswer": { "@type": "Answer", "text": "A ring and a mat can form a substantial workout for experienced practitioners: the ring adds resistance to a large portion of the classical mat sequence, and several exercises (inner thigh work, arm series, lateral work) are more effective with one than without." } },
       { "@type": "Question", "name": "How do I store a Pilates ring?", "acceptedAnswer": { "@type": "Answer", "text": "Store flat in a cool, dry location. Avoid leaving it in compressed positions (e.g., under books or equipment) for extended periods: prolonged compression can deform the spring or fiberglass core over time. Wipe pads down after use with a mild disinfectant." } }
     ]
@@ -165,7 +165,7 @@ export default function BestPilatesRingPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Ring &amp; Magic Circle<br /><span style={{ color: "#a98a5f" }}>(2026): 6 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -242,9 +242,9 @@ export default function BestPilatesRingPage() {
               <h2 className="mb-8 r-d r-h2">Frequently asked questions</h2>
               <div className="space-y-6">
                 {[
-                  { q: "What is the best Pilates ring on Amazon?", a: "The Gaiam Pilates Ring Fitness Circle (15-inch, $19.06) is the most versatile all-rounder. The JKSHMYT Fitness Circle ($9.99) is the cheapest genuine ring, the URBNFit Pilates Circle ($14.99) is a step-up budget option, the LIONSCOOL Ring Set ($22.99) bundles a ring with a mini ball and bands, and the ProBody Pilates Circle ($21.56) is the instructor-grade premium pick with a real fiberglass core and roughly 30lb of squeezable resistance." },
+                  { q: "What is the best Pilates ring on Amazon?", a: "The Gaiam Pilates Ring Fitness Circle (15-inch, $18.04) is the most versatile all-rounder. The JKSHMYT Fitness Circle ($9.99) is the cheapest genuine ring, the URBNFit Pilates Circle ($17.05) is a step-up budget option, the LIONSCOOL Ring Set ($21.99) bundles a ring with a mini ball and bands, and the ProBody Pilates Circle ($23.95) is the instructor-grade premium pick with a real fiberglass core and roughly 30lb of squeezable resistance." },
                   { q: "What resistance level should I start with?", a: "Medium resistance is appropriate for most beginners as a general rule. The common mistake is buying light resistance assuming it's 'for beginners'light rings are often too easy for lower body work to provide a training stimulus, though genuinely useful for rehabilitation contexts and upper body exercises where arm strength is the limiting factor. Check the resistance level on the specific listing before buying." },
-                  { q: "Which of these five should I actually buy?", a: "For budget: the JKSHMYT ($9.99) or URBNFit ($14.99). For most people: the Gaiam ($19.06) as a reliable all-rounder, or the LIONSCOOL bundle ($22.99) if you also want a mini ball and bands. For premium: the ProBody ($21.56), the instructor-grade pick with the most controllable resistance curve." },
+                  { q: "Which of these five should I actually buy?", a: "For budget: the JKSHMYT ($9.99) or URBNFit ($17.05). For most people: the Gaiam ($18.04) as a reliable all-rounder, or the LIONSCOOL bundle ($21.99) if you also want a mini ball and bands. For premium: the ProBody ($23.95), the instructor-grade pick with the most controllable resistance curve." },
                   { q: "Can I do a full Pilates workout with just a ring?", a: "A ring and a mat can form a substantial workout for experienced practitioners: the ring adds resistance to a large portion of the classical mat sequence, and several exercises (inner thigh work, arm series, lateral work) are more effective with one than without." },
                   { q: "How do I store a Pilates ring?", a: "Store flat in a cool, dry location. Avoid leaving it in compressed positions (e.g., under books or equipment) for extended periods: prolonged compression can deform the spring or fiberglass core over time. Wipe pads down after use with a mild disinfectant." },
                 ].map((item) => (
@@ -261,7 +261,7 @@ export default function BestPilatesRingPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Starter Kit" excerpt="Everything a beginner needs, in the right order, at the right price." href="/blog/best-pilates-starter-kit" category="Beginners" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" />
                 <ArticleCard title="6 Core Principles of Pilates Explained" excerpt="Breath, concentration, control, centring, precision, flow: the method's foundations." href="/blog/6-core-principles-of-pilates-explained" category="Method" readTime="7 min read" date="May 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ball (2026): 6 Picks, Mini to Stability" excerpt="Six Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the Byrex…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ball (2026): 6 Picks, Mini to Stability" excerpt="Six Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
                 <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
                 <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>

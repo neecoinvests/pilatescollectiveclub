@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Yoga Mat Towel (Full Length)",
-    price: "$19.51",
+    price: "$16.95",
     verdict: "Best mid-price mat towel",
     description:
       "The Gaiam Full Length Yoga Mat Towel is the most widely available mid-price mat towel and the appropriate recommendation for practitioners who want reliable coverage and grip at a meaningfully lower price than the Manduka and Liforme options. The microfiber construction absorbs sweat adequately for standard temperature Pilates studios, though in heated or Lagree environments the towel saturates faster than the Manduka eQua. The corner pockets grip the mat to prevent bunching during session transitions: a practical feature the eQua and Liforme achieve through silicone grip dots rather than pockets. The 68x24 inch format provides full mat coverage. The Gaiam towel is machine washable and quick-drying. Available in a range of prints and solid colorways. For practitioners who attend one or two sessions per week in non-heated studios, the Gaiam towel is adequate for hygiene and light grip support at a price that does not require justification.",
@@ -171,7 +171,7 @@ export default function BestYogaMatTowelForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Yoga Mat Towel<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

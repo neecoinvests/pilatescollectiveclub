@@ -73,11 +73,11 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "AeroPilates 701 Premier Reformer",
-    price: "$550.99",
+    price: "$539.99",
     verdict: "Best mid-tier compact reformer",
     tag: "Editor's Pick",
     description:
-      "The 701 Premier is AeroPilates' mid-tier model, a real, live Amazon listing at $550.99, sitting between the 287 and the brand's higher-end Pro XP 557. Like the rest of the range it uses elastic cord resistance rather than coil springs. We could not independently verify a specific cord count, weight capacity, or exact repertoire coverage percentage for this model: treat any such figure quoted elsewhere as something to confirm on the current Amazon listing.",
+      "The 701 Premier is AeroPilates' mid-tier model, a real, live Amazon listing at $539.99, sitting between the 287 and the brand's higher-end Pro XP 557. Like the rest of the range it uses elastic cord resistance rather than coil springs. We could not independently verify a specific cord count, weight capacity, or exact repertoire coverage percentage for this model: treat any such figure quoted elsewhere as something to confirm on the current Amazon listing.",
     affiliateUrl: "https://www.amazon.com/dp/B07G5J3SKS?tag=pilatescollective-20",
     pros: ["Genuine, live Amazon listing", "Mid-tier step up from the 287", "Cord-based, consistent with the AeroPilates line"],
     cons: ["Cord-based, not spring resistance", "Requires assembly", "Specific spec sheet not independently verifiable"],
@@ -219,7 +219,7 @@ export default function BestMiniPilatesReformerPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Mini Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>(2026): Compact & Effective</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

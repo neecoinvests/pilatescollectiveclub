@@ -72,14 +72,17 @@ const GUIDE: DealsGuideProps = {
           "name": "Muezna Pilates Grip Socks (6 Pairs)",
           "badge": "Best value",
           "note": "Six pairs for the price of one premium pair.",
-          "price": "$7.99"
+          "price": "$7.19"
         },
         {
           "asin": "B072F6QR84",
           "name": "Tucketts Toeless Grip Socks",
           "badge": "Best toeless",
           "note": "Toeless grip socks with a dance-inspired look.",
-          "price": "$18.99"
+          "price": "$14.99",
+          "wasPrice": "$17.99",
+          "wasLabel": "List",
+          "pctOff": 17
         },
         {
           "asin": "B07QHNDHW3",
@@ -94,10 +97,10 @@ const GUIDE: DealsGuideProps = {
           "name": "CoolMate Men's Grip Socks (4 Pairs)",
           "badge": "Best for him",
           "note": "Four pairs of men's grip socks.",
-          "price": "$14.99",
+          "price": "$13.99",
           "wasPrice": "$17.99",
           "wasLabel": "List",
-          "pctOff": 17
+          "pctOff": 22
         }
       ]
     },
@@ -111,20 +114,17 @@ const GUIDE: DealsGuideProps = {
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Best mini ball",
           "note": "A soft 9-inch ball.",
-          "price": "$7.95",
+          "price": "$9.95",
           "wasPrice": "$13.95",
           "wasLabel": "List",
-          "pctOff": 43
+          "pctOff": 29
         },
         {
           "asin": "B01A58FHQ8",
           "name": "THERABAND Resistance Bands Set (Beginner Kit)",
           "badge": "Best bands",
           "note": "Three resistance levels in one set.",
-          "price": "$9.78",
-          "wasPrice": "$13.71",
-          "wasLabel": "List",
-          "pctOff": 29
+          "price": "$11.99"
         },
         {
           "asin": "B01GVS9EQK",
@@ -145,17 +145,14 @@ const GUIDE: DealsGuideProps = {
           "name": "PhysKcal Pilates Kit (Ring, Ball and Bands)",
           "badge": "Best mini kit",
           "note": "A 15 inch Pilates ring, a mini ball and five resistance bands in one box.",
-          "price": "$23.95"
+          "price": "$26.95"
         },
         {
           "asin": "B078KFF7ND",
           "name": "ProBody Pilates Circle (14\")",
           "badge": "Best ring",
           "note": "A 14 inch Pilates ring with a fiberglass core, about 30 lb of resistance and latex-free foam grips. Carry pouch included.",
-          "price": "$21.56",
-          "wasPrice": "$23.95",
-          "wasLabel": "List",
-          "pctOff": 10
+          "price": "$23.95"
         }
       ]
     },
@@ -169,7 +166,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Kitsch Large Claw Clips",
           "badge": "Best for long hair",
           "note": "Large claw clips that stay put during mat work.",
-          "price": "$11.99"
+          "price": "$8.99",
+          "wasPrice": "$11.99",
+          "wasLabel": "List",
+          "pctOff": 25
         },
         {
           "asin": "B001VROVEM",
@@ -190,10 +190,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Dr Teal's Relax & Relief Epsom Salt Soak",
           "badge": "Best treat",
           "note": "A eucalyptus and spearmint Epsom salt soak for after a hard class.",
-          "price": "$5.89",
+          "price": "$6.16",
           "wasPrice": "$6.99",
           "wasLabel": "List",
-          "pctOff": 16
+          "pctOff": 12
         },
         {
           "asin": "B0BZYCJK89",

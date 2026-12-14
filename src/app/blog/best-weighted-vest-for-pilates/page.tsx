@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "ZELUS Weighted Vest",
-    price: "$22.99",
+    price: "$27.98",
     verdict: "Best overall starting point",
     description:
       "ZELUS sells this vest across a run of weight options from 6lb up to 30lb, so you pick the load that matches where you actually are rather than being locked into whatever a single fixed-weight vest ships with. For most people starting load-bearing walks alongside Pilates, that means choosing something in the 6 to 12lb range and knowing there is room to size up to a heavier version later rather than replacing the whole vest. It has a reflective stripe, which is a small but genuinely useful detail if your walks happen at dawn, dusk, or through a winter that gets dark by five. At under $30 it is priced to actually try the category rather than commit to it, which is the right way to find out whether you will wear a vest consistently before spending more.",
@@ -74,12 +74,12 @@ const PRODUCTS = [
   },
   {
     rank: "05",
-    name: "RUNmax Run Fast Weighted Vest",
-    price: "$37.89",
+    name: "RUNmax Weighted Vest (40 lb, Adjustable)",
+    price: "$57.62",
     verdict: "Best expandable system for growing into heavier loads",
     description:
-      "RUNmax ships this vest at 20lb but built on an expandable system rated up to 140lb of total capacity, which is a genuinely different proposition from a fixed vest: you are buying the harness once and adding weight to it over months or years rather than replacing the whole vest when 20lb stops being enough. That makes it a sensible middle purchase for anyone who suspects they will want to progress past a beginner load but does not yet know how far. The honest caveat is the same one that applies to any heavier vest: 140lb of capacity does not mean you should load anywhere near that for Pilates-adjacent walking and standing work, and the useful range for most people stays well under a fraction of what the harness can technically hold.",
-    affiliateUrl: "https://www.amazon.com/dp/B01AJ12ML4?tag=pilatescollective-20",
+      "RUNmax sells this vest loaded to 40lb, with removable weights and a harness the listing rates for up to 140lb. That is a different proposition from a fixed vest: you buy the harness once and change the load over months or years. For Pilates-adjacent walking and standing work, take most of the weights out to begin with and add them back slowly. The listing describes a contoured fit with breathable mesh panels, adjustable straps for a 28 to 48 inch chest, and a 1000D nylon shell with individual weight pockets. The honest caveat is the same one that applies to any heavier vest: the capacity of the harness is not a target, and the useful range for most people stays far below it.",
+    affiliateUrl: "https://www.amazon.com/dp/B01AJ12MBY?tag=pilatescollective-20",
     tag: "Best Expandable System",
   },
 ];
@@ -152,7 +152,7 @@ export default function BestWeightedVestForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Weighted Vests<br /><span style={{ color: "#a98a5f" }}>for Pilates Practitioners</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -232,7 +232,7 @@ export default function BestWeightedVestForPilatesPage() {
                 <ArticleCard title="Best Pilates Ankle Weights (2026)" excerpt="Adjustable and fixed ankle weights for the side-lying and standing leg series." href="/blog/best-pilates-ankle-weights" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-pilates-ball-mat.png" />
                 <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
                 <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ball (2026): 6 Picks, Mini to Stability" excerpt="Six Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the Byrex…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ball (2026): 6 Picks, Mini to Stability" excerpt="Six Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
               </div>
             </div>
           </div>

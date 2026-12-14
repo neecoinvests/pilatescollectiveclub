@@ -56,7 +56,7 @@ const PRODUCTS = [
   {
     category: "Leggings",
     name: "Colorfulkoala Dreamlux No Front Seam Leggings (28\")",
-    price: "$32.00",
+    price: "$27.50",
     tag: "Best for Reformer",
     description:
       "Colorfulkoala is one of Amazon's best-known legging brands, and the Dreamlux line is its buttery-soft fabric. Per the listing, the no-front-seam design gives a smooth, chafe-free fit, the high-rise waistband has no seam, and LYCRA BLACK technology stops dark colors turning see-through when you bend and stretch, which matters in footwork and side-lying work. The listing recommends them for yoga, Pilates and light-impact workouts. The 28\" standard inseam is sized for heights of about 5'4\" to 5'8\".",
@@ -194,7 +194,7 @@ export default function WhatToWearToPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               What to Wear<br /><span style={{ color: "#a98a5f" }}>to Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

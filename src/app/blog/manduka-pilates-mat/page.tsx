@@ -57,7 +57,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Manduka PRO Lite Yoga Mat (4.7mm)",
-    price: "$100.52",
+    price: "$112.00",
     verdict: "Best Travel/Studio Bag Mat",
     description:
       "The PRO Lite is the answer to the PRO&apos;s weight problem. At 4.7mm and 4.6 lbs, it uses the same closed-cell PVC surface as the PRO but in a thinner, lighter construction that fits into most studio bags without issue. The cushioning reduction from 6mm to 4.7mm is minimal: most practitioners cannot distinguish the two surfaces in a mat class. The PRO Lite does not carry the lifetime guarantee of the full PRO, but the warranty is still among the best in the category. For practitioners who attend studio classes regularly and carry their mat on foot, the PRO Lite is the pragmatic choice.",
@@ -142,7 +142,7 @@ export default function MandukaMatPage() {
             <h1 className="mb-6 r-d r-h1">
               Manduka Pilates Mat (2026):<br /><span style={{ color: "#a98a5f" }}>PRO, eKO, and PRO Lite Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

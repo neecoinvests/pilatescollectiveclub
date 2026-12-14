@@ -6,8 +6,8 @@ export const XMAS_DATE = "Friday, December 25, 2026";
 
 // Date the prices on the Christmas pages were last
 // checked against live Amazon listings. Update it whenever prices are refreshed.
-export const SEASONAL_PRICES_CHECKED = "December 4, 2026";
-export const SEASONAL_PRICES_CHECKED_ISO = "2026-12-04";
+export const SEASONAL_PRICES_CHECKED = "December 14, 2026";
+export const SEASONAL_PRICES_CHECKED_ISO = "2026-12-14";
 
 // Cyber Monday pages were re-checked separately, once Amazon's Black Friday deals went live.
 export const CM_PRICES_CHECKED = "November 28, 2026";
@@ -32,7 +32,7 @@ export const CM_GUIDES: SeasonalGuide[] = [
 ];
 
 export const XMAS_GUIDES: SeasonalGuide[] = [
-  { href: "/blog/pilates-christmas-gifts-over-500", title: "Pilates Christmas Gifts Over $500", excerpt: "14 splurge gifts: reformers, the Lagree Micro, Normatec and Theragun.", imageUrl: "/pictures/stitch-luxury-studio-wide.png", group: "Christmas" },
+  { href: "/blog/pilates-christmas-gifts-over-500", title: "Pilates Christmas Gifts Over $500", excerpt: "13 splurge gifts: reformers, the Lagree Micro, Normatec and Theragun.", imageUrl: "/pictures/stitch-luxury-studio-wide.png", group: "Christmas" },
   { href: "/blog/home-pilates-studio-christmas-gift", title: "Home Pilates Studio Christmas Gift", excerpt: "Reformers with towers, a Cadillac, barrel and chair.", imageUrl: "/pictures/stitch-reformer-row-studio.png", group: "Christmas" },
   { href: "/blog/luxury-recovery-christmas-gifts-for-pilates", title: "Luxury Recovery Christmas Gifts", excerpt: "Compression boots, massage guns, a sauna blanket and Oura Ring 5.", imageUrl: "/pictures/stitch-studio-bench-towels.png", group: "Christmas" },
   { href: "/blog/best-home-workout-machine-christmas-gift", title: "Home Workout Machine Christmas Gifts", excerpt: "Reformer, Lagree Micro or indoor bike? Compared.", imageUrl: "/pictures/stitch-reformer-spring-detail.png", group: "Christmas" },

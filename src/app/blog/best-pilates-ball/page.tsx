@@ -13,7 +13,7 @@ import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Best Pilates Ball (2026): 6 Picks, Mini to Stability",
-  description: "Six Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the Byrex prop kit and the BOSU balance trainer.",
+  description: "Six Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit prop kit and the BOSU balance trainer.",
   openGraph: {
     title: "Best Pilates Ball (2026): 6 Picks, Mini to Stability",
     description: "Mini balls, a full-size stability ball, a starter prop bundle and a premium balance trainer: six Pilates balls ranked, with who each one suits.",
@@ -59,7 +59,7 @@ const PRODUCTS = [
     rank: "03",
     name: "ProBody Pilates Ball Small (9-inch)",
     type: "Mini Ball",
-    price: "$7.95",
+    price: "$9.95",
     tag: "Best Budget Mini Ball",
     description:
       "A 9-inch mini ball for under $10, sold by ProBody Pilates. It covers the same core uses as the pricier picks above (inner-thigh squeezes, ball-supported bridges and thoracic extension) at a third of the price. If you just want to try small-ball work at home before spending more, start here.",
@@ -77,19 +77,19 @@ const PRODUCTS = [
   },
   {
     rank: "05",
-    name: "Byrex Pilates Prop Kit",
+    name: "RitFit Pilates Kit",
     type: "Bundle",
-    price: "$24.99",
+    price: "$28.99",
     tag: "Best Starter Bundle",
     description:
-      "Rather than a ball on its own, the Byrex kit bundles a Pilates ring, a 10-inch mini ball, resistance bands and sliding discs for $24.99 (sold by ByrexLtd). That makes it the best value if you are building a home mat setup from scratch and want the main small props in one order. It does not include a large stability ball: pair it with the ProBody 65cm ball above if you want both.",
-    affiliateUrl: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20",
+      "Rather than a ball on its own, the RitFit kit bundles a foam-padded 14-inch Pilates ring, a Pilates ball, resistance bands, a yoga strap, a workout guide and a storage bag for $28.99 (sold by H&L Direct). That makes it the best value if you are building a home mat setup from scratch and want the main small props in one order. It does not include a large stability ball: pair it with the ProBody 65cm ball above if you want both.",
+    affiliateUrl: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20",
   },
   {
     rank: "06",
     name: "BOSU Balance Ball Trainer (26-inch)",
     type: "Balance Trainer",
-    price: "$139.99",
+    price: "$115.99",
     tag: "Premium Balance Upgrade",
     description:
       "To be clear up front: the BOSU is not a classical Pilates prop. It is a 26-inch half-dome balance trainer, sold here by Amazon.com, and it is widely used in Pilates-fusion classes and balance-focused workouts. If you already own a mini ball and want to add unstable-surface work (planks, bridges, squats and balance holds on the dome) it is the premium step up. If you are after a traditional Pilates ball, one of the picks above is the better buy.",
@@ -104,10 +104,10 @@ const EXERCISES = [
 ];
 
 const FAQS = [
-  { q: "What is the best Pilates ball?", a: "For most people, the Balanced Body Inflatable Workout Ball (12-inch, $30.00) is our top pick: it comes from an established studio-equipment brand and is sold on Amazon by the manufacturer. On a budget, the ProBody 9-inch mini ball ($7.95) does the same core jobs for much less." },
+  { q: "What is the best Pilates ball?", a: "For most people, the Balanced Body Inflatable Workout Ball (12-inch, $30.00) is our top pick: it comes from an established studio-equipment brand and is sold on Amazon by the manufacturer. On a budget, the ProBody 9-inch mini ball ($9.95) does the same core jobs for much less." },
   { q: "What is the difference between a mini Pilates ball and a stability ball?", a: "A mini Pilates ball (roughly 8–12 inches) is a prop for tactile feedback and precision cueing: squeezed between the knees, placed behind the back or under the upper spine. A stability ball (roughly 55–75cm) is used for seated balance, roll-outs, pikes and supported stretches. Our mini ball picks are the Balanced Body, Bala and ProBody 9-inch balls; our stability ball pick is the ProBody 65cm." },
   { q: "How inflated should a Pilates mini ball be?", a: "As a general rule, firm enough to maintain shape but soft enough to compress under pressure. Check the specific product's instructions, since inflation guidance varies by model." },
-  { q: "Does the Byrex Pilates Prop Kit include a large stability ball?", a: "No. It bundles a Pilates ring, a 10-inch mini ball, resistance bands and sliding discs for $24.99. If you also want a full-size stability ball, the ProBody 65cm ball ($19.95) is our pick." },
+  { q: "Does the RitFit Pilates Kit include a large stability ball?", a: "No. It bundles a 14-inch Pilates ring, a Pilates ball, resistance bands and a yoga strap for $28.99. If you also want a full-size stability ball, the ProBody 65cm ball ($19.95) is our pick." },
   { q: "Is a BOSU ball a Pilates ball?", a: "Not in the classical sense. The BOSU Balance Ball Trainer is a half-dome balance trainer rather than a traditional Pilates prop, but it is widely used in Pilates-fusion and balance classes. Treat it as an upgrade once you already have a mini ball, not a replacement for one." },
 ];
 
@@ -187,7 +187,7 @@ export default function BestPilatesBallPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Ball<br /><span style={{ color: "#a98a5f" }}>(2026): 6 Picks, Mini to Stability</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -236,7 +236,7 @@ export default function BestPilatesBallPage() {
                 </div>
               </div>
               <p className="text-base mt-4" style={{ color: "#6f6964" }}>
-                Most people start with a mini ball. If you want both, the ProBody 65cm stability ball is our full-size pick, and the Byrex kit adds a mini ball plus other small props in one order.
+                Most people start with a mini ball. If you want both, the ProBody 65cm stability ball is our full-size pick, and the RitFit kit adds a mini ball plus other small props in one order.
               </p>
             </div>
 

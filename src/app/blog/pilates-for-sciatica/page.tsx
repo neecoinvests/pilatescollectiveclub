@@ -68,7 +68,7 @@ const jsonLd = {
 
 const PRODUCTS = [
   { name: "Manduka PRO Pilates Mat", description: "6mm of dense cushioning matters more than usual here: supine spinal work and side-lying hip series are the backbone of sciatica programming, and a thin mat makes both uncomfortable enough that you stop early.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "Tune Up Fitness Therapy Balls (in Tote)", description: "The most effective tool for piriformis and deep gluteal release. Seated on the ball in a figure-four position reaches tissue a foam roller cannot. Use before hip mobility work, never directly on radiating nerve pain.", price: "$19.99", affiliateUrl: "https://www.amazon.com/dp/B00ERFBX9G?tag=pilatescollective-20" },
+  { name: "Tune Up Fitness Therapy Balls (in Tote)", description: "The most effective tool for piriformis and deep gluteal release. Seated on the ball in a figure-four position reaches tissue a foam roller cannot. Use before hip mobility work, never directly on radiating nerve pain.", price: "$16.99", affiliateUrl: "https://www.amazon.com/dp/B00ERFBX9G?tag=pilatescollective-20" },
   { name: "OPTP Stretch Out Strap", description: "Allows supine hamstring and nerve glide work with the pelvis stable and the lumbar spine neutral: far safer than seated forward folds, which load the discs in exactly the position that provokes sciatica.", price: "$15.95", affiliateUrl: "https://www.amazon.com/dp/B00065X222?tag=pilatescollective-20" },
   { name: "Fit Simplify Resistance Loop Bands", description: "Light resistance for the clam and side-lying abduction series that rebuilds gluteus medius strength: the muscle group that most reliably fails after a period of guarded, painful walking.", price: "$9.98", affiliateUrl: "https://www.amazon.com/dp/B01AVDVHTI?tag=pilatescollective-20" },
   { name: "OPTP Foam Roller (36-inch)", description: "Used lengthwise under the spine for gentle thoracic extension, which restores the mobility the lumbar spine is otherwise forced to provide. Avoid rolling directly over the lower back during an active flare.", price: "$62.99", affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20" },
@@ -95,7 +95,7 @@ export default function PilatesForSciaticaPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Sciatica:<br /><span style={{ color: "#a98a5f" }}>What Calms It, What Inflames It</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

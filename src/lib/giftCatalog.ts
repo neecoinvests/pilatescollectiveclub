@@ -5,8 +5,8 @@ import type { GuideItem } from "@/components/EquipmentGuide";
 // badge/body/pros/cons for their own context. Reformers and studio apparatus
 // live in reformerCatalog.ts.
 
-export const GIFTS_CHECKED = "December 4, 2026";
-export const GIFTS_CHECKED_ISO = "2026-12-04";
+export const GIFTS_CHECKED = "December 14, 2026";
+export const GIFTS_CHECKED_ISO = "2026-12-14";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -26,8 +26,8 @@ export const GIFTS = {
     body: "Normatec 3 with both the leg boots and the hip attachment, so it covers glutes and hips as well as legs. The better choice for anyone whose tightness sits in the hips and lower back.",
   },
   normatec3Full: {
-    id: "hyperice-normatec-3-full-body", name: "Hyperice Normatec 3 Full Body (Legs, Arms + Hips)", brand: "Hyperice", price: "$1,349.00", url: amz("B0BPTJF75D"),
-    availability: "in-stock", wasPrice: "$1,549.00", wasLabel: "List", pctOff: 13, soldBy: "Hyperice",
+    id: "hyperice-normatec-3-full-body", name: "Hyperice Normatec 3 Full Body (Legs, Arms + Hips)", brand: "Hyperice", price: "$1,299.00", url: amz("B0BPTJF75D"),
+    availability: "in-stock", wasPrice: "$1,549.00", wasLabel: "List", pctOff: 16, soldBy: "Hyperice",
     specs: ["Normatec 3 system with leg, arm and hip attachments", "Patented precision pulse technology", "Refreshed design with reduced weight", "App connectivity"],
     body: "The complete Normatec 3 kit, with attachments for legs, arms and hips. The ultimate recovery gift for someone who trains most days.",
   },
@@ -44,56 +44,56 @@ export const GIFTS = {
     body: "A cordless compression wrap for the hips and lower back, the areas that tighten most for Pilates and Lagree regulars.",
   },
   jetbootsPrime: {
-    id: "therabody-jetboots-prime", name: "Therabody JetBoots Prime", brand: "Therabody", price: "$439.99", url: amz("B0DGRPRYD9"),
-    availability: "back-order", wasPrice: "$549.99", wasLabel: "List", pctOff: 20, soldBy: "TheraGun",
+    id: "therabody-jetboots-prime", name: "Therabody JetBoots Prime", brand: "Therabody", price: "$449.99", url: amz("B0DGRPRYD9"),
+    availability: "back-order", wasPrice: "$549.99", wasLabel: "List", pctOff: 18, soldBy: "TheraGun",
     specs: ["Wireless compression boots that fold to fit in a backpack", "Built-in control panel for time and pressure", "TruGrade pressure tailored to leg size, 4 overlapping chambers", "3-hour battery; drawstring backpack included", "Regular size, 30–34\" inseam (other sizes on the listing)"],
     body: "Therabody's lighter, more affordable wireless boots. A good way into compression recovery without the cost of Normatec.",
   },
   jetbootsProPlus: {
-    id: "therabody-jetboots-pro-plus", name: "Therabody JetBoots PRO Plus", brand: "Therabody", price: "$919.99", url: amz("B0DGRT2YGH"),
-    availability: "in-stock", wasPrice: "$1,149.99", wasLabel: "List", pctOff: 20, soldBy: "TheraGun",
+    id: "therabody-jetboots-pro-plus", name: "Therabody JetBoots PRO Plus", brand: "Therabody", price: "$899.99", url: amz("B0DGRT2YGH"),
+    availability: "in-stock", wasPrice: "$1,149.99", wasLabel: "List", pctOff: 22, soldBy: "TheraGun",
     specs: ["Compression, vibration and light therapy in one set of boots", "Completely wireless", "8 built-in presets", "TruGrade and FastFlush technologies", "Regular size, 30–34\" inseam"],
     body: "Therabody's flagship boots add vibration and light therapy to wireless compression. A true luxury recovery gift.",
   },
   higherdose: {
     id: "higherdose-infrared-sauna-blanket", name: "HigherDOSE Infrared Sauna Blanket", brand: "HigherDOSE", price: "$699.00", url: amz("B09M8YQ4KB"),
-    availability: "back-order", soldBy: "FRONT ROW",
+    availability: "low-stock", soldBy: "FRONT ROW",
     specs: ["Portable infrared sauna blanket for home", "9 temperature levels with a handheld controller", "Low-EMF design", "Lined with amethyst, tourmaline, charcoal and clay, per the listing"],
     body: "A sauna session at home, no installation needed. The wellness gift that pairs naturally with a Pilates habit.",
   },
   theragunProPlus: {
-    id: "therabody-theragun-pro-plus", name: "Therabody Theragun PRO Plus", brand: "Therabody", price: "$549.99", url: amz("B0CG2G7RQY"),
-    availability: "in-stock", wasPrice: "$649.99", wasLabel: "List", pctOff: 15, soldBy: "TheraGun",
+    id: "therabody-theragun-pro-plus", name: "Therabody Theragun PRO Plus", brand: "Therabody", price: "$519.99", url: amz("B0CG2G7RQY"),
+    availability: "in-stock", wasPrice: "$649.99", wasLabel: "List", pctOff: 20, soldBy: "TheraGun",
     specs: ["Deep-tissue percussive massage gun", "Combines massage with vibration and heat therapy", "Cold therapy attachment sold separately", "Therabody's top-of-the-range model"],
     body: "Therabody's most advanced massage gun, adding heat and vibration to deep-tissue percussion. The one to buy if price is no object.",
   },
   theragunPro: {
     id: "therabody-theragun-pro", name: "Therabody Theragun PRO (5th Gen)", brand: "Therabody", price: "$529.99", url: amz("B0B6RL7NQJ"),
-    availability: "low-stock", soldBy: "TheraGun",
+    availability: "unavailable", soldBy: "TheraGun",
     specs: ["Professional-grade deep-tissue massage gun", "6 attachments", "Built-in routines: Sleep, Warm Up, Post Workout Recovery and Theragun Break", "Patented triangle handle; Bluetooth app"],
     body: "The classic professional Theragun, with six attachments and built-in routines for warm-up and recovery.",
   },
   theragunPrimePlus: {
-    id: "therabody-theragun-prime-plus", name: "Therabody Theragun Prime Plus (Heated)", brand: "Therabody", price: "$349.99", url: amz("B0DD1YS393"),
-    availability: "in-stock", wasPrice: "$429.99", wasLabel: "List", pctOff: 19, soldBy: "TheraGun",
+    id: "therabody-theragun-prime-plus", name: "Therabody Theragun Prime Plus (Heated)", brand: "Therabody", price: "$319.99", url: amz("B0DD1YS393"),
+    availability: "in-stock", wasPrice: "$429.99", wasLabel: "List", pctOff: 26, soldBy: "TheraGun",
     specs: ["Heated massage gun with 3 heat levels", "5 speeds", "4 attachments", "Works with Theragun Plus attachments such as Cold Plus and Vibration Plus"],
     body: "A heated massage gun at a lower price than the PRO models. Heat makes it especially good for tight hips and lower back.",
   },
   thermBack: {
-    id: "therabody-thermback-led", name: "Therabody ThermBack LED", brand: "Therabody", price: "$259.99", url: amz("B0DV7LY2QW"),
-    availability: "in-stock", wasPrice: "$329.99", wasLabel: "List", pctOff: 21, soldBy: "TheraGun",
+    id: "therabody-thermback-led", name: "Therabody ThermBack LED", brand: "Therabody", price: "$249.99", url: amz("B0DV7LY2QW"),
+    availability: "in-stock", wasPrice: "$329.99", wasLabel: "List", pctOff: 24, soldBy: "TheraGun",
     specs: ["Lower-back wrap combining heat, far infrared, LED light and vibration", "3 heat levels and adjustable vibration", "Built-in control panel"],
     body: "A heated, vibrating wrap for the lower back. A thoughtful gift for anyone who sits all day and trains in the evening.",
   },
   smartGoggles: {
-    id: "therabody-smartgoggles", name: "Therabody SmartGoggles (2nd Gen)", brand: "Therabody", price: "$159.99", url: amz("B0DD1K3HD6"),
-    availability: "in-stock", wasPrice: "$219.99", wasLabel: "List", pctOff: 27, soldBy: "TheraGun",
+    id: "therabody-smartgoggles", name: "Therabody SmartGoggles (2nd Gen)", brand: "Therabody", price: "$169.99", url: amz("B0DD1K3HD6"),
+    availability: "in-stock", wasPrice: "$219.99", wasLabel: "List", pctOff: 23, soldBy: "TheraGun",
     specs: ["Heat, compression and vibration for the eyes, forehead and temples", "SmartRelax mode uses a heart-rate sensor", "3 preset treatments", "100% blackout design"],
     body: "A heated eye and temple massager for winding down. An indulgent gift that complements a recovery set.",
   },
   oura5: {
-    id: "oura-ring-5", name: "Oura Ring 5", brand: "OURA", price: "$299.00", url: amz("B0GRJVBPH3"),
-    availability: "in-stock", wasPrice: "$399.00", wasLabel: "List", pctOff: 25, soldBy: "Amazon.com",
+    id: "oura-ring-5", name: "Oura Ring 5", brand: "OURA", price: "$399.00", url: amz("B0GRJVBPH3"),
+    availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Smart ring that tracks 50+ health metrics, including sleep, activity and stress", "40% smaller than the previous generation, per the listing", "All-titanium design", "Uses its own sizing: use the Oura Ring 5 sizing kit", "First month of membership included, then $5.99/month"],
     body: "A discreet tracker for sleep, activity and recovery. The link opens the silver size 9; choose the size on the listing after using the sizing kit.",
   },
@@ -128,38 +128,38 @@ export const GIFTS = {
     body: "Cables that add upper-body pulling work to the Micro.",
   },
   echelon: {
-    id: "echelon-smart-connect", name: "Echelon Smart Connect Fitness Bike", brand: "Echelon", price: "$1,199.99", url: amz("B07XGN9G8W"),
-    availability: "in-stock", soldBy: "Echelon Fitness Marketplace",
+    id: "echelon-smart-connect", name: "Echelon Smart Connect Fitness Bike", brand: "Echelon", price: "$999.99", url: amz("B07XGN9G8W"),
+    availability: "in-stock", wasPrice: "$1,199.99", wasLabel: "List", pctOff: 17, soldBy: "Echelon Fitness Marketplace",
     specs: ["22\" HD touchscreen that rotates 180° for off-bike workouts", "32 levels of motorized resistance", "Dual-sided pedals with SPD clips and toe cages", "30-day Echelon membership trial included"],
     body: "A connected indoor bike with a big rotating screen, for anyone who likes to mix Pilates with cardio classes at home.",
   },
   schwinnIC4: {
-    id: "schwinn-ic4", name: "Schwinn IC4 Indoor Cycling Bike", brand: "Schwinn", price: "$799.00", url: amz("B07WZXSDKW"),
+    id: "schwinn-ic4", name: "Schwinn IC4 Indoor Cycling Bike", brand: "Schwinn", price: "$799.99", url: amz("B07WZXSDKW"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Works with apps such as Peloton and Zwift (separate subscriptions)", "2-month JRNY mobile-only membership trial", "Sold and shipped by Amazon.com"],
     body: "A well-regarded indoor bike that works with the apps people already use, at a lower price than screen-equipped bikes.",
   },
   paetaWoodFold: {
-    id: "paeta-wooden-foldable-reformer", name: "PAETA Wooden Foldable Reformer with Sitting Box", brand: "PAETA", price: "$699.99", url: amz("B0D7M7JNFV"),
+    id: "paeta-wooden-foldable-reformer", name: "PAETA Wooden Foldable Reformer with Sitting Box", brand: "PAETA", price: "$699.98", url: amz("B0D7M7JNFV"),
     availability: "in-stock", wasPrice: "$899.99", wasLabel: "List", pctOff: 22, soldBy: "PAETA US",
     specs: ["Solid oak frame supporting up to 500 lb, per the listing", "Foldable", "Platform, carriage, adjustable headrest and shoulder pads included", "Sitting box included"],
     body: "A wooden, foldable home reformer with a sitting box, at the gateway price for a real reformer gift.",
   },
   appleWatch12: {
     id: "apple-watch-series-12", name: "Apple Watch Series 12 (GPS, 42mm)", brand: "Apple", price: "$329.00", url: amz("B0HJ9ZXCSD"),
-    availability: "in-stock", wasPrice: "$399.00", wasLabel: "List", pctOff: 18, soldBy: "Amazon.com",
+    availability: "low-stock", wasPrice: "$399.00", wasLabel: "List", pctOff: 18, soldBy: "Amazon.com",
     specs: ["Measures HRV as often as every five minutes, per the listing", "Overnight health metrics in the Vitals app", "Readiness score for the day", "Heart Rate Zones and workout metrics"],
     body: "Apple's main smartwatch: health, sleep and workout tracking that suits someone who mixes Pilates with walking, running or strength work. The link opens the 42mm Light Gold; other sizes and colors are on the listing.",
   },
   appleWatchUltra4: {
     id: "apple-watch-ultra-4", name: "Apple Watch Ultra 4 (GPS + Cellular, 49mm)", brand: "Apple", price: "$774.00", url: amz("B0HJB6C34Y"),
-    availability: "in-stock", soldBy: "Amazon.com",
+    availability: "back-order", soldBy: "Amazon.com",
     specs: ["Black titanium case, 49mm", "GPS + Cellular", "Up to 45 hours of battery in Max Extended mode, per the listing", "HRV, Vitals and readiness tracking"],
     body: "Apple's toughest, longest-lasting watch, with cellular built in. The luxury pick for someone who trains every day.",
   },
   appleWatchSE3: {
-    id: "apple-watch-se-3", name: "Apple Watch SE 3 (GPS, 40mm)", brand: "Apple", price: "$199.00", url: amz("B0HJ9ZNRKT"),
-    availability: "in-stock", wasPrice: "$249.00", wasLabel: "List", pctOff: 20, soldBy: "Amazon.com",
+    id: "apple-watch-se-3", name: "Apple Watch SE 3 (GPS, 40mm)", brand: "Apple", price: "$179.00", url: amz("B0HJ9ZNRKT"),
+    availability: "in-stock", wasPrice: "$249.00", wasLabel: "List", pctOff: 28, soldBy: "Amazon.com",
     specs: ["Temperature sensing with Vitals and Cycle Tracking apps", "Workout and step tracking", "Fall and crash detection", "18-hour battery; charges up to twice as fast as SE 2"],
     body: "The most affordable current Apple Watch, with the essentials for tracking workouts and sleep.",
   },
@@ -176,8 +176,8 @@ export const GIFTS = {
     body: "Garmin's premium running and triathlon watch, for the Pilates lover who also trains for races.",
   },
   galaxyWatch8: {
-    id: "samsung-galaxy-watch-8", name: "Samsung Galaxy Watch 8 (44mm)", brand: "Samsung", price: "$296.67", url: amz("B0F7PZNZQD"),
-    availability: "in-stock", wasPrice: "$329.99", wasLabel: "List", pctOff: 10, soldBy: "Amazon.com",
+    id: "samsung-galaxy-watch-8", name: "Samsung Galaxy Watch 8 (44mm)", brand: "Samsung", price: "$259.00", url: amz("B0F7PZNZQD"),
+    availability: "in-stock", wasPrice: "$329.99", wasLabel: "List", pctOff: 22, soldBy: "Amazon.com",
     specs: ["Advanced sleep coaching", "Running Coach with real-time feedback", "Rotating bezel and Quick Button", "Lighter, thinner design than before, per the listing"],
     body: "The best smartwatch for Android phone users, with sleep coaching and an energy score.",
   },
@@ -188,14 +188,14 @@ export const GIFTS = {
     body: "A screenless band that tracks sleep, strain and recovery. The price covers a full year of membership with the device included.",
   },
   whoopLife: {
-    id: "whoop-life", name: "WHOOP MG with 12-Month WHOOP Life Membership", brand: "WHOOP", price: "$359.00", url: amz("B0DY2PB7RB"),
-    availability: "in-stock", soldBy: "WHOOP AUTHORIZED",
+    id: "whoop-life", name: "WHOOP MG with 12-Month WHOOP Life Membership", brand: "WHOOP", price: "$305.00", url: amz("B0DY2PB7RB"),
+    availability: "in-stock", wasPrice: "$359.00", wasLabel: "List", pctOff: 15, soldBy: "WHOOP AUTHORIZED",
     specs: ["Price is a 12-month WHOOP Life membership; the WHOOP MG device is included", "On-demand ECG to check for signs of AFib, per the listing", "WHOOP AI coaching across 140+ metrics", "HSA/FSA eligible, per the listing"],
     body: "WHOOP's top tier, adding ECG and heart health features to sleep and recovery tracking.",
   },
   airpodsPro3: {
-    id: "apple-airpods-pro-3", name: "Apple AirPods Pro 3", brand: "Apple", price: "$199.00", url: amz("B0FQFB8FMG"),
-    availability: "in-stock", wasPrice: "$249.00", wasLabel: "List", pctOff: 20, soldBy: "Amazon.com",
+    id: "apple-airpods-pro-3", name: "Apple AirPods Pro 3", brand: "Apple", price: "$149.00", url: amz("B0FQFB8FMG"),
+    availability: "in-stock", wasPrice: "$249.00", wasLabel: "List", pctOff: 40, soldBy: "Amazon.com",
     specs: ["Active noise cancellation, up to 2x more than AirPods Pro 2, per the listing", "Built-in heart rate sensing for 50 workout types", "Live Translation with Apple Intelligence"],
     body: "Apple's best earbuds, now with heart rate sensing for workouts.",
   },
@@ -225,7 +225,7 @@ export const GIFTS = {
   },
   taviGloves: {
     id: "tavi-half-finger-gloves", name: "TAVI Half Finger Grip Gloves", brand: "TAVI", price: "$31.99", url: amz("B09GPVMF86"),
-    availability: "low-stock", soldBy: "The Active Footwear Store",
+    availability: "in-stock", soldBy: "The Active Footwear Store",
     specs: ["Half-finger design with full palm coverage", "Extra grip and blister protection", "For Pilates, barre, yoga and weights"],
     body: "Grippy half-finger gloves that many Lagree regulars wear for planks on the carriage and platform.",
   },
@@ -236,8 +236,8 @@ export const GIFTS = {
     body: "Stylish grip socks from a studio favorite brand, the finishing touch for a Lagree gift.",
   },
   lagreeHoodie: {
-    id: "i-love-lagree-hoodie", name: "I Love Lagree Pullover Hoodie", brand: "Dreadful Scrawl", price: "$28.79", url: amz("B0CY821PTP"),
-    availability: "in-stock", wasPrice: "$31.99", wasLabel: "List", pctOff: 10, soldBy: "Amazon.com",
+    id: "i-love-lagree-hoodie", name: "I Love Lagree Pullover Hoodie", brand: "Dreadful Scrawl", price: "$31.99", url: amz("B0CY821PTP"),
+    availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Classic fit pullover hoodie", "Pouch pocket and double-lined hood", "'I love Lagree' design"],
     body: "A fun fan hoodie to wrap with the machine. It is fan merchandise, not official Lagree Fitness apparel.",
   },

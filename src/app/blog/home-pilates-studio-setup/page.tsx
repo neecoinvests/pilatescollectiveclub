@@ -191,8 +191,8 @@ const QUICK_PICKS = [
   { name: "Merrithew At Home SPX Reformer Package", price: "$3,349.00", url: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20", note: "Merrithew's home package, sold by Amazon.com" },
   { name: "AeroPilates 287 Reformer", price: "$356.99", url: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20", note: "The established-brand budget reformer" },
   { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20", note: "Textured roller for release work" },
-  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.49", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for the mat corner" },
-  { name: "Byrex Pilates Prop Kit (Ring, Ball, Bands & Sliders)", price: "$24.99", url: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20", note: "Small props in one kit" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.54", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for the mat corner" },
+  { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", price: "$28.99", url: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20", note: "Small props in one kit" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: How to Set Up a Home Pilates Studio (2026): Complete Guide", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -735,19 +735,19 @@ export default function HomePilatesStudioSetupPage() {
                       <p style={{ fontSize: "15px", color: "#3a3530", lineHeight: 1.6, marginBottom: "12px" }}>A Gaiam Premium 6mm mat: marketed as a yoga mat, but a firm, non-slip 6mm mat works well for daily Pilates practice.</p>
                     </div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                      <span style={{ fontSize: "15px", fontWeight: 600, color: "#0a0a0a" }}>$28.49</span>
+                      <span style={{ fontSize: "15px", fontWeight: 600, color: "#0a0a0a" }}>$28.54</span>
                       <span style={{ fontSize: "12.5px", fontWeight: 600, color: "#c5a882" }}>Shop →</span>
                     </div>
                   </div>
                 </a>
-                <a href="https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20" target="_blank" rel="noopener noreferrer sponsored" style={{ textDecoration: "none" }}>
+                <a href="https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20" target="_blank" rel="noopener noreferrer sponsored" style={{ textDecoration: "none" }}>
                   <div style={{ backgroundColor: "#ede9e3", borderRadius: "12px", padding: "20px", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
                     <div>
                       <h3 className="r-hx" style={{ fontSize: "15px", color: "#0a0a0a", marginBottom: "8px" }}>Ring, Ball &amp; Bands Kit</h3>
-                      <p style={{ fontSize: "15px", color: "#3a3530", lineHeight: 1.6, marginBottom: "12px" }}>We could not verify a standalone magic circle as a specific live Amazon listing. This Byrex prop kit bundles a ring, ball, and bands: versatile props that add resistance to dozens of mat exercises.</p>
+                      <p style={{ fontSize: "15px", color: "#3a3530", lineHeight: 1.6, marginBottom: "12px" }}>We could not verify a standalone magic circle as a specific live Amazon listing. This RitFit kit bundles a padded 14-inch ring, a ball, resistance bands and a strap: versatile props that add resistance to dozens of mat exercises.</p>
                     </div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                      <span style={{ fontSize: "15px", fontWeight: 600, color: "#0a0a0a" }}>$19.99</span>
+                      <span style={{ fontSize: "15px", fontWeight: 600, color: "#0a0a0a" }}>$28.99</span>
                       <span style={{ fontSize: "12.5px", fontWeight: 600, color: "#c5a882" }}>Shop →</span>
                     </div>
                   </div>

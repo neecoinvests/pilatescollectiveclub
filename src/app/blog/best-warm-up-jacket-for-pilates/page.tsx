@@ -35,11 +35,11 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Lululemon Define Jacket",
-    price: "$188.00",
+    price: "$198.00",
     verdict: "Best fitted studio jacket",
     description:
       "The Lululemon Define Jacket has been the standard fitted studio layer for a decade, and its persistence in the market is earned by a specific combination of properties that Pilates requires: the four-way stretch Luon fabric moves with the body through every arm reach, spinal extension, and lateral exercise without bunching or resisting, the fitted silhouette allows visibility of the thoracic spine and shoulder alignment that Pilates instruction depends on, and the thumbholes keep sleeves in position during the hand placements of mat warm-up sequences. The Define Jacket can be worn through early reformer warm-up exercises and removed mid-session without disruption. The Luon construction is warmer than the Alo Accolade nylon, making it the better choice for cold morning studio sessions and unheated spaces, but it breathes less effectively once intensity rises. Machine washable; maintains shape through consistent studio use. Available in an extensive colorway range each season.",
-    affiliateUrl: "https://www.amazon.com/dp/B0CMYVDPQ6?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0FH5WJJ4F?tag=pilatescollective-20",
     tag: "Best Fitted Stretch Layer",
   },
   {
@@ -161,7 +161,7 @@ export default function BestWarmUpJacketForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Warm-Up Jacket<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

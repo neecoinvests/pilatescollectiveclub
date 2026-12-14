@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Lifepro Lumicure Red Light Therapy Torch",
-    price: "$99.99",
+    price: "$74.99",
     verdict: "Best overall handheld red light device",
     description:
       "The Lifepro Lumicure is a handheld red light therapy wand built by a recognized wellness brand, making it the most straightforward recommendation for Pilates practitioners moving from panel research to an actual purchase. Its wand format is genuinely practical for Pilates-specific recovery targets (hip flexors, lower back, shoulders, and quads) since you can hold it directly against the muscle group that's sore after a reformer session rather than positioning yourself in front of a stationary panel. It's compact enough to keep in a gym bag or nightstand drawer, and the price sits in a sensible middle ground between the budget wands and the clinical-grade options on this list. For most practitioners wanting a reliable everyday recovery tool, this is the pick to start with.",
@@ -152,7 +152,7 @@ export default function BestRedLightTherapyDeviceForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Red Light Therapy<br /><span style={{ color: "#a98a5f" }}>Device for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

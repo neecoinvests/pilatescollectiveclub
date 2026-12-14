@@ -76,7 +76,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Tucketts Toeless Grip Socks (Allegro)",
-    price: "$18.99",
+    price: "$14.99",
     verdict: "Best toeless",
     description:
       "Toeless grip socks leave the toes bare while keeping a grip sole under the ball and heel of the foot. The appeal for Lagree is twofold: your toes can make direct contact with the carriage or platform, and a toeless sock runs a little cooler in a hot, sweaty class. Some people simply cannot stand fabric between their toes, and this is the style for them. Two honest caveats. First, check your studio's policy: most accept toeless socks, but some ask for full coverage for hygiene. Second, bare toes are less protected if you catch a foot on a platform edge or handle during transitions. If your studio allows them, Tucketts is a well-known toeless option.",
@@ -85,21 +85,21 @@ const PRODUCTS = [
   },
   {
     rank: "06",
-    name: "Ozaiic Pilates Grip Socks (Cotton, Full Cushion Sole)",
-    price: "$13.99",
+    name: "Ozaiic Cushion Grip Pilates Socks (Cotton)",
+    price: "$17.99",
     verdict: "Best cushioned cotton sock",
     description:
-      "Ozaiic's grip socks are combed cotton with a fully cushioned sole and a ballet-inspired strap across the top, per the listing, sold by Ozaiic. The cushioning is the reason to pick them for Lagree: kneeling and long holds on the carriage are kinder on the feet with a padded sole, and cotton is comfortable against the skin through a long, hot class. The listing describes grip across the bottom of the sock; as with any pair, check the sole photos to confirm it reaches under the ball of the foot. One size fits women's shoe sizes US 5.5 to 11, so larger feet should look at the men's pairs below.",
-    affiliateUrl: "https://www.amazon.com/dp/B07CQM36X3?tag=pilatescollective-20",
+      "Ozaiic's cushioned grip socks are combed cotton and elastic with mesh venting, per the listing, sold by Ozaiic. The cushioning is the reason to pick them for Lagree: kneeling and long holds on the carriage are kinder on the feet with a padded sole, and cotton is comfortable against the skin through a long, hot class. Silicone grip dots cover the sole. The socks are unisex and each size is sold as its own listing, so check the size before you order.",
+    affiliateUrl: "https://www.amazon.com/dp/B07KYBXP3B?tag=pilatescollective-20",
     tag: "Best Cushioned",
   },
   {
     rank: "07",
     name: "Muezna Pilates Grip Socks (6 Pairs)",
-    price: "$7.99",
+    price: "$7.19",
     verdict: "Best multi-pack on a budget",
     description:
-      "Six pairs for $7.99 solves the real Lagree sock problem, which is volume rather than prestige. If you take three or four classes a week, you need a rotation, every pair comes off damp, and buying that many branded pairs is an expensive way to stay ahead of your laundry. A budget multi-pack like this is ideal for a first month of classes, for keeping a spare pair in your car or bag, or as the everyday pairs that let your premium socks last longer. Set your expectations accordingly: at this price, do not expect the same finish or longevity as toesox or TAVI. Look at the sole photos and choose a pattern with grip reaching under the ball of the foot, which is where your weight lands in planks and lunges.",
+      "Six pairs for $7.19 solves the real Lagree sock problem, which is volume rather than prestige. If you take three or four classes a week, you need a rotation, every pair comes off damp, and buying that many branded pairs is an expensive way to stay ahead of your laundry. A budget multi-pack like this is ideal for a first month of classes, for keeping a spare pair in your car or bag, or as the everyday pairs that let your premium socks last longer. Set your expectations accordingly: at this price, do not expect the same finish or longevity as toesox or TAVI. Look at the sole photos and choose a pattern with grip reaching under the ball of the foot, which is where your weight lands in planks and lunges.",
     affiliateUrl: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20",
     tag: "Best Multi-Pack",
   },
@@ -116,30 +116,30 @@ const PRODUCTS = [
   {
     rank: "09",
     name: "CoolMate Men's Grip Socks (4 Pairs)",
-    price: "$14.99",
+    price: "$13.99",
     verdict: "Best men's multi-pack",
     description:
-      "The men's equivalent of the budget multi-pack: four pairs of men's grip socks for $14.99. If you are a regular in class, this is the cheaper way to build a rotation, with the Muezna men's pair above as an alternative if you only want one or two. The same logic applies as with every multi-pack (volume first, longevity second) so treat these as your everyday pairs. Before you buy, compare the size chart with your foot length rather than relying on a shoe-size conversion, and check that the grip print on the sole reaches the forefoot.",
+      "The men's equivalent of the budget multi-pack: four pairs of men's grip socks for $13.99. If you are a regular in class, this is the cheaper way to build a rotation, with the Muezna men's pair above as an alternative if you only want one or two. The same logic applies as with every multi-pack (volume first, longevity second) so treat these as your everyday pairs. Before you buy, compare the size chart with your foot length rather than relying on a shoe-size conversion, and check that the grip print on the sole reaches the forefoot.",
     affiliateUrl: "https://www.amazon.com/dp/B0F626LL9W?tag=pilatescollective-20",
     tag: "Men's Multi-Pack",
   },
   {
     rank: "10",
     name: "Gaiam Grippy Studio Yoga Socks",
-    price: "$9.99",
+    price: "$8.96",
     verdict: "Best open-toe budget option",
     description:
-      "If you have a trial class booked tomorrow and want to avoid paying studio-reception prices, Gaiam is the cheap, widely available fallback. It is a yoga sock first, not a Lagree-specific design, and the open-toe style has the same pros and cons as the Tucketts pair above: cooler and more toe contact, less coverage. At $9.99 (sold by Amazon.com at the time we checked) it is a reasonable way to find out whether you enjoy Lagree before you spend more. If you keep going, upgrade to a pair you choose deliberately for the sole pattern and fit.",
+      "If you have a trial class booked tomorrow and want to avoid paying studio-reception prices, Gaiam is the cheap, widely available fallback. It is a yoga sock first, not a Lagree-specific design, and the open-toe style has the same pros and cons as the Tucketts pair above: cooler and more toe contact, less coverage. At $8.96 (sold by Amazon.com at the time we checked) it is a reasonable way to find out whether you enjoy Lagree before you spend more. If you keep going, upgrade to a pair you choose deliberately for the sole pattern and fit.",
     affiliateUrl: "https://www.amazon.com/dp/B079VX3FBG?tag=pilatescollective-20",
     tag: "Budget Open-Toe",
   },
   {
     rank: "11",
     name: "Gaiam Grippy Crew Socks",
-    price: "$9.99",
+    price: "$8.49",
     verdict: "Best budget crew sock",
     description:
-      "A closed-toe crew sock from Gaiam with silicone grips on the sole, at $9.99 a pair. The listing gives the fabric as 47% polyester and 43% cotton, and the fit as one size for US women's 5 to 10 and men's 4 to 9. A crew cut covers the ankle, which some people prefer against reformer straps and a cold studio floor. Sold by Ecom Fitness LLC.",
+      "A closed-toe crew sock from Gaiam with silicone grips on the sole, at $8.49 a pair. The listing gives the fabric as 47% polyester and 43% cotton, and the fit as one size for US women's 5 to 10 and men's 4 to 9. A crew cut covers the ankle, which some people prefer against reformer straps and a cold studio floor. Sold by Ecom Fitness LLC.",
     affiliateUrl: "https://www.amazon.com/dp/B0F9LP2M5V?tag=pilatescollective-20",
     tag: "Best Budget Crew",
   },
@@ -220,7 +220,7 @@ export default function BestLagreeGripSocksPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Socks<br /><span style={{ color: "#a98a5f" }}>The Best Grip Socks for Lagree (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

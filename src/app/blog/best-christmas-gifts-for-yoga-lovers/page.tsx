@@ -57,7 +57,7 @@ const GUIDE: EquipmentGuideProps = {
         ["Gaiam Premium Print Yoga Mat, 6 mm", "$29.74", "6 mm", "Cushioning and prints"],
         ["Gaiam Dry-Grip Yoga Mat", "$34.96", "See listing", "Grip when damp"],
         ["Manduka PRO Yoga Mat, 6 mm", "$144.00", "6 mm", "Lifetime guarantee"],
-        ["Liforme Classic Yoga Mat", "$165.00", "4.2 mm", "Alignment markings"],
+        ["Liforme Classic Yoga Mat", "$140.00", "4.2 mm", "Alignment markings"],
       ],
       note: `Amazon prices checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.`,
     },

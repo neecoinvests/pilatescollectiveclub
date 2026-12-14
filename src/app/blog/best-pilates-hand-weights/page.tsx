@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "ProsourceFit Weighted Toning Exercise Ball (2lb)",
-    price: "$11.99",
+    price: "$12.99",
     verdict: "Best starting weight",
     description:
       "The lightest of the three, and the right starting point for most people new to loaded arm work. It's sand-filled rather than a solid dumbbell, so the weight sits in your palm with an ergonomic shape that puts less strain on the wrist and finger joints than a bar-style dumbbell: a real difference during the high-repetition arm series where a gripped handle tends to fatigue the forearm before the shoulder. Sold by Amazon.com.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "ProsourceFit Weighted Toning Exercise Ball (5lb)",
-    price: "$11.99",
+    price: "$12.99",
     verdict: "For advanced standing series and full-body toning work",
     description:
       "The heaviest in the same ProsourceFit line, built for advanced standing arm series or full-body toning circuits rather than classical low-load mat work. It's easy to overshoot with this weight in seated Pilates arm sequences (the shoulders and neck tend to compensate once the load exceeds what slow, controlled reps can manage) so this is best reserved for practitioners who already know their form holds under load. Sold by Amazon.com.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Yes4All Weighted Toning Ball (Diamond Knurl)",
-    price: "$11.49",
+    price: "$10.34",
     verdict: "Best wide-range line for instability training",
     description:
       "Sold by Amazon.com, this line comes in several weights (the link opens the 2lb ball), more options than the ProsourceFit set covers in one product family. It's a PVC shell with an iron-sand fill, which shifts slightly as you move it: a real plus for instability and balance drills where a rigid dumbbell feels too static, on top of the standard Pilates toning uses.",
@@ -125,10 +125,10 @@ const jsonLd = {
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "What's the best hand weight sold on Amazon for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "The ProsourceFit Weighted Toning Exercise Ball is a live, currently-sold Amazon listing available in 2lb, 3lb, and 5lb versions, from $11.99 to $11.99. The Yes4All Weighted Toning Ball ($11.49) spans a wider 2-10lb range, and the Philosophy Gym Toning Ball ($14.99, 3lb) is a durable pick for toss-and-catch drills. All are sand or PVC-filled and ergonomically shaped, which puts less strain on the wrist than a bar-style dumbbell during high-repetition arm work." } },
+        { "@type": "Question", "name": "What's the best hand weight sold on Amazon for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "The ProsourceFit Weighted Toning Exercise Ball is a live, currently-sold Amazon listing available in 2lb, 3lb, and 5lb versions, from $11.99 to $11.99. The Yes4All Weighted Toning Ball ($10.34) spans a wider 2-10lb range, and the Philosophy Gym Toning Ball ($14.99, 3lb) is a durable pick for toss-and-catch drills. All are sand or PVC-filled and ergonomically shaped, which puts less strain on the wrist than a bar-style dumbbell during high-repetition arm work." } },
         { "@type": "Question", "name": "What weight dumbbells should I use for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "In general, light loads, commonly cited as one to three pounds, cover most of the Pilates arm repertoire, since the arm series is high-repetition endurance work performed with long levers and little momentum. The ProsourceFit 2lb or 3lb, the Philosophy Gym 3lb, or the low end of the Yes4All range covers that well; the ProsourceFit 5lb or the upper end of the Yes4All range suits advanced standing series or full-body toning work." } },
         { "@type": "Question", "name": "Do I need hand weights for Pilates at all?", "acceptedAnswer": { "@type": "Answer", "text": "No. The classical mat repertoire works without them, and beginners are often better off learning the movements unweighted before adding load. Once form is solid, a light toning ball like the ProsourceFit 2lb or Philosophy Gym 2lb adds resistance without changing the character of the exercise." } },
-        { "@type": "Question", "name": "Which of these five should I actually buy?", "acceptedAnswer": { "@type": "Answer", "text": "For most people starting out: the ProsourceFit 2lb ($11.99). For a wider range in one purchase: the Yes4All ($11.49, 2-10lb). For durability against tossing and catching: the Philosophy Gym 2lb ($13.99). For advanced standing series work: the ProsourceFit 5lb ($11.99)." } },
+        { "@type": "Question", "name": "Which of these five should I actually buy?", "acceptedAnswer": { "@type": "Answer", "text": "For most people starting out: the ProsourceFit 2lb ($11.99). For a wider range in one purchase: the Yes4All ($10.34, 2-10lb). For durability against tossing and catching: the Philosophy Gym 2lb ($13.99). For advanced standing series work: the ProsourceFit 5lb ($11.99)." } },
       ],
     },
   ],
@@ -152,11 +152,11 @@ export default function BestPilatesHandWeightsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Hand Weights<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              A prior version of this article named brands (a neoprene dumbbell set, a vinyl-coated rack, adjustable wrist weights) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that five real toning ball options are in stock and ready to buy today: the ProsourceFit Weighted Toning Exercise Ball line in 2lb, 3lb, and 5lb versions ($11.99 to $11.99), the Yes4All Weighted Toning Ball spanning a 2-10lb range ($11.49), and the Philosophy Gym Toning Ball ($14.99, 3lb). They&apos;re a genuinely good fit for Pilates arm work: sand or PVC-filled and ergonomically shaped, so they put less strain on the wrist and finger joints than a bar-style dumbbell during high-repetition sets.
+              A prior version of this article named brands (a neoprene dumbbell set, a vinyl-coated rack, adjustable wrist weights) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that five real toning ball options are in stock and ready to buy today: the ProsourceFit Weighted Toning Exercise Ball line in 2lb, 3lb, and 5lb versions ($11.99 to $11.99), the Yes4All Weighted Toning Ball spanning a 2-10lb range ($10.34), and the Philosophy Gym Toning Ball ($14.99, 3lb). They&apos;re a genuinely good fit for Pilates arm work: sand or PVC-filled and ergonomically shaped, so they put less strain on the wrist and finger joints than a bar-style dumbbell during high-repetition sets.
             </p>
           </div>
         </section>
@@ -232,10 +232,10 @@ export default function BestPilatesHandWeightsPage() {
               <h2 className="mb-8 r-d r-h2">Frequently asked questions</h2>
               <div className="space-y-6">
                 {[
-                  { q: "What's the best hand weight sold on Amazon for Pilates?", a: "The ProsourceFit Weighted Toning Exercise Ball is a live, currently-sold Amazon listing available in 2lb, 3lb, and 5lb versions, from $11.99 to $11.99. The Yes4All Weighted Toning Ball ($11.49) spans a wider 2-10lb range, and the Philosophy Gym Toning Ball ($14.99, 3lb) is a durable pick for toss-and-catch drills. All are sand or PVC-filled and ergonomically shaped, which puts less strain on the wrist than a bar-style dumbbell during high-repetition arm work." },
+                  { q: "What's the best hand weight sold on Amazon for Pilates?", a: "The ProsourceFit Weighted Toning Exercise Ball is a live, currently-sold Amazon listing available in 2lb, 3lb, and 5lb versions, from $11.99 to $11.99. The Yes4All Weighted Toning Ball ($10.34) spans a wider 2-10lb range, and the Philosophy Gym Toning Ball ($14.99, 3lb) is a durable pick for toss-and-catch drills. All are sand or PVC-filled and ergonomically shaped, which puts less strain on the wrist than a bar-style dumbbell during high-repetition arm work." },
                   { q: "What weight dumbbells should I use for Pilates?", a: "In general, light loads, commonly cited as one to three pounds, cover most of the Pilates arm repertoire, since the arm series is high-repetition endurance work performed with long levers and little momentum. The ProsourceFit 2lb or 3lb, the Philosophy Gym 3lb, or the low end of the Yes4All range covers that well; the ProsourceFit 5lb or the upper end of the Yes4All range suits advanced standing series or full-body toning work." },
                   { q: "Do I need hand weights for Pilates at all?", a: "No. The classical mat repertoire works without them, and beginners are often better off learning the movements unweighted before adding load. Once form is solid, a light toning ball like the ProsourceFit 2lb or Philosophy Gym 2lb adds resistance without changing the character of the exercise." },
-                  { q: "Which of these five should I actually buy?", a: "For most people starting out: the ProsourceFit 2lb ($11.99). For a wider range in one purchase: the Yes4All ($11.49, 2-10lb). For durability against tossing and catching: the Philosophy Gym 2lb ($13.99). For advanced standing series work: the ProsourceFit 5lb ($11.99)." },
+                  { q: "Which of these five should I actually buy?", a: "For most people starting out: the ProsourceFit 2lb ($11.99). For a wider range in one purchase: the Yes4All ($10.34, 2-10lb). For durability against tossing and catching: the Philosophy Gym 2lb ($13.99). For advanced standing series work: the ProsourceFit 5lb ($11.99)." },
                 ].map((item) => (
                   <div key={item.q} className="rounded-2xl p-6" style={{ backgroundColor: "#ede9e3" }}>
                     <p className="text-base mb-2 r-hx" style={{ color: "#0a0a0a" }}>{item.q}</p>
@@ -252,7 +252,7 @@ export default function BestPilatesHandWeightsPage() {
                 <ArticleCard title="Best Pilates Ring (2026)" excerpt="Magic circles: the honest situation, and the closest real bundle option." href="/blog/best-pilates-ring" category="Equipment" readTime="8 min read" date="May 2026" imageUrl="/pictures/stitch-magic-circle-hand.png" />
                 <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
                 <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ball (2026): 6 Picks, Mini to Stability" excerpt="Six Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the Byrex…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ball (2026): 6 Picks, Mini to Stability" excerpt="Six Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
               </div>
             </div>
           </div>

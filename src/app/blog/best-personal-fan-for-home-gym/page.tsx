@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Dreo Smart Tower Fan",
-    price: "$129.98",
+    price: "$116.92",
     verdict: "Best overall home gym fan",
     description:
       "The Dreo Smart Tower Fan consistently tops independent home gym fan tests for its combination of strong airflow, low noise, and app-controlled scheduling: a useful feature for practitioners who want the fan running before they begin a session without manually adjusting it at the start of each workout. The 90-degree oscillation covers a wide zone that suits both a spin bike facing one direction and a Megaformer or mat area beside it. At its highest setting, airflow is strong enough to noticeably cool a 300-400 square foot exercise room. The noise at maximum speed is measurably lower than comparable-airflow tower fans from other brands. WiFi and voice assistant (Alexa/Google) control are built in at no additional subscription cost.",
@@ -64,12 +64,12 @@ const PRODUCTS = [
   },
   {
     rank: "04",
-    name: "Honeywell HT-900 TurboForce Fan (2-Pack)",
-    price: "$72.67",
+    name: "Honeywell HT-900 TurboForce Fan (4-Pack)",
+    price: "$77.16",
     verdict: "Best budget directional fan",
     description:
-      "The Honeywell HT-900 is a compact, powerful directional fan that clips or stands and can be positioned to blow directly at the face and chest: the most targeted cooling approach for spin bike riders who want a stream of air at a fixed position during stationary cycling. The three-speed motor produces strong airflow for its size, and the wide-angle pivot allows adjustment from floor placement up to handlebar height without a stand. At under $20, it's the lowest-risk trial of whether desk-position fan cooling improves your spin sessions before investing in a floor fan or tower unit.",
-    affiliateUrl: "https://www.amazon.com/dp/B07Z5GBRMT?tag=pilatescollective-20",
+      "The Honeywell HT-900 is a compact, powerful directional fan that clips or stands and can be positioned to blow directly at the face and chest: the most targeted cooling approach for spin bike riders who want a stream of air at a fixed position during stationary cycling. The three-speed motor produces strong airflow for its size, and the wide-angle pivot allows adjustment from floor placement up to handlebar height without a stand. This listing is a 4-pack sold by Amazon.com, at under $20 a fan, so you can place one at the bike, one at the reformer and keep the rest around the house. It is a low-risk way to find out whether desk-position fan cooling improves your sessions before investing in a floor fan or tower unit.",
+    affiliateUrl: "https://www.amazon.com/dp/B0BQRR7KLH?tag=pilatescollective-20",
     tag: "Best Budget Pick",
   },
   {
@@ -161,7 +161,7 @@ export default function BestPersonalFanPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Personal Fan<br /><span style={{ color: "#a98a5f" }}>for Home Gym (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

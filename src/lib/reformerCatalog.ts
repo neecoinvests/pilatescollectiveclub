@@ -4,8 +4,8 @@ import type { GuideItem } from "@/components/EquipmentGuide";
 // checked 2026-10-12). Specs are taken from each listing. Pages spread an
 // entry and override badge/body/pros/cons for their own context.
 
-export const PRICES_CHECKED = "December 4, 2026";
-export const PRICES_CHECKED_ISO = "2026-12-04";
+export const PRICES_CHECKED = "December 14, 2026";
+export const PRICES_CHECKED_ISO = "2026-12-14";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -20,13 +20,13 @@ export const CATALOG = {
   },
   metroIQ: {
     id: "balanced-body-metro-iq", name: "Balanced Body Metro IQ Reformer (Wheelbarrow Wheels)", brand: "Balanced Body", price: "$2,330.00", url: amz("B09HNCMTZL"),
-    availability: "made-to-order", wasPrice: "$2,524.00", wasLabel: "List", pctOff: 8, soldBy: "Balanced Body",
+    availability: "made-to-order", wasPrice: "$2,524.00", wasLabel: "Was", pctOff: 8, soldBy: "Balanced Body",
     specs: ["Patented telescoping frame: 98\" in use, 62\" for storage", "8-wheel carriage system", "5 Balanced Body Signature Springs", "4-position footbar with 9\" of adjustment", "3-position headrest; 5.5\" non-slip standing platform", "85 lb"],
     body: "Balanced Body's answer to small homes. The patented telescoping frame shortens from 98 inches to 62 inches so the machine slides under a bed, yet it keeps the brand's five Signature Springs and an 8-wheel carriage.",
   },
   janetLaForce: {
     id: "personalhour-janet-la-force-plus", name: "PersonalHour Janet La Force Plus Foldable Reformer", brand: "PersonalHour", price: "$2,555.00", url: amz("B0GNDHZXZK"),
-    availability: "low-stock", soldBy: "PilatesUS",
+    availability: "in-stock", soldBy: "PilatesUS",
     specs: ["Solid walnut frame", "Folds upright on wheels for storage", "6 adjustable springs", "Jumpboard, box, foot strap and loops included", "Tower-compatible frame", "92\" L × 23.5\" W × 12\" H; 120 lb"],
     body: "A walnut-framed folding reformer that arrives with a jumpboard and box, folds upright on wheels, and can take a tower later. It is the most complete out-of-the-box package in this price band.",
   },
@@ -43,8 +43,8 @@ export const CATALOG = {
     body: "PersonalHour's entry wood reformer: a hand-finished wooden frame, PU wheels for a quiet ride, and an adjustable footbar, at roughly half the price of the brand's flagship machines.",
   },
   delavinTower: {
-    id: "delavin-wood-reformer-tower", name: "DELAVIN Solid Wood Reformer with Tower", brand: "DELAVIN", price: "$1,179.99", url: amz("B0D2ZT4Z5H"),
-    availability: "low-stock", wasPrice: "$1,377.49", wasLabel: "List", pctOff: 14, soldBy: "Neohome",
+    id: "delavin-wood-reformer-tower", name: "DELAVIN Solid Wood Reformer with Tower", brand: "DELAVIN", price: "$1,149.99", url: amz("B0D2ZT4Z5H"),
+    availability: "low-stock", wasPrice: "$1,249.99", wasLabel: "List", pctOff: 8, soldBy: "Neohome",
     specs: ["One-piece solid wood frame, about 90% pre-assembled", "Stainless steel tower", "7-level adjustable footbar", "5-position pulley tower; push-through and roll-down bars", "Max user weight 440 lb", "90.5\" L × 29.1\" W × 76.4\" H; 287 lb"],
     body: "A reformer and tower in one, with a solid wood frame and a stainless steel tower. It arrives mostly assembled, so you attach the tower and start. A newer brand than the established names, so check warranty terms.",
   },

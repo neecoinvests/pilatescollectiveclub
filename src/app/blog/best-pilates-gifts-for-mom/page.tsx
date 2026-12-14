@@ -68,9 +68,9 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Theraband Professional Resistance Band Set",
-    price: "$19.80",
+    price: "$19.90",
     verdict: "Most Useful Under-$30 Gift",
-    description: "Theraband is the clinical standard: the brand used in hospital physiotherapy and prescribed by sports medicine physicians. The professional set includes six color-coded resistance levels, pre-cut to exercise length, covering everything from gentle warm-up to serious conditioning. For a practitioner building a home practice or doing supplementary work between studio sessions, this set becomes a daily tool. At $19.80 it is the highest-value pilates gift per dollar on this list: practical, durable, and genuinely useful every week.",
+    description: "Theraband is the clinical standard: the brand used in hospital physiotherapy and prescribed by sports medicine physicians. The professional set includes six color-coded resistance levels, pre-cut to exercise length, covering everything from gentle warm-up to serious conditioning. For a practitioner building a home practice or doing supplementary work between studio sessions, this set becomes a daily tool. At $19.90 it is the highest-value pilates gift per dollar on this list: practical, durable, and genuinely useful every week.",
     affiliateUrl: "https://www.amazon.com/dp/B07RF9FYM6?tag=pilatescollective-20",
   },
   {
@@ -189,7 +189,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Gifts for Mom
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

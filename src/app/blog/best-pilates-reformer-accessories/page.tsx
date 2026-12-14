@@ -37,7 +37,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Eccentfit Pilates Grip Pads (4-Pack)",
-    price: "$6.49",
+    price: "$7.49",
     verdict: "Best low-cost upgrade for immediate impact",
     description:
       "Grip pads are one of the most useful low-cost reformer accessories. They add grip on the carriage platform and help the feet and hands stay secure during standing work, kneeling exercises, and any movement where grip on the carriage matters. This Eccentfit 4-pack is a real, currently-sold listing: check the pad dimensions against your carriage width before ordering, since fit is not universal across brands. For home reformer owners especially, this is a near-essential, inexpensive addition.",
@@ -172,7 +172,7 @@ export default function BestReformerAccessoriesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>Accessories (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

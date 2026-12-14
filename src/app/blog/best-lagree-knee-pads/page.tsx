@@ -90,7 +90,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "HASSLICKIT Yoga Knee Pad Cushion (24 x 9.8 x 0.8 in)",
-    price: "$12.99",
+    price: "$14.99",
     verdict: "Best long pad for two knees at once",
     description:
       "The HASSLICKIT pad is long and narrow: the listing gives 24 x 9.8 x 0.8 inches, which means both knees fit on it at once in tabletop, or one knee and the opposite foot in a kneeling lunge without the pad ending under your shin. At 0.8 inch it is a little thinner than the Impulse, which keeps kneeling alignment closer to normal while still taking the hard edge off a floor. It is the cheapest pick here and the easiest way to find out whether padding fixes your kneeling discomfort at all before spending more. The same rule applies: this is a floor cushion for home work, not something to lay on a studio carriage.",
@@ -180,7 +180,7 @@ export default function BestLagreeKneePadsPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Knee Pads<br /><span style={{ color: "#a98a5f" }}>Best Picks for the Carriage (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

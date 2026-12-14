@@ -47,11 +47,11 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Lululemon Define Jacket",
-    price: "$188.00",
+    price: "$198.00",
     verdict: "Best Lululemon piece for between-class wear",
     description:
       "The Define Jacket solves the transition problem elegantly: from reformer class to the street without a full outfit change. The fitted silhouette is appropriate over a tank and leggings without looking like a sports jacket. The fabric is substantial enough for cool weather but breathable enough to wear immediately post-class without overheating. The full zip and clean exterior design means it works over Pilates studio wear in contexts where activewear alone reads as underdressed. For practitioners who go directly to work, lunch, or other commitments after a morning class, the Define is the piece that makes this transition practical.",
-    affiliateUrl: "https://www.amazon.com/dp/B0CMYVDPQ6?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0FH5WJJ4F?tag=pilatescollective-20",
     tag: "Studio to Street",
   },
   {
@@ -142,7 +142,7 @@ export default function LululemonPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Lululemon for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>Best Pieces for Studio &amp; Reformer</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -36,7 +36,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Smartwatches · Smart rings · Trackers · Earbuds",
   intro: [
     "Pilates lovers tend to care about the whole picture: sleep, recovery, stress and how training fits around the rest of life. That makes a good wearable one of the most useful gifts you can give them, and one of the few they will wear every day.",
-    "Below are 13 fitness tech gifts from Apple, Garmin, Samsung, Oura, WHOOP, Beats and Bose, from $159.99 to $774, with the price we checked on Amazon today and specs from each listing.",
+    "Below are 13 fitness tech gifts from Apple, Garmin, Samsung, Oura, WHOOP, Beats and Bose, from $169.99 to $774, with the price we checked on Amazon today and specs from each listing.",
   ],
   quickPicks: [
     { label: "Best for iPhone users", itemId: "apple-watch-series-12" },
@@ -53,14 +53,14 @@ const GUIDE: EquipmentGuideProps = {
       columns: ["Wearable", "Price", "Form", "Battery (per listing)", "Membership"],
       rows: [
         ["Apple Watch SE 3", "$199.00", "Watch", "18 hours", "Not required"],
-        ["Samsung Galaxy Watch 8", "$296.67", "Watch", "See listing", "Not required"],
+        ["Samsung Galaxy Watch 8", "$259.00", "Watch", "See listing", "Not required"],
         ["Apple Watch Series 12", "$329.00", "Watch", "See listing", "Not required"],
         ["Garmin Venu 4", "$449.99", "Watch", "Up to 10 days", "Not required"],
         ["Garmin Forerunner 970", "$649.99", "Watch", "Up to 15 days", "Not required"],
         ["Apple Watch Ultra 4", "$774.00", "Watch", "Up to 45 hours (Max Extended)", "Not required"],
-        ["Oura Ring 5", "$299.00", "Ring", "See listing", "$5.99/month after first month"],
+        ["Oura Ring 5", "$399.00", "Ring", "See listing", "$5.99/month after first month"],
         ["WHOOP 5.0 (One)", "$199.00", "Band", "14+ days", "12 months included in price"],
-        ["WHOOP MG (Life)", "$359.00", "Band", "See listing", "12 months included in price"],
+        ["WHOOP MG (Life)", "$305.00", "Band", "See listing", "12 months included in price"],
       ],
       note: `Amazon prices checked on ${GIFTS_CHECKED}. Apple Watch features work best with an iPhone; Galaxy Watch with an Android phone.`,
     },
@@ -105,14 +105,14 @@ const GUIDE: EquipmentGuideProps = {
   ],
   faqs: [
     { q: "What is the best fitness tracker for Pilates?", a: "For iPhone users, the Apple Watch Series 12; for long battery life, the Garmin Venu 4 (up to 10 days). If they would rather not wear a watch to class, the Oura Ring 5 or a WHOOP band tracks sleep and recovery without a screen." },
-    { q: "Oura or WHOOP?", a: "Oura Ring 5 ($399) is a ring with a monthly membership after the first month. WHOOP's price is a 12-month membership with the device included: $199 for WHOOP One or $359 for WHOOP Life with ECG." },
+    { q: "Oura or WHOOP?", a: "Oura Ring 5 ($399) is a ring with a monthly membership after the first month. WHOOP's price is a 12-month membership with the device included: $199 for WHOOP One or $305 for WHOOP Life with ECG." },
     { q: "Can you wear a smartwatch to reformer Pilates?", a: "Many people do. Some prefer a ring or band so nothing catches on straps or the carriage; ask the studio if they have a policy." },
     { q: "What are the best earbuds for working out?", a: "Beats Powerbeats Pro 2 ($249) have earhooks that stay put. AirPods Pro 3 ($199) add heart rate sensing; Bose QuietComfort Ultra Earbuds 2nd Gen ($229.00) lead on noise canceling." },
     { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${GIFTS_CHECKED}. Prices change often, so check the listing before you buy.` },
   ],
   related: [
     { title: "Luxury Recovery Christmas Gifts", excerpt: "Normatec, JetBoots, Theragun and more.", href: "/blog/luxury-recovery-christmas-gifts-for-pilates", imageUrl: "/pictures/stitch-studio-bench-towels.png", category: "Gifts", readTime: "11 min read" },
-    { title: "Pilates Christmas Gifts Over $500", excerpt: "14 splurge gifts.", href: "/blog/pilates-christmas-gifts-over-500", imageUrl: "/pictures/stitch-luxury-studio-wide.png", category: "Gifts", readTime: "12 min read" },
+    { title: "Pilates Christmas Gifts Over $500", excerpt: "13 splurge gifts.", href: "/blog/pilates-christmas-gifts-over-500", imageUrl: "/pictures/stitch-luxury-studio-wide.png", category: "Gifts", readTime: "12 min read" },
     { title: "Best Heart Rate Monitor for Pilates and Spin", excerpt: "Chest straps and arm bands compared.", href: "/blog/best-heart-rate-monitor-for-pilates-and-spin", imageUrl: "/pictures/stitch-studio-modern-row.png", category: "Equipment", readTime: "9 min read" },
     { title: "Pilates Christmas Gifts for Her", excerpt: "18 ideas she'll use.", href: "/blog/best-pilates-christmas-gifts-for-her", imageUrl: "/pictures/stitch-retail-activewear.png", category: "Gifts", readTime: "9 min read" },
   ],

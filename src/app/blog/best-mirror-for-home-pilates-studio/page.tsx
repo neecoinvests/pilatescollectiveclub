@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Honyee Frameless Home Gym Mirror (3 x 48 x 24 in)",
-    price: "$129.99",
+    price: "$135.99",
     verdict: "Best for a true studio mirror wall",
     description:
       "If you want the look and function of a commercial studio, a multi-panel frameless kit is what actually delivers it. Panels typically come in 48-by-72-inch sheets designed to butt together with minimal visible seam, covering a full wall for a fraction of what a bespoke glazier charges. The functional advantage over a single leaning mirror is width rather than height: a wall of mirror lets you see lateral position during side-lying work and check symmetry from more than one angle, which a narrow panel cannot do. Mount the bottom edge low, around 12 to 18 inches from the floor rather than the 30 inches typical for a domestic mirror, so floor work is actually visible. This is a two-person installation involving heavy glass and either adhesive or J-channel clips, and it is worth being honest with yourself about whether that is a job you want. Confirm the panels have a safety backing film before ordering.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "BEAUTYPEAK Arched Full-Length Mirror (65 x 24 in)",
-    price: "$89.99",
+    price: "$90.00",
     verdict: "Best-looking option for a room you live in",
     description:
       "The arched floor mirror has become the default in home studios that appear on social media, and the popularity is not purely aesthetic: it reflects a real constraint. Most people's Pilates space is a corner of a room they also live in, and a commercial-looking mirror wall makes that room feel like a gym permanently. An arched mirror reads as furniture, so the space stays a bedroom or living room between sessions. Functionally it is a standard leaning mirror: typically 64 to 71 inches tall, real glass, with the same tilt advantage for floor work. The narrower top does cost you a little peripheral view during standing work, which is a fair trade for most people. Check the frame depth and the weight rating on the leaning stand, since the thin decorative frames common in this category are less stable than they look. Anchor it to the wall regardless of what the instructions say.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Antok Over-the-Door Full-Length Mirror (58 x 20 in)",
-    price: "$64.79",
+    price: "$69.99",
     verdict: "Best budget option for a small space",
     description:
       "An over-door mirror is the minimum viable option and, for a beginner practicing in a bedroom, an entirely reasonable one. It hangs on existing door hardware with no drilling, costs less than a single studio class, and provides enough reflection to check standing alignment and the basics of rib and shoulder position. Where it falls short is floor work: mounted high on a door and perfectly vertical, it shows you very little of what happens below waist height, which is where most Pilates actually happens. The narrow width, typically 14 to 16 inches, also means you see a slice of yourself rather than a full frame. Treat this as a starting point rather than a solution: it is the right purchase if you are unsure whether you will use a mirror at all, and the thing you replace first once you know you will.",
@@ -162,7 +162,7 @@ export default function BestMirrorForHomePilatesStudioPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Mirrors for a<br /><span style={{ color: "#a98a5f" }}>Home Pilates Studio</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

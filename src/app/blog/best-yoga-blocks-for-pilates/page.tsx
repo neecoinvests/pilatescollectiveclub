@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Fitvids High Density Yoga Blocks (Set of 2)",
-    price: "$11.74",
+    price: "$12.55",
     verdict: "Best budget pair sold directly by Amazon",
     description:
       "A two-block set sold directly by Amazon.com. Each block is high-density foam, 9 x 6 x 4 inches, with a slip-resistant surface and rounded edges for a comfortable grip. It fills the same two-block role as the Septo pair at a similar price, and being an Amazon.com listing makes returns simple if the firmness isn't right for you.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "KEEP Yoga Block, 2-Pack (Grey)",
-    price: "$13.98",
+    price: "$19.99",
     verdict: "Best lightweight, high-density pair",
     description:
       "A high-density EVA pair with a closed-cell non-slip surface, each block weighing just 0.44lb: noticeably lighter than most foam blocks in this roundup without sacrificing the firmness needed for weight-bearing support under the hips or sacrum. The light weight makes this pair easy to toss in a bag for studio classes where you're carrying your own props.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "POUYRBA Yoga Blocks, 2-Pack (9x6x3in)",
-    price: "$9.99",
+    price: "$11.99",
     verdict: "Cheapest genuine pair",
     description:
       "The lowest-priced two-block set here, in the same standard 9x6x3 inch format as the Septo pair, made from lightweight EVA foam. A sensible pick if you want a spare set of blocks for a second practice space, home and studio, without paying full price twice.",
@@ -125,7 +125,7 @@ const jsonLd = {
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is there a real yoga block sold on Amazon that you can verify?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Gaiam Yoga Block ($16.34), the Septo 2 Pcs Yoga Blocks set ($12.99), the Fitvids High Density Yoga Blocks 2-Pack ($11.74), the KEEP Yoga Block 2-Pack ($13.98), and the POUYRBA Yoga Blocks 2-Pack ($9.99) are all live, currently-sold Amazon listings, made from EVA foam or EVA rubber." } },
+        { "@type": "Question", "name": "Is there a real yoga block sold on Amazon that you can verify?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Gaiam Yoga Block ($16.34), the Septo 2 Pcs Yoga Blocks set ($12.99), the Fitvids High Density Yoga Blocks 2-Pack ($12.55), the KEEP Yoga Block 2-Pack ($19.99), and the POUYRBA Yoga Blocks 2-Pack ($11.99) are all live, currently-sold Amazon listings, made from EVA foam or EVA rubber." } },
         { "@type": "Question", "name": "Are yoga blocks used in Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "Yes: practitioners commonly use blocks under the hips for elevation, between the knees for adductor cueing, or under the thoracic spine for a passive extension opener. Both single blocks and two-packs support all of these uses." } },
         { "@type": "Question", "name": "Should I buy one block or a pair?", "acceptedAnswer": { "@type": "Answer", "text": "A single block, like the Gaiam Yoga Block, covers most single-point support uses. A pair (the Septo, Fitvids, KEEP, or POUYRBA sets) is worth the extra cost if you regularly need support at two points at once, for example under the head and the mid-back simultaneously. With five verified options now spanning roughly $12-15, you can pick a pair on price, weight, or firmness without settling." } },
       ],
@@ -151,11 +151,11 @@ export default function BestYogaBlocksForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Yoga Blocks<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              A prior version of this article named brands (Manduka, Hugger Mugger, Lululemon, REEHUT, Node Fitness) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that five solid yoga block options are real, in stock, and ready to buy today: the Gaiam Yoga Block, a single EVA foam block at $16.34; the Septo 2 Pcs Yoga Blocks, a water-resistant EVA rubber pair at $12.99; the Fitvids 2-Pack at $13.60; the KEEP Yoga Block 2-Pack at $13.98; and the POUYRBA 2-Pack at $9.99.
+              A prior version of this article named brands (Manduka, Hugger Mugger, Lululemon, REEHUT, Node Fitness) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that five solid yoga block options are real, in stock, and ready to buy today: the Gaiam Yoga Block, a single EVA foam block at $16.34; the Septo 2 Pcs Yoga Blocks, a water-resistant EVA rubber pair at $12.99; the Fitvids 2-Pack at $13.60; the KEEP Yoga Block 2-Pack at $19.99; and the POUYRBA 2-Pack at $11.99.
             </p>
           </div>
         </section>

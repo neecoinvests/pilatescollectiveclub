@@ -45,10 +45,10 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "TokSay Yoga Bolster Pillow",
-    price: "$35.99",
+    price: "$32.39",
     verdict: "Best for restorative and yin practice",
     description:
-      "TokSay markets this bolster specifically for restorative and yin yoga and meditation, which matches how most Pilates practitioners actually use a bolster outside of class, for supported floor work and breath-led cool-downs rather than active exercise. At $35.99 it undercuts the Gaiam by a few dollars while covering the same core use case, making it a sensible pick for anyone building a home restorative setup without paying for a bigger-name brand.",
+      "TokSay markets this bolster specifically for restorative and yin yoga and meditation, which matches how most Pilates practitioners actually use a bolster outside of class, for supported floor work and breath-led cool-downs rather than active exercise. At $32.39 it undercuts the Gaiam by a few dollars while covering the same core use case, making it a sensible pick for anyone building a home restorative setup without paying for a bigger-name brand.",
     affiliateUrl: "https://www.amazon.com/dp/B0CWTXN11K?tag=pilatescollective-20",
     tag: "Best for Restorative & Yin",
   },
@@ -152,7 +152,7 @@ export default function BestYogaBolsterForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Bolsters<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

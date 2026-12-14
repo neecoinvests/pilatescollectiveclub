@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "BLITZU Calf Compression Sleeves",
-    price: "$13.99",
+    price: "$13.98",
     verdict: "Best all-around calf sleeve for Pilates",
     description:
       "BLITZU's calf compression sleeves are footless, they wrap the calf without covering the foot, which is exactly what most Pilates and Lagree practitioners want: graduated calf support underneath grip socks, with full barefoot contact preserved for footbar and carriage work. As a footless compression sock design, they're easy to pull on before class and just as easy to peel off afterward without having to work around a sock foot. A sensible, affordable default pick for anyone wanting to try calf compression for reformer or Lagree recovery.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Cambivo Calf Compression Sleeves (3 Pairs)",
-    price: "$16.99",
+    price: "$14.44",
     verdict: "Best multi-pack value",
     description:
       "Cambivo sells its calf compression sleeves in a 3-pair pack, which brings the per-pair cost down considerably and means you always have a clean pair on hand: genuinely useful if you're wearing sleeves to every Lagree or reformer session and washing them between classes. For practitioners who've decided calf compression is a regular part of their routine, this multi-pack is the most economical way to stock up.",
@@ -151,7 +151,7 @@ export default function BestCompressionSleevesForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Compression Sleeves<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

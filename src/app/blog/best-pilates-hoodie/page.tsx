@@ -43,9 +43,9 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Amazon Essentials Full-Zip Fleece Hoodie",
-    price: "$15.50",
+    price: "$15.70",
     verdict: "Best Budget",
-    description: "At $15.50, Amazon's Essentials Full-Zip Fleece Hoodie is the most accessible warm-up option on this list. The full-zip design makes layering and removal effortless, the fleece is adequately warm for most studio temperatures, and the classic cut suits any studio environment. For practitioners just building out their Pilates wardrobe, this is the sensible starting point.",
+    description: "At $15.70, Amazon's Essentials Full-Zip Fleece Hoodie is the most accessible warm-up option on this list. The full-zip design makes layering and removal effortless, the fleece is adequately warm for most studio temperatures, and the classic cut suits any studio environment. For practitioners just building out their Pilates wardrobe, this is the sensible starting point.",
     affiliateUrl: "https://www.amazon.com/dp/B07BJ8GVFJ?tag=pilatescollective-20",
     tag: "Budget Pick",
   },
@@ -155,7 +155,7 @@ export default function BestPilatesHoodiePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Hoodies &amp; Warm-Up Jackets<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

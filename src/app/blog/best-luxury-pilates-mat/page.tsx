@@ -53,7 +53,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Liforme Original Yoga Mat",
-    price: "$165",
+    price: "$140",
     verdict: "Best Alignment Lines",
     description: "Liforme's patented AlignForMe markings, etched into the surface, are genuinely useful in Pilates for setting up hands, feet and pelvis symmetrically every time. The GripForMe eco-polyurethane top over rubber has exceptional grip, even with damp hands, and the 4.2mm thickness keeps you feeling connected to the floor for balance work. It's PVC-free, it's extra-long and wide, and it comes with Liforme's own carry bag. Sold by Liforme on Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B09X66N6GX?tag=pilatescollective-20",
@@ -165,7 +165,7 @@ export default function BestLuxuryPilatesMatPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Luxury Pilates Mats<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p style={{ fontSize: "17px", color: "#3a3530", lineHeight: 1.55, marginBottom: "16px" }}>

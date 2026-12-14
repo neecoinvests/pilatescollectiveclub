@@ -53,7 +53,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Oura Ring 5",
-    price: "$299.00 (List $399.00)",
+    price: "$399.00",
     verdict: "Best Premium Christmas Gift",
     description: "A discreet titanium ring that tracks sleep, activity and recovery, for the person who would rather not wear a watch to class. The link opens the silver size 9: choose the size on the listing after using Oura's sizing kit. A membership applies after the first month.",
     affiliateUrl: "https://www.amazon.com/dp/B0GRJVBPH3?tag=pilatescollective-20",
@@ -61,7 +61,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Theragun Mini (3rd Gen)",
-    price: "$154.99 (List $219.99)",
+    price: "$149.99 (List $219.99)",
     verdict: "Best Recovery Gift",
     description: "A pocket-size Theragun that lives in a gym bag or carry-on. Three speeds, three attachments and guided routines in the Therabody app make it an easy recovery habit after a hard week of classes.",
     affiliateUrl: "https://www.amazon.com/dp/B0DV7JN7ZD?tag=pilatescollective-20",
@@ -85,7 +85,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Apple Watch SE 3 (GPS, 40mm)",
-    price: "$199.00 (List $249.00)",
+    price: "$179.00 (List $249.00)",
     verdict: "Best Tech Gift",
     description: "The most affordable current Apple Watch, with the essentials for tracking workouts and sleep. A safe choice for an iPhone user who wants to see what their Pilates and walking add up to.",
     affiliateUrl: "https://www.amazon.com/dp/B0HJ9ZNRKT?tag=pilatescollective-20",
@@ -151,7 +151,7 @@ const CRITERIA = [
   },
   {
     heading: "Budget by relationship",
-    body: "For a close partner or parent: the Manduka PRO ($144), the Theragun Mini ($154.99) or the Oura Ring 5 ($299) are appropriate. For a friend or colleague: the Ultra-Fit Circle ($35) or a ToeSox 3-pack ($44). For a truly big gift, compression boots or a home reformer.",
+    body: "For a close partner or parent: the Manduka PRO ($144), the Theragun Mini ($149.99) or the Oura Ring 5 ($399) are appropriate. For a friend or colleague: the Ultra-Fit Circle ($35) or a ToeSox 3-pack ($44). For a truly big gift, compression boots or a home reformer.",
   },
   {
     heading: "Clothing needs correct sizing",
@@ -162,7 +162,7 @@ const CRITERIA = [
 const FAQ = [
   {
     q: "What is the best pilates Christmas gift for 2026?",
-    a: "The Manduka PRO mat ($144) is our best overall pick: the professional standard, with a lifetime guarantee, and something most practitioners never buy for themselves. For a premium gift, the Oura Ring 5 ($299) or the Theragun Mini ($154.99) get used every day. All three were in stock on Amazon on December 2, 2026.",
+    a: "The Manduka PRO mat ($144) is our best overall pick: the professional standard, with a lifetime guarantee, and something most practitioners never buy for themselves. For a premium gift, the Oura Ring 5 ($399) or the Theragun Mini ($149.99) get used every day. All three were in stock on Amazon on December 2, 2026.",
   },
   {
     q: "What is a good pilates Secret Santa gift?",
@@ -238,7 +238,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Christmas Gifts
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -5,15 +5,15 @@ import { gift } from "@/lib/giftCatalog";
 const SLUG = "how-many-calories-does-lagree-burn";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-pilates-essentials-logbook.png";
-const CHECKED = "December 4, 2026";
-const CHECKED_ISO = "2026-12-04";
+const CHECKED = "December 14, 2026";
+const CHECKED_ISO = "2026-12-14";
 const TITLE = "How Many Calories Does Lagree Burn? (2026 Honest Numbers)";
 const DESCRIPTION = "How many calories a 50-minute Lagree class burns: studio claims vs the research, a table by body weight and intensity, and how to measure your own burn.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
 const polarH10: Omit<GuideItem, "badge"> = {
-  id: "polar-h10", name: "Polar H10 Heart Rate Monitor Chest Strap", brand: "Polar", price: "$92.94", url: amz("B07PM54P4N"),
+  id: "polar-h10", name: "Polar H10 Heart Rate Monitor Chest Strap", brand: "Polar", price: "$93.83", url: amz("B07PM54P4N"),
   availability: "in-stock", soldBy: "Amazon.com",
   specs: ["Chest strap heart rate sensor", "Bluetooth and ANT+, usable at the same time", "Pro chest strap with silicone dots to stay in place", "Works with most HRM-compatible apps and watches", "Size M-XXL"],
   body: "Polar calls the H10 the most accurate heart rate sensor in its history. A chest strap reads heart rate from the electrical signal of the heart rather than light through the skin, which suits a workout full of gripping, planks and wrist flexion.",
@@ -44,7 +44,7 @@ const GUIDE: EquipmentGuideProps = {
   h1Accent: "The Honest Numbers (2026)",
   readTime: "9 min read",
   updatedLabel: `Updated ${CHECKED}`,
-  datePublished: CHECKED_ISO,
+  datePublished: "2026-12-04",
   dateModified: CHECKED_ISO,
   heroImage: HERO,
   heroAlt: "A fitness logbook on a studio bench",

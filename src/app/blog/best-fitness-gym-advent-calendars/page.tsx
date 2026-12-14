@@ -54,7 +54,7 @@ const GUIDE: EquipmentGuideProps = {
       intro: "24 numbered boxes, one accessory a day. Prices and contents are from each Amazon listing.",
       items: [
         advent("kelumiFitness", { badge: "Best for Beginners", pros: ["A guide card in every box", "Check-in tracker and measurement card"], cons: ["Mostly bands: light on cardio gear"] }),
-        advent("kederwaFitness", { badge: "Best Home-Gym Kit", pros: ["Tubes, door anchor and ankle straps", "Lifting gloves and wrist wraps"], cons: ["$43.99"] }),
+        advent("kederwaFitness", { badge: "Best Home-Gym Kit", pros: ["Tubes, door anchor and ankle straps", "Lifting gloves and wrist wraps"], cons: ["$39.99"] }),
         advent("bearhugFitness", { badge: "Best Challenge Format", pros: ["Exercise card, fitness dice and measuring tools", "Knee pads and wrist wraps"], cons: ["The priciest gear kit here"] }),
         advent("gleemoriaFitness", { badge: "Best for Lifters", pros: ["Wrist wraps and lifting straps"], cons: ["Less useful for mat training"] }),
         advent("movinpeFitness", { badge: "Best All-Rounder", pros: ["Unisex mix of gear", "Gym bag included"], cons: ["No instruction cards listed"] }),

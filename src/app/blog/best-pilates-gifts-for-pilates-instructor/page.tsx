@@ -43,11 +43,11 @@ export const metadata: Metadata = {
 const PRODUCTS = [
   {
     rank: "01",
-    name: "Theragun Pro (5th Generation)",
-    price: "$529.99",
+    name: "Theragun PRO Plus",
+    price: "$519.99",
     verdict: "The Ultimate Instructor Gift",
-    description: "A pilates instructor's body is their instrument, and it takes significant wear over the course of a teaching day: demonstrating exercises, cueing with physical assists, standing on hard floors for hours at a time. The Theragun Pro is what serious professionals use for genuine recovery. 16mm amplitude, 1,750–2,400 RPM, six attachments, 150-minute battery, and connection to the Therabody app for protocol guidance. This is not a consumer device dressed up as professional: it is the professional device. An instructor who doesn't own one will immediately understand that you understand their work.",
-    affiliateUrl: "https://www.amazon.com/dp/B0B6RL7NQJ?tag=pilatescollective-20",
+    description: "A pilates instructor's body is their instrument, and it takes significant wear over the course of a teaching day: demonstrating exercises, cueing with physical assists, standing on hard floors for hours at a time. The Theragun PRO Plus is the top of Therabody's range: deep-tissue percussive massage combined with heat and vibration therapy in one tool, with a cold therapy attachment sold separately. It is the model built for people who use a massage gun every day. An instructor who doesn't own one will immediately understand that you understand their work.",
+    affiliateUrl: "https://www.amazon.com/dp/B0CG2G7RQY?tag=pilatescollective-20",
   },
   {
     rank: "02",
@@ -76,7 +76,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Hydro Flask 40oz Wide Mouth Bottle",
-    price: "$37.50",
+    price: "$45.99",
     verdict: "Best Practical Gift",
     description: "An instructor teaching back-to-back classes across a full day needs a water bottle that doesn't run out before the last session. The 40oz Hydro Flask is the right size for a professional's teaching day: large enough to cover four to five hours without a refill, double-wall vacuum insulated so water stays cold the entire time. The wide mouth takes ice easily and the flex cap is secure in any bag. A simple, premium, genuinely useful gift that requires no knowledge of their personal style or preferences.",
     affiliateUrl: "https://www.amazon.com/dp/B0G996RFY4?tag=pilatescollective-20",
@@ -102,7 +102,7 @@ const CRITERIA = [
   },
   {
     heading: "Match budget to relationship",
-    body: "A client-to-instructor gift sits comfortably at $20–$65: ToeSox socks, a Hydro Flask, grip socks in bulk. A group gift from a class pool can reach the Theragun Pro ($529.99) or Manduka PRO ($144). Don't overspend as an individual client: a $50 Hydro Flask is more appropriate and more appreciated than an extravagant gesture.",
+    body: "A client-to-instructor gift sits comfortably at $20–$65: ToeSox socks, a Hydro Flask, grip socks in bulk. A group gift from a class pool can reach the Theragun PRO Plus ($519.99) or Manduka PRO ($144). Don't overspend as an individual client: a $50 Hydro Flask is more appropriate and more appreciated than an extravagant gesture.",
   },
   {
     heading: "Avoid props they already own",
@@ -117,11 +117,11 @@ const FAQ = [
   },
   {
     q: "How much should you spend on a pilates instructor gift?",
-    a: "A thoughtful teacher appreciation gift for a pilates instructor typically falls in the $20–$65 range: ToeSox socks ($18–65), a Hydro Flask ($37.50), or a quality foam roller ($36). For a more significant gift (end of year, or from a group of students), the Theragun Pro ($529.99) or Lululemon leggings ($98) are outstanding choices. As an individual client, $50 is appropriate; a group can pool for something more substantial.",
+    a: "A thoughtful teacher appreciation gift for a pilates instructor typically falls in the $20–$65 range: ToeSox socks ($18–65), a Hydro Flask ($45.99), or a quality foam roller ($36). For a more significant gift (end of year, or from a group of students), the Theragun PRO Plus ($519.99) or Lululemon leggings ($98) are outstanding choices. As an individual client, $50 is appropriate; a group can pool for something more substantial.",
   },
   {
     q: "Do pilates instructors like gift cards?",
-    a: "A gift card to Lululemon, Alo Yoga, or Amazon is a reasonable fallback when you're uncertain about sizes or preferences, but specific, considered gifts land better. A five-pack of ToeSox socks ($65) or a Hydro Flask 40oz ($37.50) demonstrates more thought than a gift card of the same value. If in doubt, socks or a water bottle are universally appreciated.",
+    a: "A gift card to Lululemon, Alo Yoga, or Amazon is a reasonable fallback when you're uncertain about sizes or preferences, but specific, considered gifts land better. A five-pack of ToeSox socks ($65) or a Hydro Flask 40oz ($45.99) demonstrates more thought than a gift card of the same value. If in doubt, socks or a water bottle are universally appreciated.",
   },
   {
     q: "What should you not give a pilates instructor?",
@@ -189,7 +189,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Gifts for a Pilates Instructor
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

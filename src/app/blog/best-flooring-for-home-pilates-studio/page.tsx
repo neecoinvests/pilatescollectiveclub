@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Haulcove EVA Foam Floor Tiles (18 pc)",
-    price: "$25.99",
+    price: "$26.99",
     verdict: "Best budget starter set",
     description:
       "The Haulcove set is the cheapest way onto this list and the obvious starting point if you're flooring a single corner rather than a whole room. Eighteen interlocking EVA foam tiles from Haulcove US give you a practical practice area for mat work without committing to a full-room budget. Because the tiles interlock, you can buy a second pack later and extend the coverage as the space you've given over to practice grows, rather than needing to plan the whole room out from day one.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "bemaxx EVA Interlocking Foam Floor Tiles",
-    price: "$24.99",
+    price: "$22.49",
     verdict: "Best budget pick",
     description:
       "At almost exactly the same price as the Haulcove set, the bemaxx tiles (sold by PLConcepts) are the alternative budget pick on this list: worth comparing if you want a second option to check finish, color or tile size against before you buy, or if the Haulcove set happens to be out of stock. Like the other EVA foam tiles here, they interlock without adhesive and are a straightforward, low-cost way to cover a small practice area.",
@@ -151,7 +151,7 @@ export default function BestFlooringForHomePilatesStudioPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Flooring for a<br /><span style={{ color: "#a98a5f" }}>Home Pilates Studio</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

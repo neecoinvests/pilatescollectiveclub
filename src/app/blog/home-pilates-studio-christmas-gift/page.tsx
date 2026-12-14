@@ -113,7 +113,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Do I need a Cadillac at home?", a: "Not usually. A reformer with a tower covers much of the same work in less space. A Cadillac suits a dedicated studio room or someone training in the classical method." },
   ],
   related: [
-    { title: "Pilates Christmas Gifts Over $500", excerpt: "14 splurge gifts, from reformers to recovery.", href: "/blog/pilates-christmas-gifts-over-500", imageUrl: "/pictures/stitch-luxury-studio-wide.png", category: "Gifts", readTime: "12 min read" },
+    { title: "Pilates Christmas Gifts Over $500", excerpt: "13 splurge gifts, from reformers to recovery.", href: "/blog/pilates-christmas-gifts-over-500", imageUrl: "/pictures/stitch-luxury-studio-wide.png", category: "Gifts", readTime: "12 min read" },
     { title: "Best Pilates Reformer Under $5,000", excerpt: "Studio machines compared.", href: "/blog/best-pilates-reformer-under-5000", imageUrl: "/pictures/stitch-reformer-row-studio.png", category: "Equipment", readTime: "15 min read" },
     { title: "Wood vs Aluminum Pilates Reformer", excerpt: "Which frame suits your home.", href: "/blog/wood-vs-aluminium-pilates-reformer", imageUrl: "/pictures/stitch-white-reformer-plaster.png", category: "Equipment", readTime: "11 min read" },
     { title: "Best Pilates Reformer as a Gift", excerpt: "Reformers that make a great gift.", href: "/blog/best-pilates-reformer-gift", imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png", category: "Gifts", readTime: "10 min read" },

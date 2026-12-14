@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Yosuda Indoor Cycling Bike",
-    price: "$199.99",
+    price: "$199.98",
     verdict: "Best overall spin bike under $500",
     description:
       "The Yosuda has become the default budget recommendation for a straightforward reason: it gets the two specifications that matter right at a price where most competitors get one of them wrong. The flywheel is heavy enough, around 35lb on the standard model, to carry momentum through the dead spot at the top of the pedal stroke, which is what separates a bike that feels like cycling from one that feels like pedalling against a brake. And the frame is genuinely stable when you stand up, which many sub-$300 bikes are not. It is friction-resistance rather than magnetic, so expect the felt pad to need replacing after a year or two of heavy use and expect some noise. No console worth the name, no power measurement, and the stock saddle is poor. Budget for a saddle swap and a tablet mount and it is still comfortably the best value here.",
@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Pooboo Magnetic Indoor Cycling Bike",
-    price: "$189.99",
+    price: "$199.99",
     verdict: "Best value magnetic option",
     description:
       "Pooboo occupies the gap between the friction-resistance entry bikes and the $420-plus magnetic ones, and for riders who want quiet operation without stretching the budget it is the sensible compromise. Magnetic resistance, a belt drive and a flywheel in the low-to-mid 30lb range make for a quiet bike that needs no consumable parts. The compromises are in the details rather than the fundamentals: the adjustment ranges are narrower than on pricier bikes, which matters if you are much above or below average height, and the finish quality is a step below the Joroto. Check the stated inseam range against your own before ordering, because a bike you cannot set up correctly is worse value than no bike. For an average-height rider wanting quiet, this is the cheapest way to get it.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "pooboo Magnetic Exercise Bike",
-    price: "$189.99",
+    price: "$199.99",
     verdict: "Cheapest bike worth considering",
     description:
       "Below about $250 the compromises stop being about features and start being about whether the bike is pleasant to ride at all. Flywheels drop under 30lb, which produces a lurching pedal stroke rather than a smooth one, frames flex when you stand, and adjustment ranges narrow to the point that taller riders cannot set the saddle correctly. That said, if the alternative is not riding, a cheap bike that gets used beats a good bike you did not buy. Set expectations honestly: plan to replace it rather than upgrade it, keep every bolt checked since budget frames loosen, and verify the return window before assembly. Two specifications are worth insisting on even here: a flywheel of at least 30lb, and a stated inseam range that covers you.",
@@ -162,7 +162,7 @@ export default function BestSpinBikeUnder500Page() {
             <h1 className="mb-6 r-d r-h1">
               Best Spin Bikes<br /><span style={{ color: "#a98a5f" }}>Under $500 (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

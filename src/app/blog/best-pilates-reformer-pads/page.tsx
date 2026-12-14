@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Eccentfit Pilates Grip Pads (4-Pack)",
-    price: "$6.49",
+    price: "$7.49",
     verdict: "The real, verified grip/comfort pad accessory for reformers",
     description: "A note before anything else: we searched for brand-specific OEM shoulder rest pads, headrest cushions, and carriage pads from Balanced Body, Merrithew, AeroPilates, and Align Pilates, and none turned up as real, live Amazon listings under those names, the specific claims attached to them (foam density, memory-foam thickness, colorways) were not verifiable. This grip pad is a real, currently-sold Amazon accessory instead: it adds grip and a layer of cushioning at the carriage for standing and kneeling work, and helps protect the upholstery underneath from wear. It is not a shoulder-rest or headrest replacement: check the pad's dimensions against your carriage before ordering.",
     affiliateUrl: "https://www.amazon.com/dp/B0GGR4QXNH?tag=pilatescollective-20",
@@ -63,7 +63,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Plantzia Cotton Shoulder Block Covers (2-Pack)",
-    price: "$13.95",
+    price: "$11.95",
     verdict: "Real, verified cotton shoulder-block covers: a sweat-absorbing alternative",
     description: "Sold by Plantzia on Amazon. A second genuine, currently-sold shoulder block cover option, in cotton rather than polyester: cotton absorbs sweat better over a session, which some practitioners prefer to a synthetic fabric. Non-slip and drawstring-closed like the Lconvicely covers, but sized for 3.9x3.9x7.4in shoulder blocks, a different footprint, so measure your own reformer's shoulder blocks before choosing between the two rather than assuming either will fit.",
     affiliateUrl: "https://www.amazon.com/dp/B0H3P96HB6?tag=pilatescollective-20",
@@ -72,7 +72,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "COSHNIBI Reformer Protective Cover",
-    price: "$41.05",
+    price: "$40.90",
     verdict: "A real, verified way to protect carriage padding between sessions",
     description: "We could not find a genuine \"universal carriage pad cover\" from any of the brands or aftermarket names commonly searched for. This full protective cover is a real, currently-sold Amazon accessory that does a related but different job from the pads and shoulder-block covers above: it covers the reformer's existing upholstery when not in use, protecting it from dust and general wear rather than adding cushioning or a softer surface during a session. Confirm sizing against your specific reformer's dimensions before ordering, since it is not marketed as model-specific.",
     affiliateUrl: "https://www.amazon.com/dp/B0G2LHY784?tag=pilatescollective-20",
@@ -173,7 +173,7 @@ export default function BestPilatesReformerPadsPage() {
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
               Best Pilates Reformer Pads (2026): Grip Pads &amp; Shoulder Block Covers
             </h1>
-            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 4, 2026 · 7 min read</p>
+            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <hr style={{ borderColor: "#e8e0db" }} className="mb-8" />
             <p className="text-lg leading-relaxed" style={{ color: "#5c4a3d" }}>

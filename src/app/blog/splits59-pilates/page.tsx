@@ -47,11 +47,11 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Splits59 Airweight Short",
-    price: "$50.40",
+    price: "$72.00",
     verdict: "Best Shorts",
     description:
       "Splits59 makes the best Pilates-specific shorts in the market because they understand exactly what the reformer requires: a fitted mid-thigh cut with no inner-seam bulk, a waistband that does not create pressure at the hip crease in deep flexion, and opacity in all positions including the internally-rotated hip positions common in footwork. The Airweight fabric is the brand&apos;s lightest, which makes these appropriate for warm studios and summer mat practice. The distinction from Gymshark or generic athletic shorts is immediate in wear: the construction is specifically calibrated for the movement patterns of Pilates rather than adapted from a gym or running context.",
-    affiliateUrl: "https://www.amazon.com/dp/B08BQ9QG3Z?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0B31CM462?tag=pilatescollective-20",
     tag: "Best Shorts",
   },
   {
@@ -142,7 +142,7 @@ export default function Splits59PilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Splits59 for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>The Brand Built for the Method</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

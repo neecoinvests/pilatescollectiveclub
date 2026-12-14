@@ -37,12 +37,12 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Splits59 Airweight Short",
-    price: "$50.40",
+    price: "$72.00",
     verdict: "Best premium option",
     tag: "Premium Pick",
     description:
       "Splits59 was designed for Pilates and barre, and the Airweight Short reflects that. Featherlight fabric, four-way stretch, and a 3-inch inseam that reveals enough leg for instructor assessment without compromising coverage. The wide waistband sits flat without rolling. The most Pilates-specific short in this roundup.",
-    affiliateUrl: "https://www.amazon.com/dp/B08BQ9QG3Z?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0B31CM462?tag=pilatescollective-20",
   },
   {
     rank: "02",
@@ -194,7 +194,7 @@ export default function BestPilatesShortsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Shorts<br /><span style={{ color: "#a98a5f" }}>(2026): Reformer & Mat</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -6,8 +6,8 @@ import { gift, GIFTS_CHECKED, GIFTS_CHECKED_ISO } from "@/lib/giftCatalog";
 const SLUG = "pilates-christmas-gifts-over-500";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-luxury-studio-wide.png";
-const TITLE = "Pilates Christmas Gifts Over $500 (2026): 14 Splurge Gifts";
-const DESCRIPTION = "14 splurge Pilates Christmas gifts from $529.99 to $3,349: home reformers, the Lagree Micro, Normatec boots, Theragun and indoor bikes.";
+const TITLE = "Pilates Christmas Gifts Over $500 (2026): 13 Splurge Gifts";
+const DESCRIPTION = "13 splurge Pilates Christmas gifts from $519.99 to $3,349: home reformers, the Lagree Micro, Normatec boots, Theragun and indoor bikes.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -27,7 +27,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Christmas 2026",
   eyebrowAccent: "Splurge Gifts",
   h1: "Pilates Christmas Gifts Over $500",
-  h1Accent: "(2026): 14 Splurge Gifts",
+  h1Accent: "(2026): 13 Splurge Gifts",
   readTime: "12 min read",
   updatedLabel: `Prices checked ${GIFTS_CHECKED}`,
   datePublished: "2026-10-15",
@@ -37,7 +37,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Reformers · Recovery · Lagree · Indoor bikes",
   intro: [
     "Some Christmases call for the big gift: the one that changes how someone trains for years, not weeks. For a Pilates lover that means a reformer of their own, a Lagree machine, or the kind of recovery kit you usually only find in a sports clinic.",
-    "Here are 14 gifts from $529.99 to $3,349, all on Amazon with the price and stock we checked today. Every one is something a serious Pilates practitioner will use several times a week.",
+    "Here are 13 gifts from $519.99 to $3,349, all on Amazon with the price and stock we checked today. Every one is something a serious Pilates practitioner will use several times a week.",
   ],
   quickPicks: [
     { label: "Best reformer gift", itemId: "align-c8-pro" },
@@ -53,7 +53,7 @@ const GUIDE: EquipmentGuideProps = {
       heading: "Splurge gifts by budget",
       columns: ["Budget", "Best gifts", "Best for"],
       rows: [
-        ["$500 to $1,000", "Theragun PRO, Theragun PRO Plus, Normatec Elite Hips, PAETA wooden reformer, Schwinn IC4, Lagree Micro, Normatec 3 Legs, Normatec Elite", "Recovery lovers, first home machine"],
+        ["$500 to $1,000", "Theragun PRO Plus, Normatec Elite Hips, PAETA wooden reformer, Schwinn IC4, Lagree Micro, Normatec 3 Legs, Normatec Elite", "Recovery lovers, first home machine"],
         ["$1,000 to $2,000", "Echelon Smart Connect, PAETA reformer with tower", "Daily trainers, home cardio"],
         ["$2,000 and up", "Balanced Body Metro IQ, PersonalHour Janet La Force Plus, Align-Pilates C8-PRO, Merrithew At Home SPX", "Studio regulars ready for their own reformer"],
       ],
@@ -91,7 +91,6 @@ const GUIDE: EquipmentGuideProps = {
       eyebrow: "Luxury recovery",
       heading: "Recovery gifts",
       items: [
-        gift("theragunPro", { badge: "Classic Massage Gun", pros: ["6 attachments", "Built-in routines"], cons: ["Ships at a later date: check the listing"] }),
         gift("normatecHips", { badge: "Best for Hips & Back", pros: ["Cordless", "Up to 4 hours of battery"], cons: ["Hips and lower back only"] }),
         gift("theragunProPlus", { badge: "Best Massage Gun", pros: ["Heat and vibration on top of percussion"], cons: ["Cold attachment sold separately"] }),
         gift("normatec3Legs", { badge: "Best Recovery Gift", pros: ["The original air-compression boots", "7 levels"], cons: ["Needs floor or sofa space to use"] }),
@@ -110,7 +109,7 @@ const GUIDE: EquipmentGuideProps = {
     },
   ],
   faqs: [
-    { q: "What is the best expensive gift for a Pilates lover?", a: "A home reformer is the gift most Pilates lovers want. The Align-Pilates C8-PRO ($2,750) uses the same springs as Align's professional reformers; for under $1,000, the PAETA wooden foldable reformer is $699.99. For recovery, Normatec 3 Legs boots are $799." },
+    { q: "What is the best expensive gift for a Pilates lover?", a: "A home reformer is the gift most Pilates lovers want. The Align-Pilates C8-PRO ($2,750) uses the same springs as Align's professional reformers; for under $1,000, the PAETA wooden foldable reformer is $699.98. For recovery, Normatec 3 Legs boots are $799." },
     { q: "Is a home reformer a good Christmas gift?", a: "For someone who takes classes several times a week and has the space, yes. Measure the room, check the delivery date, and choose a foldable or telescoping model if space is tight." },
     { q: "Normatec or Therabody JetBoots?", a: "Normatec 3 Legs ($799) is the original air-compression system with 7 levels. Therabody's JetBoots PRO Plus adds vibration and light therapy; our luxury recovery guide compares both ranges." },
     { q: "Is the Lagree Micro worth it as a gift?", a: "For a Lagree regular, yes: it brings the Megaformer-style workout home for $990 and stores under a bed or against a wall. The rear platform, handlebars and cables are sold separately." },

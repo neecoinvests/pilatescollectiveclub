@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Shimano SH-RP101 Cycling Shoe",
-    price: "$52.00",
+    price: "$65.00",
     verdict: "Best established all-rounder",
     description:
       "Shimano is one of the most established names in cycling hardware, and the SH-RP101 brings that reputation to an accessible indoor-cycling price point. It&apos;s a solid all-rounder for riders who want a trusted brand without paying a premium-tier price, and a sensible middle ground between the boutique TIEM and the budget options further down this list.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "KESCOO Cycling Shoes",
-    price: "$41.73",
+    price: "$39.50",
     verdict: "Best budget pick",
     description:
       "KESCOO&apos;s cycling shoe is Peloton compatible and the least expensive option on this list, making it the entry point for riders who want to try clip-in shoes before committing to a pricier pair. For Peloton owners specifically looking to spend as little as possible while still getting a compatible clip-in shoe, this is the pick.",
@@ -151,7 +151,7 @@ export default function BestCyclingShoesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Cycling Shoes<br /><span style={{ color: "#a98a5f" }}>for Spin Class (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

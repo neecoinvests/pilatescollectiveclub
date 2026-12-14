@@ -170,17 +170,17 @@ const PRODUCTS = [
   { name: "AeroPilates 287 Reformer (Budget Tier)", description: "The entry point: elastic cord resistance rather than springs, but it provides real Pilates movement patterns at a fraction of the mid-range price. Appropriate for anyone testing whether home reformer practice suits them.", price: "$356.99", affiliateUrl: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20" },
   { name: "PAETA 86\" Foldable Reformer (Piano Wire Springs)", description: "A real, currently-sold budget spring reformer: genuine piano-wire spring resistance rather than cords, a 500 lb weight capacity, and folds for storage. A genuine market segment, but PAETA is a generic brand with no established track record, no certification recognition among instructors, and unclear long-term durability or warranty support compared to Balanced Body or Merrithew.", price: "$419.99", affiliateUrl: "https://www.amazon.com/dp/B0DFXQX3XV?tag=pilatescollective-20" },
   { name: "Merrithew At Home SPX Reformer Package", description: "A real, mid-range spring-system benchmark: Merrithew's five-spring system and studio-comparable exercise range. The point at which the home reformer becomes a serious practice tool rather than a fitness machine. This is the genuine Amazon-sold SPX machine; the studio-line \"SPX Max\" name is not a live listing.", price: "$3,349", affiliateUrl: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20" },
-  { name: "Gaiam Premium Yoga Mat (6mm)", description: "If a reformer is outside the current budget, a quality mat is the correct starting point. We could not verify a Manduka mat in this price range as a specific live listing; this Gaiam 6mm mat is a real, currently-sold alternative: marketed as a yoga mat, but a firm 6mm mat works for Pilates too.", price: "$28.49", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
-  { name: "Byrex Pilates Prop Kit (Ring, Ball & Bands)", description: "We could not verify a standalone TheraBand-branded set or Balanced Body magic circle as specific live Amazon listings. This kit bundles a ring, ball, and resistance bands: a genuine, currently-sold alternative that provides spring-like loading at minimal cost while saving towards a machine.", price: "$24.99", affiliateUrl: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20" },
-  { name: "Muezna Pilates Grip Socks (6-Pair)", description: "An inexpensive, genuinely useful accessory once you're working on a reformer: grip socks prevent foot slippage during standing exercises, which is a real safety consideration regardless of which price tier you buy into.", price: "$7.99", affiliateUrl: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", description: "If a reformer is outside the current budget, a quality mat is the correct starting point. We could not verify a Manduka mat in this price range as a specific live listing; this Gaiam 6mm mat is a real, currently-sold alternative: marketed as a yoga mat, but a firm 6mm mat works for Pilates too.", price: "$28.54", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
+  { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", description: "We could not verify a standalone TheraBand-branded set or Balanced Body magic circle as specific live Amazon listings. This kit bundles a padded 14-inch ring, a ball, resistance bands and a yoga strap: a genuine, currently-sold alternative that provides spring-like loading at minimal cost while saving towards a machine.", price: "$28.99", affiliateUrl: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20" },
+  { name: "Muezna Pilates Grip Socks (6-Pair)", description: "An inexpensive, genuinely useful accessory once you're working on a reformer: grip socks prevent foot slippage during standing exercises, which is a real safety consideration regardless of which price tier you buy into.", price: "$7.19", affiliateUrl: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20" },
 ];
 
 const QUICK_PICKS = [
   { name: "Merrithew At Home SPX Reformer Package", price: "$3,349", url: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20", note: "Merrithew's home package, sold by Amazon.com" },
   { name: "PAETA 86\" Foldable Reformer (Piano Wire Springs)", price: "$419.99", url: "https://www.amazon.com/dp/B0DFXQX3XV?tag=pilatescollective-20", note: "Foldable spring reformer under $500" },
   { name: "AeroPilates 287 Reformer (Budget Tier)", price: "$356.99", url: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20", note: "The established-brand budget tier" },
-  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.49", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for mat practice" },
-  { name: "Byrex Pilates Prop Kit (Ring, Ball & Bands)", price: "$24.99", url: "https://www.amazon.com/dp/B0GSJHPSQT?tag=pilatescollective-20", note: "Ring, ball and bands in one kit" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.54", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for mat practice" },
+  { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", price: "$28.99", url: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20", note: "Ring, ball, bands and strap in one kit" },
 ];
 
 const ITEM_LIST = productItemList("Quick picks: How Much Does a Pilates Reformer Cost? (2026 Price Guide)", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
@@ -223,7 +223,7 @@ export default function HowMuchDoesAPilatesReformerCostPage() {
               className="text-base mb-8"
               style={{ color: "#6f6964" }}
             >
-              Prices checked December 4, 2026 · 8 min read
+              Prices checked December 14, 2026 · 8 min read
             </p>
               <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
 

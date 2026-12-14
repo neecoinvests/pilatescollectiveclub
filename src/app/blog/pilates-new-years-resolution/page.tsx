@@ -7,10 +7,10 @@ const SLUG = "pilates-new-years-resolution";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-reformer-morning-light.png";
 const TITLE = "Pilates New Year's Resolution (2027): A 4-Week Starter Plan";
-const DESCRIPTION = "Starting Pilates in 2027? A realistic 4-week plan for beginners, how to make the habit stick, and the 17 things worth buying, from $9.99 to $799.99.";
+const DESCRIPTION = "Starting Pilates in 2027? A realistic 4-week plan for beginners, how to make the habit stick, and the 17 things worth buying, from $8.49 to $799.99.";
 // Every price on this page was checked with Amazon on this date.
-const CHECKED = "December 10, 2026";
-const CHECKED_ISO = "2026-12-10";
+const CHECKED = "December 14, 2026";
+const CHECKED_ISO = "2026-12-14";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -33,14 +33,14 @@ const GUIDE: EquipmentGuideProps = {
   h1Accent: "A 4-Week Plan for 2027",
   readTime: "10 min read",
   updatedLabel: `Prices checked ${CHECKED}`,
-  datePublished: CHECKED_ISO,
+  datePublished: "2026-12-10",
   dateModified: CHECKED_ISO,
   heroImage: HERO,
   heroAlt: "A Pilates reformer in morning light",
   heroCaption: "A 4-week plan · Habits that last · What to buy",
   intro: [
     "Most fitness resolutions fail for the same reason: they ask for too much, too soon. Pilates is a good resolution because it asks for little. Two or three sessions a week, a mat, and twenty to fifty minutes is enough to feel a difference in posture and core strength.",
-    "This guide gives you a 4-week plan to go from never having done Pilates to a routine you can keep, the habits that stop a resolution fading in February, and 17 things worth buying, from $9.99 to $799.99. You only need the first two to begin.",
+    "This guide gives you a 4-week plan to go from never having done Pilates to a routine you can keep, the habits that stop a resolution fading in February, and 17 things worth buying, from $8.49 to $799.99. You only need the first two to begin.",
     "Joseph Pilates is often quoted as saying that in 10 sessions you feel the difference, in 20 you see it, and in 30 you have a whole new body. At three sessions a week, that first milestone arrives before the end of January.",
   ],
   quickPicks: [
@@ -86,7 +86,7 @@ const GUIDE: EquipmentGuideProps = {
       heading: "What to buy, by budget",
       columns: ["Item", "Price", "What it is for"],
       rows: [
-        ["Gaiam Grippy Crew Socks", "$9.99", "Your first studio class"],
+        ["Gaiam Grippy Crew Socks", "$8.49", "Your first studio class"],
         ["RitFit Pilates Kit: Ring, Ball, Bands and Strap", "$28.99", "Every small prop in one box"],
         ["Gaiam Premium Print Yoga Mat, 6 mm", "$29.74", "A first mat"],
         ["Balanced Body Ultra-Fit Circle, 15 inch", "$35.00", "Ring work at home"],
@@ -97,7 +97,7 @@ const GUIDE: EquipmentGuideProps = {
         ["Balanced Body Oov", "$190.00", "Harder core work"],
         ["WNPANE 77-Inch Foldable Pilates Reformer", "$289.99", "A first home reformer"],
         ["Balanced Body Pilates Springboard", "$580.00", "Springs on a wall"],
-        ["PAETA Wooden Foldable Reformer with Sitting Box", "$699.99", "A reformer to keep"],
+        ["PAETA Wooden Foldable Reformer with Sitting Box", "$699.98", "A reformer to keep"],
       ],
       note: `Amazon prices checked on ${CHECKED}. Prices change often, so check the listing before you buy.`,
     },
@@ -165,8 +165,8 @@ const GUIDE: EquipmentGuideProps = {
     { q: "How often should a beginner do Pilates?", a: `Two to three sessions a week is a common starting point, with a rest day between sessions. Consistency matters more than length: three 20-minute sessions are a better start than one long one.` },
     { q: "How long does it take to see results from Pilates?", a: `It varies by person. Many people notice better posture and body awareness within the first few weeks of regular practice. Visible changes take longer and depend on how often you practice and on the rest of your routine.` },
     { q: "Can I start Pilates at home without equipment?", a: `Yes. Mat Pilates needs only a mat ($29.74 for a good first one). A studio class in week 2 is worth adding so an instructor can check your form.` },
-    { q: "What do I need for my first Pilates class?", a: `Comfortable fitted clothing, water and, for reformer studios, grip socks ($9.99 for a budget pair). The studio provides the equipment.` },
-    { q: "Should I buy a home reformer as a New Year's resolution?", a: `Wait until the habit has lasted a couple of months. If it has, a foldable reformer such as the WNPANE ($289.99) or the PAETA wooden reformer ($699.99) costs less than a few months of studio classes in many cities.` },
+    { q: "What do I need for my first Pilates class?", a: `Comfortable fitted clothing, water and, for reformer studios, grip socks ($8.49 for a budget pair). The studio provides the equipment.` },
+    { q: "Should I buy a home reformer as a New Year's resolution?", a: `Wait until the habit has lasted a couple of months. If it has, a foldable reformer such as the WNPANE ($289.99) or the PAETA wooden reformer ($699.98) costs less than a few months of studio classes in many cities.` },
     { q: "How did you choose the products?", a: `We looked for strong sellers from brands people know, kept products that were in stock on Amazon on ${CHECKED}, and took the specs from each listing. We have not tested every product ourselves.` },
     { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${CHECKED}. Where Amazon shows a list price, we show it next to the current price. Prices change often, so check the listing before you buy.` },
   ],

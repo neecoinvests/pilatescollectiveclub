@@ -207,7 +207,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/stitch-studio-modern-row.png",
   },
   {
-    title: "Pilates Christmas Gifts Over $500 (2026): 14 Splurge Gifts",
+    title: "Pilates Christmas Gifts Over $500 (2026): 13 Splurge Gifts",
     excerpt: "Home reformers, the Lagree Micro, Normatec boots, Theragun, a sauna blanket and indoor bikes.",
     href: "/blog/pilates-christmas-gifts-over-500",
     category: "Guide",

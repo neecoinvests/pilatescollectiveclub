@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Pearl Izumi Men's Quest Cycling Shorts",
-    price: "$65.00",
+    price: "$48.75",
     verdict: "Best overall men's pick",
     description:
       "Pearl Izumi is a heritage cycling brand and the Quest short reflects that: a multi-panel anatomical chamois designed around sustained pedaling position rather than a generic insert, with a wide elastic waistband and gripper leg hem that stays put without compressing uncomfortably. The fabric is rated UPF 50+ and wicks moisture aggressively, which matters in a heated or high-output spin studio. The price sits well above budget options, but the chamois quality and fit precision are noticeably better for riders doing multiple weekly sessions.",
@@ -161,7 +161,7 @@ export default function BestPaddedCyclingShortsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Padded Cycling<br /><span style={{ color: "#a98a5f" }}>Shorts for Spin (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

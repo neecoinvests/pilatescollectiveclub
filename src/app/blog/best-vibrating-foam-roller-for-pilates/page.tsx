@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "TriggerPoint GRID Vibe Plus (Roller + Vibe Ball)",
-    price: "$227.98",
+    price: "$179.98",
     verdict: "Best vibrating roller and ball set",
     description:
       "TriggerPoint's GRID Vibe Plus pairs a cordless, rechargeable vibrating foam roller (four vibration frequencies) with a 4-inch vibrating massage ball (three frequencies), per the listing. The roller handles broad thoracic and leg work before or after a reformer session, while the ball gets into the glutes, hip flexors and other spots a roller can't reach. Sold and shipped by Amazon.com.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "LTHTRADE Vibrating Foam Roller",
-    price: "$55.99",
+    price: "$57.99",
     verdict: "Best mid-range value pick",
     description:
       "The LTHTRADE roller offers five-speed vibration and a rechargeable battery at a noticeably lower price than the premium picks, making it the value pick for practitioners who want a full-featured vibrating roller without paying for a big brand name. It is straightforward to operate, no app required, which suits anyone who just wants to switch it on, pick a speed, and roll out the thoracic spine or hip flexors before or after a session.",
@@ -151,7 +151,7 @@ export default function BestVibratingFoamRollerForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Vibrating Foam Roller<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -85,7 +85,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "AeroPilates 701 Premier Reformer",
-    price: "$550.99",
+    price: "$539.99",
     verdict: "Best budget mid-tier compact option",
     description:
       "The AeroPilates 701 Premier sits below the Pro XP 557 in price while using the same elastic cord resistance approach rather than coil springs. We could not verify specific claims about carriage length, folding mechanism, or footbar adjustability for this exact listing beyond what the current Amazon page shows. It's a reasonable option for a practitioner prioritizing a lower price and a genuinely space-conscious machine over spring feel.",
@@ -172,7 +172,7 @@ export default function BestPilatesReformerSmallSpacesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>for Small Spaces (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

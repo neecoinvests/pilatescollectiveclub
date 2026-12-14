@@ -52,7 +52,7 @@ const GUIDE: EquipmentGuideProps = {
       eyebrow: "Golf",
       heading: "Golf advent calendars",
       items: [
-        advent("gowinnGolf", { badge: "Best Golf Calendar", pros: ["Course essentials: tees, markers, divot tools", "Cap, bottle and towel"], cons: ["$49.99"] }),
+        advent("gowinnGolf", { badge: "Best Golf Calendar", pros: ["Course essentials: tees, markers, divot tools", "Cap, bottle and towel"], cons: ["$39.99"] }),
         advent("kreativekraftGolf", { badge: "Best Budget Golf", pros: ["Under $20", "Includes a pair of socks"], cons: ["More novelty than kit"] }),
       ],
     },
@@ -62,7 +62,7 @@ const GUIDE: EquipmentGuideProps = {
       eyebrow: "Cycling",
       heading: "Cycling advent calendars",
       items: [
-        advent("metaboBike", { badge: "Best for Cyclists", pros: ["A real maintenance toolkit", "From a long-established tool brand"], cons: ["Low stock, ships from Amazon Germany", "$84.00"] }),
+        advent("metaboBike", { badge: "Best for Cyclists", pros: ["A real maintenance toolkit", "From a long-established tool brand"], cons: ["Low stock, ships from Amazon Germany", "$73.44"] }),
         advent("zjtapeBike", { badge: "Best for Commuters", pros: ["Lighting, safety and storage accessories", "Under $40"], cons: ["Less of a workshop kit"] }),
       ],
     },
@@ -103,8 +103,8 @@ const GUIDE: EquipmentGuideProps = {
     },
   ],
   faqs: [
-    { q: "What is the best golf advent calendar?", a: "The Gowinn Golf Advent Calendar 2026 ($49.99) is the most complete we found, with tees, ball markers, divot tools, a cap, a water bottle and towels. KreativeKraft is a cheaper, more novelty option at $14.99." },
-    { q: "Is there a cycling advent calendar with real tools?", a: "Yes. The metabo Bicycle Tool Advent Calendar 2026 ($84.00) includes a mini ratchet with 11 bits, a chain rivet, a spoke tensioner, tire levers and valve tools, plus a saddle bag and torch." },
+    { q: "What is the best golf advent calendar?", a: "The Gowinn Golf Advent Calendar 2026 ($39.99) is the most complete we found, with tees, ball markers, divot tools, a cap, a water bottle and towels. KreativeKraft is a cheaper, more novelty option at $13.99." },
+    { q: "Is there a cycling advent calendar with real tools?", a: "Yes. The metabo Bicycle Tool Advent Calendar 2026 ($73.44) includes a mini ratchet with 11 bits, a chain rivet, a spoke tensioner, tire levers and valve tools, plus a saddle bag and torch." },
     { q: "Are there official NBA and NFL advent calendars?", a: "Yes. TeenyMates NBA and NFL advent calendars ($64.99 each) contain officially licensed mini figures with real team uniforms. Funko also makes a 14-day NBA Pocket POP! calendar." },
     { q: "What is in a pickleball advent calendar?", a: "The Sean's Choice calendar includes 4 pickleballs (2 outdoor, 2 indoor), a cooling towel, ball retriever, paddle eraser, grip tapes, a cap and socks, plus a few fun extras." },
     { q: "When should I order a sports advent calendar?", a: "Ideally by late November for a December 1 start. In December, check the delivery date on the listing: starting a few days late just means opening several doors at once." },

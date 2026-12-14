@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Govee Smart LED Bulbs (4-Pack)",
-    price: "$36.99",
+    price: "$54.99",
     verdict: "Best upgrade for existing fixtures",
     description:
       "If the room already has fittings you are not going to replace, tunable smart bulbs are the cheapest route to most of the benefit. They give you dimming and color-temperature control from a phone or voice assistant without touching the wiring, which means a morning session can run at 5000K and an evening one at 2700K from the same fixture. The scene function is the genuinely useful part rather than a gimmick: setting one preset for practice and another for the room's other uses removes the friction of fiddling with settings when you would rather be starting. Two caveats worth knowing. Smart bulbs in an enclosed fixture run hot and fail early, so check the fixture is rated for them. And a bulb inside a bare shade is still a point source: pair them with a diffused fitting, or you have made a glare problem adjustable rather than solved it.",
@@ -162,7 +162,7 @@ export default function BestLightingForHomePilatesStudioPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Lighting for a<br /><span style={{ color: "#a98a5f" }}>Home Pilates Studio</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

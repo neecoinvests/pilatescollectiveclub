@@ -7,10 +7,10 @@ const SLUG = "lagree-new-years-resolution";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-modern-row.png";
 const TITLE = "Lagree New Year's Resolution (2027): A 4-Week Beginner Plan";
-const DESCRIPTION = "Starting Lagree in 2027? What a first class is like, a 4-week plan that builds safely, and 12 things worth buying, from $9.99 grip socks to the $990 Micro.";
+const DESCRIPTION = "Starting Lagree in 2027? What a first class is like, a 4-week plan that builds safely, and 12 things worth buying, from $8.49 grip socks to the $990 Micro.";
 // Every price on this page was checked with Amazon on this date.
-const CHECKED = "December 10, 2026";
-const CHECKED_ISO = "2026-12-10";
+const CHECKED = "December 14, 2026";
+const CHECKED_ISO = "2026-12-14";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -33,14 +33,14 @@ const GUIDE: EquipmentGuideProps = {
   h1Accent: "A 4-Week Plan for 2027",
   readTime: "10 min read",
   updatedLabel: `Prices checked ${CHECKED}`,
-  datePublished: CHECKED_ISO,
+  datePublished: "2026-12-10",
   dateModified: CHECKED_ISO,
   heroImage: HERO,
   heroAlt: "A row of machines in a modern studio",
   heroCaption: "A 4-week plan · Habits that last · Class kit and home machines",
   intro: [
     "Lagree is the hardest of the three workouts we cover, and that is why it makes a good resolution: the classes are short, the movements are slow, and you will feel it from the first session. It is high intensity but low impact, done on a machine called the Megaformer.",
-    "The mistake most beginners make is going too often in week one and being too sore to return in week two. This guide gives you a 4-week plan that builds at a sensible pace, the habits that keep you booking, and 12 things worth buying, from $9.99 to $990. For your first class you need grip socks and water, nothing more.",
+    "The mistake most beginners make is going too often in week one and being too sore to return in week two. This guide gives you a 4-week plan that builds at a sensible pace, the habits that keep you booking, and 12 things worth buying, from $8.49 to $990. For your first class you need grip socks and water, nothing more.",
   ],
   quickPicks: [
     { label: "Start here", itemId: "tavi-stacy-slouch-socks" },
@@ -85,13 +85,13 @@ const GUIDE: EquipmentGuideProps = {
       heading: "What to buy, by budget",
       columns: ["Item", "Price", "What it is for"],
       rows: [
-        ["Gaiam Grippy Crew Socks", "$9.99", "A first pair of grip socks"],
+        ["Gaiam Grippy Crew Socks", "$8.49", "A first pair of grip socks"],
         ["Amazon Basics High-Density Foam Roller, 18 inch", "$13.49", "Rolling out tight legs"],
         ["Owala FreeSip Stainless Steel Water Bottle, 24 oz", "$29.99", "Water in class"],
         ["Body By Yoga Premium Yoga Knee Pad Cushion", "$29.99", "Kneeling moves"],
         ["Yoga Drip Hot Yoga Mat Towel with Corner Pockets", "$36.99", "Sweaty classes"],
         ["TAVI Stacy Slouch Grip Socks (2-Pack)", "$40.00", "Grip socks that last"],
-        ["Theragun Relief Massage Gun", "$119.99", "Sore muscles"],
+        ["Theragun Relief Massage Gun", "$99.99", "Sore muscles"],
         ["Hyperice Hypervolt Go 3", "$129.00", "Recovery in your bag"],
         ["WHOOP 5.0 with 12-Month WHOOP One Membership", "$199.00", "Tracking recovery"],
         ["Lagree Fitness Micro Rear Platform", "$290.00", "Adding to the Micro"],
@@ -149,7 +149,7 @@ const GUIDE: EquipmentGuideProps = {
   faqs: [
     { q: "Is Lagree good for beginners?", a: `Yes, if you start slowly. Classes are low impact and the springs can be set lighter. Book a beginner or intro class first and tell the instructor it is your first time.` },
     { q: "How often should a beginner do Lagree?", a: `Start with one class in the first week and build to two or three a week, with a rest day between classes. Most regulars settle at two to four a week.` },
-    { q: "What should I bring to my first Lagree class?", a: `Grip socks ($9.99 for a budget pair, $40.00 for a TAVI two-pack), water and fitted clothing. A small towel helps.` },
+    { q: "What should I bring to my first Lagree class?", a: `Grip socks ($8.49 for a budget pair, $40.00 for a TAVI two-pack), water and fitted clothing. A small towel helps.` },
     { q: "How is Lagree different from Pilates?", a: `Both use a spring-loaded carriage, but Lagree is faster to fatigue the muscles: slow, continuous movements with very little rest, aimed at strength and endurance. Pilates puts more emphasis on control, alignment and mobility.` },
     { q: "How sore will I be after my first Lagree class?", a: `Most people are sore for a day or two, especially in the legs, glutes and core. It eases as your body adapts over the first few weeks.` },
     { q: "Can I do Lagree at home?", a: `Yes. The Micro by Lagree Fitness ($990.00) is the brand's home machine. We suggest taking studio classes for a couple of months first so you know the method.` },

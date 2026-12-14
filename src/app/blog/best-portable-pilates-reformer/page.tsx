@@ -68,7 +68,7 @@ const REFORMERS = [
   {
     rank: 4,
     name: "AeroPilates 701 Premier Reformer",
-    price: "$550.99",
+    price: "$539.99",
     verdict: "Best budget established-brand portable reformer",
     tag: "Best Value",
     description: "A more accessible entry point in the AeroPilates range at roughly a third of the Pro XP 557's price. It uses the same elastic cord resistance system rather than coil springs. We could not verify specific spring/cord counts, fold mechanism, or included accessories for this exact listing beyond what's on the current Amazon page: confirm those details there before ordering rather than assuming they match another AeroPilates model.",
@@ -153,7 +153,7 @@ const jsonLd = {
 
 
 const QUICK_PICKS = [
-  { name: "AeroPilates 701 Premier Reformer", price: "$550.99", url: "https://www.amazon.com/dp/B07G5J3SKS?tag=pilatescollective-20", note: "Established brand, folds for storage" },
+  { name: "AeroPilates 701 Premier Reformer", price: "$539.99", url: "https://www.amazon.com/dp/B07G5J3SKS?tag=pilatescollective-20", note: "Established brand, folds for storage" },
   { name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board", price: "$289.99", url: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20", note: "Budget foldable reformer with jump board" },
   { name: "DWKWE Gray Metal Frame Foldable Reformer, 88\"", price: "$299.99", url: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20", note: "Cheapest foldable spring reformer" },
   { name: "AeroPilates Pro XP 557 Reformer", price: "$1,329.99", url: "https://www.amazon.com/dp/B0012TJI8S?tag=pilatescollective-20", note: "AeroPilates' top home model" },
@@ -176,7 +176,7 @@ export default function BestPortablePilatesReformerPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Portable<br />Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>2026 Reviews</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

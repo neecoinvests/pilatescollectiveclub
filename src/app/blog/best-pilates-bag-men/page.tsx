@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Nike Brasilia 9.5 Gym Bag",
-    price: "$59.99",
+    price: "$62.99",
     verdict: "Best value bag for men",
     description:
       "Nike's Brasilia 9.5 is the practical, no-nonsense studio bag for men who want reliable function at a straightforward price. The separate shoe compartment is a genuine standout at this price point: properly sized and ventilated, it handles larger men's shoes that budget bags struggle with. The main compartment is spacious enough for a full kit change, and the organization includes an interior zip pocket and exterior slip pockets for items that need to be accessed quickly. The durability is consistent across the Brasilia line, and the bag handles the wear of multiple sessions per week without premature aging. For practitioners who want to invest budget in quality gear rather than the bag that carries it, the Brasilia is the standard recommendation.",
@@ -54,12 +54,12 @@ const PRODUCTS = [
   },
   {
     rank: "03",
-    name: "Adidas Linear Duffel",
-    price: "$44.00",
+    name: "adidas Essentials Linear Duffel (XS)",
+    price: "$40.00",
     verdict: "Best budget bag for men",
     description:
-      "Adidas's Linear Duffel is the entry-level option for men who need a capable studio bag without a significant outlay. The capacity is sufficient for a standard Pilates kit (grip socks, a change of clothes, a water bottle) and the zippered front pocket and end pockets provide enough organization for the basics. The polyester construction is durable and wipes clean easily, and the adjustable shoulder strap handles both hand and shoulder carry. Where it underperforms relative to premium options is in the shoe compartment: the Linear doesn't have one, which means footwear shares space with clean clothes unless managed with a separate shoe bag. For practitioners who don't carry studio shoes or who use a dedicated shoe bag, this limitation is manageable.",
-    affiliateUrl: "https://www.amazon.com/dp/B0CZS6F91Q?tag=pilatescollective-20",
+      "adidas's Essentials Linear Duffel is the entry-level option for men who need a studio bag without a significant outlay. This is the XS size, about 37 × 20 × 15 cm per the listing, which holds a standard Pilates kit (grip socks, a towel, a change of clothes and a water bottle) and little else, so it suits people who travel light to class. The exterior is 100% recycled polyester. Where it falls short of the premium options is organization: there is no separate shoe compartment, so footwear shares space with clean clothes unless you add a shoe bag. If you also carry studio shoes, size up or pick one of the larger bags above.",
+    affiliateUrl: "https://www.amazon.com/dp/B0CZS3K762?tag=pilatescollective-20",
     tag: "Best Budget",
   },
   {
@@ -161,7 +161,7 @@ export default function BestPilatesBagMenPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Bags<br /><span style={{ color: "#a98a5f" }}>for Men (2026)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

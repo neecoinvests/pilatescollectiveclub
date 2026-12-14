@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Essentials Thick Yoga Mat 10mm",
-    price: "$24.20",
+    price: "$23.99",
     verdict: "Best mat for pain-sensitive practice",
     description:
       "A 10mm mat is one of the most important equipment choices for practitioners with fibromyalgia. The widespread musculoskeletal tenderness that characterizes fibromyalgia makes standard 4-6mm mats genuinely uncomfortable for exercises that require lying prone, side-lying, or any position that places bony prominences against the floor. A 10mm mat provides enough cushioning to meaningfully reduce that discomfort without creating the instability that very thick foam can produce during standing or balance exercises. The Gaiam Essentials mat is a well-established option at a sensible price point: it provides adequate cushioning for most practitioners without the premium cost of specialist thick mats. For fibromyalgia, the investment in a thicker mat is not optional comfort: it is a prerequisite for consistent practice.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Tune Up Fitness Therapy Balls (in Tote)",
-    price: "$19.99",
+    price: "$16.99",
     verdict: "Best for targeted tender point relief",
     description:
       "The 18 defined tender points of fibromyalgia (located at the neck, shoulders, upper chest, elbows, hips, and knees) respond to targeted myofascial release work before and after exercise. A set of massage balls (typically including a lacrosse ball size and a smaller spiked ball) allows precise application of pressure to specific tender points in a controlled way. Using a massage ball against a wall or the floor allows the practitioner to control pressure completely, making it appropriate even during moderate fibromyalgia flares. Five to ten minutes of targeted ball work on the most symptomatic areas before a Pilates session can reduce local pain sensitization and improve the range of motion available during the class. Post-session ball work also supports recovery by addressing the muscle tension that accumulates during exercise.",
@@ -139,7 +139,7 @@ export default function PilatesForFibromyalgiaPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Fibromyalgia:<br /><span style={{ color: "#a98a5f" }}>Benefits, Gentle Exercises & Tips</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>
