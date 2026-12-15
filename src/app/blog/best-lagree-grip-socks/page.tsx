@@ -143,6 +143,26 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0F9LP2M5V?tag=pilatescollective-20",
     tag: "Best Budget Crew",
   },
+  {
+    rank: "12",
+    name: "Elliosa Dual-Direction Grip Crew Socks",
+    price: "$21.00",
+    verdict: "Crew sock with two-way grip stripes",
+    description:
+      "A crew-height grip sock at $21.00 a pair, sold by Elliosa Store. Per the listing, the grip stripes on the sole run in two directions for traction on footbars, carriages and studio floors, the fabric is a thick, cushioned cotton blend, and an arch band is there to stop the sock rolling or twisting. It arrives in branded packaging, which makes it an easy gift.",
+    affiliateUrl: "https://www.amazon.com/dp/B0HJ69YDTF?tag=pilatescollective-20",
+    tag: "Two-Way Grip",
+  },
+  {
+    rank: "13",
+    name: "Puedizux Dual Grip Pilates Socks",
+    price: "$12.99",
+    verdict: "Grip inside and outside the sock",
+    description:
+      "Most grip socks only grip the floor. Per the listing, these add targeted grip zones inside the sock at key pressure points on top of the silicone traction outside, to reduce movement between foot and sock, and each pair has a dedicated left and right sock. The listing offers scrunch and crew styles. $12.99 a pair, sold by Puedizux.",
+    affiliateUrl: "https://www.amazon.com/dp/B0HJW1LX42?tag=pilatescollective-20",
+    tag: "Inside-and-Out Grip",
+  },
 ];
 
 const FAQS = [
@@ -202,7 +222,7 @@ const jsonLd = {
 const h2Style = { color: "#0a0a0a" };
 const bodyStyle = { color: "#3a3530" };
 
-const QP_NOTES = ["Best overall Lagree socks", "Best single pair", "Premium pick", "Best closed-toe value", "Best toeless", "Best cushioned cotton sock", "Best multi-pack on a budget", "Best Lagree socks for men", "Best men's multi-pack", "Best open-toe budget option", "Best budget crew sock"];
+const QP_NOTES = ["Best overall Lagree socks", "Best single pair", "Premium pick", "Best closed-toe value", "Best toeless", "Best cushioned cotton sock", "Best multi-pack on a budget", "Best Lagree socks for men", "Best men's multi-pack", "Best open-toe budget option", "Best budget crew sock", "Crew sock with two-way grip stripes", "Grip inside and outside the sock"];
 
 export default function BestLagreeGripSocksPage() {
   return (

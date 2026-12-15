@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer Pads (2026): 5 Real Amazon Accessories",
+  title: "Best Pilates Reformer Pads (2026): 7 Real Amazon Accessories",
   description: "The best Pilates reformer pads: carriage grip pads and shoulder-block covers from Eccentfit, Lconvicely, Plantzia and COSHNIBI, all live on Amazon.",
   keywords: [
     "best pilates reformer pads",
@@ -88,6 +88,26 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0CCXTZ3XX?tag=pilatescollective-20",
     tag: "Carriage Cover",
   },
+  {
+    rank: "06",
+    name: "The Pilates Body Cork Reformer Mat",
+    price: "$49.98",
+    verdict: "Cork mat cut to fit the carriage",
+    description:
+      "A carriage mat with a natural cork top and a tree rubber base, per the listing, cut with openings for the shoulder blocks and headrest and described as fitting Balanced Body, Merrithew and AeroPilates reformers. The listing notes the cork version cannot be machine washed and should be stored rolled. A canvas carry bag is included, and suede versions are listed in Dusty Pink and Steel Blue. Sold by The Pilates Body.",
+    affiliateUrl: "https://www.amazon.com/dp/B0D9HZBPZP?tag=pilatescollective-20",
+    tag: "Cork Carriage Mat",
+  },
+  {
+    rank: "07",
+    name: "Echome Reformer Mat Towel with Shoulders",
+    price: "$39.99",
+    verdict: "Machine-washable mat towel with a headrest cutout",
+    description:
+      "A reformer mat towel with a microfiber suede top and a non-slip rubber underside. The listing gives the size as 37 x 22 inches with a cutout at the top for the headrest, the weight as about 1 lb, and the care as a cold, delicate machine wash. It folds into the included carry pouch. Sold by EchoMe Honkea NA.",
+    affiliateUrl: "https://www.amazon.com/dp/B09K65XWYG?tag=pilatescollective-20",
+    tag: "Washable Mat Towel",
+  },
 ];
 
 const jsonLd = {
@@ -156,7 +176,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["The real, verified grip/comfort pad accessory for reformers", "Real, verified shoulder-block covers, a different accessory from grip pads", "Real, verified cotton shoulder-block covers, a sweat-absorbing alternative", "A real, verified way to protect carriage padding between sessions", "Towel-style cover for the carriage"];
+const QP_NOTES = ["The real, verified grip/comfort pad accessory for reformers", "Real, verified shoulder-block covers, a different accessory from grip pads", "Real, verified cotton shoulder-block covers, a sweat-absorbing alternative", "A real, verified way to protect carriage padding between sessions", "Towel-style cover for the carriage", "Cork mat cut to fit the carriage", "Machine-washable mat towel with a headrest cutout"];
 
 export default function BestPilatesReformerPadsPage() {
   return (

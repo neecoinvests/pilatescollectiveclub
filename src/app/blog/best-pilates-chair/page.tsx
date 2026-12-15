@@ -107,6 +107,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B002YR0YE4?tag=pilatescollective-20",
     tag: "EXO Add-On",
   },
+  {
+    rank: "09",
+    name: "PAETA Pilates Combo Chair",
+    price: "$359.98",
+    verdict: "Oak split-pedal chair with handles",
+    description:
+      "A split-pedal combo chair with a solid oak frame rated to 351 lb, per the listing. It has two color-coded spring weights (30 lb and 60 lb) with four spring positions, support handles with three height settings, extra resistance bands with two hook positions, and wheels for moving it. The listed size is 31.5 x 28.5 x 44 inches, and the listing states a two-year frame warranty. Sold by PAETA US.",
+    affiliateUrl: "https://www.amazon.com/dp/B0F47ZFRLB?tag=pilatescollective-20",
+    tag: "Mid-Price Split-Pedal",
+  },
 ];
 
 const jsonLd = {
@@ -144,7 +154,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["The professional-grade single-pedal chair sold on Amazon", "A real, budget-tier split-pedal chair genuinely sold on Amazon", "A real, verified kneeling-comfort option", "A real, verified way to stabilize the floor under the Chair", "Not sold on Amazon, genuine clinical/rehab chair, dealer-direct", "Not sold on Amazon, the classical single-pedal original, dealer-direct", "The split-pedal version of the EXO Chair", "Bands and handles for the EXO Chair"];
+const QP_NOTES = ["The professional-grade single-pedal chair sold on Amazon", "A real, budget-tier split-pedal chair genuinely sold on Amazon", "A real, verified kneeling-comfort option", "A real, verified way to stabilize the floor under the Chair", "Not sold on Amazon, genuine clinical/rehab chair, dealer-direct", "Not sold on Amazon, the classical single-pedal original, dealer-direct", "The split-pedal version of the EXO Chair", "Bands and handles for the EXO Chair", "Oak split-pedal chair with handles"];
 
 const ITEM_LIST = productItemList("Best Pilates Chair (2026): Wunda & High Chairs Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 

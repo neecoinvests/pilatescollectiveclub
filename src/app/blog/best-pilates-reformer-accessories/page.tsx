@@ -114,6 +114,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0CCXTZ3XX?tag=pilatescollective-20",
     tag: "Carriage Cover",
   },
+  {
+    rank: "09",
+    name: "The Pilates Body Cork Reformer Mat",
+    price: "$49.98",
+    verdict: "Cork mat cut to fit the carriage",
+    description:
+      "A carriage mat with a natural cork top and a tree rubber base, per the listing, cut with openings for the shoulder blocks and headrest and described as fitting Balanced Body, Merrithew and AeroPilates reformers. The listing notes the cork version cannot be machine washed and should be stored rolled. A canvas carry bag is included, and suede versions are listed in Dusty Pink and Steel Blue. Sold by The Pilates Body.",
+    affiliateUrl: "https://www.amazon.com/dp/B0D9HZBPZP?tag=pilatescollective-20",
+    tag: "Cork Carriage Mat",
+  },
 ];
 
 const jsonLd = {
@@ -151,7 +161,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best low-cost upgrade for immediate impact", "The real Balanced Body jump board, genuinely sold on Amazon", "The real substitute for a Merrithew-branded box", "Best real maintenance upgrade", "A real, durable recovery accessory", "A cheap replacement for worn handles", "Padded replacement loops", "Towel-style cover for the carriage"];
+const QP_NOTES = ["Best low-cost upgrade for immediate impact", "The real Balanced Body jump board, genuinely sold on Amazon", "The real substitute for a Merrithew-branded box", "Best real maintenance upgrade", "A real, durable recovery accessory", "A cheap replacement for worn handles", "Padded replacement loops", "Towel-style cover for the carriage", "Cork mat cut to fit the carriage"];
 
 const ITEM_LIST = productItemList("Best Pilates Reformer Accessories (2026): Must-Have Add-Ons", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
