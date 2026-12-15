@@ -92,6 +92,16 @@ const PRODUCTS = [
     affiliateUrl: "https://shop.lululemon.com",
     tag: "Best Structured",
   },
+  {
+    rank: "07",
+    name: "saniwu Large Yoga Mat Bag",
+    price: "$26.99",
+    verdict: "Roomy printed tote with a wet pocket",
+    description:
+      "A large open-top mat tote at $26.99. The listing gives the size as 37 x 15.5 inches and says it fits two standard mats, with a waterproof side pocket for a towel or worn kit, a drawstring pocket for a water bottle and a small zip pocket inside. The fabric is described as a polyester linen with reinforced stitching, in bohemian and paisley prints. Sold by SANIWU-Yoga BreathBox.",
+    affiliateUrl: "https://www.amazon.com/dp/B0DFVZ6BHR?tag=pilatescollective-20",
+    tag: "Large Capacity",
+  },
 ];
 
 const jsonLd = {
@@ -143,7 +153,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best overall mat tote", "Best minimalist mat carrier", "Best value mat tote", "Best budget mat bag", "Best premium mat tote", "Best structured mat bag"];
+const QP_NOTES = ["Best overall mat tote", "Best minimalist mat carrier", "Best value mat tote", "Best budget mat bag", "Best premium mat tote", "Best structured mat bag", "Roomy printed tote with a wet pocket"];
 
 export default function BestPilatesMatTotePage() {
   return (
@@ -185,7 +195,7 @@ export default function BestPilatesMatTotePage() {
             <AffiliateNote>Some links on this page go to Amazon. We earn a small commission on qualifying purchases.</AffiliateNote>
 
             <div className="mb-16">
-              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>6 Mat Bags · Ranked</p>
+              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>7 Mat Bags · Ranked</p>
               <div className="space-y-10">
                 {PRODUCTS.map((p) => (
                   <div key={p.name}>

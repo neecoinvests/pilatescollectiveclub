@@ -110,6 +110,16 @@ const PRODUCTS = [
     affiliateUrl: "https://vuoriclothing.com",
     tag: "Best Breathability",
   },
+  {
+    rank: "08",
+    name: "RXRXCOCO 2-Piece Pilates Set",
+    price: "$41.99",
+    verdict: "Sweetheart bra and pocket leggings in one listing",
+    description:
+      "A matching bra and legging set sold as one listing at $41.99. Per the listing, the bra has a sweetheart neckline, adjustable contrast double straps and removable pads, and the high-waisted leggings have no front seam and a pocket on each side. The fabric is given as 80% nylon and 20% elastane. Sold by RXRXCOCO FASHION.",
+    affiliateUrl: "https://www.amazon.com/dp/B0HQ6D6T6M?tag=pilatescollective-20",
+    tag: "One-Listing Set",
+  },
 ];
 
 const jsonLd = {
@@ -161,7 +171,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best premium set you can buy on Amazon", "Best value set", "Best budget set in one listing", "Best sustainable set", "Best overall Pilates set", "Best for softness", "Best for warm studios"];
+const QP_NOTES = ["Best premium set you can buy on Amazon", "Best value set", "Best budget set in one listing", "Best sustainable set", "Best overall Pilates set", "Best for softness", "Best for warm studios", "Sweetheart bra and pocket leggings in one listing"];
 
 export default function BestPilatesSetsPage() {
   return (
@@ -203,7 +213,7 @@ export default function BestPilatesSetsPage() {
             <AffiliateNote>Some links on this page go to Amazon. We earn a small commission on qualifying purchases.</AffiliateNote>
 
             <div className="mb-16">
-              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>7 Sets · Compared</p>
+              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>8 Sets · Compared</p>
               <div className="space-y-10">
                 {PRODUCTS.map((p) => (
                   <div key={p.name}>

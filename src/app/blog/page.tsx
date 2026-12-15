@@ -2002,7 +2002,7 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
   },
   {
     title: "Best Pilates Mat Tote Bags (2026): Carry Your Mat in Style",
-    excerpt: "Six mat tote bags for Pilates, from minimalist carriers to full studio totes with integrated mat straps.",
+    excerpt: "Seven mat tote bags for Pilates, from minimalist carriers to full studio totes with integrated mat straps.",
     href: "/blog/best-pilates-mat-tote",
     category: "Equipment",
     readTime: "6 min",
