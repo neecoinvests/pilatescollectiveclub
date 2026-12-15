@@ -102,7 +102,7 @@ const P = {
   crzBra: { name: "CRZ YOGA Butterluxe U Back Sports Bra", price: "$28.00", url: amz("B09ZP9VXLJ") },
   kitsch: { name: "Kitsch 5\" Large Claw Clips (Black & Tort)", price: "$8.99", url: amz("B09GYPV213") },
   shandali: { name: "Shandali Stickyfiber Yoga Towel (Mat-Size)", price: "$19.99", url: amz("B011IU43WG") },
-  grid: { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: amz("B006GUC9KC") },
+  grid: { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: amz("B006GUCAFG") },
   waveRoller: { name: "Therabody WaveRoller (Vibrating)", price: "$149.99", url: amz("B08HW7GXSQ") },
   theragun: { name: "Therabody TheraGun Relief Massage Gun", price: "$99.99", url: amz("B0CNS894RH") },
   windfoot: { name: "WINDFOOT Foldable Pilates Reformer", price: "$289.99", url: amz("B0D31767J1") },

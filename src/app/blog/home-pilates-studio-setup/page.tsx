@@ -190,7 +190,7 @@ const FAQS = [
 const QUICK_PICKS = [
   { name: "Merrithew At Home SPX Reformer Package", price: "$3,349.00", url: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20", note: "Merrithew's home package, sold by Amazon.com" },
   { name: "AeroPilates 287 Reformer", price: "$356.99", url: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20", note: "The established-brand budget reformer" },
-  { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20", note: "Textured roller for release work" },
+  { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: "https://www.amazon.com/dp/B006GUCAFG?tag=pilatescollective-20", note: "Textured roller for release work" },
   { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.54", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for the mat corner" },
   { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", price: "$28.99", url: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20", note: "Small props in one kit" },
 ];
@@ -752,7 +752,7 @@ export default function HomePilatesStudioSetupPage() {
                     </div>
                   </div>
                 </a>
-                <a href="https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20" target="_blank" rel="noopener noreferrer sponsored" style={{ textDecoration: "none" }}>
+                <a href="https://www.amazon.com/dp/B006GUCAFG?tag=pilatescollective-20" target="_blank" rel="noopener noreferrer sponsored" style={{ textDecoration: "none" }}>
                   <div style={{ backgroundColor: "#ede9e3", borderRadius: "12px", padding: "20px", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
                     <div>
                       <h3 className="r-hx" style={{ fontSize: "15px", color: "#0a0a0a", marginBottom: "8px" }}>Foam Roller</h3>

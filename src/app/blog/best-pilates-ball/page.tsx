@@ -12,11 +12,11 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Ball (2026): 6 Picks, Mini to Stability",
-  description: "Six Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit prop kit and the BOSU balance trainer.",
+  title: "Best Pilates Ball (2026): 7 Picks, Mini to Stability",
+  description: "Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit prop kit and the BOSU balance trainer.",
   openGraph: {
-    title: "Best Pilates Ball (2026): 6 Picks, Mini to Stability",
-    description: "Mini balls, a full-size stability ball, a starter prop bundle and a premium balance trainer: six Pilates balls ranked, with who each one suits.",
+    title: "Best Pilates Ball (2026): 7 Picks, Mini to Stability",
+    description: "Mini balls, a full-size stability ball, a starter prop bundle and a premium balance trainer: seven Pilates balls ranked, with who each one suits.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-ball",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg", width: 1200, height: 630, alt: "Best Pilates Ball: Pilates Collective Club" }],
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Best Pilates Ball (2026)",
-    description: "Six Pilates balls ranked: mini balls, stability ball, starter bundle and a premium balance upgrade.",
+    description: "Seven Pilates balls ranked: mini balls, stability ball, starter bundle and a premium balance upgrade.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"],
   },
   keywords: ["best pilates ball", "pilates mini ball 2026", "pilates stability ball", "balanced body pilates ball", "bala pilates ball", "pilates prop kit", "bosu balance trainer", "pilates ball exercises", "small ball for pilates"],
@@ -95,6 +95,16 @@ const PRODUCTS = [
       "To be clear up front: the BOSU is not a classical Pilates prop. It is a 26-inch half-dome balance trainer, sold here by Amazon.com, and it is widely used in Pilates-fusion classes and balance-focused workouts. If you already own a mini ball and want to add unstable-surface work (planks, bridges, squats and balance holds on the dome) it is the premium step up. If you are after a traditional Pilates ball, one of the picks above is the better buy.",
     affiliateUrl: "https://www.amazon.com/dp/B00AQ4F19K?tag=pilatescollective-20",
   },
+  {
+    rank: "07",
+    name: "Gaiam Mini Ab Ball (8-inch)",
+    price: "$12.99",
+    verdict: "Low-cost 8-inch mini ball from a known brand",
+    description:
+      "An 8-inch inflatable mini ball at $12.99. Per the listing, it is made from anti-burst PVC rated to 300 lb, has a slightly textured surface for grip, and comes with an inflation straw, a plug and an exercise guide. It deflates flat for a studio bag. Sold by Amazon.com.",
+    affiliateUrl: "https://www.amazon.com/dp/B0F4DQ5GT6?tag=pilatescollective-20",
+    tag: "Budget 8-Inch Mini",
+  },
 ];
 
 const EXERCISES = [
@@ -117,8 +127,8 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-pilates-ball/#article",
-      "headline": "Best Pilates Ball (2026): 6 Picks, Mini to Stability",
-      "description": "Six Pilates balls ranked: two premium mini balls, a budget mini ball, a 65cm stability ball, a starter prop bundle and the BOSU balance trainer as a premium upgrade.",
+      "headline": "Best Pilates Ball (2026): 7 Picks, Mini to Stability",
+      "description": "Seven Pilates balls ranked: two premium mini balls, a budget mini ball, a 65cm stability ball, a starter prop bundle and the BOSU balance trainer as a premium upgrade.",
       "image": {
         "@type": "ImageObject",
         "url": "https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg",
@@ -166,9 +176,9 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best Overall", "Most Stylish", "Best Budget Mini Ball", "Best Stability Ball", "Best Starter Bundle", "Premium Balance Upgrade"];
+const QP_NOTES = ["Best Overall", "Most Stylish", "Best Budget Mini Ball", "Best Stability Ball", "Best Starter Bundle", "Premium Balance Upgrade", "Low-cost 8-inch mini ball from a known brand"];
 
-const ITEM_LIST = productItemList("Best Pilates Ball (2026): 6 Picks, Mini to Stability", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Pilates Ball (2026): 7 Picks, Mini to Stability", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestPilatesBallPage() {
   return (
@@ -185,13 +195,13 @@ export default function BestPilatesBallPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Ball<br /><span style={{ color: "#a98a5f" }}>(2026): 6 Picks, Mini to Stability</span>
+              Best Pilates Ball<br /><span style={{ color: "#a98a5f" }}>(2026): 7 Picks, Mini to Stability</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              &ldquo;Pilates ball&rdquo; can mean a small squeeze ball for mat work or a full-size stability ball, and they do very different jobs. We&apos;ve ranked six options across both: two premium mini balls, a budget mini ball, a 65cm stability ball, a starter prop bundle, and a premium balance trainer for when you want to go further.
+              &ldquo;Pilates ball&rdquo; can mean a small squeeze ball for mat work or a full-size stability ball, and they do very different jobs. We&apos;ve ranked seven options across both: two premium mini balls, two budget mini balls, a 65cm stability ball, a starter prop bundle, and a premium balance trainer for when you want to go further.
             </p>
           </div>
         </section>

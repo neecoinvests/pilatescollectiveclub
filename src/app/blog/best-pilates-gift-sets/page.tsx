@@ -58,7 +58,7 @@ const SETS = [
     name: "The Recovery Set",
     price: "$68 total",
     verdict: "Best Wellness Gift Bundle",
-    description: "For the practitioner who trains hard and needs to recover well: TriggerPoint GRID Foam Roller ($39.95) plus a Theraband Resistance Band Set ($19.80) for active recovery and mobility work, and a Trideer Pilates Ball ($7.99) for targeted spinal mobility and stretching. Together these three pieces cover myofascial release, resistance mobility, and ball work: a complete recovery and maintenance kit for any level of practitioner. Approximately $68 total, presented in a simple basket with a handwritten card.",
+    description: "For the practitioner who trains hard and needs to recover well: TriggerPoint GRID Foam Roller ($39.99) plus a Theraband Resistance Band Set ($19.80) for active recovery and mobility work, and a Trideer Pilates Ball ($7.99) for targeted spinal mobility and stretching. Together these three pieces cover myofascial release, resistance mobility, and ball work: a complete recovery and maintenance kit for any level of practitioner. Approximately $68 total, presented in a simple basket with a handwritten card.",
     affiliateUrl: "https://www.amazon.com/s?k=triggerpoint+grid+foam+roller+recovery+set&tag=pilatescollective-20",
   },
   {
@@ -121,7 +121,7 @@ const FAQ = [
   },
   {
     q: "What is the best pilates gift bundle under $100?",
-    a: "The best pilates gift bundle under $100 is: ToeSox grip socks ($44 for a 3-pack) + TriggerPoint GRID Foam Roller ($39.95) = about $73 total. This covers studio essentials and daily recovery in two items, both from brands practitioners recognize and trust. The Gaiam mat ($35) + ToeSox ($18) + Theraband set ($26) = $79 is the best beginner-specific bundle under $100.",
+    a: "The best pilates gift bundle under $100 is: ToeSox grip socks ($44 for a 3-pack) + TriggerPoint GRID Foam Roller ($39.99) = about $73 total. This covers studio essentials and daily recovery in two items, both from brands practitioners recognize and trust. The Gaiam mat ($35) + ToeSox ($18) + Theraband set ($26) = $79 is the best beginner-specific bundle under $100.",
   },
 ];
 

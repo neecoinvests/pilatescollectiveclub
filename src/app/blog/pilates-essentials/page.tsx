@@ -483,7 +483,7 @@ const CATEGORIES: Category[] = [
         tier: "Best",
         name: "TriggerPoint GRID 2.0 Foam Roller",
         price: "$74.99",
-        url: amz("B006GUC9KC"),
+        url: amz("B006GUCAFG"),
         description:
           "The GRID is a hollow-core roller with a textured surface, sold by Amazon.com. Hollow-core rollers hold their shape better over time than soft foam ones.",
       },

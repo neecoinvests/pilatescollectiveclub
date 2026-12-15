@@ -244,7 +244,7 @@ export default function VarleyPilatesPage() {
                 <ArticleCard title="Lululemon for Pilates" excerpt="The best Lululemon pieces for studio and reformer Pilates: Align legging, Align bra, and what to avoid." href="/blog/lululemon-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Leggings (2026)" excerpt="The best leggings for reformer and mat Pilates, from Lululemon Align to budget picks." href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" date="October 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
                 <ArticleCard title="Best Luxury Pilates Leggings (2026)" excerpt="Premium leggings from Varley, Alo and more, compared on fabric and fit." href="/blog/best-luxury-pilates-leggings" category="Activewear" readTime="10 min read" date="October 2026" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Pilates Grip Socks (2026)" excerpt="Five verified grip socks for reformer class, from toesox and TAVI to budget packs." href="/blog/best-pilates-grip-socks" category="Accessories" readTime="6 min read" date="October 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Grip Socks (2026)" excerpt="Ten verified grip socks for reformer class, from toesox and TAVI to budget packs." href="/blog/best-pilates-grip-socks" category="Accessories" readTime="6 min read" date="October 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>
           </div>

@@ -82,6 +82,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B09JBCSC7H?tag=pilatescollective-20",
     tag: "Best Budget",
   },
+  {
+    rank: "06",
+    name: "arboleaf Mini ThermaCool Massage Gun",
+    price: "$63.98",
+    verdict: "A 0.9 lb mini with a hot and cold head",
+    description:
+      "A travel-size gun with a dedicated heating and cooling head. The listing gives the weight as 0.9 lb, the amplitude as 8 mm, five speeds from 1,700 to 3,200 RPM, up to 8 hours per charge and noise under 45 dB, with a 15-minute auto-off. Five heads are included, one of them the ThermaCool head. $63.98, sold by Arboleaf.",
+    affiliateUrl: "https://www.amazon.com/dp/B0H25D595K?tag=pilatescollective-20",
+    tag: "Mini Heat & Cold",
+  },
 ];
 
 const jsonLd = {
@@ -133,7 +143,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best overall value for Pilates recovery", "Best budget pick with heat therapy", "Best trusted-brand pick for daily comfort", "Best for heat and cold contrast therapy", "Best budget pick for occasional use"];
+const QP_NOTES = ["Best overall value for Pilates recovery", "Best budget pick with heat therapy", "Best trusted-brand pick for daily comfort", "Best for heat and cold contrast therapy", "Best budget pick for occasional use", "A 0.9 lb mini with a hot and cold head"];
 
 export default function BestMassageGunForPilatesPage() {
   return (
@@ -155,7 +165,7 @@ export default function BestMassageGunForPilatesPage() {
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              Reformer Pilates creates a distinctive pattern of muscular fatigue: deep hip flexors, thoracic paraspinals, and the smaller stabilizing muscles of the shoulder girdle accumulate tension across sessions in ways that foam rolling alone cannot fully address. Percussion therapy, applied correctly, accelerates inter-session recovery and improves tissue extensibility before the next class. These five devices range from budget-friendly options like TOLOCO and Elefor to a trusted Therabody pick, evaluated specifically for post-Pilates application.
+              Reformer Pilates creates a distinctive pattern of muscular fatigue: deep hip flexors, thoracic paraspinals, and the smaller stabilizing muscles of the shoulder girdle accumulate tension across sessions in ways that foam rolling alone cannot fully address. Percussion therapy, applied correctly, accelerates inter-session recovery and improves tissue extensibility before the next class. These six devices range from budget-friendly options like TOLOCO and Elefor to a trusted Therabody pick, evaluated specifically for post-Pilates application.
             </p>
           </div>
         </section>
@@ -174,7 +184,7 @@ export default function BestMassageGunForPilatesPage() {
             <AffiliateNote>Some links on this page go to Amazon. We earn a small commission on qualifying purchases.</AffiliateNote>
 
             <div className="mb-16">
-              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>5 Devices · Ranked</p>
+              <p className="text-[12.5px] font-bold mb-10" style={{ color: "#0a0a0a" }}>6 Devices · Ranked</p>
               <div className="space-y-10">
                 {PRODUCTS.map((p) => (
                   <div key={p.name}>
@@ -209,8 +219,8 @@ export default function BestMassageGunForPilatesPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Vibrating Foam Roller for Pilates (2026)" excerpt="FITINDEX, Therabody WaveRoller, and the vibration rollers worth using for thoracic mobility and hip release." href="/blog/best-vibrating-foam-roller-for-pilates" category="Tech & Devices" readTime="7 min read" date="June 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
                 <ArticleCard title="Pilates Before or After Cardio?" excerpt="Evidence-based sequencing guide, whether to do your reformer session first or after your run." href="/blog/pilates-before-or-after-cardio" category="Guide" readTime="9 min read" date="June 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Massage Balls for Pilates (2026): 5 Picks Compared" excerpt="The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage…" href="/blog/best-massage-balls-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Foam Roller for Pilates (2026): 7 Verified Picks" excerpt="Five verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24…" href="/blog/best-pilates-foam-roller" category="Guide" readTime="7 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Best Massage Balls for Pilates (2026): 6 Picks Compared" excerpt="The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage…" href="/blog/best-massage-balls-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Foam Roller for Pilates (2026): 10 Verified Picks" excerpt="Ten verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24…" href="/blog/best-pilates-foam-roller" category="Guide" readTime="7 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
                 <ArticleCard title="Best Compression Sleeves for Pilates (2026): Calf Picks" excerpt="The best calf compression sleeves for Pilates, BLITZU, Rymora, PhysFlex, Cambivo, and TheraCopper compared for…" href="/blog/best-compression-sleeves-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
               </div>
             </div>

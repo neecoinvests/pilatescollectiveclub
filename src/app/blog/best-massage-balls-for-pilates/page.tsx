@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Massage Balls for Pilates (2026): 5 Picks Compared",
-  description: "Five massage balls for Pilates recovery: TriggerPoint GRID Ball, MobiPoint and MBX, Kieba lacrosse balls and Coniflor, compared with live Amazon prices.",
+  title: "Best Massage Balls for Pilates (2026): 6 Picks Compared",
+  description: "Six massage balls for Pilates recovery: TriggerPoint GRID Ball, MobiPoint and MBX, Kieba lacrosse balls and Coniflor, compared with live Amazon prices.",
   keywords: ["best massage ball pilates", "triggerpoint grid ball", "triggerpoint mobipoint", "kieba lacrosse balls", "trigger point ball pilates", "pilates myofascial release ball"],
   openGraph: {
-    title: "Best Massage Balls for Pilates (2026): 5 Real Options Compared",
+    title: "Best Massage Balls for Pilates (2026): 6 Real Options Compared",
     description: "Five real, in-stock Amazon massage ball listings compared for Pilates recovery work.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-massage-balls-for-pilates",
@@ -82,6 +82,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0F2J4FT7Z?tag=pilatescollective-20",
     tag: "Best Textured Surface",
   },
+  {
+    rank: "06",
+    name: "TriggerPoint GRID X Massage Ball (5-inch)",
+    price: "$34.99",
+    verdict: "Extra-firm 5-inch ball for shoulders and hips",
+    description:
+      "The firmer sibling of the GRID Ball at the top of this list. Per the listing, it is an extra-firm, 5-inch ball with the multi-density GRID pattern, aimed at hard-to-reach places such as shoulders, traps and hips, and light enough to carry to the studio. $34.99, sold by Amazon.com.",
+    affiliateUrl: "https://www.amazon.com/dp/B08GP6DHDC?tag=pilatescollective-20",
+    tag: "Extra-Firm 5-Inch",
+  },
 ];
 
 const jsonLd = {
@@ -89,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Massage Balls for Pilates (2026): 5 Real Options Compared",
+      "headline": "Best Massage Balls for Pilates (2026): 6 Real Options Compared",
       "description": "The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage Ball, all verified as live Amazon listings, compared for Pilates recovery work.",
       "url": "https://pilatescollectiveclub.com/blog/best-massage-balls-for-pilates",
       "datePublished": "2026-06-28",
@@ -134,7 +144,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best all-around pick for larger muscle groups", "Best for small, precise areas", "Best budget option", "Best for aggressive, targeted deep-tissue work", "Best textured surface for added fascia release"];
+const QP_NOTES = ["Best all-around pick for larger muscle groups", "Best for small, precise areas", "Best budget option", "Best for aggressive, targeted deep-tissue work", "Best textured surface for added fascia release", "Extra-firm 5-inch ball for shoulders and hips"];
 
 export default function BestMassageBallsForPilatesPage() {
   return (
@@ -150,13 +160,13 @@ export default function BestMassageBallsForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Massage Balls<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 5 Real Options Compared</span>
+              Best Massage Balls<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 6 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              A prior version of this article named brands (Rad, Pso-Rite, Chirp Wheel) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that five real massage ball options are in stock and ready to buy today: the TriggerPoint GRID Ball ($24.99), the TriggerPoint MobiPoint ($13.99), the Kieba Massage Lacrosse Balls, a set of two ($7.99), the TriggerPoint MBX Extra Firm ($25.96), and the Coniflor Deep Tissue Massage Ball ($8.52).
+              A prior version of this article named brands (Rad, Pso-Rite, Chirp Wheel) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that six real massage ball options are in stock and ready to buy today: the TriggerPoint GRID Ball ($24.99), the TriggerPoint MobiPoint ($13.99), the Kieba Massage Lacrosse Balls, a set of two ($7.99), the TriggerPoint MBX Extra Firm ($25.96), the Coniflor Deep Tissue Massage Ball ($8.52), and the TriggerPoint GRID X Massage Ball ($34.99).
             </p>
           </div>
         </section>

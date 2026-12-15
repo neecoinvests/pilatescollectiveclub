@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Stretch Strap for Pilates (2026): 5 Picks Compared",
-  description: "Five stretch straps for Pilates: Gaiam, OPTP Stretch Out Strap, Oak-Sports, CTRL Sports and Acozycoo, compared with live prices for flexibility work.",
+  title: "Best Stretch Strap for Pilates (2026): 6 Picks Compared",
+  description: "Six stretch straps for Pilates: Gaiam, OPTP Stretch Out Strap, Oak-Sports, CTRL Sports and Acozycoo, compared with live prices for flexibility work.",
   keywords: ["best stretch strap pilates", "gaiam yoga strap", "optp stretch out strap", "pilates stretch strap 2026", "flexibility strap pilates", "pilates hamstring strap"],
   openGraph: {
-    title: "Best Stretch Strap for Pilates (2026): 5 Real Options Compared",
+    title: "Best Stretch Strap for Pilates (2026): 6 Real Options Compared",
     description: "Five real, in-stock Amazon stretch strap listings compared for Pilates flexibility work.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-stretch-strap-for-pilates",
@@ -82,6 +82,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0F3884JSH?tag=pilatescollective-20",
     tag: "Best For Progress Tracking",
   },
+  {
+    rank: "06",
+    name: "OPTP Stretch Out Strap Pro (11 Loops)",
+    price: "$16.95",
+    verdict: "The Original plus a centered 11th loop",
+    description:
+      "OPTP's newer version of the Original above. Per the listing, it uses the same US-made woven nylon construction and adds an 11th loop in the center as a symmetrical anchor point. It comes with a booklet of 40+ stretches and mobility exercises and a video guide. $16.95, sold by OPTP.",
+    affiliateUrl: "https://www.amazon.com/dp/B0G6N5Z2SZ?tag=pilatescollective-20",
+    tag: "Centered Anchor Loop",
+  },
 ];
 
 const jsonLd = {
@@ -89,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Stretch Strap for Pilates (2026): 5 Real Options Compared",
+      "headline": "Best Stretch Strap for Pilates (2026): 6 Real Options Compared",
       "description": "The Gaiam Yoga Strap, OPTP Original Stretch Out Strap, Oak-Sports Strap, CTRL Sports Strap, and Acozycoo Strap, all verified as live Amazon listings, compared for Pilates flexibility work.",
       "url": "https://pilatescollectiveclub.com/blog/best-stretch-strap-for-pilates",
       "datePublished": "2026-06-28",
@@ -126,7 +136,7 @@ const jsonLd = {
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Is there a real stretch strap sold on Amazon that you can verify?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Gaiam Yoga Strap ($9.99), the OPTP The Original Stretch Out Strap ($15.95), the Oak-Sports Strap ($5.86), the CTRL Sports Strap ($19.95), and the Acozycoo Strap ($9.99) are all live, currently-sold Amazon listings." } },
-        { "@type": "Question", "name": "What is a stretch strap used for in Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "A stretch strap lets you passively hold a limb in an extended range position that the hands alone cannot reach: a supine hamstring stretch with the leg raised, a lying quadriceps stretch, or an overhead shoulder opener. All five straps here support this use." } },
+        { "@type": "Question", "name": "What is a stretch strap used for in Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "A stretch strap lets you passively hold a limb in an extended range position that the hands alone cannot reach: a supine hamstring stretch with the leg raised, a lying quadriceps stretch, or an overhead shoulder opener. All six straps here support this use." } },
         { "@type": "Question", "name": "D-ring buckle or multi-loop strap, which should I buy?", "acceptedAnswer": { "@type": "Answer", "text": "A D-ring strap like the Gaiam is simpler and cheaper, and works well for a fixed stretch position. A multi-loop strap (the OPTP, Oak-Sports, or Acozycoo) lets you progress through a range of positions without re-gripping, which suits practitioners doing structured, incremental flexibility work." } },
         { "@type": "Question", "name": "Which of these five should I actually buy?", "acceptedAnswer": { "@type": "Answer", "text": "For budget: the Oak-Sports ($5.86) or Acozycoo ($9.99). For most people: the Gaiam D-ring strap ($9.99) for simplicity, or the OPTP ($15.95) for its included exercise book. For premium comfort: the CTRL Sports Strap ($19.95) with padded neoprene handles." } },
       ],
@@ -134,7 +144,7 @@ const jsonLd = {
   ],
 };
 
-const QP_NOTES = ["Best budget pick", "Best for progressive, incremental stretching", "Cheapest genuine multi-loop strap", "Best comfort-focused, premium build", "Best for tracking flexibility progress"];
+const QP_NOTES = ["Best budget pick", "Best for progressive, incremental stretching", "Cheapest genuine multi-loop strap", "Best comfort-focused, premium build", "Best for tracking flexibility progress", "The Original plus a centered 11th loop"];
 
 export default function BestStretchStrapForPilatesPage() {
   return (
@@ -150,13 +160,13 @@ export default function BestStretchStrapForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Stretch Strap<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 5 Real Options Compared</span>
+              Best Stretch Strap<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 6 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              A prior version of this article named brands (TheraBand, Tumaz, Manduka, ProSource) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that five real stretch strap options are in stock and ready to buy today: the Gaiam Yoga Strap, an 8-foot D-ring buckle strap at $9.99; the OPTP Original Stretch Out Strap, a 6-foot, 10-loop, USA-made strap at $15.95; the Oak-Sports Strap, a 10-loop, 75-inch strap at $5.86; the CTRL Sports Strap with padded neoprene handles at $19.95; and the Acozycoo Strap, an 86-inch, 10-numbered-loop strap at $9.99.
+              A prior version of this article named brands (TheraBand, Tumaz, Manduka, ProSource) we couldn&apos;t verify at the time. We&apos;ve since confirmed, directly against live Amazon listings, that six real stretch strap options are in stock and ready to buy today: the Gaiam Yoga Strap, an 8-foot D-ring buckle strap at $9.99; the OPTP Original Stretch Out Strap, a 6-foot, 10-loop, USA-made strap at $15.95; the Oak-Sports Strap, a 10-loop, 75-inch strap at $5.86; the CTRL Sports Strap with padded neoprene handles at $19.95; and the Acozycoo Strap, an 86-inch, 10-numbered-loop strap at $9.99.
             </p>
           </div>
         </section>
@@ -215,7 +225,7 @@ export default function BestStretchStrapForPilatesPage() {
               <div className="space-y-6">
                 {[
                   { q: "Is there a real stretch strap sold on Amazon that you can verify?", a: "Yes. The Gaiam Yoga Strap ($9.99), the OPTP The Original Stretch Out Strap ($15.95), the Oak-Sports Strap ($5.86), the CTRL Sports Strap ($19.95), and the Acozycoo Strap ($9.99) are all live, currently-sold Amazon listings." },
-                  { q: "What is a stretch strap used for in Pilates?", a: "A stretch strap lets you passively hold a limb in an extended range position that the hands alone cannot reach: a supine hamstring stretch with the leg raised, a lying quadriceps stretch, or an overhead shoulder opener. All five straps here support this use." },
+                  { q: "What is a stretch strap used for in Pilates?", a: "A stretch strap lets you passively hold a limb in an extended range position that the hands alone cannot reach: a supine hamstring stretch with the leg raised, a lying quadriceps stretch, or an overhead shoulder opener. All six straps here support this use." },
                   { q: "D-ring buckle or multi-loop strap, which should I buy?", a: "A D-ring strap like the Gaiam is simpler and cheaper, and works well for a fixed stretch position. A multi-loop strap (the OPTP, Oak-Sports, or Acozycoo) lets you progress through a range of positions without re-gripping, which suits practitioners doing structured, incremental flexibility work." },
                   { q: "Which of these five should I actually buy?", a: "For budget: the Oak-Sports ($5.86) or Acozycoo ($9.99). For most people: the Gaiam D-ring strap ($9.99) for simplicity, or the OPTP ($15.95) for its included exercise book. For premium comfort: the CTRL Sports Strap ($19.95) with padded neoprene handles." },
                 ].map((item) => (
@@ -234,7 +244,7 @@ export default function BestStretchStrapForPilatesPage() {
                 <ArticleCard title="Pilates for Hip Pain" excerpt="The exercises that work, the ones to avoid, and how Pilates addresses hip impingement, bursitis, and labral issues." href="/blog/pilates-for-hip-pain" category="Health" readTime="9 min read" date="May 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
                 <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
                 <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ankle Weights (2026): 5 Real Options Compared" excerpt="Five real, live Amazon ankle weight listings for Pilates, Sportneer, BECOJADDE, nooncrazy, BAGAIL, and GALLIA…" href="/blog/best-pilates-ankle-weights" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ankle Weights (2026): 6 Real Options Compared" excerpt="Five real, live Amazon ankle weight listings for Pilates, Sportneer, BECOJADDE, nooncrazy, BAGAIL, and GALLIA…" href="/blog/best-pilates-ankle-weights" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>
           </div>

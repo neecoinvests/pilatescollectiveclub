@@ -79,7 +79,7 @@ const PRODUCTS = [
     price: "$74.99",
     verdict: "Best Recovery Gift Under $100",
     description: "TriggerPoint's GRID is the roller physical therapists and athletic trainers use, and the 2.0 is the 26-inch version: long enough to roll the whole back or lie along the spine after a reformer class. The patented multi-density surface has three zones that mimic a therapist's palm, fingers and fingertips, and the rigid hollow core wrapped in EVA foam doesn't soften over time the way solid foam rollers do. Rated to 500 lbs. Sold and shipped by Amazon.",
-    affiliateUrl: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B006GUCAFG?tag=pilatescollective-20",
   },
   {
     rank: "06",

@@ -56,7 +56,7 @@ const PRODUCTS = [
     price: "$74.99",
     verdict: "Best Premium Foam Roller",
     description: "The GRID 2.0 is the 26-inch version of TriggerPoint's original GRID: a rigid hollow core wrapped in EVA foam with a patented multi-density surface (flat 'palm' zones, tubular 'finger' zones and firmer ridges). The hard core means it doesn't compress and go soft the way solid foam rollers do, and the extra length gives enough surface to roll the whole back or lie along it for thoracic opening after a reformer session. Rated to 500 lbs. Sold and shipped by Amazon.",
-    affiliateUrl: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B006GUCAFG?tag=pilatescollective-20",
     tag: "Best Recovery Tool",
   },
   {

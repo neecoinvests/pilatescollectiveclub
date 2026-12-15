@@ -60,10 +60,10 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "TriggerPoint GRID Foam Roller",
-    price: "$39.95",
+    price: "$39.99",
     verdict: "Best Recovery Gift",
-    description: "The TriggerPoint GRID is the foam roller that physical therapists actually recommend, not a generic cylinder from a sporting goods store. Its multi-density exterior (three distinct surface zones that replicate a therapist's fingers, knuckles, and palm) works the thoracic spine, IT band, calves, and hip flexors that accumulate tension in pilates practice. The hollow core supports up to 500 lbs and will never compress over years of use. She'll reach for it before and after every class. At $39.95 it is one of the best-value recovery gifts that exists.",
-    affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20",
+    description: "The TriggerPoint GRID is the foam roller that physical therapists actually recommend, not a generic cylinder from a sporting goods store. Its multi-density exterior (three distinct surface zones that replicate a therapist's fingers, knuckles, and palm) works the thoracic spine, IT band, calves, and hip flexors that accumulate tension in pilates practice. The hollow core supports up to 500 lbs and will never compress over years of use. She'll reach for it before and after every class. At $39.99 it is one of the best-value recovery gifts that exists.",
+    affiliateUrl: "https://www.amazon.com/dp/B00BIBMB70?tag=pilatescollective-20",
   },
   {
     rank: "04",
@@ -113,7 +113,7 @@ const CRITERIA = [
 const FAQ = [
   {
     q: "What is the best pilates gift for mom?",
-    a: "The Manduka PRO mat ($144) is the best pilates gift for a mom who practices regularly: it is lifetime-guaranteed, used by professional instructors, and is a meaningful upgrade from any basic mat. For a more accessible gift, the Lululemon Align Legging ($98) or TriggerPoint GRID Roller ($39.95) are excellent choices at their respective price points.",
+    a: "The Manduka PRO mat ($144) is the best pilates gift for a mom who practices regularly: it is lifetime-guaranteed, used by professional instructors, and is a meaningful upgrade from any basic mat. For a more accessible gift, the Lululemon Align Legging ($98) or TriggerPoint GRID Roller ($39.99) are excellent choices at their respective price points.",
   },
   {
     q: "What do you get a mom who loves pilates?",
@@ -125,7 +125,7 @@ const FAQ = [
   },
   {
     q: "What pilates gift is good for Mother's Day?",
-    a: "The Lululemon Align Legging ($98) is ideal for Mother's Day: it arrives feeling personal and considered, it's used at every class, and the wide color range means you can choose something she's mentioned. The TriggerPoint GRID Roller ($39.95) is the best under-$50 Mother's Day pilates gift. Both are available on Amazon with reliable fast shipping.",
+    a: "The Lululemon Align Legging ($98) is ideal for Mother's Day: it arrives feeling personal and considered, it's used at every class, and the wide color range means you can choose something she's mentioned. The TriggerPoint GRID Roller ($39.99) is the best under-$50 Mother's Day pilates gift. Both are available on Amazon with reliable fast shipping.",
   },
 ];
 

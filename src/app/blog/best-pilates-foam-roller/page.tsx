@@ -10,11 +10,11 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Foam Roller for Pilates (2026): 7 Verified Picks",
-  description: "Seven verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24 Amazon Basics roller.",
+  title: "Best Foam Roller for Pilates (2026): 10 Verified Picks",
+  description: "Ten verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24 Amazon Basics roller.",
   keywords: ["best foam roller for pilates", "pilates foam roller 2026", "triggerpoint grid 2.0 pilates", "foam roller pilates review", "foam roller pilates exercises"],
   openGraph: {
-    title: "Best Foam Roller for Pilates (2026): 7 Verified Picks",
+    title: "Best Foam Roller for Pilates (2026): 10 Verified Picks",
     description: "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared, from premium textured rollers to budget-friendly options.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-foam-roller",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Foam Roller for Pilates (2026): 7 Verified Picks",
+    title: "Best Foam Roller for Pilates (2026): 10 Verified Picks",
     description: "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg"],
   },
@@ -40,7 +40,7 @@ const PRODUCTS = [
     verdict: "Best overall: premium textured pick",
     description:
       "Our top pick and the roller we verified first. It's a roller only: the listing does not include massage balls or other trigger-point accessories, despite the TriggerPoint brand also making those separately. The GRID's hollow-core, multi-density surface is a genuine, well-known design used for myofascial release and can be used lengthwise for the spinal opening sequence described below. It's the most expensive option here, but the textured surface and rigid core are why it's become a studio-and-clinic staple.",
-    affiliateUrl: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B006GUCAFG?tag=pilatescollective-20",
     tag: "Verified Pick",
   },
   {
@@ -103,6 +103,36 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B00YFTOUKS?tag=pilatescollective-20",
     tag: "Studio Brand",
   },
+  {
+    rank: "08",
+    name: "Rollga Foam Roller (Medium Density)",
+    price: "$44.99",
+    verdict: "Contoured roller with a channel for the spine",
+    description:
+      "A shaped roller, not a plain cylinder. Per the listing, the patented contours support the spine and shoulder blades while the raised sections press on the muscle either side, and the medium-density foam is lightweight enough to travel with. The listing names yoga, Pilates and physical therapy routines among its uses. $44.99, sold by Rollga Health.",
+    affiliateUrl: "https://www.amazon.com/dp/B019F2V1BK?tag=pilatescollective-20",
+    tag: "Contoured Shape",
+  },
+  {
+    rank: "09",
+    name: "TriggerPoint GRID X Foam Roller (13\")",
+    price: "$57.99",
+    verdict: "The extra-firm version of the GRID",
+    description:
+      "The same 13-inch GRID format in an extra-firm build. The listing describes it as 50% firmer than the original GRID, made for the tightest spots, and sweat-proof and simple to clean. One for people who already roll regularly and find the standard GRID too gentle. $57.99, sold by Amazon.com.",
+    affiliateUrl: "https://www.amazon.com/dp/B00K06I222?tag=pilatescollective-20",
+    tag: "Firmest GRID",
+  },
+  {
+    rank: "10",
+    name: "THERABAND Roller Massager+ (19\")",
+    price: "$17.95",
+    verdict: "A handheld stick for legs and calves",
+    description:
+      "Not a floor roller: a handheld massage stick you roll over the muscle yourself. Per the listing, the handles retract from 19 to 12 inches for a gym bag, it needs no batteries, and it is meant for legs, back, arms, calves and neck. A cheap add-on for quads and calves after footwork-heavy sessions. $17.95, sold by Deep Roots Grow Tall.",
+    affiliateUrl: "https://www.amazon.com/dp/B00AD9CQZ0?tag=pilatescollective-20",
+    tag: "Handheld Stick",
+  },
 ];
 
 const jsonLd = {
@@ -110,7 +140,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Foam Roller for Pilates (2026): 7 Verified Picks",
+      "headline": "Best Foam Roller for Pilates (2026): 10 Verified Picks",
       "description": "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared, from the premium TriggerPoint GRID 2.0 to budget-friendly options.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-foam-roller",
       "datePublished": "2026-05-14",
@@ -169,12 +199,12 @@ export default function BestFoamRollerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Recovery & Props</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Foam Roller for Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): 7 Verified Picks</span>
+              Best Foam Roller for Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): 10 Verified Picks</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated October 2026 · 7 min read</p>
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              We checked seven foam rollers against live Amazon listings and confirmed all seven as real, currently-sold, in-stock products, from the premium TriggerPoint GRID 2.0 at $74.99 down to a budget-friendly Amazon Basics roller at $23.17. Below is our honest, ranked comparison, with exact prices and what each roller is (and isn&apos;t) best suited for.
+              We checked ten foam rollers against live Amazon listings and confirmed all seven as real, currently-sold, in-stock products, from the premium TriggerPoint GRID 2.0 at $74.99 down to a budget-friendly Amazon Basics roller at $23.17. Below is our honest, ranked comparison, with exact prices and what each roller is (and isn&apos;t) best suited for.
             </p>
           </div>
         </section>
@@ -182,7 +212,7 @@ export default function BestFoamRollerPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" alt="Best foam roller for Pilates: 7 verified picks" fill className="object-cover" />
+              <Image src="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" alt="Best foam roller for Pilates: 10 verified picks" fill className="object-cover" />
             </div>
           </div>
         </section>

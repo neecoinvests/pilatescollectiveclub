@@ -68,10 +68,10 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "TriggerPoint GRID Foam Roller",
-    price: "$39.95",
+    price: "$39.99",
     verdict: "Best Value Recovery Gift",
-    description: "TriggerPoint is the foam roller brand that physical therapists prescribe and professional sports teams specify. The GRID's multi-density surface works harder than a uniform roller: three zone patterns that replicate the varying pressure of a therapist's hand, targeting the IT band, thoracic spine, and glutes that accumulate tension in pilates training. The hollow core supports up to 500 lbs and won't compress over time. At $39.95 it is the single best-value recovery gift in this category: he'll use it before and after every training session.",
-    affiliateUrl: "https://www.amazon.com/dp/B0040EGNIU?tag=pilatescollective-20",
+    description: "TriggerPoint is the foam roller brand that physical therapists prescribe and professional sports teams specify. The GRID's multi-density surface works harder than a uniform roller: three zone patterns that replicate the varying pressure of a therapist's hand, targeting the IT band, thoracic spine, and glutes that accumulate tension in pilates training. The hollow core supports up to 500 lbs and won't compress over time. At $39.99 it is the single best-value recovery gift in this category: he'll use it before and after every training session.",
+    affiliateUrl: "https://www.amazon.com/dp/B00BIBMB70?tag=pilatescollective-20",
   },
   {
     rank: "05",
@@ -113,7 +113,7 @@ const CRITERIA = [
 const FAQ = [
   {
     q: "What is the best pilates gift for a man?",
-    a: "The Lululemon ABC Pant ($128) is the best pilates gift for a man: it is the standard men's pilates pant, loved for its range of motion, clean look, and premium fabric. For recovery, the Theragun Elite ($399) is the most impactful investment at a higher price point. At a more accessible budget, the TriggerPoint GRID Roller ($39.95) is the best value recovery gift available.",
+    a: "The Lululemon ABC Pant ($128) is the best pilates gift for a man: it is the standard men's pilates pant, loved for its range of motion, clean look, and premium fabric. For recovery, the Theragun Elite ($399) is the most impactful investment at a higher price point. At a more accessible budget, the TriggerPoint GRID Roller ($39.99) is the best value recovery gift available.",
   },
   {
     q: "What do men need for pilates?",
@@ -125,7 +125,7 @@ const FAQ = [
   },
   {
     q: "What is a good under-$50 pilates gift for a man?",
-    a: "The TriggerPoint GRID Foam Roller ($39.95) is the best under-$50 pilates gift for a man: physical therapists recommend it, it addresses the thoracic spine, IT band, and hip flexors that accumulate tension in pilates, and the quality is obvious on first use. A Hydro Flask 32oz ($45) is the best non-equipment option at this budget.",
+    a: "The TriggerPoint GRID Foam Roller ($39.99) is the best under-$50 pilates gift for a man: physical therapists recommend it, it addresses the thoracic spine, IT band, and hip flexors that accumulate tension in pilates, and the quality is obvious on first use. A Hydro Flask 32oz ($45) is the best non-equipment option at this budget.",
   },
 ];
 

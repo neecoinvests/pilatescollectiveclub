@@ -170,7 +170,7 @@ export default function BestPilatesMatPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Essentials</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Mat<br /><span style={{ color: "#a98a5f" }}>(2026): 7 Verified Picks</span>
+              Best Pilates Mat<br /><span style={{ color: "#a98a5f" }}>(2026): 10 Verified Picks</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Gaiam's 6mm Premium mat, sold by Amazon.com" url={PRODUCTS[0].affiliateUrl} />

@@ -163,6 +163,16 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0HJW1LX42?tag=pilatescollective-20",
     tag: "Inside-and-Out Grip",
   },
+  {
+    rank: "14",
+    name: "SHASHI Sparkle Mesh Grip Socks",
+    price: "$17.99",
+    verdict: "Full-foot grip with a sparkle mesh top",
+    description:
+      "A closed-toe ankle sock with a sheer, sparkled mesh top. Per the listing, the grip runs from heel to toe, each pair has a dedicated left and right sock, and the fabric is a moisture-wicking blend of polyester, cotton and spandex that can be machine washed inside out on a delicate cycle. $17.99 a pair, sold by SHASHI, LLC.",
+    affiliateUrl: "https://www.amazon.com/dp/B01DJFLZDI?tag=pilatescollective-20",
+    tag: "Mesh-Top Style",
+  },
 ];
 
 const FAQS = [
@@ -222,7 +232,7 @@ const jsonLd = {
 const h2Style = { color: "#0a0a0a" };
 const bodyStyle = { color: "#3a3530" };
 
-const QP_NOTES = ["Best overall Lagree socks", "Best single pair", "Premium pick", "Best closed-toe value", "Best toeless", "Best cushioned cotton sock", "Best multi-pack on a budget", "Best Lagree socks for men", "Best men's multi-pack", "Best open-toe budget option", "Best budget crew sock", "Crew sock with two-way grip stripes", "Grip inside and outside the sock"];
+const QP_NOTES = ["Best overall Lagree socks", "Best single pair", "Premium pick", "Best closed-toe value", "Best toeless", "Best cushioned cotton sock", "Best multi-pack on a budget", "Best Lagree socks for men", "Best men's multi-pack", "Best open-toe budget option", "Best budget crew sock", "Crew sock with two-way grip stripes", "Grip inside and outside the sock", "Full-foot grip with a sparkle mesh top"];
 
 export default function BestLagreeGripSocksPage() {
   return (

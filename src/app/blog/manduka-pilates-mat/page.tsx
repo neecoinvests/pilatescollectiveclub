@@ -61,7 +61,7 @@ const PRODUCTS = [
     verdict: "Best Travel/Studio Bag Mat",
     description:
       "The PRO Lite is the answer to the PRO&apos;s weight problem. At 4.7mm and 4.6 lbs, it uses the same closed-cell PVC surface as the PRO but in a thinner, lighter construction that fits into most studio bags without issue. The cushioning reduction from 6mm to 4.7mm is minimal: most practitioners cannot distinguish the two surfaces in a mat class. The PRO Lite does not carry the lifetime guarantee of the full PRO, but the warranty is still among the best in the category. For practitioners who attend studio classes regularly and carry their mat on foot, the PRO Lite is the pragmatic choice.",
-    affiliateUrl: "https://www.amazon.com/dp/B08373YJTB?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0030VB9Z6?tag=pilatescollective-20",
     tag: "Best Carry Mat",
   },
   {

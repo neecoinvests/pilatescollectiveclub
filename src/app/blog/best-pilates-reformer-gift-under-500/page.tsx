@@ -95,7 +95,7 @@ const PRODUCTS = [
     price: "$74.99",
     verdict: "Best Recovery-Focused Gift",
     description: "A foam roller isn't reformer-specific, but it's a genuinely useful companion gift for anyone with a regular Pilates or movement practice, and this is a real, well-reviewed, currently-sold listing: a roller, not massage balls. A safe, inexpensive add-on if you're also gifting a larger piece of equipment, or a standalone gift on its own.",
-    affiliateUrl: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B006GUCAFG?tag=pilatescollective-20",
   },
   {
     rank: "08",

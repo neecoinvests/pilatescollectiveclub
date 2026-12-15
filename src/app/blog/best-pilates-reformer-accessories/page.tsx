@@ -81,7 +81,7 @@ const PRODUCTS = [
     verdict: "A real, durable recovery accessory",
     description:
       "A foam roller is one of the most useful non-machine accessories for reformer practitioners. Used lengthwise along the spine, it opens the chest and decompresses thoracic vertebrae, particularly beneficial for practitioners who find their thoracic mobility limiting their reformer performance on exercises like short box or swan. Used crosswise under the shoulders or hips for myofascial release. This is TriggerPoint's GRID 2.0 (the roller itself, not a set that includes massage balls) a genuinely durable, currently-sold option.",
-    affiliateUrl: "https://www.amazon.com/dp/B006GUC9KC?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B006GUCAFG?tag=pilatescollective-20",
     tag: "Recovery Essential",
   },
   {
