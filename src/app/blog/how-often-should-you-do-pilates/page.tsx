@@ -227,6 +227,7 @@ export default function HowOftenShouldYouDoPilatesPage() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   <ArticleCard title="10 Pilates Exercises for Beginners" excerpt="The foundational exercises to master before progressing." href="/blog/pilates-exercises-for-beginners" category="Beginners" readTime="11 min read" date="May 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
                   <ArticleCard title="Best Online Pilates Classes (2026)" excerpt="The streaming platforms worth a subscription for home practice." href="/blog/best-online-pilates-classes" category="Brand Guide" readTime="9 min read" date="May 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                  <ArticleCard title="How Often Should You Do Lagree?" excerpt="How many classes a week by level, sample weekly schedules, and the signs you need another rest day." href="/blog/how-often-should-you-do-lagree" category="Lagree" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-bench-towels.png" />
                 </div>
               </div>
             </section>

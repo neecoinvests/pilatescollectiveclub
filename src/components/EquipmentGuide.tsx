@@ -93,6 +93,8 @@ export type EquipmentGuideProps = {
   disclosure?: React.ReactNode;
   /** CSS object-position for the hero photo. */
   heroPosition?: string;
+  /** Editorial articles (explainers, comparisons): no top pick, no quick-picks list and no rank numbers on the product cards. */
+  editorial?: boolean;
 };
 
 const SITE = "https://pilatescollectiveclub.com";
@@ -127,11 +129,11 @@ function Eyebrow({ text }: { text?: string }) {
 
 // Same layout as the hand-built articles: rank and tag, the shared ProductCard
 // (with its Amazon photo), then specs and the Pros / Cons boxes.
-function ItemCard({ item, rank }: { item: GuideItem; rank: number }) {
+function ItemCard({ item, rank, showRank = true }: { item: GuideItem; rank: number; showRank?: boolean }) {
   return (
     <div id={item.id} className="scroll-mt-28">
       <div className="flex flex-wrap items-center gap-3 mb-4">
-        <span className="text-2xl r-hx" style={{ color: "#9a9490" }}>{String(rank).padStart(2, "0")}</span>
+        {showRank && <span className="text-2xl r-hx" style={{ color: "#9a9490" }}>{String(rank).padStart(2, "0")}</span>}
         <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={{ backgroundColor: "#ede9e3", color: "#0a0a0a" }}>{item.badge}</span>
         {dealLabel(item) && <span className="text-[12.5px] font-bold px-3 py-1 rounded-full" style={{ backgroundColor: "#0a0a0a", color: "#ffffff" }}>{dealLabel(item)}</span>}
       </div>
@@ -187,7 +189,9 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
   const itemById = new Map(allItems.map((it) => [it.id, it]));
   const rankById = new Map(allItems.map((it, i) => [it.id, i + 1]));
   // Quick picks: the page's own list, or the first five ranked items.
-  const picks = (props.quickPicks && props.quickPicks.length > 0
+  const picks = (props.editorial
+    ? []
+    : props.quickPicks && props.quickPicks.length > 0
     ? props.quickPicks.map((qp) => ({ it: itemById.get(qp.itemId), label: qp.label }))
     : allItems.slice(0, 5).map((it) => ({ it, label: it.badge }))
   ).filter((x): x is { it: GuideItem; label: string } => Boolean(x.it));
@@ -312,7 +316,7 @@ export default function EquipmentGuide(rawProps: EquipmentGuideProps) {
                       <h2 className="mb-4 r-d r-h2" style={h2Style}>{b.heading}</h2>
                       {b.intro && <p className="text-base leading-relaxed mb-8" style={bodyStyle}>{b.intro}</p>}
                       <div className="space-y-12">
-                        {b.items.map((it) => <ItemCard key={it.id} item={it} rank={rankById.get(it.id) ?? 0} />)}
+                        {b.items.map((it) => <ItemCard key={it.id} item={it} rank={rankById.get(it.id) ?? 0} showRank={!props.editorial} />)}
                       </div>
                     </div>
                   );

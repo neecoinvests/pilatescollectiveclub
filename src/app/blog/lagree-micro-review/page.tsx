@@ -566,6 +566,7 @@ export default function LagreeMicroReviewPage() {
                 <ArticleCard title="Lagree Fitness Brand Guide" excerpt="The method, the Megaformer and The Micro, plus every accessory and the full setup cost." href="/blog/lagree-fitness" category="Lagree" readTime="12 min read" date="September 2026" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
                 <ArticleCard title="Lagree Exercises" excerpt="The signature moves explained, plus a 20-minute Lagree-inspired floor workout." href="/blog/lagree-exercises" category="Lagree" readTime="12 min read" date="October 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
                 <ArticleCard title="Lagree at Home" excerpt="How to train the Lagree way at home, from the Micro to floor work between classes." href="/blog/lagree-at-home" category="Lagree" readTime="9 min read" date="September 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
+                <ArticleCard title="How Much Does Lagree Cost?" excerpt="Drop-in, pack and membership prices from two studio menus, the yearly bill, and what a home machine costs." href="/blog/how-much-does-lagree-cost" category="Lagree" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-reception.png" />
               </div>
             </div>
           </div>

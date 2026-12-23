@@ -505,6 +505,7 @@ export default function LagreeRecoveryPage() {
                 <ArticleCard title="Lagree for Beginners" excerpt="What to expect in your first class, what to wear, and how to survive the shakes." href="/blog/lagree-for-beginners" category="Lagree" readTime="10 min read" date="September 2026" imageUrl="/pictures/stitch-studio-modern-row.png" />
                 <ArticleCard title="Best Lagree Gifts" excerpt="18 gifts a Lagree regular will actually use, from stocking stuffers to The Micro." href="/blog/best-lagree-gifts" category="Lagree" readTime="11 min read" date="October 2026" imageUrl="/pictures/stitch-studio-shelf-props.png" />
                 <ArticleCard title="Lagree Essentials" excerpt="Best, budget and splurge picks for every piece of Lagree gear, from grip socks to recovery." href="/blog/lagree-essentials" category="Equipment" readTime="12 min read" date="September 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
+                <ArticleCard title="How Often Should You Do Lagree?" excerpt="How many classes a week by level, sample weekly schedules, and the signs you need another rest day." href="/blog/how-often-should-you-do-lagree" category="Lagree" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-bench-towels.png" />
               </div>
             </div>
           </div>

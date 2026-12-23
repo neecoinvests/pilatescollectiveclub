@@ -803,6 +803,7 @@ export default function LagreeForBeginnersPage() {
                 <ArticleCard title="Lagree Essentials" excerpt="Best, budget and splurge picks for every Lagree category, from grip socks to recovery." href="/blog/lagree-essentials" category="Equipment" readTime="12 min read" date="September 2026" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
                 <ArticleCard title="Lagree Fitness: The Brand Guide" excerpt="The company behind the Megaformer and The Micro, and what you can actually buy." href="/blog/lagree-fitness" category="Brand" readTime="12 min read" date="September 2026" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
                 <ArticleCard title="Best Lagree Grip Socks" excerpt="The grip socks that stay planted on the carriage through a sweaty Lagree class." href="/blog/best-lagree-grip-socks" category="Equipment" readTime="8 min read" date="September 2026" imageUrl="/pictures/stitch-water-towel-bench.png" />
+                <ArticleCard title="How Much Does Lagree Cost?" excerpt="Drop-in, pack and membership prices from two studio menus, the yearly bill, and what a home machine costs." href="/blog/how-much-does-lagree-cost" category="Lagree" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-reception.png" />
               </div>
             </div>
           </div>

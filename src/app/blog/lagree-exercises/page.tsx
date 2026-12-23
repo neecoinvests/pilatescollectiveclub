@@ -570,6 +570,7 @@ export default function LagreeExercisesPage() {
                 <ArticleCard title="Lagree at Home" excerpt="How to train the Lagree way at home, from the Micro to floor work between classes." href="/blog/lagree-at-home" category="Lagree" readTime="9 min read" date="September 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
                 <ArticleCard title="Lagree vs Solidcore" excerpt="Two slow-burn workouts that look alike. What actually differs, and which to book." href="/blog/lagree-vs-solidcore" category="Comparison" readTime="10 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
                 <ArticleCard title="Sore After Lagree?" excerpt="Why Lagree soreness happens, how long it lasts, and the recovery gear worth buying." href="/blog/lagree-recovery" category="Lagree" readTime="11 min read" date="October 2026" imageUrl="/pictures/stitch-studio-bench-towels.png" />
+                <ArticleCard title="How Often Should You Do Lagree?" excerpt="How many classes a week by level, sample weekly schedules, and the signs you need another rest day." href="/blog/how-often-should-you-do-lagree" category="Lagree" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-bench-towels.png" />
               </div>
             </div>
           </div>

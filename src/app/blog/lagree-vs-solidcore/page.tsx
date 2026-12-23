@@ -488,6 +488,7 @@ export default function LagreeVsSolidcorePage() {
                 <ArticleCard title="Lagree vs Pilates" excerpt="What separates the two methods, and which suits your goals and body." href="/blog/lagree-vs-pilates" category="Comparison" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
                 <ArticleCard title="Lagree Exercises" excerpt="The signature moves you will hear in class, explained, plus floor versions for home." href="/blog/lagree-exercises" category="Lagree" readTime="12 min read" date="October 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
                 <ArticleCard title="Lagree for Beginners" excerpt="What to expect in your first class, what to wear, and how to survive the shakes." href="/blog/lagree-for-beginners" category="Lagree" readTime="10 min read" date="September 2026" imageUrl="/pictures/stitch-studio-modern-row.png" />
+                <ArticleCard title="Lagree vs Barre" excerpt="Machine and springs or barre and bodyweight: equipment, tempo, difficulty and which class to choose." href="/blog/lagree-vs-barre" category="Lagree" readTime="10 min read" date="December 2026" imageUrl="/pictures/stitch-studio-round-mirror.png" />
               </div>
             </div>
           </div>

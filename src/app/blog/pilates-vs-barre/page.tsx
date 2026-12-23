@@ -500,6 +500,7 @@ export default function PilatesVsBarrePage() {
                   date="May 2026"
                   imageUrl="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&q=80"
                 />
+                <ArticleCard title="Lagree vs Barre" excerpt="Machine and springs or barre and bodyweight: equipment, tempo, difficulty and which class to choose." href="/blog/lagree-vs-barre" category="Lagree" readTime="10 min read" date="December 2026" imageUrl="/pictures/stitch-studio-round-mirror.png" />
               </div>
             </div>
 

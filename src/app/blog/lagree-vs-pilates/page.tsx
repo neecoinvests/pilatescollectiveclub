@@ -492,6 +492,7 @@ export default function LagreevsPilatesPage() {
                   date="May 2026"
                   imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg"
                 />
+                <ArticleCard title="Lagree vs Barre" excerpt="Machine and springs or barre and bodyweight: equipment, tempo, difficulty and which class to choose." href="/blog/lagree-vs-barre" category="Lagree" readTime="10 min read" date="December 2026" imageUrl="/pictures/stitch-studio-round-mirror.png" />
               </div>
             </div>
 

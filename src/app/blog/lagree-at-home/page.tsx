@@ -266,6 +266,7 @@ export default function LagreeAtHomePage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Lagree vs Pilates" excerpt="What separates the two methods, and which suits your goals and body." href="/blog/lagree-vs-pilates" category="Comparison" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
                 <ArticleCard title="Best Megaformer Machine" excerpt="Lagree equipment reviewed, plus the studio-grade alternatives worth considering." href="/blog/best-megaformer-machine" category="Lagree" readTime="11 min read" date="June 2026" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
+                <ArticleCard title="How Much Does Lagree Cost?" excerpt="Drop-in, pack and membership prices from two studio menus, the yearly bill, and what a home machine costs." href="/blog/how-much-does-lagree-cost" category="Lagree" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-reception.png" />
               </div>
             </div>
           </div>
