@@ -47,11 +47,11 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Girlfriend Collective Bike Short",
-    price: "$62.66",
+    price: "$38.30",
     verdict: "Best Short for Pilates",
     description:
-      "The Girlfriend Collective Bike Short has a 5-inch inseam: long enough to provide full coverage during all reformer exercises including those where the legs are elevated, and short enough not to bunch behind the knee during seated or bent-leg positions. The fabric is the same recycled RPET construction as the Compressive Legging, which means the opacity and compression hold up wash after wash. No ride-up on the reformer carriage, which is the specific functional test a studio short needs to pass. At $62.66, this is fair value for a performance short.",
-    affiliateUrl: "https://www.amazon.com/dp/B0CLS2GT5G?tag=pilatescollective-20",
+      "The Girlfriend Collective Bike Short has a 5-inch inseam: long enough to provide full coverage during all reformer exercises including those where the legs are elevated, and short enough not to bunch behind the knee during seated or bent-leg positions. The fabric is the same recycled RPET construction as the Compressive Legging, which means the opacity and compression hold up wash after wash. No ride-up on the reformer carriage, which is the specific functional test a studio short needs to pass. At $38.30, this is fair value for a performance short.",
+    affiliateUrl: "https://www.amazon.com/dp/B0CLS28GGX?tag=pilatescollective-20",
     tag: "Best Short",
   },
   {

@@ -85,11 +85,11 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Surenow Men's 2-in-1 Workout Shorts 7\" (with Liner)",
-    price: "$12.39",
+    price: "$19.99",
     verdict: "Best option for men",
     description:
       "Men arriving at Lagree in loose basketball shorts find out quickly why they do not work: loose fabric rides up in a lunge, can catch on springs and straps, and leaves bare thigh on vinyl in kneeling positions. A 2-in-1 short is the practical middle ground for men who do not want to wear a biker short on its own. The built-in liner is the part doing the work on the carriage, keeping the thigh covered and the fit secure, while the 7-inch outer short gives you a conventional look. Be honest with yourself about the trade-off: the outer layer is still looser than a biker short, so in deep folds and inversions it can shift, and you should keep it clear of the handles and straps. If that bothers you, a fitted legging such as the Under Armour pick in our leggings guide removes the problem entirely.",
-    affiliateUrl: "https://www.amazon.com/dp/B089K2ZM9Y?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B089K6SJWZ?tag=pilatescollective-20",
     tag: "Best for Men",
   },
   {

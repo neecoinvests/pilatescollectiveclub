@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "TriggerPoint GRID Foam Roller",
-    price: "$39.99",
+    price: "$33.90",
     verdict: "Best recovery tool between Pilates and cardio",
     description:
       "The TriggerPoint GRID is the most commonly used foam roller for pre-run and post-Pilates tissue preparation. The multi-density surface mimics the pressure of a massage therapist's fingers more accurately than flat foam rollers, releasing the iliotibial band, hip flexors, and thoracic spine before cardio without the deep tissue fatigue that aggressive manual massage creates. Used for 5-10 minutes between a Pilates session and a run, it maintains the mobility gains from the Pilates work while preparing the legs for repetitive impact. The hollow core construction makes it more durable than solid foam alternatives: it does not compress and lose density with regular use.",

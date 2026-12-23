@@ -130,7 +130,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Balanced Body Metro IQ Reformer",
-    price: "$2,330",
+    price: "$2,524",
     verdict: "Best space-saving premium reformer",
     tier: "Premium Compact",
     description:
@@ -351,7 +351,7 @@ export default function BestPremiumReformerPage() {
                       { model: "Balanced Body Allegro Stretch", price: "$3,710", springs: "5 springs", rail: "Extended carriage", carriage: "36″ adjustable footbar", best: "Tall / larger bodies" },
                       { model: "Align-Pilates C8-PRO", price: "$2,750", springs: "Rapid Change Spring Bar", rail: "94.3″", carriage: "8 PU wheels", best: "Best value" },
                       { model: "PersonalHour Janet La Force Plus", price: "$2,555", springs: "6 springs", rail: "Foldable", carriage: "Solid walnut", best: "Wood + foldable" },
-                      { model: "Balanced Body Metro IQ", price: "$2,330", springs: "5 springs", rail: "Telescoping (-36″ stored)", carriage: "Standard", best: "Small spaces" },
+                      { model: "Balanced Body Metro IQ", price: "$2,524", springs: "5 springs", rail: "Telescoping (-36″ stored)", carriage: "Standard", best: "Small spaces" },
                     ].map((row, i) => (
                       <tr key={row.model} style={{ backgroundColor: i % 2 === 0 ? "#ffffff" : "#faf8f7", borderBottom: "1px solid #ddd6cc" }}>
                         <td className="px-4 py-3 font-semibold whitespace-nowrap" style={{ color: "#0a0a0a" }}>{row.model}</td>

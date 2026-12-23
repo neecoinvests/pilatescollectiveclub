@@ -56,7 +56,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "WHATAFIT Resistance Bands with Handles (150 lb set)",
-    price: "$22.07",
+    price: "$27.97",
     verdict: "Best way to train the method without the machine",
     description:
       "If the machine is out of budget for now, a resistance band set with handles and a door anchor is the closest you can get to the loading pattern Lagree uses. The method is built on slow eccentric control against continuous spring tension, and a cable with a long elastic travel reproduces that resistance curve far better than a dumbbell, which loads by gravity alone and unloads at the top of every movement. Anchored to a door, a cable set covers the standing, kneeling and lunging sequences that make up a large share of a Lagree class. It will not reproduce the carriage instability, which is the part you cannot substitute. This WHATAFIT set is the verified pick here: five stackable bands from 10 to 50 lb (up to 150 lb combined) with two cushioned handles and a door anchor, sold by the brand on Amazon. Check the door anchor seats firmly before loading it.",
@@ -66,7 +66,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Mizuno T10 Plus Kneepad (Padded Sleeve)",
-    price: "$19.99",
+    price: "$22.13",
     verdict: "Best fix for the kneeling sequences",
     description:
       "Kneeling work is a large share of the Lagree repertoire and the carriage is a thin vinyl pad over a rigid platform, which becomes uncomfortable within a minute or two. The instinct is to buy a cushion, and on a moving carriage that is the wrong answer: a loose pad stays put while the platform travels, leaving your knee balanced on a sliding object. Wearable padding moves with your leg, so the protection is present in every position and every transition. Keep it thin, around 10 to 25mm: thicker padding raises the knee enough to tip the pelvis and change the geometry of a kneeling lunge, trading a comfort problem for a technique one. The Mizuno T10 Plus, a volleyball kneepad sold by Amazon.com, is the verified pick: a high-density foam pad built into a moisture-wicking sleeve, one size for knees roughly 12 to 17.5 inches around. Check the listing's quantity before ordering: you want one for each knee.",

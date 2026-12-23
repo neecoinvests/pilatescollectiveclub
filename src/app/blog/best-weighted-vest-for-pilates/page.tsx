@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Poudee Weighted Vest (12lb)",
-    price: "$19.99",
+    price: "$17.98",
     verdict: "Best budget entry point",
     description:
       "At under $20, this is the cheapest way to find out whether a weighted vest is something you will actually use before spending more on one. It comes fixed at 12lb, which sits within the range most beginners are advised to build toward rather than start at, so it is worth easing into gradually: wear it unweighted or for shorter walks at first if 12lb feels like a jump from nothing. There is no adjustability here, which is the trade-off for the price: once you have it, that is the load, so anyone likely to want to progress upward should expect to eventually replace it rather than grow with it. As a low-commitment way to trial the category, it does the job.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "APEXUP Weighted Vest (30lb)",
-    price: "$99.95",
+    price: "$118.99",
     verdict: "Best adjustable option for running and strength work",
     description:
       "APEXUP builds this one for a dual purpose, running and strength training, rather than purely gentle walking, and the 30lb capacity with adjustability reflects that. It suits someone who wants a single vest that scales from a light walking load up toward genuinely demanding strength or conditioning sessions, rather than a vest bought specifically for low-intensity load-bearing work alongside Pilates. If your interest is purely the gentle bone-and-posture walking case this category is often recommended for, this is more vest than you need; if you also train more intensely and want one piece of equipment that covers both, the adjustability and higher ceiling make it a reasonable single purchase.",

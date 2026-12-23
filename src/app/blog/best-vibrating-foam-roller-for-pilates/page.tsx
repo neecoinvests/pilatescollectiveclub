@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Therabody WaveRoller",
-    price: "$149.99",
+    price: "$179.99",
     verdict: "Best premium, app-connected roller",
     description:
       "The Therabody WaveRoller is the premium pick here, and the reason is the app integration: Bluetooth connectivity pairs it with the Therabody app for guided routines, and five vibration frequencies let you dial in exactly how aggressive the vibration feels for a given area. For practitioners already invested in Therabody's ecosystem, perhaps alongside a Theragun, the WaveRoller extends that same guided-recovery experience to rolling work, which is useful for building a consistent pre- and post-Pilates mobility routine rather than guessing at settings.",
@@ -54,12 +54,12 @@ const PRODUCTS = [
   },
   {
     rank: "03",
-    name: "LTHTRADE Vibrating Foam Roller",
-    price: "$57.99",
+    name: "HealthSmart 4-Speed Vibrating Foam Roller",
+    price: "$59.99",
     verdict: "Best mid-range value pick",
     description:
-      "The LTHTRADE roller offers five-speed vibration and a rechargeable battery at a noticeably lower price than the premium picks, making it the value pick for practitioners who want a full-featured vibrating roller without paying for a big brand name. It is straightforward to operate, no app required, which suits anyone who just wants to switch it on, pick a speed, and roll out the thoracic spine or hip flexors before or after a session.",
-    affiliateUrl: "https://www.amazon.com/dp/B0DNSND2KJ?tag=pilatescollective-20",
+      "The HealthSmart roller offers four vibration levels and a rechargeable battery at a noticeably lower price than the premium picks, making it the value pick for practitioners who want a full-featured vibrating roller without paying for a big recovery brand. Per the listing it runs for up to 180 minutes on a charge, stops automatically after 15 minutes, measures 11.8 x 4.75 inches and has a contoured, textured surface. It is straightforward to operate, no app required, which suits anyone who just wants to switch it on, pick a level, and roll out the thoracic spine or hip flexors before or after a session. Sold by Amazon.com.",
+    affiliateUrl: "https://www.amazon.com/dp/B07GSHMZPV?tag=pilatescollective-20",
     tag: "Best Value",
   },
   {
@@ -125,7 +125,7 @@ const jsonLd = {
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is a vibrating foam roller worth it for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Vibration-assisted rolling consistently outperforms static foam rolling in studies measuring range of motion and perceived muscle soreness. For Pilates specifically, the thoracic mobility work that precedes most classes is meaningfully more effective with a vibrating roller: the vibration inhibits the stretch reflex, allowing passive thoracic extension to proceed further with less discomfort. The Therabody WaveRoller at $149.99 is the clear premium, app-connected recommendation, while budget options like the PURSONIC at $41.99 make it easy to try the technology first." } },
+        { "@type": "Question", "name": "Is a vibrating foam roller worth it for Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Vibration-assisted rolling consistently outperforms static foam rolling in studies measuring range of motion and perceived muscle soreness. For Pilates specifically, the thoracic mobility work that precedes most classes is meaningfully more effective with a vibrating roller: the vibration inhibits the stretch reflex, allowing passive thoracic extension to proceed further with less discomfort. The Therabody WaveRoller at $179.99 is the clear premium, app-connected recommendation, while budget options like the PURSONIC at $41.99 make it easy to try the technology first." } },
         { "@type": "Question", "name": "When should you foam roll before Pilates?", "acceptedAnswer": { "@type": "Answer", "text": "5–10 minutes before a Pilates session is the optimal window. Use a vibrating roller at a medium frequency (2–3 on a 5-speed device) for 45–60 seconds per area: thoracic spine, hip flexors, quadriceps, and calves. This increases tissue temperature and extensibility without causing the muscular fatigue that aggressive pre-session rolling can produce. Avoid rolling the lumbar spine directly: work the thoracic region only." } },
         { "@type": "Question", "name": "Can you use a foam roller during Pilates class?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A full-length foam roller is a standard Pilates prop used extensively in mat and semi-private reformer classes for spinal articulation, balance challenges, and opening exercises. The vibrating rollers listed here are too loud (40–60dB) for active in-class use in a studio context, but are ideal for pre- and post-class rolling in changing rooms or at home." } },
       ],
@@ -192,7 +192,7 @@ export default function BestVibratingFoamRollerForPilatesPage() {
               <h2 className="mb-8 r-d r-h2">Frequently asked questions</h2>
               <div className="space-y-6">
                 {[
-                  { q: "Is a vibrating foam roller worth it for Pilates?", a: "Yes. Vibration-assisted rolling consistently outperforms static foam rolling in studies measuring range of motion and perceived muscle soreness. For Pilates specifically, the thoracic mobility work that precedes most classes is meaningfully more effective with a vibrating roller: the vibration inhibits the stretch reflex, allowing passive thoracic extension to proceed further with less discomfort. The Therabody WaveRoller at $149.99 is the clear premium, app-connected recommendation, while budget options like the PURSONIC at $41.99 make it easy to try the technology first." },
+                  { q: "Is a vibrating foam roller worth it for Pilates?", a: "Yes. Vibration-assisted rolling consistently outperforms static foam rolling in studies measuring range of motion and perceived muscle soreness. For Pilates specifically, the thoracic mobility work that precedes most classes is meaningfully more effective with a vibrating roller: the vibration inhibits the stretch reflex, allowing passive thoracic extension to proceed further with less discomfort. The Therabody WaveRoller at $179.99 is the clear premium, app-connected recommendation, while budget options like the PURSONIC at $41.99 make it easy to try the technology first." },
                   { q: "When should you foam roll before Pilates?", a: "5–10 minutes before a Pilates session is the optimal window. Use a vibrating roller at a medium frequency (2–3 on a 5-speed device) for 45–60 seconds per area: thoracic spine, hip flexors, quadriceps, and calves. This increases tissue temperature and extensibility without causing the muscular fatigue that aggressive pre-session rolling can produce. Avoid rolling the lumbar spine directly: work the thoracic region only." },
                   { q: "Can you use a foam roller during Pilates class?", a: "Yes. A full-length foam roller is a standard Pilates prop used extensively in mat and semi-private reformer classes for spinal articulation, balance challenges, and opening exercises. The vibrating rollers listed here are too loud (40–60dB) for active in-class use in a studio context, but are ideal for pre- and post-class rolling in changing rooms or at home." },
                 ].map((item) => (

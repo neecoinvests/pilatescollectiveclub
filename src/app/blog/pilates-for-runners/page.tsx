@@ -69,7 +69,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "TriggerPoint GRID Foam Roller", description: "The standard myofascial release tool for runners using Pilates. IT band, calf, quad, and hip flexor rolling before Pilates sessions improves the quality of the movement work and accelerates recovery.", price: "$39.99", affiliateUrl: "https://www.amazon.com/dp/B00BIBMB70?tag=pilatescollective-20" },
+  { name: "TriggerPoint GRID Foam Roller", description: "The standard myofascial release tool for runners using Pilates. IT band, calf, quad, and hip flexor rolling before Pilates sessions improves the quality of the movement work and accelerates recovery.", price: "$33.90", affiliateUrl: "https://www.amazon.com/dp/B00BIBMB70?tag=pilatescollective-20" },
   { name: "TheraBand Resistance Bands Set", description: "Hip abductor and glute strengthening between sessions. The glute medius weakness that causes most running injuries is precisely what Pilates resistance band work targets.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "Manduka PRO Pilates Mat", description: "Runners need a stable, high-density mat for the hip and core work that makes Pilates most effective as a running complement. A non-slip surface matters during single-leg balance work.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
   { name: "Balanced Body Magic Circle", description: "Hip adductor and abductor resistance work to complement the unilateral strength that running develops. Efficient for the lateral hip work runners most commonly neglect.", price: "$35.00", affiliateUrl: "https://www.amazon.com/dp/B002YQW3IU?tag=pilatescollective-20" },

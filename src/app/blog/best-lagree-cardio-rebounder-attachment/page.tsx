@@ -41,7 +41,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "JumpSport 39\" Essential Fitness Trampoline, Model 250",
-    price: "$269.99",
+    price: "$242.10",
     verdict: "Best overall: a dedicated fitness rebounder at a sensible price",
     description:
       "JumpSport is one of the established names in fitness rebounders, and the Model 250 is its Essential line: a 39-inch fitness trampoline built for exactly the kind of short, repeated cardio sessions this guide is about. It sits in the middle of the price range, which is why it is our overall pick. You get a dedicated fitness rebounder from a specialist brand without paying the premium for the bellicon or the PRO model below. For a Lagree regular, that is the right level of commitment: something solid enough to use several times a week between classes, without the price of a second machine. The listing is sold by Spreetail. Check the listing for the suspension type, weight limit and whether the legs fold before you buy, especially if you need to store it between sessions.",
@@ -61,7 +61,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "JumpSport 39\" PRO Fitness Trampoline, Model 350 PRO",
-    price: "$299.99",
+    price: "$409.99",
     verdict: "Best pro-line option from JumpSport",
     description:
       "The Model 350 PRO is the step up from the Essential Model 250 in JumpSport's line: the same 39-inch format, positioned as the brand's PRO fitness trampoline. It makes sense if you have decided rebounding is a long-term habit and want JumpSport's higher tier without moving all the way up to bellicon pricing. It is sold by Spreetail. As with every pick here, compare the listing details for suspension, weight limit and folding before deciding; we only state what the listing title confirms.",

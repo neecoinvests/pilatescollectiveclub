@@ -174,10 +174,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody WaveRoller Vibrating Foam Roller",
           "badge": "Best roller",
           "note": "Therabody's vibrating foam roller.",
-          "price": "$149.99",
-          "wasPrice": "$179.99",
-          "wasLabel": "List",
-          "pctOff": 17
+          "price": "$179.99"
         }
       ]
     },
@@ -205,20 +202,17 @@ const GUIDE: DealsGuideProps = {
           "name": "PAETA Wooden Foldable Reformer with Sitting Box",
           "badge": "Best wood reformer under $1,000",
           "note": "A wooden foldable reformer with a sitting box.",
-          "price": "$699.98",
+          "price": "$749.99",
           "wasPrice": "$899.99",
           "wasLabel": "List",
-          "pctOff": 22
+          "pctOff": 17
         },
         {
           "asin": "B09HNCMTZL",
           "name": "Balanced Body Metro IQ Reformer",
           "badge": "Best for small spaces",
           "note": "Balanced Body's telescoping reformer.",
-          "price": "$2,330.00",
-          "wasPrice": "$2,524.00",
-          "wasLabel": "Was",
-          "pctOff": 8
+          "price": "$2,524.00"
         },
         {
           "asin": "B004FGT0TM",

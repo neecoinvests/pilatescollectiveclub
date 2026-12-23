@@ -226,7 +226,7 @@ const SECTIONS: Section[] = [
         tier: "Best",
         tag: "Best, hair",
         name: "Kitsch 5\" Large Claw Clips (Black & Tort)",
-        price: "$8.99",
+        price: "$11.99",
         description:
           "The claw clip is the signature detail of the look, and it is also the most functional: long hair tied up and off your neck stays out of the way for rolling, spine stretch and anything on the reformer. A large 5\" clip holds thick hair; the black and tortoiseshell pair covers every set. $8.99, sold by Kitsch LLC.",
         url: amazon("B09GYPV213"),
@@ -235,11 +235,11 @@ const SECTIONS: Section[] = [
       {
         tier: "Best",
         tag: "Best: the tote",
-        name: "Sportsnew Tote Yoga Mat Gym Bag 20L",
-        price: "$21.56",
+        name: "Sportsnew Yoga Mat Tote with Wet Pocket",
+        price: "$15.69",
         description:
-          "A tote that actually works as a Pilates bag: 20L of space, a separate shoe compartment so trainers stay away from your set, and a wet pocket for used grip socks. It is the functional answer to carrying a whole kit without looking like you are headed to the gym. $29.99, sold by Sportsnew.",
-        url: amazon("B0BHP38PNG"),
+          "A tote that actually works as a Pilates bag: per the listing it is made from waterproof fabric, with a separate wet pocket for used grip socks, a mesh pocket that takes a 40oz bottle and a hook-and-loop holder for a rolled mat. It is the functional answer to carrying a whole kit without looking like you are headed to the gym. $15.69, sold by Sportsnew.",
+        url: amazon("B0FNWBLZPV"),
         glance: "Tote bag",
       },
       {
@@ -312,7 +312,7 @@ const SECTIONS: Section[] = [
         tier: "Budget",
         tag: "Budget: the mat",
         name: "Gaiam Premium Yoga Mat 6mm",
-        price: "$28.54",
+        price: "$16.79",
         description:
           "The honest budget alternative. A 6mm mat is on the thicker side for yoga mats, which is welcome for Pilates rolling work, and Gaiam is a long-established brand. $28.54, sold by Amazon.com.",
         url: amazon("B09WF4GPPC"),
@@ -425,7 +425,7 @@ const STARTER_KIT = [
   "Muezna Pilates Grip Socks (6 pairs)",
   "Owala FreeSip Stainless Steel Water Bottle, 24 oz",
   "Kitsch 5\" Large Claw Clips (Black & Tort)",
-  "Sportsnew Tote Yoga Mat Gym Bag 20L",
+  "Sportsnew Yoga Mat Tote with Wet Pocket",
   "Gaiam Premium Yoga Mat 6mm",
   "Gaiam Pilates Ring Fitness Circle 15\"",
 ].map(findItem);
@@ -437,7 +437,7 @@ const FULL_EDIT = [
   "Bala Bangles Wrist & Ankle Weights, 1 lb (pair)",
   "STANLEY Quencher H2.0 Flow State Tumbler 40 oz (Cream)",
   "Kitsch 5\" Large Claw Clips (Black & Tort)",
-  "Sportsnew Tote Yoga Mat Gym Bag 20L",
+  "Sportsnew Yoga Mat Tote with Wet Pocket",
   "Varley Callie Knit Top (Porcelain Blue)",
   "Varley Davidson Sweat (Taupe Marl)",
   "Liforme Original Yoga Mat (alignment design)",

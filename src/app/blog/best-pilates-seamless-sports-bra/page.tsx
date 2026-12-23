@@ -46,7 +46,7 @@ const PRODUCTS = [
     price: "$45.00",
     verdict: "Best for Reformer & Spin",
     description: "If your training spans both Pilates reformer and spin sessions, the Under Armour Infinity Mid is designed to handle both. The seamless construction transitions from low-impact reformer work to medium-impact spin without adjustment. The UA SmartForm technology contours to your shape and maintains structure through washes: a reliable dual-purpose choice.",
-    affiliateUrl: "https://www.amazon.com/dp/B0CJVPKTY3?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0CJVNT2D8?tag=pilatescollective-20",
     tag: "Best Cross-Training",
   },
   {

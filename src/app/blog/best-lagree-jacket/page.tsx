@@ -102,7 +102,7 @@ const PICKS: Pick[] = [
     badge: "Best Track-Style",
     shortName: "90 Degree track jacket",
     name: "90 Degree By Reflex Full-Zip Track Jacket",
-    price: "$39.99",
+    price: "$31.99",
     url: amz("B0799P3C61"),
     verdict: "A sleek nylon-spandex layer that won't overheat",
     description:
@@ -113,7 +113,7 @@ const PICKS: Pick[] = [
     badge: "Best Value",
     shortName: "Dalavch 3-pack",
     name: "Dalavch Cropped Full-Zip Workout Jacket (3-Pack)",
-    price: "$29.69",
+    price: "$32.99",
     url: amz("B0GXBJSY47"),
     verdict: "Three fitted cropped layers for about $33",
     description:
@@ -124,7 +124,7 @@ const PICKS: Pick[] = [
     badge: "Best Warm Cover-Up",
     shortName: "Fleece crop hoodie",
     name: "THE GYM PEOPLE Fleece-Lined Full-Zip Crop Hoodie",
-    price: "$26.99",
+    price: "$32.99",
     url: amz("B0HB3Z88DL"),
     verdict: "For the walk home in winter",
     description:
@@ -154,7 +154,7 @@ const FAQS = [
   },
   {
     q: "Is the lululemon Define Jacket worth it for Lagree?",
-    a: "It is a great fitted layer with thumbholes, shape-retaining Lycra fiber and secure pockets, but it costs around $198 at reseller prices. If you want the same fitted look for less, the CRZ YOGA Butterluxe Jacket is $48 and the 90 Degree By Reflex track jacket is $39.99.",
+    a: "It is a great fitted layer with thumbholes, shape-retaining Lycra fiber and secure pockets, but it costs around $198 at reseller prices. If you want the same fitted look for less, the CRZ YOGA Butterluxe Jacket is $48 and the 90 Degree By Reflex track jacket is $31.99.",
   },
   {
     q: "Is the Define Jacket sold on Amazon?",
@@ -245,10 +245,10 @@ function TierCard({ p, n }: { p: Pick; n: number }) {
 const QUICK_PICKS = [
   { name: "CRZ YOGA Butterluxe Jacket (Waist Length)", price: "$48.00", url: "https://www.amazon.com/dp/B0BJ2G3JNW?tag=pilatescollective-20", note: "Fitted, buttery jacket that layers over a tank" },
   { name: "CRZ YOGA Fleece-Lined Half-Zip Sweatshirt", price: "$48.00", url: "https://www.amazon.com/dp/B0FVDKBQKQ?tag=pilatescollective-20", note: "Fleece-lined half-zip for cold studios" },
-  { name: "90 Degree By Reflex Full-Zip Track Jacket", price: "$39.99", url: "https://www.amazon.com/dp/B0799P3C61?tag=pilatescollective-20", note: "Classic full-zip track jacket" },
-  { name: "Dalavch Cropped Full-Zip Workout Jacket (3-Pack)", price: "$29.69", url: "https://www.amazon.com/dp/B0GXBJSY47?tag=pilatescollective-20", note: "Three cropped full-zips for the price of one" },
+  { name: "90 Degree By Reflex Full-Zip Track Jacket", price: "$31.99", url: "https://www.amazon.com/dp/B0799P3C61?tag=pilatescollective-20", note: "Classic full-zip track jacket" },
+  { name: "Dalavch Cropped Full-Zip Workout Jacket (3-Pack)", price: "$32.99", url: "https://www.amazon.com/dp/B0GXBJSY47?tag=pilatescollective-20", note: "Three cropped full-zips for the price of one" },
   { name: "IUGA Women's Lightweight Full-Zip Workout Jacket", price: "$29.99", url: "https://www.amazon.com/dp/B0FGXVD8XD?tag=pilatescollective-20", note: "Lightweight full-zip on a budget" },
-  { name: "THE GYM PEOPLE Fleece-Lined Full-Zip Crop Hoodie", price: "$26.99", url: "https://www.amazon.com/dp/B0HB3Z88DL?tag=pilatescollective-20", note: "Fleece-lined cropped hoodie" },
+  { name: "THE GYM PEOPLE Fleece-Lined Full-Zip Crop Hoodie", price: "$32.99", url: "https://www.amazon.com/dp/B0HB3Z88DL?tag=pilatescollective-20", note: "Fleece-lined cropped hoodie" },
 ];
 
 export default function LagreeJacketPage() {
@@ -333,7 +333,7 @@ export default function LagreeJacketPage() {
                 <a href={LULULEMON} target="_blank" rel={/amazon\./i.test(LULULEMON) ? "noopener noreferrer sponsored" : "noopener noreferrer"} style={inlineLinkStyle}>lululemon.com</a>.
               </p>
               <p className="text-base leading-relaxed" style={bodyStyle}>
-                <span className="font-semibold" style={strongStyle}>Buy the alternative</span> if it is mostly a studio layer. The CRZ YOGA Butterluxe Jacket ($48) shares the slim fit, thumbholes and zip pockets; the IUGA ($29.99) and 90 Degree ($39.99) add a sportier, more breathable finish. Spend the difference on{" "}
+                <span className="font-semibold" style={strongStyle}>Buy the alternative</span> if it is mostly a studio layer. The CRZ YOGA Butterluxe Jacket ($48) shares the slim fit, thumbholes and zip pockets; the IUGA ($29.99) and 90 Degree ($31.99) add a sportier, more breathable finish. Spend the difference on{" "}
                 <Link href="/blog/best-lagree-grip-socks" style={inlineLinkStyle}>better grip socks</Link>, which matter far more during class.
               </p>
             </div>

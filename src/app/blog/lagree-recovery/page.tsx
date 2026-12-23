@@ -79,7 +79,7 @@ const BASICS: Pick[] = [
     badge: "Best Foam Roller",
     shortName: "Foam roller",
     name: "TriggerPoint GRID Foam Roller (13\")",
-    price: "$39.99",
+    price: "$33.90",
     url: amz("B00BIBMB70"),
     description:
       "A multi-density foam surface over a rigid, hollow core that will not break down or lose shape. The 13-inch length is compact enough to keep by the sofa, and the listing includes access to TriggerPoint's free instructional video library. Quads, glutes and upper back are the Lagree priorities. Sold by Amazon.com.",
@@ -99,7 +99,7 @@ const BASICS: Pick[] = [
     badge: "Best Compression Socks",
     shortName: "Compression socks",
     name: "FITRELL Compression Socks 20–30 mmHg (3 Pairs)",
-    price: "$12.99",
+    price: "$14.99",
     url: amz("B07VWT4XRG"),
     description:
       "Three pairs of knee-high, graduated compression socks with moisture-wicking fabric. Many people like how they feel on calves after heavy leg days, though research on compression for recovery is mixed. Size by calf circumference: this listing is S/M, which fits a 9–15 inch calf. If you have a circulation condition, ask your doctor before using 20–30 mmHg compression.",
@@ -112,7 +112,7 @@ const GUNS: Pick[] = [
     badge: "Best Budget Massage Gun",
     shortName: "Budget massage gun",
     name: "RENPHO Active Massage Gun",
-    price: "$69.97",
+    price: "$79.98",
     url: amz("B0F29VM2KV"),
     description:
       "A metal-bodied massage gun with a brushless motor, five speeds from 1,800 to 3,200 RPM and USB-C charging, per the listing. It covers the basics of a premium gun for a fraction of the price. Sold by Renpho Wellness.",
@@ -282,7 +282,7 @@ function Divider({ label }: { label: string }) {
 const QUICK_PICKS = [
   { name: "Hyperice Hypervolt Go 3", price: "$129.00", url: "https://www.amazon.com/dp/B0G82W9ZZK?tag=pilatescollective-20", note: "Compact massage gun from Hyperice" },
   { name: "TheraGun Mini (3rd Gen)", price: "$149.99", url: "https://www.amazon.com/dp/B0DV7JN7ZD?tag=pilatescollective-20", note: "Therabody's mini massage gun" },
-  { name: "TriggerPoint GRID Foam Roller (13\")", price: "$39.99", url: "https://www.amazon.com/dp/B00BIBMB70?tag=pilatescollective-20", note: "Textured foam roller for legs and back" },
+  { name: "TriggerPoint GRID Foam Roller (13\")", price: "$33.90", url: "https://www.amazon.com/dp/B00BIBMB70?tag=pilatescollective-20", note: "Textured foam roller for legs and back" },
   { name: "Hyperice Normatec 3 Legs (Standard)", price: "$799.00", url: "https://www.amazon.com/dp/B0B72QBWHC?tag=pilatescollective-20", note: "Compression boots for serious recovery" },
   { name: "Kieba Massage Lacrosse Balls (Set of 2)", price: "$7.99", url: "https://www.amazon.com/dp/B017V7UKW2?tag=pilatescollective-20", note: "Lacrosse balls for glutes and feet" },
   { name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)", price: "$6.16", url: "https://www.amazon.com/dp/B0092MG5JW?tag=pilatescollective-20", note: "Epsom salt soak after class" },

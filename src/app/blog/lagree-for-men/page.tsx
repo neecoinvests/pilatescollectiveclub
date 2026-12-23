@@ -88,7 +88,7 @@ const SHORTS: Pick[] = [
     id: "ua-heatgear-leggings",
     role: "Best Tights",
     name: "Under Armour Men's HeatGear Armour Leggings",
-    price: "$28.00",
+    price: "$36.00",
     url: amz("B0874W7Z7R"),
     description:
       "Compression-fit, super-light HeatGear leggings with a 28\" inseam, ergonomic seams and a side drop-in pocket. Wear them alone or under shorts: full coverage for kneeling on the carriage, and nothing rides up. Sold by Amazon.com.",
@@ -127,7 +127,7 @@ const TOPS: Pick[] = [
     id: "tacvasen-tank",
     role: "Best Tank",
     name: "TACVASEN Men's Sleeveless Workout Shirt",
-    price: "$9.98",
+    price: "$12.99",
     url: amz("B0C6T8MFPT"),
     description:
       "A tagless, crew-neck sleeveless shirt in an 89% polyester, 11% spandex blend with 4-way stretch, quick-dry fabric. A close fit and no sleeves mean nothing flaps around in plank.",
@@ -264,7 +264,7 @@ function Divider({ label }: { label: string }) {
 const QUICK_PICKS = [
   { name: "Rhone Men's 5\" Pursuit Shorts (Lined)", price: "$84.00", url: "https://www.amazon.com/dp/B0F5YC8SKL?tag=pilatescollective-20", note: "Lined 5-inch shorts that stay put" },
   { name: "Rhone Reign Men's Workout Shirt", price: "$54.40", url: "https://www.amazon.com/dp/B0CKC5XTNT?tag=pilatescollective-20", note: "Fitted training shirt from Rhone" },
-  { name: "Under Armour Men's HeatGear Armour Leggings", price: "$28.00", url: "https://www.amazon.com/dp/B0874W7Z7R?tag=pilatescollective-20", note: "Compression leggings under shorts" },
+  { name: "Under Armour Men's HeatGear Armour Leggings", price: "$36.00", url: "https://www.amazon.com/dp/B0874W7Z7R?tag=pilatescollective-20", note: "Compression leggings under shorts" },
   { name: "CoolMate Men's Grip Socks (4 Pairs)", price: "$13.99", url: "https://www.amazon.com/dp/B0F626LL9W?tag=pilatescollective-20", note: "Men's grip socks, 4 pairs" },
   { name: "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt", price: "$16.80", url: "https://www.amazon.com/dp/B07D126W6P?tag=pilatescollective-20", note: "Lightweight training tee" },
 ];

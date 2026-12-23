@@ -105,7 +105,7 @@ const GUIDE: EquipmentGuideProps = {
   faqs: [
     { q: "What is the best golf advent calendar?", a: "The Gowinn Golf Advent Calendar 2026 ($39.99) is the most complete we found, with tees, ball markers, divot tools, a cap, a water bottle and towels. KreativeKraft is a cheaper, more novelty option at $13.99." },
     { q: "Is there a cycling advent calendar with real tools?", a: "Yes. The metabo Bicycle Tool Advent Calendar 2026 ($73.44) includes a mini ratchet with 11 bits, a chain rivet, a spoke tensioner, tire levers and valve tools, plus a saddle bag and torch." },
-    { q: "Are there official NBA and NFL advent calendars?", a: "Yes. TeenyMates NBA and NFL advent calendars ($64.99 each) contain officially licensed mini figures with real team uniforms. Funko also makes a 14-day NBA Pocket POP! calendar." },
+    { q: "Are there official NBA and NFL advent calendars?", a: "Yes. TeenyMates NBA and NFL advent calendars ($45.49 each) contain officially licensed mini figures with real team uniforms. Funko also makes a 14-day NBA Pocket POP! calendar." },
     { q: "What is in a pickleball advent calendar?", a: "The Sean's Choice calendar includes 4 pickleballs (2 outdoor, 2 indoor), a cooling towel, ball retriever, paddle eraser, grip tapes, a cap and socks, plus a few fun extras." },
     { q: "When should I order a sports advent calendar?", a: "Ideally by late November for a December 1 start. In December, check the delivery date on the listing: starting a few days late just means opening several doors at once." },
   ],

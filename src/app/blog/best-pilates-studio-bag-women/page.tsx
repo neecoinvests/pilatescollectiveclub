@@ -35,11 +35,11 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Nike Brasilia 9.5 Training Duffel",
-    price: "$62.99",
+    price: "$35.25",
     verdict: "Best budget studio bag",
     description:
       "Nike's Brasilia 9.5 is the standard against which budget studio bags are measured, and it earns that position through consistent delivery of the fundamentals. The capacity is generous for the price, the shoe bag pocket keeps footwear separated, and the main compartment handles a full studio kit without issue. The organization is straightforward rather than elaborate, and the fabric handles repeated use without showing it disproportionately. For practitioners who want a reliable functional bag while keeping costs low, or want a second bag to leave packed and ready at home, the Brasilia 9.5 is the honest recommendation.",
-    affiliateUrl: "https://www.amazon.com/dp/B07Z56RJ28?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B09NR8TBL8?tag=pilatescollective-20",
     tag: "Best Budget",
   },
   {

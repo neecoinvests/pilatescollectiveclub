@@ -85,11 +85,11 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Balanced Body Metro IQ Reformer",
-    price: "$2,330",
+    price: "$2,524",
     verdict: "Established-brand compact spring reformer",
     tag: "Best Established Compact",
     description:
-      "The Metro IQ is Balanced Body's smaller, lighter machine among the professional-grade coil-spring reformers actually sold on Amazon: a real, live Amazon listing at $2,330, with a genuinely short stored length compared to the brand's full Studio Reformer. It uses real coil-spring resistance, not cord or latex band, and comes from an established, instructor-recognized brand with a long track record. We could not verify a fold-flat mechanism for this listing, so if folding specifically (rather than just a compact footprint) is a requirement, confirm that on the current listing first.",
+      "The Metro IQ is Balanced Body's smaller, lighter machine among the professional-grade coil-spring reformers actually sold on Amazon: a real, live Amazon listing at $2,524, with a genuinely short stored length compared to the brand's full Studio Reformer. It uses real coil-spring resistance, not cord or latex band, and comes from an established, instructor-recognized brand with a long track record. We could not verify a fold-flat mechanism for this listing, so if folding specifically (rather than just a compact footprint) is a requirement, confirm that on the current listing first.",
     affiliateUrl: "https://www.amazon.com/dp/B09HNCMTZL?tag=pilatescollective-20",
     pros: ["Established, instructor-recognized brand", "Genuine coil-spring resistance", "Short stored length among professional-grade reformers"],
     cons: ["Meaningful step up in price from AeroPilates or budget models", "Folding not verified: compact, not confirmed to fold", "Heavier than consumer cord-based reformers"],
@@ -111,7 +111,7 @@ const PRODUCTS = [
 const FAQS = [
   {
     q: "Is a mini or compact Pilates reformer worth it?",
-    a: "For the tightest budgets, WINDFOOT ($289.99) and DWKWE ($299.99) are real, currently-sold, genuine spring reformers that fold for storage: generic brands without an established track record, but real machines. For beginners or space-constrained practitioners who prefer a recognized brand, the AeroPilates 287 at $356.99 is a genuine, real Amazon listing worth considering. For practitioners who train frequently and want spring-based resistance from an established brand, the Balanced Body Metro IQ ($2,330) or Align-Pilates C8-PRO ($2,750) are real steps up. We could not verify a specific repertoire-coverage percentage for any of these machines, so treat that as a general impression rather than a measured figure.",
+    a: "For the tightest budgets, WINDFOOT ($289.99) and DWKWE ($299.99) are real, currently-sold, genuine spring reformers that fold for storage: generic brands without an established track record, but real machines. For beginners or space-constrained practitioners who prefer a recognized brand, the AeroPilates 287 at $356.99 is a genuine, real Amazon listing worth considering. For practitioners who train frequently and want spring-based resistance from an established brand, the Balanced Body Metro IQ ($2,524) or Align-Pilates C8-PRO ($2,750) are real steps up. We could not verify a specific repertoire-coverage percentage for any of these machines, so treat that as a general impression rather than a measured figure.",
   },
   {
     q: "Are the budget WINDFOOT and DWKWE reformers genuine spring reformers?",

@@ -59,7 +59,7 @@ const PRODUCTS = [
     verdict: "Best for studio-to-street convenience",
     description:
       "The HOBIBEAR is a slip-on canvas shoe with zero drop and a wide width, which solves the practical annoyance of laces when you are taking shoes off at the studio door and putting them back on afterwards, often while carrying a mat and a bag. The wide-width canvas upper keeps things casual and easy to wear as everyday footwear rather than looking like dedicated training kit, so it is the natural choice if the main reason you want barefoot shoes is what happens either side of class.",
-    affiliateUrl: "https://www.amazon.com/dp/B0D9786LC5?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B0D978L21M?tag=pilatescollective-20",
     tag: "Best Slip-On",
   },
   {

@@ -50,7 +50,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Mizuno T10 Plus Kneepad (Volleyball Sleeve)",
-    price: "$19.99",
+    price: "$22.13",
     verdict: "Best overall: padding that moves with your knee",
     description:
       "This is the recommendation most Lagree advice gets wrong. A loose cushion on a carriage that travels under load is a slip hazard: the moment the platform moves and the pad does not, your knee is on a sliding object rather than a stable one. Wearable padding removes that failure mode, because the cushioning moves with your leg. The Mizuno T10 Plus is a padded volleyball kneepad (a sleeve you pull on, with padding over the front of the knee) which is the right form factor for wheelbarrows, kneeling lunges and hands-and-knees work on a Megaformer. The listing gives a fit range of roughly 12 to 17.5 inches knee circumference, so measure around the middle of your kneecap before ordering. One important note: the listing does not say whether you get a single pad or a pair, so check the quantity on the product page before you buy. Sold by Amazon.com. Wash after every class; it sits against sweaty skin for the whole session.",

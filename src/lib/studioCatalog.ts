@@ -37,7 +37,7 @@ export const STUDIO_ITEMS = {
     pros: ["Readable from across the room", "Interval mode"], cons: ["Needs a wall outlet nearby"],
   },
   trahomeMirror: {
-    id: "trahome-gym-mirror-3-pack", name: "TRAHOME Frameless Gym Mirror, 48 x 24 inch (3 Pack)", brand: "TRAHOME", price: "$149.99", url: amz("B0DFTYP5HR"),
+    id: "trahome-gym-mirror-3-pack", name: "TRAHOME Frameless Gym Mirror, 48 x 24 inch (3 Pack)", brand: "TRAHOME", price: "$129.98", url: amz("B0DFTYP5HR"),
     availability: "in-stock", soldBy: "TRAHOME DECOR",
     specs: ["Three 48 x 24 inch mirror tiles", "HD float glass with polished edges", "Wall mounted; needs a flat wall"],
     body: "Three tiles make a 6 x 4 foot mirror. A low-cost way to mirror one wall; for a full mirrored wall in a commercial unit, get a glazier to quote.",
@@ -100,7 +100,7 @@ export const STUDIO_ITEMS = {
     pros: ["Swivels to face the client", "Fits most tablets"], cons: ["Not a locking, anti-theft enclosure"],
   },
   vasagleBench: {
-    id: "vasagle-shoe-bench", name: "VASAGLE Shoe Bench with Cushion, 15 Compartments", brand: "VASAGLE", price: "$79.99", url: amz("B0CSYSS4XG"),
+    id: "vasagle-shoe-bench", name: "VASAGLE Shoe Bench with Cushion, 15 Compartments", brand: "VASAGLE", price: "$67.98", url: amz("B0CSYSS4XG"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["15 open compartments for 15 pairs of shoes", "Padded seat; 41.3 inches wide", "12 mm particleboard"],
     body: "A bench where clients sit to swap shoes for grip socks, with a cubby for each pair. Buy two for a busy entrance.",
@@ -114,7 +114,7 @@ export const STUDIO_ITEMS = {
     pros: ["Lockable", "Steel"], cons: ["Needs assembly"],
   },
   cubeStorage: {
-    id: "cahome-16-cube-organizer", name: "C&AHOME 16 Cube Storage Organizer", brand: "C&AHOME", price: "$59.99", url: amz("B085ZG27N1"),
+    id: "cahome-16-cube-organizer", name: "C&AHOME 16 Cube Storage Organizer", brand: "C&AHOME", price: "$35.95", url: amz("B085ZG27N1"),
     availability: "in-stock", soldBy: "C&AHOME",
     specs: ["16 cubes, each 11.8 inches", "48.4 x 12.4 x 48 inches overall", "Plastic panels on a metal frame"],
     body: "Open cubbies for props, towels or client bags where lockers are not needed.",
@@ -128,7 +128,7 @@ export const STUDIO_ITEMS = {
     pros: ["Quiet", "Covers a large room"], cons: ["Filters need replacing"],
   },
   brioCooler: {
-    id: "brio-water-cooler", name: "Brio Bottom Loading Water Cooler", brand: "Brio", price: "$199.99", url: amz("B07T6C64BX"),
+    id: "brio-water-cooler", name: "Brio Bottom Loading Water Cooler", brand: "Brio", price: "$179.99", url: amz("B07T6C64BX"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Takes 5 gallon bottles, loaded at the bottom", "Hot, cold and room-temperature spouts", "Child safety lock on the hot spout"],
     body: "A water station for refilling bottles. Bottom loading saves lifting a 40 lb bottle onto the top.",
@@ -149,14 +149,14 @@ export const STUDIO_ITEMS = {
     pros: ["Compact", "Organized"], cons: ["A basic kit, not a workplace-certified one"],
   },
   bbAeromat: {
-    id: "balanced-body-aeromat", name: "Balanced Body Aeromat Pilates Mat", brand: "Balanced Body", price: "$70.00", url: amz("B07BSVMQ8M"),
+    id: "balanced-body-aeromat", name: "Balanced Body Aeromat Pilates Mat", brand: "Balanced Body", price: "$55.00", url: amz("B07BSVMQ8M"),
     availability: "low-stock", soldBy: "Balanced Body Inc.",
     specs: ["Extra-thick closed-cell foam", "Non-slip surface", "Nonporous skin that wipes clean"],
     body: "A thick studio mat from a Pilates equipment maker. Pilates involves rolling on the spine, so it needs more padding than a yoga mat gives.",
     pros: ["Thick enough for rolling", "Wipes clean"], cons: ["Bulkier to store than a yoga mat"],
   },
   basicsRoller36: {
-    id: "amazon-basics-foam-roller-36", name: "Amazon Basics High-Density Foam Roller, 36 inch", brand: "Amazon Basics", price: "$31.29", url: amz("B072J37MQJ"),
+    id: "amazon-basics-foam-roller-36", name: "Amazon Basics High-Density Foam Roller, 36 inch", brand: "Amazon Basics", price: "$21.74", url: amz("B072J37MQJ"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["36 inches long", "Firm polypropylene that keeps its shape", "Molded edges"],
     body: "Full-length rollers at a price that makes sense when you need one per station.",
@@ -212,8 +212,8 @@ export const STUDIO_ITEMS = {
     pros: ["Adjustable", "Low price"], cons: ["Take a moment to put on"],
   },
   goveeLed: {
-    id: "govee-rgbic-led-strip", name: "Govee RGBIC LED Strip Lights, 16.4 ft", brand: "Govee", price: "$10.99", url: amz("B0991Q94KP"),
-    availability: "in-stock", wasPrice: "$14.99", wasLabel: "List", pctOff: 27, soldBy: "Govee US",
+    id: "govee-rgbic-led-strip", name: "Govee RGBIC LED Strip Lights, 16.4 ft", brand: "Govee", price: "$13.49", url: amz("B0991Q94KP"),
+    availability: "in-stock", wasPrice: "$14.99", wasLabel: "List", pctOff: 10, soldBy: "Govee US",
     specs: ["16.4 ft strip showing several colors at once", "Controlled from the Govee Home app"],
     body: "Low-cost colored lighting for the dim, music-led look many high-intensity studios use.",
     pros: ["Costs very little", "App control"], cons: ["Consumer grade: plan proper lighting for the long term"],
@@ -227,7 +227,7 @@ export const STUDIO_ITEMS = {
   },
   proBodyYogaBall: {
     id: "probody-yoga-ball-65", name: "ProBody Pilates Yoga Ball, 65 cm", brand: "ProBody Pilates", price: "$19.95", url: amz("B01DVHNRVM"),
-    availability: "back-order", soldBy: "ProBody Pilates",
+    availability: "in-stock", soldBy: "ProBody Pilates",
     specs: ["65 cm anti-burst PVC stability ball", "Static load tested to 660 lb; for users up to 270 lb, per the listing", "Pump, two plugs and an exercise guide included", "Also sold in 55 cm and 75 cm"],
     body: "A full-size stability ball for core, balance and prenatal work. The 65 cm suits most adults; smaller and taller clients need the 55 cm and 75 cm.",
     pros: ["Pump included", "Three sizes on the listing"], cons: ["Bulky to store inflated"],

@@ -60,17 +60,17 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "TriggerPoint GRID Foam Roller",
-    price: "$39.99",
+    price: "$33.90",
     verdict: "Best Recovery Gift",
-    description: "The TriggerPoint GRID is the foam roller that physical therapists actually recommend, not a generic cylinder from a sporting goods store. Its multi-density exterior (three distinct surface zones that replicate a therapist's fingers, knuckles, and palm) works the thoracic spine, IT band, calves, and hip flexors that accumulate tension in pilates practice. The hollow core supports up to 500 lbs and will never compress over years of use. She'll reach for it before and after every class. At $39.99 it is one of the best-value recovery gifts that exists.",
+    description: "The TriggerPoint GRID is the foam roller that physical therapists actually recommend, not a generic cylinder from a sporting goods store. Its multi-density exterior (three distinct surface zones that replicate a therapist's fingers, knuckles, and palm) works the thoracic spine, IT band, calves, and hip flexors that accumulate tension in pilates practice. The hollow core supports up to 500 lbs and will never compress over years of use. She'll reach for it before and after every class. At $33.90 it is one of the best-value recovery gifts that exists.",
     affiliateUrl: "https://www.amazon.com/dp/B00BIBMB70?tag=pilatescollective-20",
   },
   {
     rank: "04",
     name: "Theraband Professional Resistance Band Set",
-    price: "$19.90",
+    price: "$23.86",
     verdict: "Most Useful Under-$30 Gift",
-    description: "Theraband is the clinical standard: the brand used in hospital physiotherapy and prescribed by sports medicine physicians. The professional set includes six color-coded resistance levels, pre-cut to exercise length, covering everything from gentle warm-up to serious conditioning. For a practitioner building a home practice or doing supplementary work between studio sessions, this set becomes a daily tool. At $19.90 it is the highest-value pilates gift per dollar on this list: practical, durable, and genuinely useful every week.",
+    description: "Theraband is the clinical standard: the brand used in hospital physiotherapy and prescribed by sports medicine physicians. The professional set includes six color-coded resistance levels, pre-cut to exercise length, covering everything from gentle warm-up to serious conditioning. For a practitioner building a home practice or doing supplementary work between studio sessions, this set becomes a daily tool. At $23.86 it is the highest-value pilates gift per dollar on this list: practical, durable, and genuinely useful every week.",
     affiliateUrl: "https://www.amazon.com/dp/B07RF9FYM6?tag=pilatescollective-20",
   },
   {
@@ -113,7 +113,7 @@ const CRITERIA = [
 const FAQ = [
   {
     q: "What is the best pilates gift for mom?",
-    a: "The Manduka PRO mat ($144) is the best pilates gift for a mom who practices regularly: it is lifetime-guaranteed, used by professional instructors, and is a meaningful upgrade from any basic mat. For a more accessible gift, the Lululemon Align Legging ($98) or TriggerPoint GRID Roller ($39.99) are excellent choices at their respective price points.",
+    a: "The Manduka PRO mat ($144) is the best pilates gift for a mom who practices regularly: it is lifetime-guaranteed, used by professional instructors, and is a meaningful upgrade from any basic mat. For a more accessible gift, the Lululemon Align Legging ($98) or TriggerPoint GRID Roller ($33.90) are excellent choices at their respective price points.",
   },
   {
     q: "What do you get a mom who loves pilates?",
@@ -125,7 +125,7 @@ const FAQ = [
   },
   {
     q: "What pilates gift is good for Mother's Day?",
-    a: "The Lululemon Align Legging ($98) is ideal for Mother's Day: it arrives feeling personal and considered, it's used at every class, and the wide color range means you can choose something she's mentioned. The TriggerPoint GRID Roller ($39.99) is the best under-$50 Mother's Day pilates gift. Both are available on Amazon with reliable fast shipping.",
+    a: "The Lululemon Align Legging ($98) is ideal for Mother's Day: it arrives feeling personal and considered, it's used at every class, and the wide color range means you can choose something she's mentioned. The TriggerPoint GRID Roller ($33.90) is the best under-$50 Mother's Day pilates gift. Both are available on Amazon with reliable fast shipping.",
   },
 ];
 

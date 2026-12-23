@@ -39,7 +39,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Merrithew Jumpboard (22\")",
-    price: "$470",
+    price: "$521.83",
     verdict: "The genuine Merrithew jumpboard for the SPX platform",
     description: "Converts footwork into a low-impact jumping sequence, sized for Merrithew's SPX-family carriage. If you want a cardio component in your home sessions, this is the real Merrithew-branded accessory rather than a generic aftermarket board: confirm fit against your specific reformer before ordering.",
     affiliateUrl: "https://www.amazon.com/dp/B004ICZD2Q?tag=pilatescollective-20",

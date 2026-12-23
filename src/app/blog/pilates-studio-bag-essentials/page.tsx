@@ -45,7 +45,7 @@ const ITEMS = [
   {
     rank: "02",
     name: "Hydro Flask 21 oz Standard Mouth Bottle",
-    price: "$32.00",
+    price: "$26.79",
     verdict: "Cold water, 50 minutes in",
     tag: "Practical",
     description:
@@ -123,7 +123,7 @@ const jsonLd = {
 
 const QUICK_PICKS = [
   { name: "toesox Low Rise Half-Toe Grip Socks (2-Pack)", price: "$30.00", url: "https://www.amazon.com/dp/B08ZGNC7X6?tag=pilatescollective-20", note: "Half-toe grip socks, 2-pack" },
-  { name: "Hydro Flask 21 oz Standard Mouth Bottle", price: "$32.00", url: "https://www.amazon.com/dp/B0DG34PXZT?tag=pilatescollective-20", note: "21 oz insulated bottle" },
+  { name: "Hydro Flask 21 oz Standard Mouth Bottle", price: "$26.79", url: "https://www.amazon.com/dp/B0DG34PXZT?tag=pilatescollective-20", note: "21 oz insulated bottle" },
 ];
 
 export default function PilatesStudioBagEssentialsPage() {

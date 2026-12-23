@@ -69,7 +69,7 @@ const TRACKING: Pick[] = [
     badge: "Best Heart Rate Monitor",
     shortName: "Chest strap",
     name: "Polar H10 Heart Rate Monitor Chest Strap",
-    price: "$93.83",
+    price: "$103.90",
     url: amz("B07PM54P4N"),
     description:
       "The best way to see what a Lagree class actually does to your heart rate. Chest straps read the heart's electrical signal and are generally more accurate during exercise than wrist sensors, which struggle when you grip handles and plank. Polar calls the H10 the most accurate heart rate sensor in its history. It connects over Bluetooth and ANT+ at the same time, so it pairs with most watches and apps. Sold by Amazon.com.",
@@ -99,7 +99,7 @@ const TRACKING: Pick[] = [
     badge: "Best Budget Scale",
     shortName: "Budget smart scale",
     name: "Etekcity Smart Scale (Weight, Body Fat & BMI)",
-    price: "$19.93",
+    price: "$23.99",
     url: amz("B095YJW56C"),
     description:
       "Weight, body fat and BMI estimates for under $25, syncing with Apple Health and other popular fitness apps through the VeSync app. Like all bathroom-scale body fat readings, the number shifts with hydration, so watch the weekly trend, not the daily figure. Sold by Amazon.com.",
@@ -119,7 +119,7 @@ const TRACKING: Pick[] = [
     badge: "Best Smart Tape",
     shortName: "Smart tape",
     name: "RENPHO Smart Body Measuring Tape",
-    price: "$24.99",
+    price: "$29.99",
     url: amz("B082W886W9"),
     description:
       "A 60-inch Bluetooth tape that sends each measurement to an app and graphs your progress over time. The retractable easy-lock hook means you can measure without help. Choose it over a plain tape if you will actually look at the graphs.",
@@ -290,10 +290,10 @@ function Divider({ label }: { label: string }) {
 }
 
 const QUICK_PICKS = [
-  { name: "Polar H10 Heart Rate Monitor Chest Strap", price: "$93.83", url: "https://www.amazon.com/dp/B07PM54P4N?tag=pilatescollective-20", note: "Chest-strap heart rate accuracy for calorie tracking" },
+  { name: "Polar H10 Heart Rate Monitor Chest Strap", price: "$103.90", url: "https://www.amazon.com/dp/B07PM54P4N?tag=pilatescollective-20", note: "Chest-strap heart rate accuracy for calorie tracking" },
   { name: "WITHINGS Body Smart Scale", price: "$129.95", url: "https://www.amazon.com/dp/B0C3JNJPZ7?tag=pilatescollective-20", note: "Smart scale that tracks body composition" },
   { name: "COOSPO H808S Heart Rate Monitor Chest Strap", price: "$29.59", url: "https://www.amazon.com/dp/B07R8741CN?tag=pilatescollective-20", note: "Budget heart rate chest strap" },
-  { name: "RENPHO Smart Body Measuring Tape", price: "$24.99", url: "https://www.amazon.com/dp/B082W886W9?tag=pilatescollective-20", note: "Smart tape to track measurements" },
+  { name: "RENPHO Smart Body Measuring Tape", price: "$29.99", url: "https://www.amazon.com/dp/B082W886W9?tag=pilatescollective-20", note: "Smart tape to track measurements" },
   { name: "Owala FreeSip Insulated Water Bottle 32 oz", price: "$34.99", url: "https://www.amazon.com/dp/B0BZYBSRNF?tag=pilatescollective-20", note: "Insulated 32 oz bottle for class" },
 ];
 

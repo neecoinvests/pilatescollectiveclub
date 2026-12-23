@@ -88,7 +88,7 @@ const GUIDE: EquipmentGuideProps = {
       rows: [
         ["Gaiam Grippy Crew Socks", "$8.49", "Your first studio class"],
         ["RitFit Pilates Kit: Ring, Ball, Bands and Strap", "$28.99", "Every small prop in one box"],
-        ["Gaiam Premium Print Yoga Mat, 6 mm", "$29.74", "A first mat"],
+        ["Gaiam Premium Print Yoga Mat, 6 mm", "$20.21", "A first mat"],
         ["Balanced Body Ultra-Fit Circle, 15 inch", "$35.00", "Ring work at home"],
         ["Bala Bangles Wrist and Ankle Weights, 1 lb", "$55.00", "Extra load for legs and arms"],
         ["Balanced Body Softie Roller, 36 inch", "$64.00", "Spine and release work"],
@@ -97,7 +97,7 @@ const GUIDE: EquipmentGuideProps = {
         ["Balanced Body Oov", "$190.00", "Harder core work"],
         ["WNPANE 77-Inch Foldable Pilates Reformer", "$289.99", "A first home reformer"],
         ["Balanced Body Pilates Springboard", "$580.00", "Springs on a wall"],
-        ["PAETA Wooden Foldable Reformer with Sitting Box", "$699.98", "A reformer to keep"],
+        ["PAETA Wooden Foldable Reformer with Sitting Box", "$749.99", "A reformer to keep"],
       ],
       note: `Amazon prices checked on ${CHECKED}. Prices change often, so check the listing before you buy.`,
     },

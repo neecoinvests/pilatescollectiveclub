@@ -50,7 +50,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Merrithew Jumpboard (22\")",
-    price: "$470",
+    price: "$521.83",
     verdict: "The genuine Merrithew jumpboard, sold on Amazon",
     description:
       "A real Merrithew-branded jumpboard, sized for the SPX-family carriage, converting footwork into a low-impact jumping sequence. It is a confirmed, live Amazon listing. Confirm fit against your specific reformer before ordering.",

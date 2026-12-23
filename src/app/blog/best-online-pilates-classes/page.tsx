@@ -88,8 +88,8 @@ const PRODUCTS = [
 ];
 
 const HOME_KIT = [
-  { role: "Mat", name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.54", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", description: "A 6mm mat is the minimum cushioning for rolling and spinal work on a hard floor. Sold by Amazon.com." },
-  { role: "Mat for sensitive knees", name: "Gaiam Essentials Thick Yoga Mat (10mm)", price: "$24.98", url: "https://www.amazon.com/dp/B07H9PZ6MH?tag=pilatescollective-20", description: "10mm of foam with an easy-cinch carry strap: more forgiving for kneeling and rolling, a little less stable for standing work. Sold by Amazon.com." },
+  { role: "Mat", name: "Gaiam Premium Yoga Mat (6mm)", price: "$16.79", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", description: "A 6mm mat is the minimum cushioning for rolling and spinal work on a hard floor. Sold by Amazon.com." },
+  { role: "Mat for sensitive knees", name: "Gaiam Essentials Thick Yoga Mat (10mm)", price: "$20.34", url: "https://www.amazon.com/dp/B07H9PZ6MH?tag=pilatescollective-20", description: "10mm of foam with an easy-cinch carry strap: more forgiving for kneeling and rolling, a little less stable for standing work. Sold by Amazon.com." },
   { role: "Ring", name: "Gaiam Pilates Ring (15\")", price: "$18.04", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", description: "The magic circle used in most mat classes for inner-thigh, arm and core work. Sold by Amazon.com." },
   { role: "Small ball", name: "ProBody Pilates Ball (9\")", price: "$9.95", url: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20", description: "The small, soft ball instructors use under the pelvis, between the knees or behind the back." },
   { role: "Bands", name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$11.99", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", description: "Three non-latex bands in light-to-medium resistances for footwork and arm series. Sold by Amazon.com." },

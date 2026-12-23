@@ -79,7 +79,7 @@ const REFORMERS = [
   {
     rank: 5,
     name: "Balanced Body Metro IQ Reformer",
-    price: "$2,330",
+    price: "$2,524",
     verdict: "Best compact professional-grade reformer",
     tag: "Professional Grade",
     description: "The Metro IQ is Balanced Body's smaller, lighter machine among the professional-grade coil-spring reformers actually sold on Amazon: a real step down in footprint from Balanced Body's Studio Reformer at $4,700, without giving up a genuine spring system. We could not verify a folding or fold-flat storage feature for this listing, so if a fold-away machine is a hard requirement, confirm that on the current Amazon page rather than assuming it applies here.",
@@ -157,7 +157,7 @@ const QUICK_PICKS = [
   { name: "WINDFOOT Foldable Pilates Reformer w/ Jump Board", price: "$289.99", url: "https://www.amazon.com/dp/B0D31767J1?tag=pilatescollective-20", note: "Budget foldable reformer with jump board" },
   { name: "DWKWE Gray Metal Frame Foldable Reformer, 88\"", price: "$299.99", url: "https://www.amazon.com/dp/B0HB4J5RKX?tag=pilatescollective-20", note: "Cheapest foldable spring reformer" },
   { name: "AeroPilates Pro XP 557 Reformer", price: "$1,329.99", url: "https://www.amazon.com/dp/B0012TJI8S?tag=pilatescollective-20", note: "AeroPilates' top home model" },
-  { name: "Balanced Body Metro IQ Reformer", price: "$2,330", url: "https://www.amazon.com/dp/B09HNCMTZL?tag=pilatescollective-20", note: "Balanced Body's compact studio-grade option" },
+  { name: "Balanced Body Metro IQ Reformer", price: "$2,524", url: "https://www.amazon.com/dp/B09HNCMTZL?tag=pilatescollective-20", note: "Balanced Body's compact studio-grade option" },
 ];
 
 export default function BestPortablePilatesReformerPage() {

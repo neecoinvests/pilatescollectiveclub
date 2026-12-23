@@ -86,7 +86,7 @@ const GUIDE: EquipmentGuideProps = {
   ],
   faqs: [
     { q: "What is in a fitness advent calendar?", a: "Usually 24 small workout accessories: resistance bands and tubes, a jump rope, workout gloves, wrist wraps, grip trainers, a towel, socks and a carry bag." },
-    { q: "What is the best fitness advent calendar for beginners?", a: "The KELUMI Fitness Advent Calendar 2026 ($39.99) is the most beginner-friendly we found: every box has a guide card explaining the item, with a daily goal and a 24-day check-in tracker." },
+    { q: "What is the best fitness advent calendar for beginners?", a: "The KELUMI Fitness Advent Calendar 2026 ($29.99) is the most beginner-friendly we found: every box has a guide card explaining the item, with a daily goal and a 24-day check-in tracker." },
     { q: "Is there a Hyrox advent calendar?", a: "Yes, as a book: Ho Ho Hyrox by James Cormack ($11.99) has 25 Christmas Hyrox workouts with gym and home options. The same author wrote Merry WODmas for CrossFit." },
     { q: "Are fitness advent calendars worth it?", a: "As a fun, motivating countdown and a starter home kit, yes. The accessories are entry-level, so they suit beginners and casual trainers more than people with a well-equipped gym." },
     { q: "When do advent calendars sell out?", a: "Popular calendars sell out in late November, and by December many are gone. If one here is still in stock, check the delivery date: starting a few days late just means opening several doors at once." },

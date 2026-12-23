@@ -44,7 +44,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Theragun PRO Plus",
-    price: "$519.99",
+    price: "$579.99",
     verdict: "The Ultimate Instructor Gift",
     description: "A pilates instructor's body is their instrument, and it takes significant wear over the course of a teaching day: demonstrating exercises, cueing with physical assists, standing on hard floors for hours at a time. The Theragun PRO Plus is the top of Therabody's range: deep-tissue percussive massage combined with heat and vibration therapy in one tool, with a cold therapy attachment sold separately. It is the model built for people who use a massage gun every day. An instructor who doesn't own one will immediately understand that you understand their work.",
     affiliateUrl: "https://www.amazon.com/dp/B0CG2G7RQY?tag=pilatescollective-20",
@@ -102,7 +102,7 @@ const CRITERIA = [
   },
   {
     heading: "Match budget to relationship",
-    body: "A client-to-instructor gift sits comfortably at $20–$65: ToeSox socks, a Hydro Flask, grip socks in bulk. A group gift from a class pool can reach the Theragun PRO Plus ($519.99) or Manduka PRO ($144). Don't overspend as an individual client: a $50 Hydro Flask is more appropriate and more appreciated than an extravagant gesture.",
+    body: "A client-to-instructor gift sits comfortably at $20–$65: ToeSox socks, a Hydro Flask, grip socks in bulk. A group gift from a class pool can reach the Theragun PRO Plus ($579.99) or Manduka PRO ($144). Don't overspend as an individual client: a $50 Hydro Flask is more appropriate and more appreciated than an extravagant gesture.",
   },
   {
     heading: "Avoid props they already own",
@@ -117,7 +117,7 @@ const FAQ = [
   },
   {
     q: "How much should you spend on a pilates instructor gift?",
-    a: "A thoughtful teacher appreciation gift for a pilates instructor typically falls in the $20–$65 range: ToeSox socks ($18–65), a Hydro Flask ($45.99), or a quality foam roller ($36). For a more significant gift (end of year, or from a group of students), the Theragun PRO Plus ($519.99) or Lululemon leggings ($98) are outstanding choices. As an individual client, $50 is appropriate; a group can pool for something more substantial.",
+    a: "A thoughtful teacher appreciation gift for a pilates instructor typically falls in the $20–$65 range: ToeSox socks ($18–65), a Hydro Flask ($45.99), or a quality foam roller ($36). For a more significant gift (end of year, or from a group of students), the Theragun PRO Plus ($579.99) or Lululemon leggings ($98) are outstanding choices. As an individual client, $50 is appropriate; a group can pool for something more substantial.",
   },
   {
     q: "Do pilates instructors like gift cards?",

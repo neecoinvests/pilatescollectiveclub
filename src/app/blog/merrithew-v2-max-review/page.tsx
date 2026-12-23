@@ -86,7 +86,7 @@ const jsonLd = {
 const QUICK_PICKS = [
   { name: "Merrithew At Home SPX Reformer Package", price: "$3,349.00", url: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20", note: "In stock; Merrithew's home package" },
   { name: "Merrithew Rehab V2 Max Plus Reformer", price: "$8,199.00", url: "https://www.amazon.com/dp/B002ABYKFI?tag=pilatescollective-20", note: "Merrithew's clinical machine, made to order" },
-  { name: "Merrithew Jumpboard (22-inch, SPX/SPX Max)", price: "$470.00", url: "https://www.amazon.com/dp/B004ICZD2Q?tag=pilatescollective-20", note: "Adds jump work to SPX machines" },
+  { name: "Merrithew Jumpboard (22-inch, SPX/SPX Max)", price: "$521.83", url: "https://www.amazon.com/dp/B004ICZD2Q?tag=pilatescollective-20", note: "Adds jump work to SPX machines" },
   { name: "Replacement Reformer Ropes with Clips", price: "$35.00", url: "https://www.amazon.com/dp/B0CYM27QMZ?tag=pilatescollective-20", note: "Replacement ropes for when they stretch" },
 ];
 

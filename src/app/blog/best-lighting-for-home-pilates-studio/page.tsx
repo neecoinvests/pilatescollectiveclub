@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Govee Smart LED Bulbs (4-Pack)",
-    price: "$54.99",
+    price: "$39.99",
     verdict: "Best upgrade for existing fixtures",
     description:
       "If the room already has fittings you are not going to replace, tunable smart bulbs are the cheapest route to most of the benefit. They give you dimming and color-temperature control from a phone or voice assistant without touching the wiring, which means a morning session can run at 5000K and an evening one at 2700K from the same fixture. The scene function is the genuinely useful part rather than a gimmick: setting one preset for practice and another for the room's other uses removes the friction of fiddling with settings when you would rather be starting. Two caveats worth knowing. Smart bulbs in an enclosed fixture run hot and fail early, so check the fixture is rated for them. And a bulb inside a bare shade is still a point source: pair them with a diffused fitting, or you have made a glare problem adjustable rather than solved it.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "NEEWER Bi-Color 660 LED Light Kit (2-Pack with Stands)",
-    price: "$199.99",
+    price: "$179.99",
     verdict: "Best if you film your practice",
     description:
       "Anyone recording sessions (for form checks, for teaching, or for an online audience) quickly discovers that a room lit comfortably for practice films badly, because overhead light casts downward shadows that hide exactly the spinal and pelvic detail you are trying to see. A bi-color LED panel on a stand, placed to the side and slightly in front, solves it: soft directional light that reveals the body's shape and adjusts from tungsten to daylight to match whatever else is in the room. For form review this is genuinely more useful than a mirror, since you can watch the movement back rather than trying to observe yourself mid-exercise. Look for adjustable color temperature, a proper diffusion panel rather than bare LEDs, and either mains power or a battery mount. Not everyday lighting: it is a tool you set up when filming and put away afterwards.",

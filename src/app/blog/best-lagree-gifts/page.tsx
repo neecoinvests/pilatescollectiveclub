@@ -251,9 +251,9 @@ const TIERS: Tier[] = [
         shortName: "Smart ring",
         name: "OURA Ring 4 Smart Ring",
         price: "$249.00",
-        url: amz("B0D9WWB3WX"),
+        url: amz("B0D9WW6RPJ"),
         description:
-          "Tracks sleep, activity, stress and heart health with no screen and up to 8 days of battery, so it can stay on during class. Two important gifting notes from the listing: Oura uses its own sizing, so use the Oura sizing kit before you buy, and after the first month the membership costs $5.99 a month. This listing is Silver, size 9.",
+          "Tracks sleep, activity, stress and heart health with no screen and up to 8 days of battery, so it can stay on during class. Two important gifting notes from the listing: Oura uses its own sizing, so use the Oura sizing kit before you buy, and after the first month the membership costs $5.99 a month. This listing is Silver, size 7.",
       },
       {
         id: "rear-platform",

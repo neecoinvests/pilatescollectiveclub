@@ -45,10 +45,10 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "FLEXLIFT Exercise Bike Mat",
-    price: "$19.98",
+    price: "$25.99",
     verdict: "Best budget pick",
     description:
-      "FLEXLIFT's mat is confirmed compatible with Peloton bikes and is the least expensive option on this list. For Peloton owners who want a simple, affordable floor protector without paying for extra thickness or features they don't need, this is the straightforward choice.",
+      "FLEXLIFT's mat is confirmed compatible with Peloton bikes and is one of the less expensive options on this list. For Peloton owners who want a simple, affordable floor protector without paying for extra thickness or features they don't need, this is the straightforward choice.",
     affiliateUrl: "https://www.amazon.com/dp/B0H517MP29?tag=pilatescollective-20",
     tag: "Best Budget Pick",
   },
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Marcy Fitness Equipment Mat",
-    price: "$24.49",
+    price: "$32.98",
     verdict: "Best from an established brand",
     description:
       "Marcy is a long-standing name in home fitness equipment, and this mat is sold directly by Amazon.com, which some buyers prefer for the added confidence in fulfillment and returns. It's a solid, no-surprises floor protector from a brand many practitioners already recognize from other gym equipment.",

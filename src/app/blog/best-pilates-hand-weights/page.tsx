@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "ProsourceFit Weighted Toning Exercise Ball (2lb)",
-    price: "$12.99",
+    price: "$10.48",
     verdict: "Best starting weight",
     description:
       "The lightest of the three, and the right starting point for most people new to loaded arm work. It's sand-filled rather than a solid dumbbell, so the weight sits in your palm with an ergonomic shape that puts less strain on the wrist and finger joints than a bar-style dumbbell: a real difference during the high-repetition arm series where a gripped handle tends to fatigue the forearm before the shoulder. Sold by Amazon.com.",

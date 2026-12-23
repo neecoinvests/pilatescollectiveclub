@@ -82,7 +82,7 @@ const GUIDE: EquipmentGuideProps = {
       items: [
         gift("lagreeMicro", { badge: "Best Lagree Gift", pros: ["Megaformer-style workout at home", "Stores under a bed or against a wall"], cons: ["Add-ons sold separately"] }),
         gift("schwinnIC4", { badge: "Best Value Bike", pros: ["Works with Peloton and Zwift apps", "Sold by Amazon.com"], cons: ["No built-in screen"] }),
-        gift("echelon", { badge: "Best Connected Bike", pros: ["22\" rotating touchscreen", "32 motorized resistance levels"], cons: ["Membership needed after the trial"] }),
+        gift("echelon", { badge: "Best Connected Bike", pros: ["22\" rotating touchscreen", "32 resistance levels"], cons: ["Membership needed after the trial"] }),
       ],
     },
     {

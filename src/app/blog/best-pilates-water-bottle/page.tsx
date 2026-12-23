@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "S'well 17oz Stainless Bottle",
-    price: "$35.00",
+    price: "$23.99",
     verdict: "Best compact studio bottle",
     description:
       "The S'well 17oz is the right choice for practitioners who want a compact, refined bottle that fits in bag side pockets and sits neatly beside a reformer without dominating the space. The narrow profile fits standard bag water bottle pockets, gym cubbies, and studio benches more cleanly than the wider Stanley and Hydro Flask formats. The triple-layer insulation keeps water cold for 24 hours and hot drinks warm for 12. The lid is leak-proof when closed, and the smooth exterior has no exposed paint or powder coat to chip: it looks consistently clean through years of studio use. Best for lighter sessions or practitioners who prefer a smaller carry.",

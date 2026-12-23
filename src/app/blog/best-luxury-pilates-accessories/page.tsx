@@ -62,7 +62,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "THERABAND Professional Latex Resistance Band Set (7-Pack)",
-    price: "$19.90",
+    price: "$23.86",
     verdict: "Best Professional Resistance Bands",
     description: "THERABAND is the band physiotherapists and clinical Pilates teachers actually use, and its color-coded system is the one most rehab programs are written around. This professional set gives you seven 6-foot bands in seven progressive resistance levels, which covers everything from shoulder rehab to leg work in the mat repertoire. Natural latex gives smooth, progressive tension (choose THERABAND's non-latex bands if you have a latex allergy). It's the least expensive item on this list and one of the most useful.",
     affiliateUrl: "https://www.amazon.com/dp/B07RF9FYM6?tag=pilatescollective-20",

@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Best Pilates Jumpboard (2026): Honestly Verified",
-  description: "The two Pilates jumpboards verified live on Amazon: Balanced Body Padded ($280) and Merrithew 22\" ($470). AeroPilates and Align couldn't be confirmed.",
+  description: "The two Pilates jumpboards verified live on Amazon: Balanced Body Padded ($280) and Merrithew 22\" ($521.83). AeroPilates and Align couldn't be confirmed.",
   keywords: ["best pilates jumpboard", "pilates jumpboard review 2026", "pilates jumpboard cardio", "balanced body jumpboard review", "merrithew jumpboard pilates", "pilates cardio jumpboard", "jumpboard pilates workout"],
   openGraph: {
     title: "Best Pilates Jumpboard (2026): Honestly Verified",
@@ -45,10 +45,10 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Merrithew Jumpboard (22\")",
-    price: "$470",
+    price: "$521.83",
     verdict: "The real Merrithew jumpboard sold on Amazon",
     description:
-      "Merrithew's genuine 22-inch jumpboard, verified at $470 on Amazon. It's built for Merrithew's SPX-family carriage, but we could not confirm it fits every Merrithew or STOTT reformer model as a universal accessory: confirm fit against your specific reformer before ordering rather than assuming compatibility across Merrithew's full range.",
+      "Merrithew's genuine 22-inch jumpboard, verified at $521.83 on Amazon. It's built for Merrithew's SPX-family carriage, but we could not confirm it fits every Merrithew or STOTT reformer model as a universal accessory: confirm fit against your specific reformer before ordering rather than assuming compatibility across Merrithew's full range.",
     affiliateUrl: "https://www.amazon.com/dp/B004ICZD2Q?tag=pilatescollective-20",
     tag: "Merrithew",
   },

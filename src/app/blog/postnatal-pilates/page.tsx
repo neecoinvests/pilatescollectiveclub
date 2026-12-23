@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Tune Up Fitness Therapy Balls (in Tote)",
-    price: "$16.99",
+    price: "$19.99",
     verdict: "Best recovery tool for tight postpartum muscles",
     description:
       "Targeted soft-tissue release using a lacrosse or massage ball is one of the most effective self-care tools for postnatal practitioners dealing with the shoulder and upper back tension that accumulates from feeding, carrying, and sleep positions. Rolling the thoracic spine, releasing the pectorals against a wall, and releasing the glutes in a figure-four position can meaningfully improve the mobility available for Pilates exercises. The dense rubber lacrosse ball provides more specific pressure than a foam roller, allowing targeted release of individual muscles rather than broad compression. A set of two allows bilateral hip and glute release simultaneously.",

@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "AERLANG Massage Gun with Heat",
-    price: "$39.99",
+    price: "$35.99",
     verdict: "Best budget pick with heat therapy",
     description:
       "The AERLANG stands out at this price for one reason: a heated massage head, a feature usually reserved for devices two or three times the cost. Combining gentle warmth with percussion is genuinely useful before a Pilates session: a few minutes of heated percussion on the hip flexors and lower back helps raise tissue temperature and ease into range of motion more comfortably than percussion alone. Outside the heat function it behaves like a straightforward, no-frills percussion massager, which makes it a sound pick for someone who wants to try thermal-assisted recovery without paying premium-brand prices for it.",

@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "TriggerPoint GRID Foam Roller",
-    price: "$39.99",
+    price: "$33.90",
     verdict: "Best recovery tool for cyclists",
     description:
       "Cycling creates predictable tightness patterns: the hip flexors shorten from sustained flexion, the IT band tightens from repetitive pedalling, the thoracic spine stiffens from the sustained flexed riding position, and the glutes deactivate from hours of seated loading. The TriggerPoint GRID Foam Roller addresses all four of these patterns efficiently in the 10-15 minutes before a Pilates session or after a ride. The multi-density surface provides more targeted release than flat foam rollers, particularly for the thoracic spine and IT band: two areas where specific pressure rather than broad compression is needed. Used consistently, it maintains the range of motion that Pilates work develops across a full training week.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Tune Up Fitness Therapy Balls (in Tote)",
-    price: "$16.99",
+    price: "$19.99",
     verdict: "Best for targeted soft tissue release",
     description:
       "A lacrosse or massage ball is more effective than a foam roller for the targeted release cyclists need most: the piriformis (deep hip rotator, compressed during saddle time), the pectoral muscles and anterior shoulder (tightened by the forward lean of the riding position), and the plantar fascia (loaded by foot-intensive pedalling). Rolling the piriformis in a figure-four seated position and the pectorals against a wall before a Pilates spinal extension or shoulder mobility session produces better range of motion outcomes than foam rolling alone. A set of two balls allows bilateral hip release simultaneously, which is practical for time-constrained cyclists.",

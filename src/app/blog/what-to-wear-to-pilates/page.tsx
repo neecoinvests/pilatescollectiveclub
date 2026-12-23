@@ -56,7 +56,7 @@ const PRODUCTS = [
   {
     category: "Leggings",
     name: "Colorfulkoala Dreamlux No Front Seam Leggings (28\")",
-    price: "$27.50",
+    price: "$32.00",
     tag: "Best for Reformer",
     description:
       "Colorfulkoala is one of Amazon's best-known legging brands, and the Dreamlux line is its buttery-soft fabric. Per the listing, the no-front-seam design gives a smooth, chafe-free fit, the high-rise waistband has no seam, and LYCRA BLACK technology stops dark colors turning see-through when you bend and stretch, which matters in footwork and side-lying work. The listing recommends them for yoga, Pilates and light-impact workouts. The 28\" standard inseam is sized for heights of about 5'4\" to 5'8\".",

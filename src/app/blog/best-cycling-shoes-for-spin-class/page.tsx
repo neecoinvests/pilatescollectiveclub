@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Shimano SH-RP101 Cycling Shoe",
-    price: "$65.00",
+    price: "$52.00",
     verdict: "Best established all-rounder",
     description:
       "Shimano is one of the most established names in cycling hardware, and the SH-RP101 brings that reputation to an accessible indoor-cycling price point. It&apos;s a solid all-rounder for riders who want a trusted brand without paying a premium-tier price, and a sensible middle ground between the boutique TIEM and the budget options further down this list.",

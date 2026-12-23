@@ -111,7 +111,7 @@ const EQUIPMENT_STAGES = [
     stage: "06",
     item: "Jump Board",
     cost: "$280–$470",
-    unlocks: "Cardio intervals on the reformer: jumping footwork sequences that elevate heart rate while maintaining spring-loaded feedback. A lower-impact complement to the standard footwork sequence. Most useful for practitioners looking to add cardiovascular conditioning to their reformer sessions. The Balanced Body Padded Jumpboard ($280) and the Merrithew Jumpboard 22\" ($470) are both real, currently-sold Amazon listings.",
+    unlocks: "Cardio intervals on the reformer: jumping footwork sequences that elevate heart rate while maintaining spring-loaded feedback. A lower-impact complement to the standard footwork sequence. Most useful for practitioners looking to add cardiovascular conditioning to their reformer sessions. The Balanced Body Padded Jumpboard ($280) and the Merrithew Jumpboard 22\" ($521.83) are both real, currently-sold Amazon listings.",
   },
   {
     stage: "07",
@@ -191,7 +191,7 @@ const QUICK_PICKS = [
   { name: "Merrithew At Home SPX Reformer Package", price: "$3,349.00", url: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20", note: "Merrithew's home package, sold by Amazon.com" },
   { name: "AeroPilates 287 Reformer", price: "$356.99", url: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20", note: "The established-brand budget reformer" },
   { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: "https://www.amazon.com/dp/B006GUCAFG?tag=pilatescollective-20", note: "Textured roller for release work" },
-  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.54", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for the mat corner" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$16.79", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "6mm mat for the mat corner" },
   { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", price: "$28.99", url: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20", note: "Small props in one kit" },
 ];
 
@@ -735,7 +735,7 @@ export default function HomePilatesStudioSetupPage() {
                       <p style={{ fontSize: "15px", color: "#3a3530", lineHeight: 1.6, marginBottom: "12px" }}>A Gaiam Premium 6mm mat: marketed as a yoga mat, but a firm, non-slip 6mm mat works well for daily Pilates practice.</p>
                     </div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                      <span style={{ fontSize: "15px", fontWeight: 600, color: "#0a0a0a" }}>$28.54</span>
+                      <span style={{ fontSize: "15px", fontWeight: 600, color: "#0a0a0a" }}>$16.79</span>
                       <span style={{ fontSize: "12.5px", fontWeight: 600, color: "#c5a882" }}>Shop →</span>
                     </div>
                   </div>

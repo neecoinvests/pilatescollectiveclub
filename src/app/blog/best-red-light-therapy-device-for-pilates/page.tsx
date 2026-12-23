@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Lifepro Lumicure Red Light Therapy Torch",
-    price: "$74.99",
+    price: "$99.99",
     verdict: "Best overall handheld red light device",
     description:
       "The Lifepro Lumicure is a handheld red light therapy wand built by a recognized wellness brand, making it the most straightforward recommendation for Pilates practitioners moving from panel research to an actual purchase. Its wand format is genuinely practical for Pilates-specific recovery targets (hip flexors, lower back, shoulders, and quads) since you can hold it directly against the muscle group that's sore after a reformer session rather than positioning yourself in front of a stationary panel. It's compact enough to keep in a gym bag or nightstand drawer, and the price sits in a sensible middle ground between the budget wands and the clinical-grade options on this list. For most practitioners wanting a reliable everyday recovery tool, this is the pick to start with.",
@@ -55,17 +55,17 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "BONTANNY Portable Red Light Therapy",
-    price: "$139.99",
+    price: "$118.99",
     verdict: "Best premium handheld pick",
     description:
-      "The BONTANNY device is the most feature-forward option on this list, with three selectable wavelengths and clinical-grade LEDs, giving practitioners more control over treatment depth than a single-wavelength wand allows. Being able to switch between wavelength settings matters if you're targeting different tissue depths: a more superficial red setting for surface soreness versus a near-infrared setting intended to reach deeper into larger muscle groups like the quads or glutes. It's the highest-priced device here, and that premium buys genuine flexibility for practitioners who want to fine-tune their recovery routine rather than use a single fixed setting.",
+      "The BONTANNY device is the most feature-forward option on this list, with three selectable wavelengths and clinical-grade LEDs, giving practitioners more control over treatment depth than a single-wavelength wand allows. Being able to switch between wavelength settings matters if you're targeting different tissue depths: a more superficial red setting for surface soreness versus a near-infrared setting intended to reach deeper into larger muscle groups like the quads or glutes. It's one of the higher-priced devices here, and that premium buys genuine flexibility for practitioners who want to fine-tune their recovery routine rather than use a single fixed setting.",
     affiliateUrl: "https://www.amazon.com/dp/B0DPS6DDPW?tag=pilatescollective-20",
     tag: "Premium Pick",
   },
   {
     rank: "04",
     name: "Infarex Handheld Infrared Heating Wand",
-    price: "$32.99",
+    price: "$38.99",
     verdict: "Best budget pick",
     description:
       "The Infarex wand, from M Pain Management Technologies, is the lowest-cost device on this list and the right entry point for anyone who wants to try infrared heat therapy before committing to a pricier device. It is a handheld infrared heat lamp with a simple High/Low switch, an angled head that reaches shoulders, back and legs, and a 6 ft cord. It ships with a spare bulb, which saves you from hunting for a compatible part later. As a heating wand rather than an LED panel, it gives warmth rather than the measured red and near-infrared wavelengths of the pricier devices above, which some practitioners find more immediately soothing on tight hip flexors or a sore lower back after a long reformer class. Keep it moving and never rest it on your skin, as the maker instructs.",

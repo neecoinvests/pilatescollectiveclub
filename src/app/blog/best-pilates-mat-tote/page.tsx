@@ -95,10 +95,10 @@ const PRODUCTS = [
   {
     rank: "07",
     name: "saniwu Large Yoga Mat Bag",
-    price: "$26.99",
+    price: "$29.99",
     verdict: "Roomy printed tote with a wet pocket",
     description:
-      "A large open-top mat tote at $26.99. The listing gives the size as 37 x 15.5 inches and says it fits two standard mats, with a waterproof side pocket for a towel or worn kit, a drawstring pocket for a water bottle and a small zip pocket inside. The fabric is described as a polyester linen with reinforced stitching, in bohemian and paisley prints. Sold by SANIWU-Yoga BreathBox.",
+      "A large open-top mat tote at $29.99. The listing gives the size as 37 x 15.5 inches and says it fits two standard mats, with a waterproof side pocket for a towel or worn kit, a drawstring pocket for a water bottle and a small zip pocket inside. The fabric is described as a polyester linen with reinforced stitching, in bohemian and paisley prints. Sold by SANIWU-Yoga BreathBox.",
     affiliateUrl: "https://www.amazon.com/dp/B0DFVZ6BHR?tag=pilatescollective-20",
     tag: "Large Capacity",
   },

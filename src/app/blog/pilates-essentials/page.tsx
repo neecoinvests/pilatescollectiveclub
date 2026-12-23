@@ -243,16 +243,16 @@ const CATEGORIES: Category[] = [
     picks: [
       {
         tier: "Best",
-        name: "Sportsnew Tote Yoga Mat Gym Bag 20L",
-        price: "$21.56",
-        url: amz("B0BHP38PNG"),
+        name: "Sportsnew Yoga Mat Tote with Wet Pocket",
+        price: "$15.69",
+        url: amz("B0FNWBLZPV"),
         description:
-          "A 20L tote with a separate shoe compartment and a wet pocket for used socks and towels, sold by Sportsnew. It is built around the studio routine: clothes, bottle, socks and a mat in one bag.",
+          "A waterproof tote with a separate wet pocket for used socks and towels and a hook-and-loop holder for a rolled mat, sold by Sportsnew. It is built around the studio routine: clothes, bottle, socks and a mat in one bag.",
       },
       {
         tier: "Budget",
         name: "BAGSMART Duffle Bag",
-        price: "$21.43",
+        price: "$29.99",
         url: amz("B0CSYNW3X3"),
         description:
           "A gym and weekender duffle from BAGSMART. It is less Pilates-specific than the tote, but it holds a full change of clothes and works for travel as well as class.",
@@ -292,7 +292,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Kitsch 5\" Large Claw Clips (Black & Tort)",
-        price: "$8.99",
+        price: "$11.99",
         url: amz("B09GYPV213"),
         description:
           "Large claw clips in black and tortoiseshell, sold by Kitsch. The 5\" size holds thick or long hair in one twist.",
@@ -321,7 +321,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "Gaiam Premium Yoga Mat 6mm",
-        price: "$28.54",
+        price: "$16.79",
         url: amz("B09WF4GPPC"),
         description:
           "The same 6mm thickness at a fraction of the price, from an established brand and sold by Amazon.com. It is the right mat if you are just starting home practice and want to find out whether it will stick.",
@@ -490,7 +490,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Splurge",
         name: "Therabody WaveRoller",
-        price: "$149.99",
+        price: "$179.99",
         url: amz("B08HW7GXSQ"),
         description:
           "A vibrating roller from Therabody, sold by TheraGun. You pay for the vibration, so it is only worth it if you already roll regularly and want more from each session.",

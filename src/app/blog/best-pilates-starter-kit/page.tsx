@@ -97,10 +97,10 @@ const PRODUCTS = [
   {
     rank: "07",
     name: "HomeHarbor Foldable Pilates Board Set",
-    price: "$54.99",
+    price: "$79.99",
     verdict: "Budget board with mat",
     description:
-      "A foldable Pilates board that the listing describes as a core trainer and resistance trainer in one, sold with a full-size mat, a phone holder and a timer. It folds flat for storage. It is not a reformer: think of it as a guided way to do plank, glide and band exercises at home. It was $54.99 when we checked, against a list price of $74.99. Sold by HomeHarbor Collections.",
+      "A foldable Pilates board that the listing describes as a core trainer and resistance trainer in one, sold with a full-size mat, a phone holder and a timer. It folds flat for storage. It is not a reformer: think of it as a guided way to do plank, glide and band exercises at home. It was $79.99 when we checked. Sold by HomeHarbor Collections.",
     affiliateUrl: "https://www.amazon.com/dp/B0FGJ6821V?tag=pilatescollective-20",
     tag: "Board Set",
   },

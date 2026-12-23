@@ -34,18 +34,18 @@ export const metadata: Metadata = {
 const PRODUCTS = [
   {
     rank: "01",
-    name: "Lamicall Spin Bike Tablet Mount",
-    price: "$19.99",
+    name: "CreaDream Aluminium Tablet Mount Clamp",
+    price: "$25.99",
     verdict: "Best overall tablet holder for indoor bikes",
     description:
-      "A rigid clamp that grips the handlebar tube directly is the most reliable format, and the reason is vibration rather than weight. Out-of-saddle sprints shake the bars hard enough that any mount with a long unsupported arm oscillates, and a wobbling screen is both unusable and a slow way to loosen the fitting. A short clamp with a spring-loaded cradle keeps the device close to the bar where the movement is smallest. Look for three things: a clamp rated for your bar diameter, which on indoor bikes is usually thicker than a road bike at around 31.8 to 35mm; a cradle that expands to at least 11 inches if you use a full-size tablet; and rubber-lined jaws, which both protect the finish and stop rotation. Corrosion is the eventual killer here, so prefer anodized aluminum or plastic over bare steel hardware.",
-    affiliateUrl: "https://www.amazon.com/dp/B08BZ72L5Q?tag=pilatescollective-20",
+      "A rigid clamp that grips the handlebar tube directly is the most reliable format, and the reason is vibration rather than weight. Out-of-saddle sprints shake the bars hard enough that any mount with a long unsupported arm oscillates, and a wobbling screen is both unusable and a slow way to loosen the fitting. A short clamp with a spring-loaded cradle keeps the device close to the bar where the movement is smallest. Look for three things: a clamp rated for your bar diameter, which on indoor bikes is usually thicker than a road bike at around 31.8 to 35mm; a cradle that expands to at least 11 inches if you use a full-size tablet; and rubber-lined jaws, which both protect the finish and stop rotation. Corrosion is the eventual killer here, so prefer anodized aluminum or plastic over bare steel hardware. This pick is CreaDream's clamp: its listing gives a 16 to 45mm handlebar range, a build that is 99% aluminium alloy and a cradle for 4.7 to 13 inch devices. $25.99, sold by CMEIY.",
+    affiliateUrl: "https://www.amazon.com/dp/B0DHXCRRZT?tag=pilatescollective-20",
     tag: "Editor's Pick",
   },
   {
     rank: "02",
     name: "Lamicall Tablet Floor Stand",
-    price: "$27.99",
+    price: "$34.99",
     verdict: "Best for adjustable screen height",
     description:
       "The overlooked problem with handlebar mounts is neck position: a tablet on the bars sits low, so you spend 45 minutes looking down with the neck flexed, which is the same posture the rest of this site spends its time correcting. A gooseneck arm clamped to the frame or a floor stand lets you place the screen at eye level, where your neck stays neutral. That makes it the right choice for anyone who already has neck or upper back complaints. The trade-off is stability: a long flexible arm is the format most prone to bouncing during sprints, so choose the shortest arm that reaches eye level and a clamp with a genuinely wide jaw. Set it up once, mark the position, and avoid re-adjusting it constantly, which is what loosens gooseneck joints.",
@@ -54,12 +54,12 @@ const PRODUCTS = [
   },
   {
     rank: "03",
-    name: "JUBOR Spin Bike Tablet Holder (360° Rotation)",
-    price: "$14.99",
+    name: "Coolpow Tablet Holder Mount (360° Adjustable)",
+    price: "$12.99",
     verdict: "Cheapest serviceable mount",
     description:
-      "The budget pick at $14.99, sold by Satawit. Per the listing, its C-clamp closes on round bars from 0.6 to 2.2 inches, which covers the 31.8 to 35mm handlebars on most indoor bikes, and a foam pad inside the clamp protects the bar. The cradle takes devices from 4.7 to 13.5 inches, with or without a case, and a ball joint rotates 360° so you can switch between portrait for workout apps and landscape for shows. It fits and removes without tools. What you give up at this price is longevity in a sweaty environment: wipe the mount down after each session and take the device off between rides so the clamp spring is not held under permanent tension.",
-    affiliateUrl: "https://www.amazon.com/dp/B0BK889K42?tag=pilatescollective-20",
+      "The budget pick at $12.99, sold by Coolpow Direct. Per the listing, its clamp closes on round tubes from 0.51 to 1.77 inches (about 13 to 45mm), which covers the 31.8 to 35mm handlebars on most indoor bikes, and it is made from ABS, metal and rubber. The cradle takes devices from 4.7 to 13 inches, and a ball joint rotates 360° so you can switch between portrait for workout apps and landscape for shows. The listing says it is intended for stationary bikes, treadmills and slow-speed use such as strollers, not road riding. What you give up at this price is longevity in a sweaty environment: wipe the mount down after each session and take the device off between rides so the clamp spring is not held under permanent tension.",
+    affiliateUrl: "https://www.amazon.com/dp/B0DC6KT73G?tag=pilatescollective-20",
     tag: "Best Budget",
   },
   {

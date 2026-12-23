@@ -53,7 +53,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Beyond Yoga Spacedye High-Waist Midi Legging",
-    price: "$99.00",
+    price: "$71.77",
     verdict: "Best for Tall Practitioners",
     description: "Beyond Yoga's Spacedye fabric has a distinctive heathered texture that moves with the body rather than against it. Their sizing runs long: excellent for tall practitioners who find most leggings mid-calf rather than ankle-length. The high waistband has sufficient compression to stay put without feeling tight, and the fabric is fully squat-proof in all colors.",
     affiliateUrl: "https://www.amazon.com/dp/B07663TDHG?tag=pilatescollective-20",

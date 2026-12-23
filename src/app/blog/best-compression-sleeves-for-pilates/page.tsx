@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Cambivo Calf Compression Sleeves (3 Pairs)",
-    price: "$14.44",
+    price: "$16.99",
     verdict: "Best multi-pack value",
     description:
       "Cambivo sells its calf compression sleeves in a 3-pair pack, which brings the per-pair cost down considerably and means you always have a clean pair on hand: genuinely useful if you're wearing sleeves to every Lagree or reformer session and washing them between classes. For practitioners who've decided calf compression is a regular part of their routine, this multi-pack is the most economical way to stock up.",

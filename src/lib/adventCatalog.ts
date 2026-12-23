@@ -39,7 +39,7 @@ export const ADVENT = {
   },
   imnbestYoga: {
     id: "imnbest-yoga-self-care-advent-calendar", name: "ImnBest Yoga & Self-Care Fitness Advent Calendar 2026", brand: "ImnBest", price: "$25.99", url: amz("B0HCMWTN4D"),
-    availability: "back-order", soldBy: "OUYI-TECHNOLOGY",
+    availability: "low-stock", soldBy: "OUYI-TECHNOLOGY",
     specs: ["Yoga ball, figure-8 resistance exerciser, resistance bands and a 5-piece band set", "Yoga strap, fitness towel, sweat headbands and non-slip yoga socks", "Self-care extras: candle, lava stone bracelet, massage ball, meditation wind chime, toe separator", "Pink countdown box"],
     body: "Half workout kit, half wind-down kit. Next to the bands, socks and strap are a candle, a massage ball and a meditation chime, which suits someone whose practice is as much about switching off as getting stronger.",
   },
@@ -63,15 +63,15 @@ export const ADVENT = {
   },
   mindfulnessCards: {
     id: "embracing-mindfulness-advent-calendar", name: "Embracing Mindfulness Advent Calendar (24 Cards)", brand: "Embracing Mindfulness", price: "$4.95", url: amz("B0CKL8T7ZJ"),
-    availability: "back-order", wasPrice: "$7.95", wasLabel: "Was", pctOff: 38, soldBy: "Square One Enterprises USA",
+    availability: "low-stock", wasPrice: "$7.95", wasLabel: "Was", pctOff: 38, soldBy: "Square One Enterprises USA",
     specs: ["24 thick cards, each dated", "A Christmas mindfulness exercise on the back of every card", "Wooden easel to display the card of the day"],
     body: "One small mindfulness task a day instead of a chocolate. It pairs naturally with a breath-focused practice like Pilates and costs less than a coffee.",
   },
 
   // Fitness & gym
   bearhugFitness: {
-    id: "bearhug-fitness-advent-calendar", name: "Bearhug Fitness Advent Calendar 2026", brand: "Bearhug", price: "$29.99", url: amz("B0H4FFB2PG"),
-    availability: "in-stock", wasPrice: "$37.79", wasLabel: "Was", pctOff: 21, soldBy: "Bearhug Official",
+    id: "bearhug-fitness-advent-calendar", name: "Bearhug Fitness Advent Calendar 2026", brand: "Bearhug", price: "$36.99", url: amz("B0H4FFB2PG"),
+    availability: "in-stock", soldBy: "Bearhug Official",
     specs: ["Resistance bands, jump rope, knee pads, grip trainer, wrist wraps", "Exercise guidance card and fitness dice", "Measurement tools to track progress", "Drawstring bag"],
     body: "Built as a home-gym starter kit, with an exercise card, fitness dice and measuring tools so the 24 days feel like a challenge rather than a pile of gadgets. Marketed at teens and men, but nothing in it is gendered.",
   },
@@ -82,7 +82,7 @@ export const ADVENT = {
     body: "The resistance tubes with a door anchor and ankle straps are the real value here: together they make a usable cable-style home setup for rows, curls and kickbacks once the countdown is over.",
   },
   kelumiFitness: {
-    id: "kelumi-fitness-advent-calendar", name: "KELUMI Fitness Advent Calendar 2026", brand: "KELUMI", price: "$39.99", url: amz("B0HHM82Y33"),
+    id: "kelumi-fitness-advent-calendar", name: "KELUMI Fitness Advent Calendar 2026", brand: "KELUMI", price: "$29.99", url: amz("B0HHM82Y33"),
     availability: "in-stock", soldBy: "KELUMI",
     specs: ["A guide card in every box: what it is, how to use it, a beginner goal, safety tips", "Three tube bands, three loop bands, D-ring handles, carabiners, door anchor, ankle strap", "24-day check-in card and body measurement record"],
     body: "The best-explained calendar we found. Every box comes with a card telling a beginner what the item is for and a goal for the day, and a check-in tracker turns December into a simple 24-day challenge.",
@@ -101,7 +101,7 @@ export const ADVENT = {
   },
   luneetyaFitness: {
     id: "luneetya-fitness-gear-advent-calendar", name: "Luneetya Fitness Gear Advent Calendar 2026", brand: "Luneetya", price: "$24.99", url: amz("B0HC6TD58M"),
-    availability: "back-order", wasPrice: "$35.99", wasLabel: "List", pctOff: 31, soldBy: "Luneetya",
+    availability: "low-stock", wasPrice: "$35.99", wasLabel: "List", pctOff: 31, soldBy: "Luneetya",
     specs: ["Sports socks, half-finger gloves, arm sleeve, jump rope", "Massage ball, grip ring, multi-level resistance bands", "Quick-dry towel, knee braces, drawstring bag", "Instruction manual"],
     body: "The lowest-priced gear calendar we would recommend, with an instruction manual for each accessory. Fine as a stocking filler or office secret Santa for the colleague who never misses a run.",
   },
@@ -126,8 +126,8 @@ export const ADVENT = {
     body: "The most complete golf calendar we found: course-day essentials like tees, markers and divot tools, plus a cap, bottle and towel. Smart packaging makes it feel more like a gift than most.",
   },
   kreativekraftGolf: {
-    id: "kreativekraft-golf-advent-calendar", name: "KreativeKraft Golf Advent Calendar 2026", brand: "KreativeKraft", price: "$13.99", url: amz("B0D8TJ8Y26"),
-    availability: "in-stock", wasPrice: "$14.99", wasLabel: "Was", pctOff: 7, soldBy: "GetTrend",
+    id: "kreativekraft-golf-advent-calendar", name: "KreativeKraft Golf Advent Calendar 2026", brand: "KreativeKraft", price: "$11.71", url: amz("B0D8TJ8Y26"),
+    availability: "in-stock", wasPrice: "$13.99", wasLabel: "Was", pctOff: 16, soldBy: "GetTrend",
     specs: ["24 mini golf surprises", "Silicone ball holder, leather tee holder, towel, lanyard, pens", "One pair of socks (US 7 to 11)"],
     body: "The budget golf option, more novelty than kit, at well under half the price of the Gowinn. A fun countdown for a golfer who already owns the essentials.",
   },
@@ -144,13 +144,13 @@ export const ADVENT = {
     body: "A friendlier, lower-priced cycling countdown with lights, safety and storage bits for commuters and weekend riders. Less of a workshop kit than the metabo.",
   },
   teenymatesNba: {
-    id: "teenymates-nba-advent-calendar", name: "TeenyMates NBA Basketball Advent Calendar 2026", brand: "Party Animal", price: "$64.99", url: amz("B0H7T56ZD1"),
+    id: "teenymates-nba-advent-calendar", name: "TeenyMates NBA Basketball Advent Calendar 2026", brand: "Party Animal", price: "$45.49", url: amz("B0H7T56ZD1"),
     availability: "in-stock", soldBy: "Party Animal, LLC.",
     specs: ["24 surprises: mini action figures, puzzle pieces and collectibles", "Officially licensed NBA team logos and uniforms", "Puzzle pieces build a mini court scene"],
     body: "Officially licensed NBA mini figures with real team uniforms, plus puzzle pieces that build a little court by Christmas Eve. The pick for young fans and collectors.",
   },
   teenymatesNfl: {
-    id: "teenymates-nfl-advent-calendar", name: "TeenyMates NFL Football Advent Calendar 2026", brand: "Party Animal", price: "$64.99", url: amz("B0H7T4R261"),
+    id: "teenymates-nfl-advent-calendar", name: "TeenyMates NFL Football Advent Calendar 2026", brand: "Party Animal", price: "$45.49", url: amz("B0H7T4R261"),
     availability: "in-stock", soldBy: "Party Animal, LLC.",
     specs: ["24 surprises: mini action figures, puzzle pieces and collectibles", "Officially licensed NFL team logos and uniforms", "Puzzle pieces build a mini field scene"],
     body: "The football twin of the NBA calendar: licensed NFL mini figures and a mini field to build. Ideal for a family that watches every game.",
@@ -180,7 +180,7 @@ export const ADVENT = {
     body: "Made by a fishing-tackle brand rather than a gift company, with real rigging variety instead of 24 near-identical spoons. The best choice for a freshwater angler.",
   },
   bearhugSurvival: {
-    id: "bearhug-survival-kit-advent-calendar", name: "Bearhug Survival Kit Advent Calendar", brand: "Bearhug", price: "$59.99", url: amz("B0GXDW53ZW"),
+    id: "bearhug-survival-kit-advent-calendar", name: "Bearhug Survival Kit Advent Calendar", brand: "Bearhug", price: "$39.99", url: amz("B0GXDW53ZW"),
     availability: "in-stock", soldBy: "Bearhug Official",
     specs: ["Folding knife, magnesium fire starter, 20 m paracord, compass, mini flashlight", "Emergency blanket, survival whistle, signal mirror, wire saw", "LED knit hat, tactical pen, waterproof notebook, raincoat, waterproof phone pouch", "Gift box with 24 compartments"],
     body: "For hikers and campers: navigation, fire, light and emergency gear in 24 compartments. It includes a folding knife and fire starter, so it is a gift for adults.",
@@ -188,8 +188,8 @@ export const ADVENT = {
 
   // Wellness & self-care
   twiningsTea: {
-    id: "twinings-tea-advent-calendar", name: "Twinings Tea Advent Calendar Gift Set", brand: "Twinings", price: "$23.98", url: amz("B0FHX88QXK"),
-    availability: "low-stock", wasPrice: "$25.99", wasLabel: "Was", pctOff: 8, soldBy: "Amazon.com",
+    id: "twinings-tea-advent-calendar", name: "Twinings Tea Advent Calendar Gift Set", brand: "Twinings", price: "$20.79", url: amz("B0FHX88QXK"),
+    availability: "low-stock", wasPrice: "$25.99", wasLabel: "Was", pctOff: 20, soldBy: "Amazon.com",
     specs: ["48 tea bags: 2 a day for 24 days", "20 of Twinings' blends: black, chai, green and herbal", "A message or recipe behind every door"],
     body: "Two tea bags a day, so there is one to share. A well-known brand, sold by Amazon, at a sensible price: the safest wellness calendar on the list.",
   },
@@ -213,7 +213,7 @@ export const ADVENT = {
   },
   teaForte: {
     id: "tea-forte-advent-calendar", name: "Tea Forte Warming Joy Tea Advent Calendar", brand: "Tea Forte", price: "$78.00", url: amz("B0GQC5333C"),
-    availability: "back-order", soldBy: "Tea Forte",
+    availability: "low-stock", soldBy: "Tea Forte",
     specs: ["24 pyramid infusers, a different blend each day", "Black, oolong, green, white and herbal teas", "Blends include Black Currant, Earl Grey, White Ginger Pear, Blueberry Merlot and Turmeric Chai"],
     body: "The luxury tea calendar: loose-leaf blends in Tea Forte's signature pyramid infusers, all different. A beautiful gift for someone who makes tea a ritual.",
   },

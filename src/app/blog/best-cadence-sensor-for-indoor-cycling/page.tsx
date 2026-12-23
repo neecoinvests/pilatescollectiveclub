@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "CooSpo BK467 Speed & Cadence Sensor",
-    price: "$20.99",
+    price: "$16.79",
     verdict: "Best overall cadence sensor",
     description:
       "The CooSpo BK467 is built for both indoor and outdoor cycling, which makes it a sensible default if the same rider also takes the bike outside occasionally. It mounts to the crank arm and reports cadence data to any paired app or head unit. At about $21 it undercuts most name-brand sensors while covering the core job, accurate RPM data streamed live, without asking you to pay for features a spin-bike rider will not use. For anyone who wants one dependable sensor and does not need niche extras, the BK467 is the easiest recommendation.",

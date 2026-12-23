@@ -35,7 +35,7 @@ const GUIDE: EquipmentGuideProps = {
   heroAlt: "A row of Pilates reformers installed side by side in a studio",
   heroCaption: "C8-PRO · Metro IQ · Allegro Stretch · Rialto · Studio Reformer",
   intro: [
-    "Align-Pilates and Balanced Body are cross-shopped constantly, and usually compared badly, with machines you cannot actually buy the way the article suggests. We rechecked every listing on Amazon on " + PRICES_CHECKED + ": one Align reformer is sold there, the C8-PRO, against five Balanced Body machines from $2,330 to $4,850.",
+    "Align-Pilates and Balanced Body are cross-shopped constantly, and usually compared badly, with machines you cannot actually buy the way the article suggests. We rechecked every listing on Amazon on " + PRICES_CHECKED + ": one Align reformer is sold there, the C8-PRO, against five Balanced Body machines from $2,524 to $4,850.",
     "The real decision is rarely which frame is better. It is whether you want one great-value machine to keep, or a platform you will build on with towers, boxes and jumpboards for years. Below: the specs side by side, what each difference means in practice, and a verdict for each kind of buyer.",
   ],
   quickPicks: [
@@ -52,7 +52,7 @@ const GUIDE: EquipmentGuideProps = {
       heading: "Which brand should you buy?",
       body: [
         "Buying one reformer to keep at home: the Align C8-PRO ($2,750) is the value choice. It uses the same springs as Align's professional machines, stacks for storage and is in stock on Amazon.",
-        "Short on space: Balanced Body's Metro IQ ($2,330) telescopes from 98\" to 62\" for storage and weighs 85 lb.",
+        "Short on space: Balanced Body's Metro IQ ($2,524) telescopes from 98\" to 62\" for storage and weighs 85 lb.",
         "Tall, or building a studio you will grow: Balanced Body. The Allegro Stretch has a longer, wider carriage, and the Rialto and Studio Reformer have the deepest accessory range of either brand.",
       ],
     },
@@ -64,7 +64,7 @@ const GUIDE: EquipmentGuideProps = {
       columns: ["Machine", "Frame", "Springs", "Size (L × W × H)", "Storage", "Price"],
       rows: [
         ["Align C8-PRO", "Not stated on listing", "Same springs as Align pro machines; Rapid Change Spring Bar", "239.5 × 66 × 26 cm (about 94\" × 26\" × 10\")", "Stackable", "$2,750"],
-        ["BB Metro IQ", "Telescoping frame", "5 Signature Springs", "98\" in use, 62\" stored; 85 lb", "Telescopes", "$2,330"],
+        ["BB Metro IQ", "Telescoping frame", "5 Signature Springs", "98\" in use, 62\" stored; 85 lb", "Telescopes", "$2,524"],
         ["BB Rialto (with box)", "Solid maple on aluminum legs", "5 Signature Springs", "96\" × 26.5\" × 14\"; 140 lb", "Stays put", "$3,495"],
         ["BB Allegro Stretch", "Anodized aluminum", "5 Signature Springs", "111\" × 24.5\" × 14\"", "Transport wheels", "$3,710"],
         ["BB Studio Reformer (Revo)", "Strata Rock Maple", "5 Signature Springs, up to 46 settings", "92.6\" × 26.5\" × 15\"", "Stays put", "$4,700"],
@@ -76,7 +76,7 @@ const GUIDE: EquipmentGuideProps = {
       eyebrow: "What the differences mean",
       heading: "Six things that should decide it",
       cards: [
-        { h: "Price", b: "The C8-PRO costs $2,750. The closest Balanced Body machines are the Metro IQ ($2,330, a smaller-footprint design) and the Rialto ($3,495). The Studio Reformer, Balanced Body's flagship, is $4,700." },
+        { h: "Price", b: "The C8-PRO costs $2,750. The closest Balanced Body machines are the Metro IQ ($2,524, a smaller-footprint design) and the Rialto ($3,495). The Studio Reformer, Balanced Body's flagship, is $4,700." },
         { h: "Storage", b: "The C8-PRO stacks. The Metro IQ telescopes to 62 inches. The Allegro Stretch rolls on transport wheels. The Rialto and Studio Reformer are built to stay where you put them." },
         { h: "Bed height", b: "The C8-PRO sits about 10 inches high, with optional legs that lift it to about 17. The Allegro Stretch stands on 14-inch legs and the Studio Reformer at 15 inches. Higher beds are easier to get on and off." },
         { h: "Tall users", b: "Align lists the C8-PRO for users 145 to 193 cm (about 4'9\" to 6'4\") and up to 150 kg. If you are near the top of that range, the Allegro Stretch's carriage is 2 inches wider and 6 inches longer than the standard Allegro." },
@@ -157,7 +157,7 @@ const GUIDE: EquipmentGuideProps = {
   ],
   faqs: [
     { q: "Is Align Pilates as good as Balanced Body?", a: "For a single home machine, the Align C8-PRO competes well: it uses the same springs as Align's professional reformers, has an 8-wheel PU carriage and stacks for storage. Balanced Body's advantage is range: more machines, more accessories sold on Amazon, and machines like the Studio Reformer that many studios standardize on." },
-    { q: "How much cheaper is Align Pilates than Balanced Body?", a: "On Amazon on " + PRICES_CHECKED + ", the Align C8-PRO was $2,750. Balanced Body's Metro IQ was $2,330, the Rialto $3,495, the Allegro Stretch $3,710 and the Studio Reformer $4,700. So Align undercuts Balanced Body's full-size machines, but the compact Metro IQ is cheaper." },
+    { q: "How much cheaper is Align Pilates than Balanced Body?", a: "On Amazon on " + PRICES_CHECKED + ", the Align C8-PRO was $2,750. Balanced Body's Metro IQ was $2,524, the Rialto $3,495, the Allegro Stretch $3,710 and the Studio Reformer $4,700. So Align undercuts Balanced Body's full-size machines, but the compact Metro IQ is cheaper." },
     { q: "Which is better for a home studio?", a: "For one machine you will keep, the Align C8-PRO is the better value. For a home studio you plan to expand with a tower, box and jumpboard, Balanced Body is the safer choice because its accessories are easier to buy." },
     { q: "Is the Align C8-PRO good for tall people?", a: "Align lists the C8-PRO for users from 145 to 193 cm (about 4'9\" to 6'4\") and up to 150 kg. If you are near or above that height, look at the Balanced Body Allegro Stretch, whose carriage is 2 inches wider and 6 inches longer than the standard Allegro." },
     { q: "Can I buy Align Pilates reformers on Amazon?", a: "In the US, the C8-PRO is sold on Amazon through Merrithew's storefront. Align's studio models, such as the A8-Pro, are sold through dealers." },

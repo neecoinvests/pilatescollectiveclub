@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Essentials Thick Yoga Mat 10mm",
-    price: "$23.99",
+    price: "$20.19",
     verdict: "Best mat for pain-sensitive practice",
     description:
       "A 10mm mat is one of the most important equipment choices for practitioners with fibromyalgia. The widespread musculoskeletal tenderness that characterizes fibromyalgia makes standard 4-6mm mats genuinely uncomfortable for exercises that require lying prone, side-lying, or any position that places bony prominences against the floor. A 10mm mat provides enough cushioning to meaningfully reduce that discomfort without creating the instability that very thick foam can produce during standing or balance exercises. The Gaiam Essentials mat is a well-established option at a sensible price point: it provides adequate cushioning for most practitioners without the premium cost of specialist thick mats. For fibromyalgia, the investment in a thicker mat is not optional comfort: it is a prerequisite for consistent practice.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Tune Up Fitness Therapy Balls (in Tote)",
-    price: "$16.99",
+    price: "$19.99",
     verdict: "Best for targeted tender point relief",
     description:
       "The 18 defined tender points of fibromyalgia (located at the neck, shoulders, upper chest, elbows, hips, and knees) respond to targeted myofascial release work before and after exercise. A set of massage balls (typically including a lacrosse ball size and a smaller spiked ball) allows precise application of pressure to specific tender points in a controlled way. Using a massage ball against a wall or the floor allows the practitioner to control pressure completely, making it appropriate even during moderate fibromyalgia flares. Five to ten minutes of targeted ball work on the most symptomatic areas before a Pilates session can reduce local pain sensitization and improve the range of motion available during the class. Post-session ball work also supports recovery by addressing the muscle tension that accumulates during exercise.",

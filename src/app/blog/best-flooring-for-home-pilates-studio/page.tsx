@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "ProsourceFit Exercise Puzzle Mat (144 sq ft, 36 tiles)",
-    price: "$139.99",
+    price: "$125.99",
     verdict: "Best for covering a full room",
     description:
       "ProsourceFit is an established name in this category, and this set is sold directly by Amazon.com rather than a third-party marketplace listing. The 36-tile set covers 144 square feet in one purchase, which is enough to floor a genuinely large room without piecing together multiple smaller packs: a real advantage if you're doing the whole space at once rather than building it up over time. The tiles are half-inch EVA foam with interlocking edges, so no adhesive or professional installation is needed; they lift out individually if one gets damaged and come up entirely if you move. Half-inch foam is on the thinner side as EVA goes, so this is best suited to mat, floor and prop-based practice rather than a room with a reformer or other equipment sitting on it permanently.",

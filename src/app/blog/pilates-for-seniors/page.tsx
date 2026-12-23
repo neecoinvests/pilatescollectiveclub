@@ -102,7 +102,7 @@ const jsonLd = {
 };
 
 const QUICK_PICKS = [
-  { name: "Gaiam Essentials Thick Yoga Mat (10mm)", price: "$24.98", url: "https://www.amazon.com/dp/B07H9PZ6MH?tag=pilatescollective-20", note: "Extra 10mm cushioning for joints" },
+  { name: "Gaiam Essentials Thick Yoga Mat (10mm)", price: "$20.34", url: "https://www.amazon.com/dp/B07H9PZ6MH?tag=pilatescollective-20", note: "Extra 10mm cushioning for joints" },
   { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$11.99", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Light, adjustable resistance" },
   { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$18.04", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Gentle resistance for arms and legs" },
   { name: "Black Mountain High Density Foam Roller (36-inch)", price: "$29.72", url: "https://www.amazon.com/dp/B00DL7BH2O?tag=pilatescollective-20", note: "Firm roller for gentle extension work" },

@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Balanced Body Metro IQ Reformer",
-    price: "$2,330",
+    price: "$2,524",
     verdict: "Best overall compact reformer",
     description:
       "The Metro IQ is the smaller, lighter machine among Balanced Body's coil-spring reformers actually sold on Amazon: a genuine step down in footprint from the brand's Studio Reformer at $4,700, without giving up a real spring system. We could not verify a folding mechanism, exact operational dimensions, or a weight rating for this listing, so if flat-fold or wall storage is a hard requirement, confirm that on the current Amazon page rather than assuming it applies here.",

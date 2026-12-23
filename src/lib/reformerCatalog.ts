@@ -19,8 +19,8 @@ export const CATALOG = {
     body: "Align-Pilates' home reformer uses the same springs as the brand's professional machines and an 8-wheel PU carriage that Align describes as its quietest, lowest-maintenance ride. It stacks for storage, and optional leg extensions lift it to a standard studio bed height.",
   },
   metroIQ: {
-    id: "balanced-body-metro-iq", name: "Balanced Body Metro IQ Reformer (Wheelbarrow Wheels)", brand: "Balanced Body", price: "$2,330.00", url: amz("B09HNCMTZL"),
-    availability: "made-to-order", wasPrice: "$2,524.00", wasLabel: "Was", pctOff: 8, soldBy: "Balanced Body",
+    id: "balanced-body-metro-iq", name: "Balanced Body Metro IQ Reformer (Wheelbarrow Wheels)", brand: "Balanced Body", price: "$2,524.00", url: amz("B09HNCMTZL"),
+    availability: "made-to-order", soldBy: "Balanced Body",
     specs: ["Patented telescoping frame: 98\" in use, 62\" for storage", "8-wheel carriage system", "5 Balanced Body Signature Springs", "4-position footbar with 9\" of adjustment", "3-position headrest; 5.5\" non-slip standing platform", "85 lb"],
     body: "Balanced Body's answer to small homes. The patented telescoping frame shortens from 98 inches to 62 inches so the machine slides under a bed, yet it keeps the brand's five Signature Springs and an 8-wheel carriage.",
   },
@@ -55,7 +55,7 @@ export const CATALOG = {
     body: "An oak reformer with an integrated tower and converter mat, so you get most of the Cadillac repertoire in one footprint. Sold by PAETA, a newer brand without the track record of the studio names.",
   },
   vevorMaple: {
-    id: "vevor-maple-reformer", name: "VEVOR Maple Wood Reformer", brand: "VEVOR", price: "$1,047.52", url: amz("B0F43LNJNM"),
+    id: "vevor-maple-reformer", name: "VEVOR Maple Wood Reformer", brand: "VEVOR", price: "$1,309.90", url: amz("B0F43LNJNM"),
     availability: "low-stock", soldBy: "Amazon.com",
     specs: ["Solid maple frame", "Supports up to 400 lb", "6 piano-steel springs (1 strong, 3 medium, 2 light)", "Jumpboard, box and shoulder pads included", "Microfiber leather upholstery", "176 lb"],
     body: "A solid maple reformer sold and shipped by Amazon.com, with six springs, a jumpboard and a box included. The lowest-priced maple-frame machine we list.",
@@ -151,7 +151,7 @@ export const CATALOG = {
     body: "Upgrades a Rialto you already own to the tower-and-mat configuration.",
   },
   spxJumpboard: {
-    id: "merrithew-jumpboard-22", name: "Merrithew Jumpboard 22\" (SPX / SPX Max)", brand: "Merrithew", price: "$470.00", url: amz("B004ICZD2Q"),
+    id: "merrithew-jumpboard-22", name: "Merrithew Jumpboard 22\" (SPX / SPX Max)", brand: "Merrithew", price: "$521.83", url: amz("B004ICZD2Q"),
     availability: "made-to-order", soldBy: "Merrithew",
     specs: ["22\" version fits SPX-model reformers (22\" carriage)", "24\" version fits V2 Max, V2 Max Plus, Rehab and Rack & Roll (24\" carriage)", "Tubular steel frame; dense EVA padding"],
     body: "Merrithew's jumpboard. The listing confirms the size split: 22 inches for SPX-family carriages, 24 inches for V2 Max-family carriages.",

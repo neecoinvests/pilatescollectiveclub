@@ -172,10 +172,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Kitsch Large Claw Clips",
           "badge": "Best quick gift",
           "note": "Large claw clips that keep hair off the neck in class.",
-          "price": "$8.99",
-          "wasPrice": "$11.99",
-          "wasLabel": "List",
-          "pctOff": 25
+          "price": "$11.99"
         },
         {
           "asin": "B0092MG5JW",

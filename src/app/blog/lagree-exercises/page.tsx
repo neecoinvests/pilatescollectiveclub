@@ -110,7 +110,7 @@ const FLOOR_KIT: Pick[] = [
     badge: "Best Mat",
     shortName: "Thick mat",
     name: "Gaiam Essentials Thick Yoga Mat (10mm)",
-    price: "$23.99",
+    price: "$20.19",
     url: amz("B07H9PZDQW"),
     description:
       "10mm high-density NBR foam that the listing says reduces pressure on knees, plus an easy-cinch carry strap. Lagree-style floor work spends a lot of time on knees and forearms, where a thin mat hurts. Use sliders on the floor beside the mat rather than on it; foam is too grippy for gliding. Sold by Amazon.com.",
@@ -353,7 +353,7 @@ const QUICK_PICKS = [
   { name: "Gaiam Core Sliding Discs (Set of 2)", price: "$10.99", url: "https://www.amazon.com/dp/B0964G1N18?tag=pilatescollective-20", note: "Core sliders for floor versions of Lagree moves" },
   { name: "Bala Bangles Wrist & Ankle Weights (1 lb, pair)", price: "$55.00", url: "https://www.amazon.com/dp/B0BQCJRL6Q?tag=pilatescollective-20", note: "Wearable 1 lb weights for slow tempo work" },
   { name: "Fit Simplify Resistance Loop Bands (Set of 5)", price: "$9.98", url: "https://www.amazon.com/dp/B01AVDVHTI?tag=pilatescollective-20", note: "Five loop bands for glute and leg work" },
-  { name: "Gaiam Essentials Thick Yoga Mat (10mm)", price: "$23.99", url: "https://www.amazon.com/dp/B07H9PZDQW?tag=pilatescollective-20", note: "Thick 10mm mat for floor circuits" },
+  { name: "Gaiam Essentials Thick Yoga Mat (10mm)", price: "$20.19", url: "https://www.amazon.com/dp/B07H9PZDQW?tag=pilatescollective-20", note: "Thick 10mm mat for floor circuits" },
   { name: "Gymboss Interval Timer", price: "$20.95", url: "https://www.amazon.com/dp/B00CO8HO6O?tag=pilatescollective-20", note: "Interval timer for slow-tempo sets" },
   { name: "The Micro by Lagree Fitness", price: "$990.00", url: "https://www.amazon.com/dp/B0BBT7YV93?tag=pilatescollective-20", note: "Lagree Fitness' own compact home machine" },
 ];

@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Dreo Smart Tower Fan",
-    price: "$116.92",
+    price: "$129.99",
     verdict: "Best overall home gym fan",
     description:
       "The Dreo Smart Tower Fan consistently tops independent home gym fan tests for its combination of strong airflow, low noise, and app-controlled scheduling: a useful feature for practitioners who want the fan running before they begin a session without manually adjusting it at the start of each workout. The 90-degree oscillation covers a wide zone that suits both a spin bike facing one direction and a Megaformer or mat area beside it. At its highest setting, airflow is strong enough to noticeably cool a 300-400 square foot exercise room. The noise at maximum speed is measurably lower than comparable-airflow tower fans from other brands. WiFi and voice assistant (Alexa/Google) control are built in at no additional subscription cost.",
@@ -44,12 +44,12 @@ const PRODUCTS = [
   },
   {
     rank: "02",
-    name: "Dyson Pure Cool TP07",
-    price: "$548.00",
+    name: "Dyson Purifier Cool PC1",
+    price: "$399.99",
     verdict: "Best premium air purifier and fan combo",
     description:
-      "The Dyson TP07 combines a HEPA air purifier with a bladeless fan: relevant for home gym spaces where dust, pet dander, or general air quality compounds the elevated breathing rate of a high-output session. The bladeless design produces smooth, consistent airflow without the buffeting of bladed fans. App control, voice assistant integration, and auto-mode that adjusts to air quality sensors are all included. The price is significantly above any other fan on this list, and for most practitioners the air purification feature alone doesn't justify the premium. For home gyms in apartments or dusty environments where breathing quality matters alongside cooling, the TP07 is genuinely dual-purpose.",
-    affiliateUrl: "https://www.amazon.com/dp/B0F6B7P155?tag=pilatescollective-20",
+      "The Dyson Purifier Cool PC1 combines a HEPA air purifier with a bladeless fan: relevant for home gym spaces where dust, pet dander, or general air quality compounds the elevated breathing rate of a high-output session. The bladeless design produces smooth, consistent airflow without the buffeting of bladed fans. Per the listing, the machine is sealed to HEPA H13 grade with an activated carbon filter, oscillates up to 350 degrees, and can be controlled from the MyDyson app, compatible voice services or the included remote. The price is significantly above any other fan on this list, and for most practitioners the air purification feature alone doesn't justify the premium. For home gyms in apartments or dusty environments where breathing quality matters alongside cooling, the PC1 is genuinely dual-purpose.",
+    affiliateUrl: "https://www.amazon.com/dp/B0F3FZZ5QZ?tag=pilatescollective-20",
     tag: "Best Premium",
   },
   {
@@ -64,12 +64,12 @@ const PRODUCTS = [
   },
   {
     rank: "04",
-    name: "Honeywell HT-900 TurboForce Fan (4-Pack)",
-    price: "$77.16",
+    name: "Honeywell HT-900 TurboForce Fan",
+    price: "$19.29",
     verdict: "Best budget directional fan",
     description:
-      "The Honeywell HT-900 is a compact, powerful directional fan that clips or stands and can be positioned to blow directly at the face and chest: the most targeted cooling approach for spin bike riders who want a stream of air at a fixed position during stationary cycling. The three-speed motor produces strong airflow for its size, and the wide-angle pivot allows adjustment from floor placement up to handlebar height without a stand. This listing is a 4-pack sold by Amazon.com, at under $20 a fan, so you can place one at the bike, one at the reformer and keep the rest around the house. It is a low-risk way to find out whether desk-position fan cooling improves your sessions before investing in a floor fan or tower unit.",
-    affiliateUrl: "https://www.amazon.com/dp/B0BQRR7KLH?tag=pilatescollective-20",
+      "The Honeywell HT-900 is a compact, powerful directional fan that sits on a floor or table and can be positioned to blow directly at the face and chest: the most targeted cooling approach for spin bike riders who want a stream of air at a fixed position during stationary cycling. The three-speed motor produces strong airflow for its size, and the listing gives the head a 90-degree pivot, so it can be angled up from the floor toward the rider. This listing is a single fan sold by Amazon.com at $19.29. It is a low-risk way to find out whether desk-position fan cooling improves your sessions before investing in a floor fan or tower unit.",
+    affiliateUrl: "https://www.amazon.com/dp/B001R1RXUG?tag=pilatescollective-20",
     tag: "Best Budget Pick",
   },
   {

@@ -60,7 +60,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "PAETA Wooden Reformer w/ Cadillac Trapeze Table",
-    price: "$1,139.99",
+    price: "$1,199.99",
     verdict: "Real mid-budget combo: wood-frame reformer with Cadillac trapeze",
     description:
       "Sold by PAETA US on Amazon. A wooden-frame reformer with an integrated Cadillac trapeze table, priced between the sub-$1,000 combo units above and the LeisureKing unit: a genuine, currently-sold middle option in this budget category. As with the other combo units in this guide, it's a home 2-in-1 machine rather than a standalone professional Cadillac, and the wood build is a different construction approach from the stainless-steel LeisureKing frame, so factor that into your choice if long-term durability under daily studio use matters to you.",

@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Antok Over-the-Door Full-Length Mirror (58 x 20 in)",
-    price: "$69.99",
+    price: "$59.99",
     verdict: "Best budget option for a small space",
     description:
       "An over-door mirror is the minimum viable option and, for a beginner practicing in a bedroom, an entirely reasonable one. It hangs on existing door hardware with no drilling, costs less than a single studio class, and provides enough reflection to check standing alignment and the basics of rib and shoulder position. Where it falls short is floor work: mounted high on a door and perfectly vertical, it shows you very little of what happens below waist height, which is where most Pilates actually happens. The narrow width, typically 14 to 16 inches, also means you see a slice of yourself rather than a full frame. Treat this as a starting point rather than a solution: it is the right purchase if you are unsure whether you will use a mirror at all, and the thing you replace first once you know you will.",

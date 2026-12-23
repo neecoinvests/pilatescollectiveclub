@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "SPRI Wall-Mounted Mat Rack",
-    price: "$29.98",
+    price: "$22.17",
     verdict: "Best overall storage for mats",
     description:
       "A wall-mounted horizontal rack is the highest-value storage purchase in a home studio, because a mat is the item you use every session and therefore the one whose storage friction matters most. Rolled mats stood in a corner slump, unroll themselves, and gather dust on the end that touches the floor; a wall rack holds two to four mats horizontally, off the ground, visible and reachable in one movement. The visibility is doing real work here: equipment you can see gets used, and equipment in a cupboard quietly stops being part of your week. Look for a rack with a depth of at least 5 inches to take a 6mm mat plus a rolled towel, and mount into studs or use proper cavity anchors, since a loaded rack carries more weight than the bracket alone suggests. Many models double as a shelf on top, which is where the small props end up living.",

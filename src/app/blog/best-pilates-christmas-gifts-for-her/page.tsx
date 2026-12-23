@@ -117,7 +117,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
           "badge": "Best high-waisted leggings",
           "note": "Beyond Yoga's high-waisted midi leggings.",
-          "price": "$99.00"
+          "price": "$71.77"
         },
         {
           "asin": "B0BQCG9VMY",
@@ -199,7 +199,7 @@ const GUIDE: DealsGuideProps = {
           "pctOff": 28
         },
         {
-          "asin": "B0D9WWB3WX",
+          "asin": "B0D9WW6RPJ",
           "name": "OURA Ring 4 Smart Ring",
           "badge": "Best tech",
           "note": "A smart ring for sleep, activity and recovery.",

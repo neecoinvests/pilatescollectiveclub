@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "CYCPLUS G1",
-    price: "$26.99",
+    price: "$34.99",
     verdict: "Best ultra-lightweight budget pick",
     description:
       "The CYCPLUS G1 weighs around 70 grams, making it the lightest computer on this list by a wide margin, and it does that at a genuinely budget price. For riders who just want basic live metrics on the handlebar without adding bulk or spending much, the G1 is the straightforward entry point: a sensible first head unit before deciding whether to invest in a touchscreen model.",
@@ -75,12 +75,12 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "BKVTOP Wireless GPS Bike Computer",
-    price: "$29.96",
+    price: "$39.95",
     verdict: "Best lightest-weight budget option",
     description:
       "The BKVTOP is a wireless GPS computer weighing around 50 grams, even lighter than the CYCPLUS G1, at the lowest price on this list. For riders who want the smallest, least noticeable head unit on the handlebar and don't need a touchscreen or navigation features, this is the most minimal and affordable way to get live ride data during indoor sessions.",
     affiliateUrl: "https://www.amazon.com/dp/B0GMHB839C?tag=pilatescollective-20",
-    tag: "Lightest & Cheapest",
+    tag: "Lightest Pick",
   },
 ];
 

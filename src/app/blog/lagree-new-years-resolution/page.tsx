@@ -91,7 +91,7 @@ const GUIDE: EquipmentGuideProps = {
         ["Body By Yoga Premium Yoga Knee Pad Cushion", "$29.99", "Kneeling moves"],
         ["Yoga Drip Hot Yoga Mat Towel with Corner Pockets", "$36.99", "Sweaty classes"],
         ["TAVI Stacy Slouch Grip Socks (2-Pack)", "$40.00", "Grip socks that last"],
-        ["Theragun Relief Massage Gun", "$99.99", "Sore muscles"],
+        ["Theragun Relief Massage Gun", "$119.99", "Sore muscles"],
         ["Hyperice Hypervolt Go 3", "$129.00", "Recovery in your bag"],
         ["WHOOP 5.0 with 12-Month WHOOP One Membership", "$199.00", "Tracking recovery"],
         ["Lagree Fitness Micro Rear Platform", "$290.00", "Adding to the Micro"],

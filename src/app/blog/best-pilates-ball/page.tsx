@@ -89,7 +89,7 @@ const PRODUCTS = [
     rank: "06",
     name: "BOSU Balance Ball Trainer (26-inch)",
     type: "Balance Trainer",
-    price: "$115.99",
+    price: "$139.99",
     tag: "Premium Balance Upgrade",
     description:
       "To be clear up front: the BOSU is not a classical Pilates prop. It is a 26-inch half-dome balance trainer, sold here by Amazon.com, and it is widely used in Pilates-fusion classes and balance-focused workouts. If you already own a mini ball and want to add unstable-surface work (planks, bridges, squats and balance holds on the dome) it is the premium step up. If you are after a traditional Pilates ball, one of the picks above is the better buy.",

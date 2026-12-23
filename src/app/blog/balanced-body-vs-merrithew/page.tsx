@@ -83,7 +83,7 @@ const comparisons = [
   },
   {
     dimension: "Price range (real Amazon listings)",
-    bb: "The Studio Reformer (Revo footbar), the flagship home/studio model, is $4,700, made to order, does not fold. The Allegro Stretch, a wider-carriage option, is $3,710. The more affordable Metro IQ Reformer is $2,330.",
+    bb: "The Studio Reformer (Revo footbar), the flagship home/studio model, is $4,700, made to order, does not fold. The Allegro Stretch, a wider-carriage option, is $3,710. The more affordable Metro IQ Reformer is $2,524.",
     m: "The At Home SPX Reformer Package is $3,349: a real, lower-priced entry point than Balanced Body's Studio Reformer. Merrithew's clinical-grade Rehab V2 Max Plus Reformer, for higher-intensity or rehab use, is $8,199.",
     verdict: "Merrithew at entry level, Balanced Body has more mid-tier options",
   },
@@ -112,7 +112,7 @@ const PRODUCTS = [
   { name: "Merrithew At Home SPX Reformer Package", description: "Merrithew's real home-market reformer sold on Amazon: five-spring system with fine light-end gradation, sized to fit along a wall in most bedrooms. We could not verify a folding feature for this listing.", price: "$3,349", affiliateUrl: "https://www.amazon.com/dp/B004FGT0TM?tag=pilatescollective-20" },
   { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", description: "A real, currently-sold prop kit rather than a brand-specific magic circle: works regardless of which reformer brand you choose, and is a useful addition to any home practice.", price: "$28.99", affiliateUrl: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20" },
   { name: "Eccentfit Pilates Grip Pads (4-Pack)", description: "Cheap insurance for standing and kneeling work on either brand's carriage, and it protects the upholstery. Check pad dimensions against your carriage width before ordering.", price: "$7.49", affiliateUrl: "https://www.amazon.com/dp/B0GGR4QXNH?tag=pilatescollective-20" },
-  { name: "Gaiam Premium Yoga Mat, 6mm", description: "A real, useful mat for home practice while you're deciding between reformer brands, or for the mat work that complements either machine.", price: "$28.54", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
+  { name: "Gaiam Premium Yoga Mat, 6mm", description: "A real, useful mat for home practice while you're deciding between reformer brands, or for the mat work that complements either machine.", price: "$16.79", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
 ];
 
 const KIT_NOTES = [
@@ -216,7 +216,7 @@ export default function BalancedBodyVsMerrithewPage() {
                   "Studio owner wanting the broadest verified accessory expansion path on Amazon → Balanced Body's Studio Reformer ($4,700). Its Amazon-listed accessory range (boxes, jumpboards, ropes, platform extenders) is the deepest we could verify.",
                   "Home practitioner with a space constraint → the Merrithew At Home SPX is sized to fit along a wall in most bedrooms, but we could not verify that it folds: confirm current storage claims on the live listing before assuming it solves a tight footprint.",
                   "Home practitioner with dedicated space, ~$4,700 budget → Balanced Body's Studio Reformer. Real, currently-sold, made to order, does not fold.",
-                  "Budget-conscious buyer wanting a real Balanced Body machine → the Metro IQ Reformer at $2,330 is the most affordable genuinely-sold Balanced Body option.",
+                  "Budget-conscious buyer wanting a real Balanced Body machine → the Metro IQ Reformer at $2,524 is the most affordable genuinely-sold Balanced Body option.",
                   "Rehabilitation clinic or physiotherapy practice → Merrithew's Rehab V2 Max Plus Reformer ($8,199) is Merrithew's actual clinical/professional machine, not the home-market SPX, with a raised frame and built-in Vertical Frame.",
                 ].map((tip, i) => (
                   <li key={i} className="flex gap-3 text-base" style={{ color: "#3a3530" }}>

@@ -166,10 +166,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Kitsch Large Claw Clips",
           "badge": "Best for long hair",
           "note": "Large claw clips that stay put during mat work.",
-          "price": "$8.99",
-          "wasPrice": "$11.99",
-          "wasLabel": "List",
-          "pctOff": 25
+          "price": "$11.99"
         },
         {
           "asin": "B001VROVEM",

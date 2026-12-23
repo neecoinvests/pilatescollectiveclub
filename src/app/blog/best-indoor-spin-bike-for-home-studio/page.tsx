@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Schwinn IC4 Indoor Cycling Bike",
-    price: "$799.99",
+    price: "$899.00",
     verdict: "Best value connected bike",
     description:
       "The Schwinn IC4 delivers the core experience of a premium connected bike (magnetic resistance, a 40-lb flywheel, dual-link pedals (SPD and toe cage), and Bluetooth connectivity to Peloton, Zwift, and the Schwinn Trainer app) without requiring a proprietary screen or locking riders into one ecosystem. The console displays cadence, resistance, heart rate, and power output, and riders can mount their own tablet for class streaming. The resistance knob is a simple friction-based dial rather than auto-follow, which some riders prefer for precise manual control. The frame and flywheel feel comparable to bikes costing twice as much. For home studio builders who want flexibility across multiple training apps rather than a single subscription ecosystem, the IC4 is the strongest value proposition in the category.",

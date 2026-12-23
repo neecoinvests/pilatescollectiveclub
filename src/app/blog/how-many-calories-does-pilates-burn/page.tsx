@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Polar H10 Heart Rate Monitor Chest Strap",
-    price: "$93.83",
+    price: "$103.90",
     verdict: "Most accurate calorie measurement",
     description:
       "If accuracy is the priority, a chest-based ECG heart rate monitor is meaningfully more accurate than optical wrist sensors for low-to-moderate intensity activity like Pilates, where wrist movement patterns can confuse optical sensors. The Polar H10 chest strap is the gold standard for consumer heart rate monitoring, used as the reference device in most fitness tracker accuracy studies. Paired with a fitness app on your phone, it records a calorie burn that is as close to laboratory accuracy as consumer equipment allows. The electrode strap is comfortable during supine and prone Pilates exercises. Best for practitioners who want precise data rather than convenience.",

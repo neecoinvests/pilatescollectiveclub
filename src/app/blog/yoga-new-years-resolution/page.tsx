@@ -87,10 +87,10 @@ const GUIDE: EquipmentGuideProps = {
       columns: ["Item", "Price", "What it is for"],
       rows: [
         ["Mind Bodhi Toe Separators", "$9.99", "Tired feet"],
-        ["Gaiam Yoga Block", "$15.61", "Bringing the floor closer"],
+        ["Gaiam Yoga Block", "$12.35", "Bringing the floor closer"],
         ["Manduka Commuter Yoga Mat Carrier", "$22.00", "Carrying your mat"],
         ["Retrospec Sedona Zafu Meditation Cushion", "$26.99", "Seated breathing and meditation"],
-        ["Gaiam Premium Print Yoga Mat, 6 mm", "$29.74", "A first mat"],
+        ["Gaiam Premium Print Yoga Mat, 6 mm", "$20.21", "A first mat"],
         ["Body By Yoga Premium Yoga Knee Pad Cushion", "$29.99", "Kneeling poses"],
         ["Gaiam Dry-Grip Yoga Mat", "$34.96", "Hot yoga"],
         ["Yoga Drip Hot Yoga Mat Towel with Corner Pockets", "$36.99", "Sweaty classes"],
@@ -154,8 +154,8 @@ const GUIDE: EquipmentGuideProps = {
   faqs: [
     { q: "Is yoga a good New Year's resolution?", a: `Yes. It needs one piece of equipment, works in sessions as short as ten minutes and suits almost every fitness level, so it is easier to keep than most resolutions.` },
     { q: "How often should a beginner do yoga?", a: `A short daily practice of 10 to 20 minutes works well for building the habit. If you prefer longer sessions, two or three a week is a common starting point.` },
-    { q: "What do I need to start yoga at home?", a: `A mat. The Gaiam Premium ($29.74) is a good first one. A block ($15.61) is the most useful second purchase.` },
-    { q: "What is the best yoga mat for beginners?", a: `A 5 or 6 mm mat with a grippy surface. The Gaiam Premium ($29.74) is the budget pick; the Manduka PRO ($144.00) is the one to buy if you want a mat that lasts for many years.` },
+    { q: "What do I need to start yoga at home?", a: `A mat. The Gaiam Premium ($20.21) is a good first one. A block ($15.61) is the most useful second purchase.` },
+    { q: "What is the best yoga mat for beginners?", a: `A 5 or 6 mm mat with a grippy surface. The Gaiam Premium ($20.21) is the budget pick; the Manduka PRO ($144.00) is the one to buy if you want a mat that lasts for many years.` },
     { q: "Is a 30-day yoga challenge a good idea?", a: `It can be, as long as the daily sessions are short. Ten minutes every day for 30 days builds a stronger habit than an hour that you skip after the first week.` },
     { q: "Should I do yoga or Pilates?", a: `They overlap. Yoga leans toward flexibility, balance and breath; Pilates leans toward core strength and control. Our Pilates vs yoga guide compares them, and many people do both.` },
     { q: "How did you choose the products?", a: `We looked for strong sellers from brands people know, kept products that were in stock on Amazon on ${CHECKED}, and took the specs from each listing. We have not tested every product ourselves.` },

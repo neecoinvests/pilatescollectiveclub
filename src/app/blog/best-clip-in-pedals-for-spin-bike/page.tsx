@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "BUCKLOS Mountain Bike Clip/Flat Combo Pedals",
-    price: "$38.18",
+    price: "$34.26",
     verdict: "Best flat-and-clip combo pedal",
     description:
       "This BUCKLOS pedal pairs an SPD-cleat-compatible clip side with a flat platform on the reverse, the same combo-pedal logic that makes sense for any shared bike: clip in with cycling shoes, or ride flat in trainers, on the same pedal without swapping hardware. It's built to mountain-bike pedal standards, which typically means a wider platform than road-oriented pedals: useful if you want a bit more foot support on the flat side during longer sessions.",

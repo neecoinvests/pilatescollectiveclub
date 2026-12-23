@@ -99,7 +99,7 @@ const PRODUCTS = [
     rank: "06",
     name: "LeisureKing Foldable Pilates Reformer",
     tier: "Mid-Range",
-    price: "$999.99",
+    price: "$849.99",
     verdict: "Mid-range foldable with full accessories",
     description:
       "A foldable reformer that the listing says arrives 80% pre-assembled and goes together in 4 steps. It has 5 springs (3 red, 1 green, 1 yellow), adjustable foot bars and headrest, and comes with a sitting box, a jump board and a foot strap. It ships in two boxes of 120 lb and 79 lb. Stock was low when we checked, so confirm availability on the listing. Sold by LeisureKing.",

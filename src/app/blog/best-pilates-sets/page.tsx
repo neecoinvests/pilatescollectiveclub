@@ -41,8 +41,8 @@ const PRODUCTS = [
       "Sweaty Betty's Power set pairs the Power legging with the Power Medium Racer Back bra, and unlike Alo or Lululemon, both pieces are sold by Amazon.com. Per the listings, the cropped Power legging is stretchy, sweat-wicking and quick-drying with sculpting seams, a side pocket and a back zip pocket; the bra is medium impact with removable pads, an adjustable T-bar strap and contour seamlines designed to match the Power leggings. Amazon prices vary a lot by color and size, so check the variant you want.",
     affiliateUrl: "https://www.amazon.com/dp/B0B153HHKD?tag=pilatescollective-20",
     pieces: [
-      { label: "Power Cropped Legging (black)", price: "$98.00", url: "https://www.amazon.com/dp/B0B153HHKD?tag=pilatescollective-20" },
-      { label: "Power Medium Racer Back Bra (black)", price: "$55.65", url: "https://www.amazon.com/dp/B0BSB22J5P?tag=pilatescollective-20" },
+      { label: "Power Cropped Legging (black)", price: "$118.00", url: "https://www.amazon.com/dp/B0B153HHKD?tag=pilatescollective-20" },
+      { label: "Power Medium Racer Back Bra (black)", price: "$68.00", url: "https://www.amazon.com/dp/B0BSB22J5P?tag=pilatescollective-20" },
     ],
     tag: "Best for Sizing",
   },
@@ -63,7 +63,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "SUUKSESS 2-Piece Pilates Set",
-    price: "$29.56",
+    price: "$33.95",
     verdict: "Best budget set in one listing",
     description:
       "A genuine two-piece set sold as one listing: high-waisted, squat-proof leggings with pockets and a racerback top with a built-in medium-support bra, in a 75% polyamide, 25% spandex fabric the listing describes as buttery soft, breathable and moisture-wicking. Check the size chart before ordering.",

@@ -53,7 +53,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging",
-    price: "$99.00",
+    price: "$71.77",
     verdict: "Softest premium legging",
     description:
       "Beyond Yoga's Spacedye fabric is famous for its soft feel, and this is its best-known legging. Per the listing: a 5\" waistband that sits at your natural waist with gentle compression, 87% polyester and 13% elastane, no outseam for a smooth line on the carriage, and a 28\" midi inseam. Sold by Zappos, an Amazon company.",
@@ -94,12 +94,12 @@ const PRODUCTS = [
 
 const BRAS = [
   { name: "Beyond Yoga Spacedye Lift Your Spirits Bra", price: "$55.66", url: amz("B07HRVHSST"), note: "Matches the Beyond Yoga legging. Medium support, removable pads." },
-  { name: "Sweaty Betty Power Medium Racer Back Sports Bra", price: "$27.63", url: amz("B0BW197M92"), note: "Matches the Sweaty Betty legging. Adjustable T-bar strap; sold by Amazon.com." },
+  { name: "Sweaty Betty Power Medium Racer Back Sports Bra", price: "$35.70", url: amz("B0BW197M92"), note: "Matches the Sweaty Betty legging. Adjustable T-bar strap; sold by Amazon.com." },
   { name: "CRZ YOGA Butterluxe Y Back Sports Bra", price: "$28.00", url: amz("B0B3CP6VY9"), note: "A soft, light-support bra for the budget rotation." },
 ];
 
 const FAQS = [
-  { q: "What are the best leggings for Pilates?", a: `Our top pick is the Lululemon Align 25" ($98 on Amazon on ${CHECKED}, sold by a reseller). For the softest feel, Beyond Yoga Spacedye ($99.00); for sweaty classes, Sweaty Betty Power ($107.20); on a budget, CRZ YOGA Naked Feeling ($26).` },
+  { q: "What are the best leggings for Pilates?", a: `Our top pick is the Lululemon Align 25" ($98 on Amazon on ${CHECKED}, sold by a reseller). For the softest feel, Beyond Yoga Spacedye ($71.77); for sweaty classes, Sweaty Betty Power ($107.20); on a budget, CRZ YOGA Naked Feeling ($26).` },
   { q: "What length legging is best for Pilates?", a: "A 7/8 or 25\" inseam is the most popular choice for reformer Pilates. It keeps fabric clear of the springs and straps and shows the grip of your socks. Full-length and midi styles work well for mat." },
   { q: "Can I wear shorts to Pilates instead of leggings?", a: "Shorts are fine for mat Pilates but less comfortable on the reformer, where you lie on the carriage and kneel on it. Most people prefer leggings for reformer classes." },
   { q: "Do I need compression leggings for Pilates?", a: "No. Any opaque, well-fitting legging works. Compression is a preference: some people like the supported feel, others prefer soft, light-compression styles like Varley FreeSoft or Beyond Yoga Spacedye." },

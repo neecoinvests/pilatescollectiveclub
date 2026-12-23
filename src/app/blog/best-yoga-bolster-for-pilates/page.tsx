@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Yoga Bolster Pillow",
-    price: "$46.98",
+    price: "$40.17",
     verdict: "Best overall bolster for Pilates",
     description:
       "Gaiam is one of the more established names in yoga and Pilates props, which makes this the safe default if you want a single rectangular bolster that covers restorative work, supported stretching and side-lying positions without any guesswork. It's sold and shipped by Amazon.com directly, which simplifies returns if the firmness or footprint isn't right for your frame. As a general-purpose rectangular bolster, it does the core job any bolster is bought for: holding a body part at a fixed height so the surrounding muscles can release during restorative and supported Pilates work, which is why it's the pick to start with if you're buying your first one.",
@@ -45,10 +45,10 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "TokSay Yoga Bolster Pillow",
-    price: "$32.39",
+    price: "$35.99",
     verdict: "Best for restorative and yin practice",
     description:
-      "TokSay markets this bolster specifically for restorative and yin yoga and meditation, which matches how most Pilates practitioners actually use a bolster outside of class, for supported floor work and breath-led cool-downs rather than active exercise. At $32.39 it undercuts the Gaiam by a few dollars while covering the same core use case, making it a sensible pick for anyone building a home restorative setup without paying for a bigger-name brand.",
+      "TokSay markets this bolster specifically for restorative and yin yoga and meditation, which matches how most Pilates practitioners actually use a bolster outside of class, for supported floor work and breath-led cool-downs rather than active exercise. At $35.99 it undercuts the Gaiam by a few dollars while covering the same core use case, making it a sensible pick for anyone building a home restorative setup without paying for a bigger-name brand.",
     affiliateUrl: "https://www.amazon.com/dp/B0CWTXN11K?tag=pilatescollective-20",
     tag: "Best for Restorative & Yin",
   },

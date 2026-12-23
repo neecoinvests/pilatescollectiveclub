@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "MOREOK Cycling Gloves",
-    price: "$12.23",
+    price: "$16.59",
     verdict: "Best budget pick",
     description:
       "MOREOK's half-finger gloves use 5mm gel padding at the palm, which is a genuinely generous cushioning spec for the price. For riders who want gel-level palm protection during high-output spin sessions without paying premium-brand prices, this is the clearest budget recommendation on the list.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Lamicall Bike Gloves",
-    price: "$13.98",
+    price: "$19.99",
     verdict: "Best simple, secure grip",
     description:
       "Lamicall's bike gloves combine an anti-slip palm surface with a shock-absorbing pad, focused on keeping your grip secure through sweaty, high-tempo intervals without the handlebar pressure translating straight into your palms. A straightforward, no-frills option for riders who just want reliable grip and cushioning.",
@@ -79,7 +79,7 @@ const PRODUCTS = [
     verdict: "Best crossover glove for gym and spin",
     description:
       "ATERCEL's gloves are built as a breathable, snug-fitting crossover pick for both general gym workouts and spin class, which makes them a good choice for anyone who doesn't want a glove that only comes out for cycling. If you lift or do other gym work alongside your spin sessions, this is the pick that covers both without needing a second pair.",
-    affiliateUrl: "https://www.amazon.com/dp/B07KQR9VXG?tag=pilatescollective-20",
+    affiliateUrl: "https://www.amazon.com/dp/B07KQR7ZTM?tag=pilatescollective-20",
     tag: "Best Crossover Pick",
   },
 ];

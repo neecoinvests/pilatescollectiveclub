@@ -185,7 +185,7 @@ const jsonLd = {
 };
 
 const QUICK_PICKS = [
-  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$28.54", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "A cushioned 6mm mat to start on" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", price: "$16.79", url: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20", note: "A cushioned 6mm mat to start on" },
   { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", price: "$28.99", url: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20", note: "The small props beginner classes use" },
   { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$11.99", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Gentle resistance for first home sessions" },
   { name: "Trideer 9-Inch Pilates Ball", price: "$7.99", url: "https://www.amazon.com/dp/B077QD9TFF?tag=pilatescollective-20", note: "Small ball for core and inner-thigh work" },

@@ -314,7 +314,7 @@ export default function BestLagreeGripSocksPage() {
               body="Lagree is sweaty and kneel-heavy. A grip towel keeps the carriage from turning slick halfway through class, and a padded knee sleeve takes the edge off kneeling work on a hard, moving carriage. These are the two add-ons most worth buying after your socks."
               picks={[
                 { name: "Manduka Yogitoes Hot Yoga Mat Towel", price: "$72.00", url: "https://www.amazon.com/dp/B0D5ZR3R1M?tag=pilatescollective-20", note: "Sold by Amazon.com. Silicone-dot, moisture-activated grip designed for sweaty sessions." },
-                { name: "Mizuno T10 Plus Kneepad", price: "$19.99", url: "https://www.amazon.com/dp/B00OP86QSS?tag=pilatescollective-20", note: "Sold by Amazon.com. A padded volleyball sleeve that moves with your knee on the carriage." },
+                { name: "Mizuno T10 Plus Kneepad", price: "$22.13", url: "https://www.amazon.com/dp/B00OP86QSS?tag=pilatescollective-20", note: "Sold by Amazon.com. A padded volleyball sleeve that moves with your knee on the carriage." },
               ]}
               guideHref="/blog/lagree-essentials"
               guideLabel="See the complete Lagree essentials list"

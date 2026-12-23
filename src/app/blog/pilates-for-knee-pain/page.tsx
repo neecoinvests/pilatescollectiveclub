@@ -67,7 +67,7 @@ const jsonLd = {
 };
 
 const PRODUCTS = [
-  { name: "Gaiam Premium Yoga Mat (6mm)", description: "6mm cushioning protects the knees during floor-based Pilates work, particularly important for exercises involving kneeling or side-lying leg series.", price: "$28.54", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
+  { name: "Gaiam Premium Yoga Mat (6mm)", description: "6mm cushioning protects the knees during floor-based Pilates work, particularly important for exercises involving kneeling or side-lying leg series.", price: "$16.79", affiliateUrl: "https://www.amazon.com/dp/B09WF4GPPC?tag=pilatescollective-20" },
   { name: "TriggerPoint GRID 2.0 Foam Roller", description: "Used before Pilates to release IT band, quad, and calf tension that commonly aggravates knee pain. The textured GRID pattern provides deeper tissue access than smooth rollers.", price: "$74.99", affiliateUrl: "https://www.amazon.com/dp/B006GUCAFG?tag=pilatescollective-20" },
   { name: "THERABAND Resistance Bands Set (Beginner Kit)", description: "Light-to-medium resistance bands for glute and hip strengthening: the key upstream intervention for most knee pain presentations.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
   { name: "ProBody Pilates Ball, Small (9-inch)", description: "Used for inner thigh activation and knee alignment cues throughout the mat repertoire: a staple in clinical Pilates for knee conditions.", price: "$9.95", affiliateUrl: "https://www.amazon.com/dp/B010TJC4IM?tag=pilatescollective-20" },

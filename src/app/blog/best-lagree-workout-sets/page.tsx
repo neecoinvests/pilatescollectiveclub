@@ -7,13 +7,13 @@ const HERO = "/pictures/stitch-retail-activewear.png";
 const CHECKED = "December 14, 2026";
 const CHECKED_ISO = "2026-12-14";
 const TITLE = "Best Lagree Workout Sets (2026): 5 Matching Outfits";
-const DESCRIPTION = "Matching legging and bra sets for Lagree: Beyond Yoga, Varley, Sweaty Betty, CRZ YOGA and SUUKSESS, with set prices from $31.96 to $154.66 on Amazon.";
+const DESCRIPTION = "Matching legging and bra sets for Lagree: Beyond Yoga, Varley, Sweaty Betty, CRZ YOGA and SUUKSESS, with set prices from $39.95 to $148.40 on Amazon.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
 const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
   beyondLegging: {
-    id: "beyond-yoga-spacedye-caught-in-the-midi", name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging", brand: "Beyond Yoga", price: "$99.00", url: amz("B07663TDHG"),
+    id: "beyond-yoga-spacedye-caught-in-the-midi", name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging", brand: "Beyond Yoga", price: "$71.77", url: amz("B07663TDHG"),
     availability: "in-stock", soldBy: "Zappos",
     specs: ["Spacedye fabric: 87% polyester, 13% elastane", "5\" high waistband", "28\" midi inseam", "No outseam", "Machine washable"],
     body: "Beyond Yoga's best-known legging, in its signature soft Spacedye fabric. The high waistband stays put through planks and lunges, and there is no outside seam to rub on the carriage.",
@@ -43,7 +43,7 @@ const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
     body: "Sweaty Betty's multi-sport legging is sweat-wicking and quick-drying, which matters in a class as sweaty as Lagree. The back zip pocket holds a key or card.",
   },
   sbBra: {
-    id: "sweaty-betty-power-medium-bra", name: "Sweaty Betty Power Medium Racer Back Sports Bra", brand: "Sweaty Betty", price: "$27.63", url: amz("B0BW197M92"),
+    id: "sweaty-betty-power-medium-bra", name: "Sweaty Betty Power Medium Racer Back Sports Bra", brand: "Sweaty Betty", price: "$35.70", url: amz("B0BW197M92"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Medium support", "Stretchy, sweat-wicking, quick-drying", "Scoop neck", "Looped back with adjustable T-bar strap"],
     body: "Sweaty Betty's bestselling Power Bra, with an adjustable strap. Sold and shipped by Amazon.com; colors and prices vary by size.",
@@ -61,7 +61,7 @@ const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
     body: "The matching Butterluxe bra. Light support only, so pick a more supportive bra if you prefer more hold for jumping or cardio intervals.",
   },
   suuksess: {
-    id: "suuksess-double-layered-workout-set", name: "SUUKSESS Double Layered Workout Set (Tank + Leggings)", brand: "SUUKSESS", price: "$31.96", url: amz("B0H73RF834"),
+    id: "suuksess-double-layered-workout-set", name: "SUUKSESS Double Layered Workout Set (Tank + Leggings)", brand: "SUUKSESS", price: "$39.95", url: amz("B0H73RF834"),
     availability: "in-stock", soldBy: "AIGUO",
     specs: ["2-piece set: built-in-bra tank and high-waisted leggings", "75% nylon, 25% elastane", "Double layer", "Moisture-wicking, not see-through, per the listing", "Sizes XS to XL"],
     body: "A full matching set for under $40: a double-layer tank with a built-in bra and high-waisted leggings. The easiest way to try the matching-set look.",
@@ -88,7 +88,7 @@ const GUIDE: EquipmentGuideProps = {
   heroCaption: "Beyond Yoga · Varley · Sweaty Betty · CRZ YOGA",
   intro: [
     "Matching sets are the unofficial uniform of the Lagree studio, and for good reason: a high-waisted legging and a bra cut from the same fabric stay in place, feel the same against the carriage, and look put-together when you walk out drenched.",
-    "Here are five legging-and-bra sets on Amazon, from a $31.96 two-piece to a $154.66 Beyond Yoga set, with the price and stock we checked today. Set prices add the legging and the bra.",
+    "Here are five legging-and-bra sets on Amazon, from a $39.95 two-piece to a $148.40 Varley set, with the price and stock we checked today. Set prices add the legging and the bra.",
   ],
   quickPicks: [
     { label: "Best overall set", itemId: "beyond-yoga-spacedye-caught-in-the-midi" },
@@ -104,11 +104,11 @@ const GUIDE: EquipmentGuideProps = {
       heading: "The five sets compared",
       columns: ["Set", "Legging", "Bra", "Set price"],
       rows: [
-        ["Beyond Yoga Spacedye", "$99.00", "$55.66", "$154.66"],
+        ["Beyond Yoga Spacedye", "$71.77", "$55.66", "$127.43"],
         ["Varley FreeSoft", "$98.00", "$50.40", "$148.40"],
-        ["Sweaty Betty Power", "$107.20", "$27.63", "$134.83"],
+        ["Sweaty Betty Power", "$107.20", "$35.70", "$142.90"],
         ["CRZ YOGA Butterluxe", "$32.00", "$28.00", "$60.00"],
-        ["SUUKSESS two-piece", "Included", "Built-in-bra tank", "$31.96"],
+        ["SUUKSESS two-piece", "Included", "Built-in-bra tank", "$39.95"],
       ],
       note: `Amazon prices checked on ${CHECKED} for the size and color linked. Prices can vary by size and color.`,
     },
@@ -160,7 +160,7 @@ const GUIDE: EquipmentGuideProps = {
   faqs: [
     { q: "What should I wear to Lagree?", a: "Fitted, sweat-wicking clothing: a high-waisted 7/8 legging, a supportive bra or fitted top, and grip socks. Loose clothing can catch on the springs and carriage." },
     { q: "Are matching sets good for Lagree?", a: "Yes. A legging and bra from the same line usually share a fabric and waistband design, so the set stays in place together and feels consistent against the carriage." },
-    { q: "What is the best Lagree workout set?", a: `Our top pick is the Beyond Yoga Spacedye set ($99.00 legging and $55.66 bra on ${CHECKED}). For the sweatiest classes, Sweaty Betty's sweat-wicking Power set; on a budget, CRZ YOGA Butterluxe for $60.` },
+    { q: "What is the best Lagree workout set?", a: `Our top pick is the Beyond Yoga Spacedye set ($71.77 legging and $55.66 bra on ${CHECKED}). For the sweatiest classes, Sweaty Betty's sweat-wicking Power set; on a budget, CRZ YOGA Butterluxe for $60.` },
     { q: "Should I wear shorts or leggings to Lagree?", a: "Either works. Leggings protect your knees and skin on the carriage during kneeling work; shorts are cooler. See our guide to Lagree shorts." },
   ],
   related: [

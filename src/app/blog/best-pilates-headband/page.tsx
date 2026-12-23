@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Lululemon Fly Away Tamer Headband",
-    price: "$29.99",
+    price: "$34.99",
     verdict: "Best overall Pilates headband",
     description:
       "The Lululemon Fly Away Tamer is the most recommended headband in reformer studios, and the reasons are straightforward. The silicone grip strips on the interior hold the band in place through inversions, leg circles, and any position that puts your head at an angle, without requiring the band to be so tight it creates pressure. The fabric is stretchy enough to sit comfortably for a full 60-minute session without tightening or shifting, and sweat-wicking enough to keep hair off your face at the point where it matters most. The low-profile design does not add bulk at the back of the head, which matters for exercises in a supine position on the reformer carriage.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Kitsch Soft Ribbed Spa Headband",
-    price: "$9.59",
+    price: "$11.99",
     verdict: "Best value headband",
     description:
       "Kitsch's Soft Ribbed Headband punches above its price bracket for Pilates use. The plush ribbed fabric is gentler against the scalp than performance-fabric alternatives, making it comfortable for practitioners who find workout headbands too tight or abrasive. The stretch is appropriate for mat Pilates and lower-intensity reformer work: less grippy than the Lululemon Fly Away Tamer in extreme inversions, but entirely adequate for standard class positions. Available in packs of multiple colorways, which suits practitioners who want a fresh headband for each session without the cost of buying premium options individually.",

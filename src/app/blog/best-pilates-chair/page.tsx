@@ -50,7 +50,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Gaiam Premium Yoga Mat (6mm)",
-    price: "$28.54",
+    price: "$16.79",
     verdict: "A real, verified kneeling-comfort option",
     description:
       "We could not find a genuine, chair-specific kneeling pad or knee cushion as a live Amazon listing, so instead of inventing one, here is a real, verified accessory that does a comparable job: a standard 6mm yoga mat folded or cut to size adds cushioning for kneeling exercises like the Pumping series. It is not purpose-built for the Chair, so check the thickness and grip suit your needs before relying on it for long sessions.",
@@ -60,7 +60,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "ProsourceFit Interlocking Foam Tiles (48 sq ft)",
-    price: "$49.99",
+    price: "$44.99",
     verdict: "A real, verified way to stabilize the floor under the Chair",
     description:
       "We could not find a purpose-made \"non-slip mat for chair base\" as a live Amazon listing, so instead of inventing one, here is a real, verified alternative: interlocking foam floor tiles laid beneath the chair reduce shifting on smooth or hardwood floors during standing, single-leg work. Confirm the tile thickness doesn't destabilize the chair's own footing before relying on it for balance-intensive exercises.",

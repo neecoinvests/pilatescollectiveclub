@@ -35,10 +35,10 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Sweaty Betty Nimbus Cloud Tote Bag",
-    price: "$101.49",
+    price: "$112.21",
     verdict: "Best premium tote from a studio brand",
     description:
-      "Sweaty Betty is one of the activewear labels you see most often in boutique Pilates studios, and the Nimbus Cloud is its tote bag, sold and shipped by Amazon.com. The listing describes it as insulated, which helps keep a water bottle or post-class snack cool between work and the studio. At $101.49 it is the premium pick in this guide; check the listing photos and dimensions to confirm it fits your mat and change of clothes before you buy.",
+      "Sweaty Betty is one of the activewear labels you see most often in boutique Pilates studios, and the Nimbus Cloud is its tote bag, sold and shipped by Amazon.com. The listing describes it as insulated, which helps keep a water bottle or post-class snack cool between work and the studio. At $112.21 it is the premium pick in this guide; check the listing photos and dimensions to confirm it fits your mat and change of clothes before you buy.",
     affiliateUrl: "https://www.amazon.com/dp/B0DFCXLG2Z?tag=pilatescollective-20",
     tag: "Premium Pick",
   },
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "BAGSMART Reiki Puffy Gym Bag",
-    price: "$19.99",
+    price: "$27.99",
     verdict: "Best budget bag with a wet pouch",
     description:
       "A compact puffy duffel (16.9\" x 8.6\" x 7.6\") with a roll-top elastic band that holds a standard mat up to 1.5\" thick, a separate dry/wet pouch for sweaty clothes, quick-access side pockets and a removable shoulder strap. Small enough to slide under a studio bench. Sold by BAGSMART.",

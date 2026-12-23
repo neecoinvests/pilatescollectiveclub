@@ -44,7 +44,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Theragun PRO Plus",
-    price: "$519.99",
+    price: "$579.99",
     verdict: "The Ultimate Recovery Gift",
     description: "The Theragun PRO Plus is the top of Therabody's range, and the one to give when price is no object. It combines deep-tissue percussive massage with heat and vibration therapy in one tool, so the same device warms up tight hips and shoulders before class and works on them afterwards. A cold therapy attachment is sold separately. Sold by Therabody on Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B0CG2G7RQY?tag=pilatescollective-20",
@@ -52,7 +52,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging",
-    price: "$99.00",
+    price: "$71.77",
     verdict: "Most Luxurious Leggings",
     description: "Ask a room of reformer regulars which leggings they reach for first and Beyond Yoga's Spacedye comes up again and again. The heathered space-dyed fabric is exceptionally soft, with enough stretch for full-range work on the carriage, and the 5-inch high waistband gives gentle, smoothing compression without digging in during roll-ups. They come in a wide, inclusive size range and a long list of colors, which makes them an easy gift to get right. Sold by Zappos on Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B07663TDHG?tag=pilatescollective-20",
@@ -99,7 +99,7 @@ const CRITERIA = [
 ];
 
 const FAQ = [
-  { q: "What is the best luxury pilates gift?", a: "The Theragun PRO Plus ($519.99) is the most impactful luxury pilates gift: professional-grade percussive therapy that serious practitioners use daily for recovery. For a more accessible luxury gift, the Liforme mat ($140) or Beyond Yoga Spacedye leggings ($97) are gifts she'll use every week." },
+  { q: "What is the best luxury pilates gift?", a: "The Theragun PRO Plus ($579.99) is the most impactful luxury pilates gift: professional-grade percussive therapy that serious practitioners use daily for recovery. For a more accessible luxury gift, the Liforme mat ($140) or Beyond Yoga Spacedye leggings ($97) are gifts she'll use every week." },
   { q: "What luxury pilates gifts are worth the money?", a: "Theragun PRO Plus, Manduka PRO mat (lifetime guarantee), Liforme mat and TriggerPoint GRID 2.0 are all genuinely worth their premium price. The Manduka PRO in particular is among the best-value luxury gifts in pilates: it lasts for years and is guaranteed for life." },
   { q: "Is the Theragun worth it for pilates practitioners?", a: "Yes: the Theragun PRO Plus reaches muscle tissue that foam rollers and standard massage tools cannot. For practitioners training three or more times a week, it is the single most impactful recovery investment available. Its 16mm amplitude is deeper than most budget massage guns, which is what lets it work into the glutes, hip flexors and upper back." },
   { q: "What is the most luxurious pilates mat?", a: "The Liforme Original ($140) is generally considered the highest-performing luxury mat: an eco-polyurethane and rubber mat with alignment markers built into the surface. The Manduka PRO ($144) is the professional standard and offers a lifetime guarantee that Liforme does not. Both are excellent; the choice depends on whether she values grip and alignment markers (Liforme) or lifetime durability (Manduka PRO)." },
