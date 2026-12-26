@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
+import { isGiftSeason } from "./src/lib/seasonalGuides";
 
 const nextConfig: NextConfig = {
+  // Header menu: the gift tab shows only in gift season, decided at build time.
+  env: { NEXT_PUBLIC_GIFT_SEASON: isGiftSeason() ? "1" : "" },
   images: {
     remotePatterns: [
       {

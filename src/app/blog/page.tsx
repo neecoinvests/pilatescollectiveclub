@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { isGiftContent, isGiftSeason } from "@/lib/seasonalGuides";
 import BlogFilter from "@/components/BlogFilter";
 import { CATEGORIES } from "@/lib/categories";
 import type { Metadata } from "next";
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
 
-const posts: { title: string; excerpt: string; href: string; category: string; readTime: string; imageUrl: string; featured?: boolean }[] = [
+const allPosts: { title: string; excerpt: string; href: string; category: string; readTime: string; imageUrl: string; featured?: boolean }[] = [
   {
     title: "Pilates Essentials (2026): The Complete List",
     excerpt: "Every Pilates essential on one page: the best, budget and splurge pick for leggings, grip socks, mat, props, recovery and a home reformer.",
@@ -2385,6 +2386,10 @@ const posts: { title: string; excerpt: string; href: string; category: string; r
     imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg",
   },
 ];
+
+// Newest first, except that Christmas and gift guides move to the end of the archive while
+// they are out of season (rule in src/lib/seasonalGuides.ts). They stay listed and linked.
+const posts = isGiftSeason() ? allPosts : [...allPosts.filter((p) => !isGiftContent(p)), ...allPosts.filter((p) => isGiftContent(p))];
 
 const blogJsonLd = {
   "@context": "https://schema.org",

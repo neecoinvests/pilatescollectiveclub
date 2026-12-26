@@ -1,0 +1,150 @@
+{
+ "checkedAt": 1798306253709,
+ "offers": {
+  "B0G4HZCX6G": {
+   "price": "$799.99",
+   "amount": 799.99,
+   "was": "$999.99",
+   "wasLabel": "List price",
+   "pct": 20,
+   "inStock": true,
+   "soldBy": "PAETA US",
+   "image": "https://m.media-amazon.com/images/I/31ld9mQpfxL._SL500_.jpg"
+  },
+  "B0HCP2F7X7": {
+   "price": "$1,199.99",
+   "amount": 1199.99,
+   "was": "$1,499.99",
+   "wasLabel": "List price",
+   "pct": 20,
+   "inStock": true,
+   "soldBy": "PAETA US",
+   "image": "https://m.media-amazon.com/images/I/41GxmFi9TTL._SL500_.jpg"
+  },
+  "B0FRNG2N5H": {
+   "price": "$328.98",
+   "amount": 328.98,
+   "was": "$399.99",
+   "wasLabel": "List price",
+   "pct": 18,
+   "inStock": true,
+   "soldBy": "Amazon.com",
+   "image": "https://m.media-amazon.com/images/I/315+bjBhWHL._SL500_.jpg",
+   "deal": "Limited time deal"
+  },
+  "B0DV7JN7ZD": {
+   "price": "$159.99",
+   "amount": 159.99,
+   "was": "$219.99",
+   "wasLabel": "List price",
+   "pct": 27,
+   "inStock": true,
+   "soldBy": "TheraGun",
+   "image": "https://m.media-amazon.com/images/I/318xh5e05-L._SL500_.jpg"
+  },
+  "B09WF4GPPC": {
+   "price": "$16.79",
+   "amount": 16.79,
+   "was": "$31.99",
+   "wasLabel": "List price",
+   "pct": 48,
+   "inStock": true,
+   "soldBy": "Amazon.com",
+   "image": "https://m.media-amazon.com/images/I/31t7+XeC9IL._SL500_.jpg",
+   "deal": "Limited time deal"
+  },
+  "B07H9PDL2Y": {
+   "price": "$17.28",
+   "amount": 17.28,
+   "was": "$24.98",
+   "wasLabel": "List price",
+   "pct": 31,
+   "inStock": true,
+   "soldBy": "Amazon.com",
+   "image": "https://m.media-amazon.com/images/I/41PAa6-aKdL._SL500_.jpg",
+   "deal": "Limited time deal"
+  },
+  "B072F6QR84": {
+   "price": "$14.99",
+   "amount": 14.99,
+   "was": "$17.99",
+   "wasLabel": "List price",
+   "pct": 17,
+   "inStock": true,
+   "soldBy": "Tucketts.",
+   "image": "https://m.media-amazon.com/images/I/51YRxfFGDsL._SL500_.jpg"
+  },
+  "B009HX5GMI": {
+   "price": "$26.72",
+   "amount": 26.72,
+   "was": "$36.13",
+   "wasLabel": "Was",
+   "pct": 26,
+   "inStock": true,
+   "soldBy": "Amazon.com",
+   "image": "https://m.media-amazon.com/images/I/21SmFZ0YagL._SL500_.jpg"
+  },
+  "B010TJC4IM": {
+   "price": "$8.95",
+   "amount": 8.95,
+   "was": "$13.95",
+   "wasLabel": "List price",
+   "pct": 36,
+   "inStock": true,
+   "soldBy": "ProBody Pilates",
+   "image": "https://m.media-amazon.com/images/I/41M9vJHW1GL._SL500_.jpg"
+  },
+  "B0D3443GDS": {
+   "price": "$7.64",
+   "amount": 7.64,
+   "was": "$8.99",
+   "wasLabel": "List price",
+   "pct": 15,
+   "inStock": true,
+   "soldBy": "Amazon.com",
+   "image": "https://m.media-amazon.com/images/I/31-1gDQIB+L._SL500_.jpg",
+   "deal": "Limited time deal"
+  },
+  "B07WQLDKN2": {
+   "price": "$19.97",
+   "amount": 19.97,
+   "was": "$29.97",
+   "wasLabel": "List price",
+   "pct": 33,
+   "inStock": true,
+   "soldBy": "Tribe Lifting",
+   "image": "https://m.media-amazon.com/images/I/51u08ssCPsL._SL500_.jpg"
+  },
+  "B00BIBMB70": {
+   "price": "$33.90",
+   "amount": 33.9,
+   "was": "$39.99",
+   "wasLabel": "List price",
+   "pct": 15,
+   "inStock": true,
+   "soldBy": "Amazon.com",
+   "image": "https://m.media-amazon.com/images/I/51kXC4T+vKL._SL500_.jpg"
+  },
+  "B0DG6SX3VS": {
+   "price": "$119.99",
+   "amount": 119.99,
+   "was": "$159.99",
+   "wasLabel": "List price",
+   "pct": 25,
+   "inStock": true,
+   "soldBy": "TheraGun",
+   "image": "https://m.media-amazon.com/images/I/31KFdf3E+vL._SL500_.jpg"
+  },
+  "B008R6WRFU": {
+   "price": "$8.56",
+   "amount": 8.56,
+   "was": "$12.99",
+   "wasLabel": "List price",
+   "pct": 34,
+   "inStock": true,
+   "soldBy": "Amazon.com",
+   "image": "https://m.media-amazon.com/images/I/41QbBx5G-lL._SL500_.jpg",
+   "deal": "Limited time deal"
+  }
+ }
+}

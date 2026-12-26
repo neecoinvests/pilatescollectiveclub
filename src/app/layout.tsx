@@ -5,6 +5,7 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { jsonLdHtml } from "@/lib/schema";
 import RailProgress from "@/components/rail/RailProgress";
+import { WINTER_SALE_FLAG_JS } from "@/lib/seasonalGuides";
 
 // One variable family for the whole site: weight and width axes.
 const rail = Bricolage_Grotesque({
@@ -115,7 +116,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`h-full ${rail.variable}`} suppressHydrationWarning>
       <body className="min-h-full flex flex-col antialiased">
-        <script dangerouslySetInnerHTML={{ __html: JS_FLAG }} />
+        <script dangerouslySetInnerHTML={{ __html: JS_FLAG + WINTER_SALE_FLAG_JS }} />
         <RailProgress />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-5H5C236ZVF" strategy="afterInteractive" />
         <Script id="google-analytics" strategy="afterInteractive">{`

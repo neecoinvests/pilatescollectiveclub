@@ -7,12 +7,15 @@ export type MenuTab = {
   /** Short text shown in place of the featured card. */
   intro?: { title: string; body: string };
   all?: MenuLink;
+  /** Shown only while this season is on (see src/lib/seasonalGuides.ts). */
+  season?: "gifts";
 };
 export type Menu = { id: string; label: string; href?: string; tabs: MenuTab[] };
 
-export const SHOP_CATEGORIES: MenuTab[] = [
+const ALL_SHOP_CATEGORIES: MenuTab[] = [
   {
     label: "Christmas & Gifts",
+    season: "gifts",
     groups: [
       {
         label: "Christmas",
@@ -611,5 +614,10 @@ export const MENUS: Menu[] = [
   { id: "cities", label: "Cities", href: "/cities", tabs: CITIES_TABS },
   { id: "about", label: "About", href: "/#about", tabs: ABOUT_TABS },
 ];
+
+// The gift tab leaves the menu while gifts are out of season. The season is worked out once per
+// build (next.config.ts, from the rule in src/lib/seasonalGuides.ts) so the server HTML and the
+// browser always agree.
+export const SHOP_CATEGORIES: MenuTab[] = ALL_SHOP_CATEGORIES.filter((t) => t.season !== "gifts" || process.env.NEXT_PUBLIC_GIFT_SEASON === "1");
 
 export const SHOP_MENU: Menu = { id: "shop", label: "Shop Gear", tabs: SHOP_CATEGORIES };

@@ -10,6 +10,9 @@ import ProductCard from "@/components/ProductCard";
 import FeaturedRotator from "@/components/FeaturedRotator";
 import type { FeaturedItem } from "@/components/FeaturedRotator";
 import { jsonLdHtml } from "@/lib/schema";
+import { SaleCard } from "@/components/WinterSale";
+import { WINTER_SALE, inSeason, winterSaleState } from "@/lib/seasonalGuides";
+import { checkedLabel, getWinterSale } from "@/lib/winterSale";
 import Reveal from "@/components/rail/Reveal";
 import Marquee from "@/components/rail/Marquee";
 import WordFill from "@/components/rail/WordFill";
@@ -85,8 +88,52 @@ const CITIES = [
   { city: "Raleigh", country: "United States", href: "/cities/raleigh", studioCount: 6 },
 ];
 
+// Regenerated every three hours at most, so the Winter Sale strip carries current prices.
+export const revalidate = 10800;
+
 const FEATURED_ITEMS: FeaturedItem[] = [
-  // Christmas 2026: the gift guides lead the track until the holidays.
+  // January: guides for starting Pilates or Lagree in the new year lead the track.
+  {
+    title: "Lagree vs Barre: Which Class Should You Book?",
+    excerpt: "A machine with springs or a barre and your own bodyweight: how the two classes differ in pace, equipment and price.",
+    href: "/blog/lagree-vs-barre",
+    category: "Start in January",
+    readTime: "10 min read",
+    imageUrl: "/pictures/stitch-studio-round-mirror.png",
+  },
+  {
+    title: "How Often Should You Do Lagree?",
+    excerpt: "A weekly schedule for your first month and beyond, with rest days and what to do between classes.",
+    href: "/blog/how-often-should-you-do-lagree",
+    category: "Start in January",
+    readTime: "9 min read",
+    imageUrl: "/pictures/stitch-studio-bench-towels.png",
+  },
+  {
+    title: "How Much Does Lagree Cost?",
+    excerpt: "Drop-in classes, packs, memberships and the home machine: what a Lagree habit costs before you sign up.",
+    href: "/blog/how-much-does-lagree-cost",
+    category: "Start in January",
+    readTime: "9 min read",
+    imageUrl: "/pictures/stitch-studio-reception.png",
+  },
+  {
+    title: "Best Pilates Reformer Brands (2026)",
+    excerpt: "Balanced Body, Merrithew, Align-Pilates, Gratz and more: who makes what, and which brand suits a home studio.",
+    href: "/blog/best-pilates-reformer-brands",
+    category: "Start in January",
+    readTime: "12 min read",
+    imageUrl: "/pictures/stitch-reformer-row-studio.png",
+  },
+  {
+    title: "Best Pilates Reformers Under $3,000",
+    excerpt: "Home reformers compared by frame, springs, footprint and price, for a first machine at home.",
+    href: "/blog/best-pilates-reformer-under-3000",
+    category: "Start in January",
+    readTime: "12 min read",
+    imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png",
+  },
+  // Christmas gift guides: shown only in gift season (see inSeason in src/lib/seasonalGuides.ts).
   {
     title: "Best Pilates Christmas Gifts (2026)",
     excerpt: "Our main Christmas guide: gifts for Pilates lovers at every budget, with links to every other gift guide.",
@@ -287,6 +334,10 @@ const FEATURED_ITEMS: FeaturedItem[] = [
 
 // Journal cards on the homepage: one from each part of the site rather than a run of city guides.
 const GUIDES = [
+  { title: "Lagree vs Barre: Which Class Should You Book?", excerpt: "A machine with springs or a barre and your own bodyweight: how the two classes differ in pace, equipment and price.", href: "/blog/lagree-vs-barre", category: "Lagree", readTime: "10 min read" },
+  { title: "How Often Should You Do Lagree?", excerpt: "A weekly schedule for your first month and beyond, with rest days and what to do between classes.", href: "/blog/how-often-should-you-do-lagree", category: "Lagree", readTime: "9 min read" },
+  { title: "How Much Does Lagree Cost?", excerpt: "Drop-in classes, packs, memberships and the home machine: what a Lagree habit costs before you sign up.", href: "/blog/how-much-does-lagree-cost", category: "Lagree", readTime: "9 min read" },
+  { title: "Best Pilates Reformers Under $3,000", excerpt: "Home reformers compared by frame, springs, footprint and price, for a first machine at home.", href: "/blog/best-pilates-reformer-under-3000", category: "Equipment", readTime: "12 min read" },
   { title: "Best Pilates Christmas Gifts (2026)", excerpt: "Gifts for Pilates lovers at every budget, plus every other Christmas gift guide in one place.", href: "/blog/best-pilates-christmas-gifts", category: "Christmas", readTime: "9 min read" },
   { title: "Best Self-Care Christmas Gifts (2026)", excerpt: "Sleep, massage and bath gifts for a slower December, from $10 to $549.", href: "/blog/best-self-care-christmas-gifts", category: "Christmas", readTime: "10 min read" },
   { title: "Pilates Secret Santa Christmas Gifts", excerpt: "Crowd-pleasing Pilates gifts under $30 for office and studio swaps.", href: "/blog/pilates-secret-santa-christmas-gifts", category: "Christmas", readTime: "7 min read" },
@@ -403,7 +454,12 @@ const homeJsonLd = {
 // Marquee rows above the city cards: the same cities, three rows, each name linking to its guide.
 const MARQUEE_ROWS = [0, 1, 2].map((r) => CITIES.filter((_, i) => i % 3 === r).map((c) => ({ label: c.city, href: c.href })));
 
-export default function Home() {
+export default async function Home() {
+  // Winter Sale strip: the first pick of four different kinds, only while the sale runs.
+  const sale = await getWinterSale();
+  const saleStrip = winterSaleState() === "on"
+    ? sale.onSale.filter((it, i, all) => all.findIndex((o) => o.kind === it.kind) === i).slice(0, 4)
+    : [];
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(homeJsonLd) }} />
@@ -455,7 +511,31 @@ export default function Home() {
 
         {/* Featured Story */}
         {/* Twelve cards at most: a longer pinned row takes too much scrolling to get past. */}
-        <FeaturedRotator items={FEATURED_ITEMS.slice(0, 12)} lead={<p>Featured</p>} />
+        <FeaturedRotator items={inSeason(FEATURED_ITEMS).slice(0, 12)} lead={<p>Featured</p>} />
+
+        {/* Winter Sale strip: four picks from the hub. Shown only while the sale runs. */}
+        {saleStrip.length === 4 && (
+          <section id="winter-sale" className="ws-only r-s r-s-flush">
+            <div className="r-wrap">
+              <div className="r-hd">
+                <div>
+                  <p className="r-sm">Winter Sale</p>
+                  <h2 className="r-d">On sale at Amazon</h2>
+                </div>
+                <p className="r-sm">Prices checked {checkedLabel(sale.checkedAt)}.</p>
+              </div>
+              <AffiliateNote className="mb-8" />
+              <div className="r-eg">
+                {saleStrip.map((it) => <SaleCard key={it.asin} item={it} checkedAt={sale.checkedAt} showSaving compact />)}
+              </div>
+              <div className="mt-10">
+                <Link href={WINTER_SALE.hubHref} className="r-btn r-btn-o">
+                  All Winter Sale picks
+                </Link>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* Equipment */}
         <section id="equipment" className="r-s r-s-flush">
@@ -535,7 +615,7 @@ export default function Home() {
             </Reveal>
 
             <div className="r-more">
-              {GUIDES.map((g) => (
+              {inSeason(GUIDES).slice(0, 12).map((g) => (
                 <ArticleCard key={g.href} {...g} />
               ))}
             </div>

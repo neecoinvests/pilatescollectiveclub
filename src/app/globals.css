@@ -734,8 +734,26 @@ main .overflow-hidden:has(> table) { overflow-x: auto; }
 }
 
 /* Black Friday bar (DealBanner): its height, so the mobile menu and sticky bars still fit */
-body:has(.pcc-deal-banner) { --deal-banner-h: 34px; }
-@media (max-width: 760px) { body:has(.pcc-deal-banner) { --deal-banner-h: 44px; } }
+html:not(.ws-off) body:has(.pcc-deal-banner) { --deal-banner-h: 34px; }
+@media (max-width: 760px) { html:not(.ws-off) body:has(.pcc-deal-banner) { --deal-banner-h: 44px; } }
 /* Push page content below the taller header (the homepage hero sits under the header by design) */
-body:has(.pcc-deal-banner) main:not(:has(.r-hero)) { margin-top: var(--deal-banner-h); }
-body:has(.pcc-deal-banner) .scroll-mt-28 { scroll-margin-top: calc(7rem + var(--deal-banner-h)); }
+html:not(.ws-off) body:has(.pcc-deal-banner) main:not(:has(.r-hero)) { margin-top: var(--deal-banner-h); }
+html:not(.ws-off) body:has(.pcc-deal-banner) .scroll-mt-28 { scroll-margin-top: calc(7rem + var(--deal-banner-h)); }
+
+/* ─── Winter Sale ──────────────────────────────────────────────────────────────
+   The inline script in the layout adds "ws-off" to <html> when the sale is not running in the
+   visitor's browser (pages are prerendered, so the HTML can be older than the end date).
+   Sale-only parts are then hidden before first paint, so nothing shifts. */
+html.ws-off .pcc-deal-banner,
+html.ws-off .ws-only { display: none !important; }
+.ws-ended-only { display: none; }
+html.ws-off .ws-ended-only { display: revert; }
+.r-ws-kind { font-size: 12.5px; font-weight: 700; color: var(--muted); margin: 0 0 6px; flex: none; }
+.r-pc-tx > p.r-ws-kind, .r-pc-tx > p.r-ws-price { flex: none; }
+.r-pc-tx > p.r-ws-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 8px 0 10px; min-height: 26px; }
+.r-ws-saving { font-size: 13.5px; color: var(--muted); }
+.r-ws-saving b { color: var(--black); font-weight: 800; margin-left: 4px; }
+.r-ws-check { font-size: 14px; font-weight: 700; color: var(--muted); }
+.r-ws-specs { margin: 0 0 6px; padding-left: 18px; list-style: disc; font-size: 14px; line-height: 1.55; color: #3a3530; }
+.r-pc-tx > p.r-pc-status + .r-btn { margin-top: 16px; }
+.r-pc-tx > p.r-ws-price + .r-btn { margin-top: auto; }

@@ -53,3 +53,55 @@ export const XMAS_GUIDES: SeasonalGuide[] = [
   { href: "/blog/best-christmas-gifts-for-men", title: "Christmas Gifts for Men", excerpt: "Tech, recovery and home-gym gifts for him.", imageUrl: "/pictures/stitch-reformer-row-studio.png", group: "Christmas" },
   { href: "/blog/best-fitness-christmas-gifts-under-50", title: "Fitness Christmas Gifts Under $50", excerpt: "24 useful gifts from $8 to $50.", imageUrl: "/pictures/stitch-studio-shelf-props.png", group: "Christmas" },
 ];
+
+// ─── Seasons ────────────────────────────────────────────────────────────────
+// One place for what the site treats as "in season". Everything seasonal on the
+// homepage, header, footer and banner reads from here.
+
+/** Christmas and gift guides are promoted from mid October to Christmas Day. Outside that
+ *  window they stay live and indexed but leave the homepage, the header menu and "latest" lists. */
+export const GIFT_SEASON = { start: { month: 10, day: 15 }, end: { month: 12, day: 25 } };
+
+export function isGiftSeason(now: Date = new Date()): boolean {
+  const md = (now.getUTCMonth() + 1) * 100 + now.getUTCDate();
+  return md >= GIFT_SEASON.start.month * 100 + GIFT_SEASON.start.day && md <= GIFT_SEASON.end.month * 100 + GIFT_SEASON.end.day;
+}
+
+/** True for Christmas, gift, stocking stuffer, Secret Santa and advent content. */
+export function isGiftContent(item: { href: string; title?: string; category?: string }): boolean {
+  return /christmas|xmas|gift|stocking|secret-santa|santa|advent/i.test(`${item.href} ${item.title ?? ""} ${item.category ?? ""}`);
+}
+
+/** Drops gift content from a list while gifts are out of season. */
+export function inSeason<T extends { href: string; title?: string; category?: string }>(items: T[], now: Date = new Date()): T[] {
+  return isGiftSeason(now) ? items : items.filter((it) => !isGiftContent(it));
+}
+
+/** Amazon's Winter Sale. The banner, the homepage strip and the links from guides show only
+ *  between start and end, and only while `enabled` is true. The end date is never printed on
+ *  the site: Amazon can change it. The hub at `hubHref` stays online all year and switches to
+ *  an "ended" state by itself. */
+export const WINTER_SALE = {
+  enabled: true,
+  startIso: "2026-12-26T08:00:00Z", // December 26, 2026, 12:00 AM Pacific
+  endIso: "2027-01-12T07:59:59Z", // January 11, 2027, 11:59 PM Pacific
+  hubHref: "/winter-sale",
+  /** Guides that carry a short link back to the hub while the sale runs. */
+  linkFromGuides: ["lagree-vs-barre", "how-often-should-you-do-lagree", "how-much-does-lagree-cost", "best-pilates-reformer-under-3000"],
+  /** Prices older than this are hidden and replaced by "Check price on Amazon". */
+  maxPriceAgeMs: 24 * 60 * 60 * 1000,
+  /** A pick stays on the hub during the sale only while Amazon reports at least this saving. */
+  minSavingPct: 10,
+};
+
+export type SaleState = "off" | "on" | "ended";
+
+export function winterSaleState(now: number = Date.now()): SaleState {
+  if (now > Date.parse(WINTER_SALE.endIso)) return "ended";
+  if (!WINTER_SALE.enabled || now < Date.parse(WINTER_SALE.startIso)) return "off";
+  return "on";
+}
+
+// Runs in the browser before the page paints: pages are prerendered, so the HTML can be older
+// than the sale's end. It tags <html> so sale-only parts are hidden without a layout shift.
+export const WINTER_SALE_FLAG_JS = `(function(){var n=Date.now(),d=document.documentElement,s=${Date.parse(WINTER_SALE.startIso)},e=${Date.parse(WINTER_SALE.endIso)};if(!(${WINTER_SALE.enabled}&&n>=s&&n<=e))d.classList.add("ws-off");if(n>e)d.classList.add("ws-ended")})();`;
