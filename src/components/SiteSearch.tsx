@@ -113,7 +113,7 @@ const POPULAR: { label: string; url: string }[] = [
   { label: "Pilates Essentials: the complete list", url: "/blog/pilates-essentials" },
   { label: "Best Pilates grip socks", url: "/blog/best-pilates-grip-socks" },
   { label: "Best home reformers", url: "/blog/best-home-pilates-reformer" },
-  { label: "Black Friday Pilates deals", url: "/blog/black-friday-pilates-deals" },
+  { label: "Winter Sale picks", url: "/winter-sale" },
   { label: "Pilates studios by city", url: "/cities" },
 ];
 

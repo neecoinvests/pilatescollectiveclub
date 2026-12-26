@@ -297,38 +297,6 @@ const ALL_SHOP_CATEGORIES: MenuTab[] = [
     featured: { title: "Best Smart Ring for Pilates (2026): Oura & Budget Picks", href: "/blog/best-smart-ring-for-pilates", image: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
     all: { label: "All tech & devices", href: "/blog?category=Tech+%26+Devices" },
   },
-  {
-    label: "2026 Sale Recap",
-    groups: [
-      {
-        label: "Black Friday 2026",
-        links: [
-          { label: "Black Friday Recap", href: "/blog/black-friday-pilates-deals" },
-          { label: "Reformer Deals", href: "/blog/black-friday-pilates-reformer-deals" },
-          { label: "Studio Reformer Deals", href: "/blog/black-friday-cyber-monday-studio-reformer-deals" },
-          { label: "Recovery Deals", href: "/blog/black-friday-cyber-monday-recovery-deals" },
-          { label: "Pilates Clothing Deals", href: "/blog/black-friday-pilates-clothing-deals" },
-          { label: "Pilates Gifts Under $50", href: "/blog/black-friday-pilates-gifts-under-50" },
-          { label: "Equipment Price Guide", href: "/blog/pilates-equipment-black-friday-guide" },
-          { label: "Lagree Deals", href: "/blog/black-friday-lagree-deals" },
-          { label: "Lagree Clothing & Gear", href: "/blog/black-friday-lagree-clothing-gear" },
-          { label: "Spin & Cycling Deals", href: "/blog/black-friday-spin-deals" },
-        ],
-      },
-      {
-        label: "Cyber Monday 2026",
-        links: [
-          { label: "Cyber Monday Recap", href: "/blog/cyber-monday-pilates-deals" },
-          { label: "Reformer Deals", href: "/blog/cyber-monday-pilates-reformer-deals" },
-          { label: "Equipment Deals", href: "/blog/cyber-monday-pilates-equipment-deals" },
-          { label: "Clothing Deals", href: "/blog/cyber-monday-pilates-clothing-deals" },
-          { label: "Gift Deals", href: "/blog/cyber-monday-pilates-gift-deals" },
-        ],
-      },
-    ],
-    featured: { title: "Pilates Black Friday and Cyber Monday Deals 2026: What Was on Sale", href: "/blog/black-friday-pilates-deals", image: "/pictures/stitch-luxury-studio-wide.png" },
-    all: { label: "What was on sale in 2026", href: "/blog/black-friday-pilates-deals" },
-  },
 ];
 
 const b = (slug: string) => `/blog/${slug}`;
