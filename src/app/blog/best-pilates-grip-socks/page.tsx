@@ -11,10 +11,10 @@ import TopPick from "@/components/TopPick";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Grip Socks (2026): 10 Verified Picks",
+  title: "Best Pilates Grip Socks (2027): 10 Verified Picks",
   description: "9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton, two Gaiam pairs and a 6-pair multi-pack from $7.19.",
   openGraph: {
-    title: "Best Pilates Grip Socks (2026): 10 Verified Picks",
+    title: "Best Pilates Grip Socks (2027): 10 Verified Picks",
     description: "Ten grip socks we verified as real, in-stock Amazon listings, from toesox and TAVI to budget picks, ranked and compared.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-grip-socks",
@@ -142,7 +142,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-pilates-grip-socks/#article",
-      "headline": "Best Pilates Grip Socks (2026): 10 Verified Picks",
+      "headline": "Best Pilates Grip Socks (2027): 10 Verified Picks",
       "description": "Ten grip socks verified as real, in-stock Amazon listings: toesox and TAVI from their official distributor, Tucketts toeless socks, Ozaiic cotton socks, two Gaiam pairs and a budget multi-pack.",
       "image": {
         "@type": "ImageObject",
@@ -237,7 +237,7 @@ export default function BestGripSocksPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Grip Socks<br /><span style={{ color: "#a98a5f" }}>(2026): 10 Verified Picks</span>
+              Best Pilates Grip Socks<br /><span style={{ color: "#a98a5f" }}>(2027): 10 Verified Picks</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Full-toe 2-pack from the original studio grip-sock brand" url={PRODUCTS[0].affiliateUrl} />

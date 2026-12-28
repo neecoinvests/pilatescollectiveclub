@@ -12,7 +12,7 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Gloves (2026): 5 Verified Grip Gloves",
+  title: "Best Pilates Gloves (2027): 5 Verified Grip Gloves",
   description: "5 verified, in-stock Pilates grip gloves on Amazon: TAVI, Gaiam, oasymala and Eurzom for reformer, barre and mat, plus one wrist-support pick for Lagree.",
   keywords: [
     "best pilates gloves",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "lagree fitness gloves",
   ],
   openGraph: {
-    title: "Best Pilates Gloves (2026): 5 Verified Grip Gloves",
+    title: "Best Pilates Gloves (2027): 5 Verified Grip Gloves",
     description: "Five verified, in-stock Pilates grip gloves for reformer, barre and mat, plus one wrist-support pick for Lagree. Real ASINs, exact prices, honest notes.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-gloves",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Gloves (2026): 5 Verified Grip Gloves",
+    title: "Best Pilates Gloves (2027): 5 Verified Grip Gloves",
     description: "Five verified, in-stock Pilates grip gloves: TAVI, Gaiam, oasymala, Eurzom and MhIL.",
     images: ["https://pilatescollectiveclub.com/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg"],
   },

@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Jumpboard (2026): Honestly Verified",
+  title: "Best Pilates Jumpboard (2027): Honestly Verified",
   description: "The two Pilates jumpboards verified live on Amazon: Balanced Body Padded ($280) and Merrithew 22\" ($521.83). AeroPilates and Align couldn't be confirmed.",
   keywords: ["best pilates jumpboard", "pilates jumpboard review 2027", "pilates jumpboard cardio", "balanced body jumpboard review", "merrithew jumpboard pilates", "pilates cardio jumpboard", "jumpboard pilates workout"],
   openGraph: {
-    title: "Best Pilates Jumpboard (2026): Honestly Verified",
+    title: "Best Pilates Jumpboard (2027): Honestly Verified",
     description: "The real, live Amazon-sold Pilates jumpboards, Balanced Body and Merrithew, compared, with unverified brand claims disclosed rather than linked.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-jumpboard",
@@ -120,7 +120,7 @@ export default function BestPilatesJumpboardPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Reformer Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Jumpboard<br /><span style={{ color: "#a98a5f" }}>(2026): Honestly Verified</span>
+              Best Pilates Jumpboard<br /><span style={{ color: "#a98a5f" }}>(2027): Honestly Verified</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

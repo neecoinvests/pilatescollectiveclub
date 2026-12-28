@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Your Reformer and Verified Amazon Alternatives (2026)",
+      "name": "Your Reformer and Verified Amazon Alternatives (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",

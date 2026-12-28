@@ -10,11 +10,11 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Foam Roller for Pilates (2026): 10 Verified Picks",
+  title: "Best Foam Roller for Pilates (2027): 10 Verified Picks",
   description: "Ten verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24 Amazon Basics roller.",
   keywords: ["best foam roller for pilates", "pilates foam roller 2027", "triggerpoint grid 2.0 pilates", "foam roller pilates review", "foam roller pilates exercises"],
   openGraph: {
-    title: "Best Foam Roller for Pilates (2026): 10 Verified Picks",
+    title: "Best Foam Roller for Pilates (2027): 10 Verified Picks",
     description: "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared, from premium textured rollers to budget-friendly options.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-foam-roller",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Foam Roller for Pilates (2026): 10 Verified Picks",
+    title: "Best Foam Roller for Pilates (2027): 10 Verified Picks",
     description: "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg"],
   },
@@ -140,7 +140,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Foam Roller for Pilates (2026): 10 Verified Picks",
+      "headline": "Best Foam Roller for Pilates (2027): 10 Verified Picks",
       "description": "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared, from the premium TriggerPoint GRID 2.0 to budget-friendly options.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-foam-roller",
       "datePublished": "2026-05-14",
@@ -199,7 +199,7 @@ export default function BestFoamRollerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Recovery & Props</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Foam Roller for Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): 10 Verified Picks</span>
+              Best Foam Roller for Pilates<br /><span style={{ color: "#a98a5f" }}>(2027): 10 Verified Picks</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated October 2026 · 7 min read</p>
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />

@@ -11,10 +11,10 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Mini Pilates Reformer (2026): 6 Real Picks, Verified",
+  title: "Best Mini Pilates Reformer (2027): 6 Real Picks, Verified",
   description: "The best compact Pilates reformers for home use, from budget folding models to an established-brand compact spring machine. Live Amazon listings only.",
   openGraph: {
-    title: "Best Mini Pilates Reformer (2026): 6 Real Picks, Verified",
+    title: "Best Mini Pilates Reformer (2027): 6 Real Picks, Verified",
     description: "Compact reformers reviewed against real, verified Amazon listings: what we could confirm, and what to check yourself.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-mini-pilates-reformer",
@@ -133,7 +133,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-mini-pilates-reformer/#article",
-      "headline": "Best Mini Pilates Reformer (2026): 6 Real Picks, Verified",
+      "headline": "Best Mini Pilates Reformer (2027): 6 Real Picks, Verified",
       "description": "The best mini Pilates reformers for small spaces: real, verified Amazon listings from a $289.99 budget generic-brand folding tier through established-brand compact spring machines.",
       "image": {
         "@type": "ImageObject",

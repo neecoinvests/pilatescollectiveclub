@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Mat (2026): 7 Verified Picks",
+  title: "Best Pilates Mat (2027): 7 Verified Picks",
   description: "7 verified, in-stock Pilates mats on Amazon, from thickness tiers to alignment lines and eco-friendlier TPE: led by the Gaiam Premium Yoga Mat, 6mm ($16.79).",
   keywords: ["best pilates mat", "pilates mat 2027", "best mat for pilates", "gaiam premium yoga mat pilates", "6mm pilates mat", "10mm yoga mat", "TPE yoga mat", "yoga mat alignment lines", "non-slip pilates mat", "pilates mat vs yoga mat", "best pilates mat buy"],
   openGraph: {
-    title: "Best Pilates Mat (2026): 7 Verified Picks",
+    title: "Best Pilates Mat (2027): 7 Verified Picks",
     description: "Seven Pilates mats we verified as real, in-stock Amazon listings: ranked and compared across thickness, material, and features.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-mat",
@@ -111,7 +111,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Mat (2026): 7 Verified Picks",
+      "headline": "Best Pilates Mat (2027): 7 Verified Picks",
       "description": "Seven Pilates mats verified as real, in-stock Amazon listings, compared across thickness, material, and features: led by the Gaiam Premium Yoga Mat, 6mm.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-mat",
       "datePublished": "2026-05-14",
@@ -170,7 +170,7 @@ export default function BestPilatesMatPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Essentials</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Mat<br /><span style={{ color: "#a98a5f" }}>(2026): 10 Verified Picks</span>
+              Best Pilates Mat<br /><span style={{ color: "#a98a5f" }}>(2027): 10 Verified Picks</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Gaiam's 6mm Premium mat, sold by Amazon.com" url={PRODUCTS[0].affiliateUrl} />

@@ -123,7 +123,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Elina Pilates Equipment and Verified Alternatives (2026)",
+      "name": "Elina Pilates Equipment and Verified Alternatives (2027)",
       "numberOfItems": MODELS.length,
       "itemListElement": MODELS.map((p, i) => ({
         "@type": "ListItem",
