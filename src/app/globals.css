@@ -754,7 +754,6 @@ html.ws-off .ws-ended-only { display: revert; }
 .r-pc-tx > p.r-ws-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 8px 0 10px; min-height: 26px; }
 .r-ws-saving { font-size: 13.5px; color: var(--muted); }
 .r-ws-saving b { color: var(--black); font-weight: 800; margin-left: 4px; }
-.r-ws-check { font-size: 14px; font-weight: 700; color: var(--muted); }
 .r-ws-specs { margin: 0 0 6px; padding-left: 18px; list-style: disc; font-size: 14px; line-height: 1.55; color: #3a3530; }
 .r-pc-tx > p.r-pc-status + .r-btn { margin-top: 16px; }
 .r-pc-tx > p.r-ws-price + .r-btn { margin-top: auto; }

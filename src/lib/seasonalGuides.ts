@@ -88,8 +88,6 @@ export const WINTER_SALE = {
   hubHref: "/winter-sale",
   /** Guides that carry a short link back to the hub while the sale runs. */
   linkFromGuides: ["lagree-vs-barre", "how-often-should-you-do-lagree", "how-much-does-lagree-cost", "best-pilates-reformer-under-3000"],
-  /** Prices older than this are hidden and replaced by "Check price on Amazon". */
-  maxPriceAgeMs: 24 * 60 * 60 * 1000,
   /** A pick stays on the hub during the sale only while Amazon reports at least this saving. */
   minSavingPct: 10,
 };

@@ -7,9 +7,7 @@ import type { SaleItem } from "@/lib/winterSale";
 const REL = "noopener noreferrer nofollow sponsored";
 
 /** One Winter Sale pick, in the site's product card. `compact` is the homepage version. */
-export function SaleCard({ item, checkedAt, showSaving, compact = false }: { item: SaleItem; checkedAt: number; showSaving: boolean; compact?: boolean }) {
-  // eslint-disable-next-line react-hooks/purity -- server component: the clock is read once per page build
-  const freshAtRender = Date.now() - checkedAt < WINTER_SALE.maxPriceAgeMs;
+export function SaleCard({ item, showSaving, compact = false }: { item: SaleItem; showSaving: boolean; compact?: boolean }) {
   return (
     <div className="r-pc" id={compact ? undefined : item.asin}>
       <div className="r-pc-in">
@@ -23,7 +21,7 @@ export function SaleCard({ item, checkedAt, showSaving, compact = false }: { ite
           <div className="r-pc-hd">
             <h3>{item.name}</h3>
           </div>
-          <SalePrice price={item.offer.price} was={item.offer.was} wasLabel={item.offer.wasLabel} pct={item.offer.pct} checkedAt={checkedAt} freshAtRender={freshAtRender} showSaving={showSaving} />
+          <SalePrice price={item.offer.price} was={item.offer.was} wasLabel={item.offer.wasLabel} pct={item.offer.pct} showSaving={showSaving} />
           {!compact && <p>{item.body}</p>}
           {!compact && (
             <ul className="r-ws-specs">

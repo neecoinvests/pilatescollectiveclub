@@ -526,7 +526,7 @@ export default async function Home() {
               <AffiliateNote className="mb-6" />
               <p className="r-ws-asof">Amazon prices as of {asOfLabel(sale.checkedAt)}. Prices and availability can change.</p>
               <div className="r-eg">
-                {saleStrip.map((it) => <SaleCard key={it.asin} item={it} checkedAt={sale.checkedAt} showSaving compact />)}
+                {saleStrip.map((it) => <SaleCard key={it.asin} item={it} showSaving compact />)}
               </div>
               <div className="mt-10">
                 <Link href={WINTER_SALE.hubHref} className="r-btn r-btn-o">
