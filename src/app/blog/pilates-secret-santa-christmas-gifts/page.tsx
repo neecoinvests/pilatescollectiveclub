@@ -72,7 +72,7 @@ const GUIDE: DealsGuideProps = {
           "name": "PhysKcal Pilates Kit (Ring, Ball and Bands)",
           "badge": "Best all-rounder",
           "note": "A 15 inch Pilates ring, a mini ball and five resistance bands in one box.",
-          "price": "$26.95"
+          "price": "$27.95"
         },
         {
           "asin": "B078KFF7ND",
@@ -86,17 +86,17 @@ const GUIDE: DealsGuideProps = {
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Best small prop",
           "note": "A soft 9-inch Pilates ball.",
-          "price": "$9.95",
+          "price": "$8.95",
           "wasPrice": "$13.95",
           "wasLabel": "List",
-          "pctOff": 29
+          "pctOff": 36
         },
         {
           "asin": "B01A58FHQ8",
           "name": "THERABAND Resistance Bands Set (Beginner Kit)",
           "badge": "Best bands",
           "note": "A three-band beginner set.",
-          "price": "$11.99"
+          "price": "$11.50"
         },
         {
           "asin": "B0BZYCJK89",
@@ -110,10 +110,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Amazon Basics High-Density Foam Roller (18\")",
           "badge": "Best roller",
           "note": "A firm, compact 18-inch foam roller for post-class release that is easy to store.",
-          "price": "$13.49",
+          "price": "$13.00",
           "wasPrice": "$15.29",
           "wasLabel": "Was",
-          "pctOff": 12
+          "pctOff": 15
         }
       ]
     },
@@ -127,7 +127,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Muezna Pilates Grip Socks (6 Pairs)",
           "badge": "Best socks",
           "note": "Six pairs of grip socks.",
-          "price": "$7.19"
+          "price": "$7.99"
         },
         {
           "asin": "B072F6QR84",
@@ -158,7 +158,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Impulse Yoga Knee Pad Cushion (1\")",
           "badge": "Best for kneeling",
           "note": "A thick cushion for kneeling work.",
-          "price": "$21.99"
+          "price": "$19.99"
         }
       ]
     },
@@ -179,10 +179,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Dr Teal's Relax & Relief Epsom Salt Soak",
           "badge": "Best treat",
           "note": "A eucalyptus and spearmint Epsom salt soak for after class.",
-          "price": "$6.16",
+          "price": "$5.87",
           "wasPrice": "$6.99",
           "wasLabel": "List",
-          "pctOff": 12
+          "pctOff": 16
         },
         {
           "asin": "B0C1FWWZG3",

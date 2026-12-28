@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Fitvids High Density Yoga Blocks (Set of 2)",
-    price: "$12.55",
+    price: "$9.99",
     verdict: "Best budget pair sold directly by Amazon",
     description:
       "A two-block set sold directly by Amazon.com. Each block is high-density foam, 9 x 6 x 4 inches, with a slip-resistant surface and rounded edges for a comfortable grip. It fills the same two-block role as the Septo pair at a similar price, and being an Amazon.com listing makes returns simple if the firmness isn't right for you.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "KEEP Yoga Block, 2-Pack (Grey)",
-    price: "$13.99",
+    price: "$13.98",
     verdict: "Best lightweight, high-density pair",
     description:
       "A high-density EVA pair with a closed-cell non-slip surface, each block weighing just 0.44lb: noticeably lighter than most foam blocks in this roundup without sacrificing the firmness needed for weight-bearing support under the hips or sacrum. The light weight makes this pair easy to toss in a bag for studio classes where you're carrying your own props.",
@@ -151,7 +151,7 @@ export default function BestYogaBlocksForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Yoga Blocks<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

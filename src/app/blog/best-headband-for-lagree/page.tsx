@@ -4,8 +4,8 @@ import EquipmentGuide, { type EquipmentGuideProps, type GuideItem } from "@/comp
 const SLUG = "best-headband-for-lagree";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-round-mirror.png";
-const CHECKED = "December 14, 2026";
-const CHECKED_ISO = "2026-12-14";
+const CHECKED = "December 28, 2026";
+const CHECKED_ISO = "2026-12-28";
 const TITLE = "Best Headband for Lagree (2027): 6 Sweatproof, No-Slip Picks";
 const DESCRIPTION = "The best sweatproof, no-slip headbands for Lagree: Halo, Sweaty Bands, Nike, Under Armour, Bondi Band and a 6-pack, compared on grip and sweat control.";
 
@@ -31,7 +31,7 @@ const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
     body: "A wide Dri-FIT headband sold and shipped by Amazon.com. The width covers more of the forehead, so it soaks up more sweat than slim bands.",
   },
   ua: {
-    id: "under-armour-play-up-headband", name: "Under Armour Women's Play Up Headband", brand: "Under Armour", price: "$11.26", url: amz("B08LMSGBHY"),
+    id: "under-armour-play-up-headband", name: "Under Armour Women's Play Up Headband", brand: "Under Armour", price: "$12.00", url: amz("B08LMSGBHY"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Breathable, stretchy fabric", "Anti-odor technology", "Exposed spandex elastic interior for grip", "One size"],
     body: "An inexpensive band with an exposed elastic interior that grips without pulling hair. Sold by Amazon.com.",

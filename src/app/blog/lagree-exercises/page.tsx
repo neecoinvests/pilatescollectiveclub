@@ -70,7 +70,7 @@ const FLOOR_KIT: Pick[] = [
     badge: "Best Sliders",
     shortName: "Core sliders",
     name: "Gaiam Core Sliding Discs (Set of 2)",
-    price: "$10.99",
+    price: "$9.88",
     url: amz("B0964G1N18"),
     description:
       "Sliders are the closest thing to a carriage you can put on a floor: your hand or foot glides out under control and you have to pull it back. That is why every move in the home workout below uses them. These are dual-sided for carpet and hard floors, light enough to take to class, and sold by Amazon.com.",
@@ -80,7 +80,7 @@ const FLOOR_KIT: Pick[] = [
     badge: "Budget Sliders",
     shortName: "Budget sliders",
     name: "A AZURELIFE Exercise Core Sliders",
-    price: "$7.12",
+    price: "$8.99",
     url: amz("B07M96HMDJ"),
     description:
       "A 7-inch, dual-sided pair at half the price: a smooth plastic side for carpet and a foam side for hard floors, wood or tile. One honest note from the listing itself: used plastic-side down, the slider can scratch and scratch your floor, so use the foam side on hardwood.",
@@ -120,7 +120,7 @@ const FLOOR_KIT: Pick[] = [
     badge: "Best Knee Cushion",
     shortName: "Knee pad",
     name: "Impulse Yoga Knee Pad Cushion (1\")",
-    price: "$21.99",
+    price: "$19.99",
     url: amz("B06WV6XVV9"),
     description:
       "One inch of foam for kneeling planks, saws and crunches, which is far more than a mat gives you. Slip it under your knees or forearms for the plank-family moves in the workout below.",
@@ -350,7 +350,7 @@ function Divider({ label }: { label: string }) {
 }
 
 const QUICK_PICKS = [
-  { name: "Gaiam Core Sliding Discs (Set of 2)", price: "$10.99", url: "https://www.amazon.com/dp/B0964G1N18?tag=pilatescollective-20", note: "Core sliders for floor versions of Lagree moves" },
+  { name: "Gaiam Core Sliding Discs (Set of 2)", price: "$9.88", url: "https://www.amazon.com/dp/B0964G1N18?tag=pilatescollective-20", note: "Core sliders for floor versions of Lagree moves" },
   { name: "Bala Bangles Wrist & Ankle Weights (1 lb, pair)", price: "$55.00", url: "https://www.amazon.com/dp/B0BQCJRL6Q?tag=pilatescollective-20", note: "Wearable 1 lb weights for slow tempo work" },
   { name: "Fit Simplify Resistance Loop Bands (Set of 5)", price: "$9.98", url: "https://www.amazon.com/dp/B01AVDVHTI?tag=pilatescollective-20", note: "Five loop bands for glute and leg work" },
   { name: "Gaiam Essentials Thick Yoga Mat (10mm)", price: "$20.19", url: "https://www.amazon.com/dp/B07H9PZDQW?tag=pilatescollective-20", note: "Thick 10mm mat for floor circuits" },
@@ -374,7 +374,7 @@ export default function LagreeExercisesPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Exercises<br /><span style={{ color: "#a98a5f" }}>(2027): The Signature Moves, Explained</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 12 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

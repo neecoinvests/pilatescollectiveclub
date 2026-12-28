@@ -102,7 +102,7 @@ const PICKS: Pick[] = [
     badge: "Best Track-Style",
     shortName: "90 Degree track jacket",
     name: "90 Degree By Reflex Full-Zip Track Jacket",
-    price: "$31.99",
+    price: "$39.99",
     url: amz("B0799P3C61"),
     verdict: "A sleek nylon-spandex layer that won't overheat",
     description:
@@ -245,7 +245,7 @@ function TierCard({ p, n }: { p: Pick; n: number }) {
 const QUICK_PICKS = [
   { name: "CRZ YOGA Butterluxe Jacket (Waist Length)", price: "$48.00", url: "https://www.amazon.com/dp/B0BJ2G3JNW?tag=pilatescollective-20", note: "Fitted, buttery jacket that layers over a tank" },
   { name: "CRZ YOGA Fleece-Lined Half-Zip Sweatshirt", price: "$48.00", url: "https://www.amazon.com/dp/B0FVDKBQKQ?tag=pilatescollective-20", note: "Fleece-lined half-zip for cold studios" },
-  { name: "90 Degree By Reflex Full-Zip Track Jacket", price: "$31.99", url: "https://www.amazon.com/dp/B0799P3C61?tag=pilatescollective-20", note: "Classic full-zip track jacket" },
+  { name: "90 Degree By Reflex Full-Zip Track Jacket", price: "$39.99", url: "https://www.amazon.com/dp/B0799P3C61?tag=pilatescollective-20", note: "Classic full-zip track jacket" },
   { name: "Dalavch Cropped Full-Zip Workout Jacket (3-Pack)", price: "$32.99", url: "https://www.amazon.com/dp/B0GXBJSY47?tag=pilatescollective-20", note: "Three cropped full-zips for the price of one" },
   { name: "IUGA Women's Lightweight Full-Zip Workout Jacket", price: "$29.99", url: "https://www.amazon.com/dp/B0FGXVD8XD?tag=pilatescollective-20", note: "Lightweight full-zip on a budget" },
   { name: "THE GYM PEOPLE Fleece-Lined Full-Zip Crop Hoodie", price: "$32.99", url: "https://www.amazon.com/dp/B0HB3Z88DL?tag=pilatescollective-20", note: "Fleece-lined cropped hoodie" },
@@ -267,7 +267,7 @@ export default function LagreeJacketPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Jacket<br /><span style={{ color: "#a98a5f" }}>(2027): The Define Jacket &amp; 6 Fitted Layers</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

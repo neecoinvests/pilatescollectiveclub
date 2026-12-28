@@ -42,7 +42,7 @@ const PRODUCTS = [
     affiliateUrl: "https://www.amazon.com/dp/B0B153HHKD?tag=pilatescollective-20",
     pieces: [
       { label: "Power Cropped Legging (black)", price: "$118.00", url: "https://www.amazon.com/dp/B0B153HHKD?tag=pilatescollective-20" },
-      { label: "Power Medium Racer Back Bra (black)", price: "$68.00", url: "https://www.amazon.com/dp/B0BSB22J5P?tag=pilatescollective-20" },
+      { label: "Power Medium Racer Back Bra (black)", price: "$44.20", url: "https://www.amazon.com/dp/B0BSB22J5P?tag=pilatescollective-20" },
     ],
     tag: "Best for Sizing",
   },
@@ -113,10 +113,10 @@ const PRODUCTS = [
   {
     rank: "08",
     name: "RXRXCOCO 2-Piece Pilates Set",
-    price: "$41.99",
+    price: "$39.99",
     verdict: "Sweetheart bra and pocket leggings in one listing",
     description:
-      "A matching bra and legging set sold as one listing at $41.99. Per the listing, the bra has a sweetheart neckline, adjustable contrast double straps and removable pads, and the high-waisted leggings have no front seam and a pocket on each side. The fabric is given as 80% nylon and 20% elastane. Sold by RXRXCOCO FASHION.",
+      "A matching bra and legging set sold as one listing at $39.99. Per the listing, the bra has a sweetheart neckline, adjustable contrast double straps and removable pads, and the high-waisted leggings have no front seam and a pocket on each side. The fabric is given as 80% nylon and 20% elastane. Sold by RXRXCOCO FASHION.",
     affiliateUrl: "https://www.amazon.com/dp/B0HQ6D6T6M?tag=pilatescollective-20",
     tag: "One-Listing Set",
   },
@@ -189,7 +189,7 @@ export default function BestPilatesSetsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Sets<br /><span style={{ color: "#a98a5f" }}>(2027): Ranked & Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[2].name} price={PRODUCTS[2].price} note={QP_NOTES[2]} url={PRODUCTS[2].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

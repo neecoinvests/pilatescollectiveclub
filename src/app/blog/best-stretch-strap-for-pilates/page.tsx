@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Yoga Strap (8ft)",
-    price: "$9.99",
+    price: "$8.50",
     verdict: "Best budget pick",
     description:
       "An 8-foot strap in a durable polyester blend with an adjustable D-ring buckle, sold by Amazon.com. The D-ring closure holds a fixed position under tension without slipping, and the 8-foot length gives enough working length for supine hamstring and quad stretches even for taller practitioners. At under $10, it's the simplest, cheapest way into strap-assisted stretching.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Acozycoo Stretching Strap (86in, 10 Numbered Loops)",
-    price: "$8.99",
+    price: "$9.99",
     verdict: "Best for tracking flexibility progress",
     description:
       "An 86-inch strap, longer than any other option here, with 10 numbered loops, so you can note which loop number you reached on a given stretch and track whether your range is improving over weeks or months. The extra length also gives more working room for taller practitioners or two-person assisted stretching.",
@@ -162,7 +162,7 @@ export default function BestStretchStrapForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Stretch Strap<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): 6 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -77,7 +77,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "GALLIA Wrist/Ankle Weights (2-Pack, 2lb adjustable)",
-    price: "$20.99",
+    price: "$19.99",
     verdict: "Best adjustable bangle-style fit",
     description:
       "A silicone bangle-style design with an adjustable velcro closure, so the fit tightens down on a smaller ankle rather than relying on stretch alone to stay put. The 2lb pair sits at the upper end of what's typically recommended for Pilates work, making it a reasonable step-up option once the lighter sets in this roundup stop feeling like resistance.",
@@ -190,7 +190,7 @@ export default function BestPilatesAnkleWeightsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Ankle Weights<br /><span style={{ color: "#a98a5f" }}>(2027): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Adjustable 2 to 10 lb per pair for progressive loading" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

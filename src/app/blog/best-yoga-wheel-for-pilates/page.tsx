@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "NGT 13-Inch Yoga Wheel",
-    price: "$35.99",
+    price: "$38.99",
     verdict: "Best for back pain relief and gentle stretching",
     description:
       "New Guider Sports builds this one at 13 inches, a touch larger than the more common 12-inch standard, which produces a slightly gentler, broader extension curve rather than a sharp arch. That makes it a sensible pick for anyone using a wheel specifically for back pain relief and stretching rather than for pushing deep into end-range extension: a wider curve spreads the load over more of the spine instead of concentrating it at one point. It is a single fixed-size wheel rather than a set, so it suits someone who already knows roughly what curve they want and does not need to shop across multiple diameters.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "FARINOK Yoga Wheel with Extra Cushion (13-inch)",
-    price: "$40.99",
+    price: "$36.99",
     verdict: "Best cushioned single wheel",
     description:
       "This is FARINOK's standalone wheel rather than the multi-size set: a 13-inch wheel with 10mm of TPE foam padding, which the brand describes as its thickest, on a rigid ABS core. The padding is also wider than usual, which helps with balance when you lie back over it. It suits anyone who has already tried a wheel (through a class, a set, or a friend's) and knows they want one comfortable size in daily rotation rather than a range of diameters to choose between. Buying a single wheel also keeps storage simple.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "FARINOK Cork Roller Yoga Wheel",
-    price: "$43.99",
+    price: "$40.99",
     verdict: "Best natural material and grip",
     description:
       "Cork is the upgrade material in this category, and FARINOK's cork-surfaced wheel is the pick here for anyone who wants it. Cork grips better than a standard foam or TPE surface once skin is even slightly damp, which matters because a wheel sliding out from under you mid-extension is the main way people find these uncomfortable or unsafe to use. It also has a firmer, more precise feel under the spine than a softer padded surface, which some people prefer for locating pressure on a specific stiff segment. The trade-off is that a firmer surface is less forgiving for anyone with very little cushioning over the thoracic spine, so it suits an established user upgrading their equipment more than a first-time buyer.",
@@ -152,7 +152,7 @@ export default function BestYogaWheelForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Yoga Wheel<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

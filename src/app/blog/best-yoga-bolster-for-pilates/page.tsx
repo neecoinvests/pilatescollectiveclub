@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Yoga Bolster Pillow",
-    price: "$40.17",
+    price: "$36.03",
     verdict: "Best overall bolster for Pilates",
     description:
       "Gaiam is one of the more established names in yoga and Pilates props, which makes this the safe default if you want a single rectangular bolster that covers restorative work, supported stretching and side-lying positions without any guesswork. It's sold and shipped by Amazon.com directly, which simplifies returns if the firmness or footprint isn't right for your frame. As a general-purpose rectangular bolster, it does the core job any bolster is bought for: holding a body part at a fixed height so the surrounding muscles can release during restorative and supported Pilates work, which is why it's the pick to start with if you're buying your first one.",
@@ -152,7 +152,7 @@ export default function BestYogaBolsterForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Bolsters<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

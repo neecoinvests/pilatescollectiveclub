@@ -118,10 +118,10 @@ const TIMELINE = [
 
 const PRODUCTS = [
   { name: "Manduka PRO Yoga Mat (6mm)", description: "The home mat that makes between-session practice possible, and between-session practice is what accelerates the timeline to visible Pilates results. The Manduka PRO is the dense, studio-standard mat; if you plan to practice at home several times a week, it is a buy-once purchase.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "THERABAND Resistance Bands Set (Beginner Kit)", description: "Progressive resistance loading at home compounds the studio work. The combination of twice-weekly studio sessions and two home band sessions per week is the fastest route to measurable results.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
-  { name: "Black Mountain Products High Density Foam Roller (36-inch)", description: "Daily foam rolling reduces recovery time between sessions and maintains the thoracic mobility that Pilates develops: keeping the results accumulating rather than resetting between classes.", price: "$29.72", affiliateUrl: "https://www.amazon.com/dp/B00DL7BH2O?tag=pilatescollective-20" },
-  { name: "Gaiam Pilates Ring Fitness Circle (15\")", description: "For the home sessions that bridge studio classes. The magic circle enables real Pilates work, not just stretching, in the time between studio sessions that determines the pace of progress.", price: "$18.04", affiliateUrl: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20" },
-  { name: "Mr. Pen Fitness Workout Journal", description: "Tracking sessions and weekly observations is the most accurate way to notice Pilates results as they happen, before they are visible in the mirror. The data motivates continued practice.", price: "$5.95", affiliateUrl: "https://www.amazon.com/dp/B0GNMM4N2Q?tag=pilatescollective-20" },
+  { name: "THERABAND Resistance Bands Set (Beginner Kit)", description: "Progressive resistance loading at home compounds the studio work. The combination of twice-weekly studio sessions and two home band sessions per week is the fastest route to measurable results.", price: "$11.50", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "Black Mountain Products High Density Foam Roller (36-inch)", description: "Daily foam rolling reduces recovery time between sessions and maintains the thoracic mobility that Pilates develops: keeping the results accumulating rather than resetting between classes.", price: "$29.76", affiliateUrl: "https://www.amazon.com/dp/B00DL7BH2O?tag=pilatescollective-20" },
+  { name: "Gaiam Pilates Ring Fitness Circle (15\")", description: "For the home sessions that bridge studio classes. The magic circle enables real Pilates work, not just stretching, in the time between studio sessions that determines the pace of progress.", price: "$19.06", affiliateUrl: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20" },
+  { name: "Mr. Pen Fitness Workout Journal", description: "Tracking sessions and weekly observations is the most accurate way to notice Pilates results as they happen, before they are visible in the mirror. The data motivates continued practice.", price: "$6.35", affiliateUrl: "https://www.amazon.com/dp/B0GNMM4N2Q?tag=pilatescollective-20" },
 ];
 
 const KIT_NOTES = [
@@ -151,7 +151,7 @@ export default function HowLongToSeeResultsPage() {
             <h1 className="mb-6 r-d r-h1">
               How Long to See<br />Results from Pilates?<br /><span style={{ color: "#a98a5f" }}>The Honest Timeline</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="The dense home mat for the between-class practice that speeds up results" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

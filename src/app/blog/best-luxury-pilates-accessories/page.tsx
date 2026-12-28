@@ -44,7 +44,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "STOTT PILATES Fitness Circle Pro (14\")",
-    price: "$80",
+    price: "$72.41",
     verdict: "Best Luxury Magic Circle",
     description: "Merrithew's Fitness Circle Pro is the ring used in STOTT PILATES studios and teacher training, and it feels noticeably different from the $20 rings that flood Amazon. The ring is sprung steel with a powder-coated finish, so it keeps its shape and delivers firm, even resistance, and the molded grips are latex-free. Choose the 14-inch version if you are over 5'4\" and the 12-inch if you are shorter. Sold by Merrithew on Amazon (it can take a few days to ship).",
     affiliateUrl: "https://www.amazon.com/dp/B007XX6QZU?tag=pilatescollective-20",
@@ -62,7 +62,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "THERABAND Professional Latex Resistance Band Set (7-Pack)",
-    price: "$23.86",
+    price: "$24.19",
     verdict: "Best Professional Resistance Bands",
     description: "THERABAND is the band physiotherapists and clinical Pilates teachers actually use, and its color-coded system is the one most rehab programs are written around. This professional set gives you seven 6-foot bands in seven progressive resistance levels, which covers everything from shoulder rehab to leg work in the mat repertoire. Natural latex gives smooth, progressive tension (choose THERABAND's non-latex bands if you have a latex allergy). It's the least expensive item on this list and one of the most useful.",
     affiliateUrl: "https://www.amazon.com/dp/B07RF9FYM6?tag=pilatescollective-20",
@@ -156,7 +156,7 @@ export default function BestLuxuryPilatesAccessoriesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Luxury Pilates Accessories<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p style={{ fontSize: "17px", color: "#3a3530", lineHeight: 1.55, marginBottom: "16px" }}>

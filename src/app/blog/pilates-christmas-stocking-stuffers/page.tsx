@@ -72,7 +72,7 @@ const GUIDE: DealsGuideProps = {
           "name": "Muezna Pilates Grip Socks (6 Pairs)",
           "badge": "Best value",
           "note": "Six pairs for the price of one premium pair.",
-          "price": "$7.19"
+          "price": "$7.99"
         },
         {
           "asin": "B072F6QR84",
@@ -97,10 +97,10 @@ const GUIDE: DealsGuideProps = {
           "name": "CoolMate Men's Grip Socks (4 Pairs)",
           "badge": "Best for him",
           "note": "Four pairs of men's grip socks.",
-          "price": "$13.99",
+          "price": "$14.99",
           "wasPrice": "$17.99",
           "wasLabel": "List",
-          "pctOff": 22
+          "pctOff": 17
         }
       ]
     },
@@ -114,17 +114,17 @@ const GUIDE: DealsGuideProps = {
           "name": "ProBody Pilates Ball (9\")",
           "badge": "Best mini ball",
           "note": "A soft 9-inch ball.",
-          "price": "$9.95",
+          "price": "$8.95",
           "wasPrice": "$13.95",
           "wasLabel": "List",
-          "pctOff": 29
+          "pctOff": 36
         },
         {
           "asin": "B01A58FHQ8",
           "name": "THERABAND Resistance Bands Set (Beginner Kit)",
           "badge": "Best bands",
           "note": "Three resistance levels in one set.",
-          "price": "$11.99"
+          "price": "$11.50"
         },
         {
           "asin": "B01GVS9EQK",
@@ -145,7 +145,7 @@ const GUIDE: DealsGuideProps = {
           "name": "PhysKcal Pilates Kit (Ring, Ball and Bands)",
           "badge": "Best mini kit",
           "note": "A 15 inch Pilates ring, a mini ball and five resistance bands in one box.",
-          "price": "$26.95"
+          "price": "$27.95"
         },
         {
           "asin": "B078KFF7ND",
@@ -187,10 +187,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Dr Teal's Relax & Relief Epsom Salt Soak",
           "badge": "Best treat",
           "note": "A eucalyptus and spearmint Epsom salt soak for after a hard class.",
-          "price": "$6.16",
+          "price": "$5.87",
           "wasPrice": "$6.99",
           "wasLabel": "List",
-          "pctOff": 12
+          "pctOff": 16
         },
         {
           "asin": "B0BZYCJK89",

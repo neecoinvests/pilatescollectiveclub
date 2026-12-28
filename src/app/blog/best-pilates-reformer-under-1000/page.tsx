@@ -38,7 +38,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "PAETA 86\" Foldable Reformer, Piano Wire Springs",
-    price: "$419.99",
+    price: "$429.99",
     verdict: "Best genuine spring reformer under $1,000",
     tag: "Top Pick",
     description:
@@ -50,11 +50,11 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "PAETA 86\" Foldable Reformer, Dual Resistance",
-    price: "$339.98",
+    price: "$359.99",
     verdict: "Best value genuine spring reformer",
     tag: "Value Pick",
     description:
-      "The dual-resistance PAETA combines springs and cords in a reinforced carbon steel frame rated to 400lb, with adjustable shoulder rests and a stated 10,000+ use durability test. It's a genuine carriage-and-rail spring reformer, not a cord-only machine, and a real, live Amazon listing at $339.98. As with the piano-wire model above, this is a generic brand rather than an established Pilates equipment maker, so we can vouch for what the listing states, not for how it holds up over years of use.",
+      "The dual-resistance PAETA combines springs and cords in a reinforced carbon steel frame rated to 400lb, with adjustable shoulder rests and a stated 10,000+ use durability test. It's a genuine carriage-and-rail spring reformer, not a cord-only machine, and a real, live Amazon listing at $359.99. As with the piano-wire model above, this is a generic brand rather than an established Pilates equipment maker, so we can vouch for what the listing states, not for how it holds up over years of use.",
     affiliateUrl: "https://www.amazon.com/dp/B0FM7WLJ89?tag=pilatescollective-20",
     pros: ["Genuine spring-plus-cord resistance", "400lb-rated reinforced steel frame", "Includes box, tested for 10,000+ uses per listing"],
     cons: ["Generic brand, no established reputation", "Cord component alongside springs, not pure spring", "No independent longevity verification"],
@@ -220,7 +220,7 @@ export default function BestPilatesReformerUnder1000Page() {
             <h1 className="r-d r-h1">
               Best Pilates Reformer<br /><span className="r-gold">Under $1,000 (2027)</span>
             </h1>
-            <p className="r-ah-meta mb-6"><span>Prices checked December 14, 2026</span> · <span>9 min read</span></p>
+            <p className="r-ah-meta mb-6"><span>Prices checked December 28, 2026</span> · <span>9 min read</span></p>
             <div className="max-w-3xl">
               <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             </div>

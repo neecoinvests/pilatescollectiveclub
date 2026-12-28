@@ -98,9 +98,9 @@ const SECTIONS: Section[] = [
         tier: "Best",
         tag: "Best: the matching top",
         name: "Varley Freesoft Harley Bralette (Marina)",
-        price: "$66.00",
+        price: "$27.72",
         description:
-          "The other half of the Marina set. A bralette-style top suits Pilates better than it suits running: the work is controlled and low-impact, so you can prioritize comfort and a clean neckline over maximum compression. If you are larger-chested or also wear your kit for HIIT, see our sports bra guide for higher-support options. Sold via Shopbop (an Amazon company) at $66.00.",
+          "The other half of the Marina set. A bralette-style top suits Pilates better than it suits running: the work is controlled and low-impact, so you can prioritize comfort and a clean neckline over maximum compression. If you are larger-chested or also wear your kit for HIIT, see our sports bra guide for higher-support options. Sold via Shopbop (an Amazon company) at $27.72.",
         url: amazon("B0FXN42JWR"),
         glance: "Bralette (matching)",
       },
@@ -169,7 +169,7 @@ const SECTIONS: Section[] = [
         tier: "Budget",
         tag: "Budget",
         name: "Muezna Pilates Grip Socks (6 pairs)",
-        price: "$7.19",
+        price: "$7.99",
         description:
           "Six pairs for $7.19, sold by UISIC. Not the prettiest, but a multi-pack means a fresh pair is always clean when you have back-to-back classes, which is its own kind of luxury.",
         url: amazon("B0DQ53GSP5"),
@@ -198,7 +198,7 @@ const SECTIONS: Section[] = [
         tier: "Splurge",
         tag: "Step up, 2 lb",
         name: "Bala Bangles Wrist & Ankle Weights, 2 lb (pair)",
-        price: "$62.00",
+        price: "$65.00",
         description:
           "The same design at 2 lb per bangle. A good second pair once 1 lb feels easy for leg work, while you keep the lighter pair for arms. $62.00, sold by Bala Bangles.",
         url: amazon("B0BQCG9VMY"),
@@ -236,7 +236,7 @@ const SECTIONS: Section[] = [
         tier: "Best",
         tag: "Best: the tote",
         name: "Sportsnew Yoga Mat Tote with Wet Pocket",
-        price: "$15.69",
+        price: "$29.99",
         description:
           "A tote that actually works as a Pilates bag: per the listing it is made from waterproof fabric, with a separate wet pocket for used grip socks, a mesh pocket that takes a 40oz bottle and a hook-and-loop holder for a rolled mat. It is the functional answer to carrying a whole kit without looking like you are headed to the gym. $15.69, sold by Sportsnew.",
         url: amazon("B0FNWBLZPV"),
@@ -302,7 +302,7 @@ const SECTIONS: Section[] = [
         tier: "Splurge",
         tag: "Splurge: the mat",
         name: "Liforme Original Yoga Mat (alignment design)",
-        price: "$140.00",
+        price: "$165.00",
         description:
           "The mat with the printed alignment markers, and one of the most photographed mats in any studio. The markings are genuinely useful in Pilates too: they help you set up square and centered for leg circles, side-lying series and standing work. $140.00, sold by Liforme.",
         url: amazon("B01CGLCGRA"),
@@ -341,7 +341,7 @@ const SECTIONS: Section[] = [
         tier: "Budget",
         tag: "Budget: the ring",
         name: "Gaiam Pilates Ring Fitness Circle 15\"",
-        price: "$18.04",
+        price: "$19.06",
         description:
           "A 15\" ring from Gaiam for about half the price. Perfectly fine for learning ring work at home. $18.04, sold by Amazon.com.",
         url: amazon("B086HNGNFZ"),
@@ -364,7 +364,7 @@ const SECTIONS: Section[] = [
         tier: "Splurge",
         tag: "The recovery splurge",
         name: "Therabody TheraGun Relief Massage Gun",
-        price: "$99.99",
+        price: "$129.99",
         description:
           "The TheraGun Relief is Therabody's more approachable massage gun, from one of the best-known names in percussive therapy. Use it on large muscle groups such as calves, quads, glutes and the upper back, and keep it away from the neck, spine and bony areas. $99.99, sold by TheraGun.",
         url: amazon("B0CNS894RH"),
@@ -596,11 +596,11 @@ function KitList({ title, subtitle, items, total }: { title: string; subtitle: s
 
 const QUICK_PICKS = [
   { name: "Varley Freesoft Piped Full Leggings (Marina)", price: "$49.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Soft, opaque leggings from a studio-favorite brand" },
-  { name: "Liforme Original Yoga Mat (alignment design)", price: "$140.00", url: "https://www.amazon.com/dp/B01CGLCGRA?tag=pilatescollective-20", note: "Alignment-marked mat with real grip" },
+  { name: "Liforme Original Yoga Mat (alignment design)", price: "$165.00", url: "https://www.amazon.com/dp/B01CGLCGRA?tag=pilatescollective-20", note: "Alignment-marked mat with real grip" },
   { name: "Bala Bangles Wrist & Ankle Weights, 1 lb (pair)", price: "$55.00", url: "https://www.amazon.com/dp/B0BQCJRL6Q?tag=pilatescollective-20", note: "1 lb wearable weights for mat and barre" },
   { name: "STANLEY Quencher H2.0 Flow State Tumbler 40 oz (Cream)", price: "$22.50", url: "https://www.amazon.com/dp/B0CP9Y3152?tag=pilatescollective-20", note: "40 oz tumbler in cream" },
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks from the original studio brand" },
-  { name: "Therabody TheraGun Relief Massage Gun", price: "$99.99", url: "https://www.amazon.com/dp/B0CNS894RH?tag=pilatescollective-20", note: "Massage gun for after class" },
+  { name: "Therabody TheraGun Relief Massage Gun", price: "$129.99", url: "https://www.amazon.com/dp/B0CNS894RH?tag=pilatescollective-20", note: "Massage gun for after class" },
 ];
 
 export default function PilatesPrincessEssentialsPage() {
@@ -619,7 +619,7 @@ export default function PilatesPrincessEssentialsPage() {
             <h1 className="mb-6 r-d r-h1" style={h2Style}>
               Pilates Princess Essentials<br /><span style={{ color: "#a98a5f" }}>(2027): The Aesthetic Edit</span>
             </h1>
-            <p className="text-base mb-6" style={mutedStyle}>Prices checked December 14, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={mutedStyle}>Prices checked December 28, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ ...bodyStyle }}>

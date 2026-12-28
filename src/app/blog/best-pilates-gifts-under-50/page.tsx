@@ -52,7 +52,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Theraband Professional Resistance Band Set",
-    price: "$23.86",
+    price: "$24.19",
     verdict: "Best Value Gift",
     description: "For $19.90, the Theraband Professional Set is the most value-dense pilates gift that exists at any budget. Six resistance levels, from yellow (very light) through black (extra heavy), cover the full spectrum of pilates and physiotherapy applications. Theraband is the brand that hospital physiotherapy departments use; their bands are more durable, more precisely graded, and more consistently calibrated than alternatives. The set comes pre-cut to exercise length and color-coded. For a beginner or experienced practitioner alike, this is a gift she'll reach for constantly.",
     affiliateUrl: "https://www.amazon.com/dp/B07RF9FYM6?tag=pilatescollective-20",
@@ -84,7 +84,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Hydro Flask 21oz Standard Mouth Water Bottle",
-    price: "$26.79",
+    price: "$34.71",
     verdict: "Best Everyday Studio Gift",
     description: "Hydro Flask is the water bottle that the pilates and wellness community has collectively adopted, and for good reason. The 21oz standard mouth is the ideal size for a pilates class: large enough to last a 55-minute session, compact enough to fit in a belt bag or small studio tote. The double-wall vacuum insulation keeps water cold for 24 hours, still ice-cold at the end of class. Available in a wide palette of muted tones that complement studio aesthetics. A practical, beautiful gift she'll carry every day.",
     affiliateUrl: "https://www.amazon.com/dp/B0DG34PXZT?tag=pilatescollective-20",
@@ -195,7 +195,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Gifts Under $50
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

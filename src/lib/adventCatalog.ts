@@ -94,8 +94,8 @@ export const ADVENT = {
     body: "A unisex all-rounder at a mid price: bands, a rope, supports and gym accessories in a carry bag. Good for someone who trains at home and the gym.",
   },
   gleemoriaFitness: {
-    id: "gleemoria-fitness-advent-calendar", name: "Gleemoria Fitness Gear Advent Calendar 2026", brand: "Gleemoria", price: "$29.99", url: amz("B0HBWL9JNJ"),
-    availability: "low-stock", wasPrice: "$41.99", wasLabel: "Was", pctOff: 29, soldBy: "Gleemoria US",
+    id: "gleemoria-fitness-advent-calendar", name: "Gleemoria Fitness Gear Advent Calendar 2026", brand: "Gleemoria", price: "$39.99", url: amz("B0HBWL9JNJ"),
+    availability: "low-stock", wasPrice: "$41.99", wasLabel: "Was", pctOff: 5, soldBy: "Gleemoria US",
     specs: ["Resistance bands, workout gloves, jump rope, grip strengtheners", "Sports socks, wrist wraps, lifting straps, headbands", "Gym towel and massage ball"],
     body: "Leans toward lifting, with wrist wraps, lifting straps and grip strengtheners alongside the usual bands and rope. A good fit for someone who spends more time under a bar than on a mat.",
   },
@@ -156,8 +156,8 @@ export const ADVENT = {
     body: "The football twin of the NBA calendar: licensed NFL mini figures and a mini field to build. Ideal for a family that watches every game.",
   },
   funkoNba: {
-    id: "funko-pocket-pop-nba-advent-calendar", name: "Funko Pocket POP! NBA 14-Day Advent Calendar", brand: "Funko", price: "$25.89", url: amz("B08HH78KXL"),
-    availability: "back-order", wasPrice: "$36.99", wasLabel: "List", pctOff: 30, soldBy: "Amazon.com",
+    id: "funko-pocket-pop-nba-advent-calendar", name: "Funko Pocket POP! NBA 14-Day Advent Calendar", brand: "Funko", price: "$37.99", url: amz("B08HH78KXL"),
+    availability: "back-order", soldBy: "Amazon.com",
     specs: ["14-day countdown with 13 collectible Pocket Pop! mini figures", "Officially licensed NBA players, including Jayson Tatum and Luka Doncic", "Figures up to about 1.9 inches tall", "Ages 3 and up"],
     body: "A shorter, cheaper basketball option from Funko, sold by Amazon. Note it is a 14-day calendar, so it starts on December 11 if you want it to end on Christmas Eve.",
   },
@@ -168,7 +168,7 @@ export const ADVENT = {
     body: "A building-block calendar for young soccer fans: a new player or piece each day, ending with two full teams on a printed pitch. Screen-free and good for kids who like to build.",
   },
   seansChoicePickleball: {
-    id: "seans-choice-pickleball-advent-calendar", name: "Sean's Choice Pickleball Advent Calendar 2026", brand: "Sean's Choice", price: "$29.99", url: amz("B0H6PG3LSM"),
+    id: "seans-choice-pickleball-advent-calendar", name: "Sean's Choice Pickleball Advent Calendar 2026", brand: "Sean's Choice", price: "$15.99", url: amz("B0H6PG3LSM"),
     availability: "in-stock", soldBy: "Sean's Choice",
     specs: ["4 pickleballs: 2 outdoor (40-hole) and 2 indoor (26-hole)", "Cooling towel, ball retriever, paddle eraser, grip tapes and grip bands", "Cap, headband, wristbands, pickleball socks", "Plush charm, notepad, stickers, drawstring bag"],
     body: "Proper on-court gear: indoor and outdoor balls, grip tape and a ball retriever, plus a few fun extras. Marketed for men, but it suits any player.",
@@ -200,7 +200,7 @@ export const ADVENT = {
     body: "Organic herbal blends with plenty of caffeine-free options for after an evening class. The best value tea calendar here and an easy add-on to a bigger gift.",
   },
   stashTea: {
-    id: "stash-tea-advent-calendar", name: "STASH Tea Advent Calendar 2026", brand: "Stash", price: "$20.73", url: amz("B0FKV1G9XP"),
+    id: "stash-tea-advent-calendar", name: "STASH Tea Advent Calendar 2026", brand: "Stash", price: "$19.69", url: amz("B0FKV1G9XP"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["24 tea bags: 15 caffeinated and 9 caffeine-free", "Black, green, herbal and rooibos blends", "Flavors include Toasted Vanilla Caramel, Cozy Cardamom Chai and Chamomile Nights"],
     body: "The dessert-lover's tea calendar, with vanilla caramel, chai and berry blends. Fun, festive and inexpensive.",
@@ -212,7 +212,7 @@ export const ADVENT = {
     body: "A classic British tea house in a festive box, with two bags a day. The choice for someone who takes their breakfast tea seriously.",
   },
   teaForte: {
-    id: "tea-forte-advent-calendar", name: "Tea Forte Warming Joy Tea Advent Calendar", brand: "Tea Forte", price: "$78.00", url: amz("B0GQC5333C"),
+    id: "tea-forte-advent-calendar", name: "Tea Forte Warming Joy Tea Advent Calendar", brand: "Tea Forte", price: "$76.00", url: amz("B0GQC5333C"),
     availability: "low-stock", soldBy: "Tea Forte",
     specs: ["24 pyramid infusers, a different blend each day", "Black, oolong, green, white and herbal teas", "Blends include Black Currant, Earl Grey, White Ginger Pear, Blueberry Merlot and Turmeric Chai"],
     body: "The luxury tea calendar: loose-leaf blends in Tea Forte's signature pyramid infusers, all different. A beautiful gift for someone who makes tea a ritual.",
@@ -224,8 +224,8 @@ export const ADVENT = {
     body: "Kitsch hair and skin favorites: shampoo and conditioner bars, a satin pillowcase and bonnet, and claw clips for tying hair back in class. Twelve days rather than 24, so start it on December 13.",
   },
   bodyEarth: {
-    id: "body-and-earth-spa-advent-calendar", name: "BODY & EARTH 24-Day Spa Advent Calendar 2026", brand: "BODY & EARTH", price: "$29.99", url: amz("B094ZVLM3X"),
-    availability: "in-stock", wasPrice: "$39.99", wasLabel: "List", pctOff: 25, soldBy: "CZWC SHOP",
+    id: "body-and-earth-spa-advent-calendar", name: "BODY & EARTH 24-Day Spa Advent Calendar 2026", brand: "BODY & EARTH", price: "$29.98", url: amz("B094ZVLM3X"),
+    availability: "in-stock", soldBy: "CZWC SHOP",
     specs: ["4 hand lotions, 2 shower gels, 2 foot creams, 2 soaps, 2 bath bombs", "Bath salts, body scrub, 2 body lotions and a loofah", "7 festive accessories, including a plush sock and pocket mirror"],
     body: "A bath-and-body countdown at a gift-exchange price: lotions, foot creams and bath treats for tired feet after class.",
   },

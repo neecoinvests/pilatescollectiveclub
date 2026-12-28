@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "SONGMICS Folding Storage Ottoman Bench",
-    price: "$37.99",
+    price: "$49.99",
     verdict: "Best for a living room that hides its equipment",
     description:
       "If the practice space is also the room you entertain in, the goal is storage that does not read as gym storage at all. A storage ottoman swallows a surprising amount (a rolled mat, blocks, bands, hand weights, a folded blanket) while presenting as furniture, and it gives you a bench to sit on for seated work or to put shoes on before leaving. This is the option that keeps a household happy, which matters more to whether a home practice survives than any equipment decision. Check the internal dimensions rather than the external ones, since the frame and padding eat several inches, and confirm the lid is hinged with a soft-close or a stay rather than being a loose lift-off top, which becomes annoying quickly. A firm top is more useful than a plush one if you intend to sit on it during practice.",
@@ -162,7 +162,7 @@ export default function BestPilatesEquipmentStoragePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates<br /><span style={{ color: "#a98a5f" }}>Equipment Storage</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

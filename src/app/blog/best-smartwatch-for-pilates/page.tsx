@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "MorePro Fitness Tracker",
-    price: "$49.99",
+    price: "$44.99",
     verdict: "Best for blood oxygen tracking",
     description:
       "The MorePro Fitness Tracker is the most feature-dense option here, combining 24/7 heart rate and blood pressure monitoring with blood oxygen (SpO2) tracking. SpO2 readings are a useful data point for practitioners curious about how breath-focused Pilates work affects their oxygen saturation over a session, and pairing that with continuous heart rate gives a more complete picture than heart rate alone. At the top of this list's price range, it's still well under what a mainstream smartwatch costs, making it the pick for anyone who wants the fullest health-metric set without committing to a premium device.",
@@ -151,7 +151,7 @@ export default function BestSmartwatchForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Smartwatch<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

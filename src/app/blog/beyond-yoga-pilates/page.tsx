@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging",
-    price: "$71.77",
+    price: "$99.00",
     verdict: "Best Beyond Yoga piece for Pilates",
     description:
       "The Spacedye Midi Legging is Beyond Yoga's defining product and the clearest expression of the brand's design philosophy: exceptional softness, inclusive sizing, and a distinctive spacedye pattern that photographs beautifully in any studio. The fabric, Beyond Yoga's proprietary Spacedye knit, is genuinely comparable in softness to Lululemon Nulu, with a slightly heavier weight that provides more smoothing compression without feeling restrictive. The high-waisted construction sits comfortably above the hip through all Pilates movement, and the flat inner seams prevent irritation during the sustained floor work of mat practice. Available in a comprehensive range of heathered colorways, none of which look cheap at any price point.",
@@ -139,7 +139,7 @@ export default function BeyondYogaPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Beyond Yoga<br /><span style={{ color: "#a98a5f" }}>for Pilates: Brand Review</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

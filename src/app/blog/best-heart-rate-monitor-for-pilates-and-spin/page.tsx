@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Polar H10 Heart Rate Monitor Chest Strap",
-    price: "$103.90",
+    price: "$88.70",
     verdict: "Best overall accuracy",
     description:
       "The Polar H10 is widely regarded as the gold standard among consumer heart rate chest straps, and it's the most expensive option here for that reason. It's sold directly by Amazon.com rather than a third-party listing, which is worth knowing if that matters to you when buying hardware you'll wear against your skin. For Lagree and spin training, where heart rate accuracy during rapid intensity changes genuinely matters for zone-based programming, the H10 is the clear premium pick: the strap you buy once and don't think about again.",
@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Polar H9 Heart Rate Sensor",
-    price: "$69.90",
+    price: "$62.90",
     verdict: "Best mid-tier pick from an established brand",
     description:
       "The Polar H9 is Polar's step-down model from the H10, sold directly by Amazon.com, and it lands squarely between the budget straps and the premium H10 on price. If you want the reassurance of an established, sports-science-trusted brand but don't need every feature the H10 carries, the H9 is the sensible middle option: Polar's core accuracy reputation at a mid-tier price.",
@@ -151,7 +151,7 @@ export default function BestHeartRateMonitorPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Heart Rate Monitor<br /><span style={{ color: "#a98a5f" }}>for Pilates & Spin (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

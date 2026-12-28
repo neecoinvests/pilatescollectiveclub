@@ -96,10 +96,10 @@ const PRODUCTS = [
   {
     rank: "07",
     name: "Muezna Pilates Grip Socks (6 Pairs)",
-    price: "$7.19",
+    price: "$7.99",
     verdict: "Best multi-pack on a budget",
     description:
-      "Six pairs for $7.19 solves the real Lagree sock problem, which is volume rather than prestige. If you take three or four classes a week, you need a rotation, every pair comes off damp, and buying that many branded pairs is an expensive way to stay ahead of your laundry. A budget multi-pack like this is ideal for a first month of classes, for keeping a spare pair in your car or bag, or as the everyday pairs that let your premium socks last longer. Set your expectations accordingly: at this price, do not expect the same finish or longevity as toesox or TAVI. Look at the sole photos and choose a pattern with grip reaching under the ball of the foot, which is where your weight lands in planks and lunges.",
+      "Six pairs for $7.99 solves the real Lagree sock problem, which is volume rather than prestige. If you take three or four classes a week, you need a rotation, every pair comes off damp, and buying that many branded pairs is an expensive way to stay ahead of your laundry. A budget multi-pack like this is ideal for a first month of classes, for keeping a spare pair in your car or bag, or as the everyday pairs that let your premium socks last longer. Set your expectations accordingly: at this price, do not expect the same finish or longevity as toesox or TAVI. Look at the sole photos and choose a pattern with grip reaching under the ball of the foot, which is where your weight lands in planks and lunges.",
     affiliateUrl: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20",
     tag: "Best Multi-Pack",
   },
@@ -116,30 +116,30 @@ const PRODUCTS = [
   {
     rank: "09",
     name: "CoolMate Men's Grip Socks (4 Pairs)",
-    price: "$13.99",
+    price: "$14.99",
     verdict: "Best men's multi-pack",
     description:
-      "The men's equivalent of the budget multi-pack: four pairs of men's grip socks for $13.99. If you are a regular in class, this is the cheaper way to build a rotation, with the Muezna men's pair above as an alternative if you only want one or two. The same logic applies as with every multi-pack (volume first, longevity second) so treat these as your everyday pairs. Before you buy, compare the size chart with your foot length rather than relying on a shoe-size conversion, and check that the grip print on the sole reaches the forefoot.",
+      "The men's equivalent of the budget multi-pack: four pairs of men's grip socks for $14.99. If you are a regular in class, this is the cheaper way to build a rotation, with the Muezna men's pair above as an alternative if you only want one or two. The same logic applies as with every multi-pack (volume first, longevity second) so treat these as your everyday pairs. Before you buy, compare the size chart with your foot length rather than relying on a shoe-size conversion, and check that the grip print on the sole reaches the forefoot.",
     affiliateUrl: "https://www.amazon.com/dp/B0F626LL9W?tag=pilatescollective-20",
     tag: "Men's Multi-Pack",
   },
   {
     rank: "10",
     name: "Gaiam Grippy Studio Yoga Socks",
-    price: "$8.96",
+    price: "$9.19",
     verdict: "Best open-toe budget option",
     description:
-      "If you have a trial class booked tomorrow and want to avoid paying studio-reception prices, Gaiam is the cheap, widely available fallback. It is a yoga sock first, not a Lagree-specific design, and the open-toe style has the same pros and cons as the Tucketts pair above: cooler and more toe contact, less coverage. At $8.96 (sold by Amazon.com at the time we checked) it is a reasonable way to find out whether you enjoy Lagree before you spend more. If you keep going, upgrade to a pair you choose deliberately for the sole pattern and fit.",
+      "If you have a trial class booked tomorrow and want to avoid paying studio-reception prices, Gaiam is the cheap, widely available fallback. It is a yoga sock first, not a Lagree-specific design, and the open-toe style has the same pros and cons as the Tucketts pair above: cooler and more toe contact, less coverage. At $9.19 (sold by Amazon.com at the time we checked) it is a reasonable way to find out whether you enjoy Lagree before you spend more. If you keep going, upgrade to a pair you choose deliberately for the sole pattern and fit.",
     affiliateUrl: "https://www.amazon.com/dp/B079VX3FBG?tag=pilatescollective-20",
     tag: "Budget Open-Toe",
   },
   {
     rank: "11",
     name: "Gaiam Grippy Crew Socks",
-    price: "$8.49",
+    price: "$9.99",
     verdict: "Best budget crew sock",
     description:
-      "A closed-toe crew sock from Gaiam with silicone grips on the sole, at $8.49 a pair. The listing gives the fabric as 47% polyester and 43% cotton, and the fit as one size for US women's 5 to 10 and men's 4 to 9. A crew cut covers the ankle, which some people prefer against reformer straps and a cold studio floor. Sold by Ecom Fitness LLC.",
+      "A closed-toe crew sock from Gaiam with silicone grips on the sole, at $9.99 a pair. The listing gives the fabric as 47% polyester and 43% cotton, and the fit as one size for US women's 5 to 10 and men's 4 to 9. A crew cut covers the ankle, which some people prefer against reformer straps and a cold studio floor. Sold by Ecom Fitness LLC.",
     affiliateUrl: "https://www.amazon.com/dp/B0F9LP2M5V?tag=pilatescollective-20",
     tag: "Best Budget Crew",
   },
@@ -156,10 +156,10 @@ const PRODUCTS = [
   {
     rank: "13",
     name: "Puedizux Dual Grip Pilates Socks",
-    price: "$12.99",
+    price: "$12.98",
     verdict: "Grip inside and outside the sock",
     description:
-      "Most grip socks only grip the floor. Per the listing, these add targeted grip zones inside the sock at key pressure points on top of the silicone traction outside, to reduce movement between foot and sock, and each pair has a dedicated left and right sock. The listing offers scrunch and crew styles. $12.99 a pair, sold by Puedizux.",
+      "Most grip socks only grip the floor. Per the listing, these add targeted grip zones inside the sock at key pressure points on top of the silicone traction outside, to reduce movement between foot and sock, and each pair has a dedicated left and right sock. The listing offers scrunch and crew styles. $12.98 a pair, sold by Puedizux.",
     affiliateUrl: "https://www.amazon.com/dp/B0HJW1LX42?tag=pilatescollective-20",
     tag: "Inside-and-Out Grip",
   },
@@ -250,7 +250,7 @@ export default function BestLagreeGripSocksPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Socks<br /><span style={{ color: "#a98a5f" }}>The Best Grip Socks for Lagree (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -314,7 +314,7 @@ export default function BestLagreeGripSocksPage() {
               body="Lagree is sweaty and kneel-heavy. A grip towel keeps the carriage from turning slick halfway through class, and a padded knee sleeve takes the edge off kneeling work on a hard, moving carriage. These are the two add-ons most worth buying after your socks."
               picks={[
                 { name: "Manduka Yogitoes Hot Yoga Mat Towel", price: "$72.00", url: "https://www.amazon.com/dp/B0D5ZR3R1M?tag=pilatescollective-20", note: "Sold by Amazon.com. Silicone-dot, moisture-activated grip designed for sweaty sessions." },
-                { name: "Mizuno T10 Plus Kneepad", price: "$22.13", url: "https://www.amazon.com/dp/B00OP86QSS?tag=pilatescollective-20", note: "Sold by Amazon.com. A padded volleyball sleeve that moves with your knee on the carriage." },
+                { name: "Mizuno T10 Plus Kneepad", price: "$21.26", url: "https://www.amazon.com/dp/B00OP86QSS?tag=pilatescollective-20", note: "Sold by Amazon.com. A padded volleyball sleeve that moves with your knee on the carriage." },
               ]}
               guideHref="/blog/lagree-essentials"
               guideLabel="See the complete Lagree essentials list"

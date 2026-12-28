@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Honyee Frameless Home Gym Mirror (3 x 48 x 24 in)",
-    price: "$135.99",
+    price: "$139.99",
     verdict: "Best for a true studio mirror wall",
     description:
       "If you want the look and function of a commercial studio, a multi-panel frameless kit is what actually delivers it. Panels typically come in 48-by-72-inch sheets designed to butt together with minimal visible seam, covering a full wall for a fraction of what a bespoke glazier charges. The functional advantage over a single leaning mirror is width rather than height: a wall of mirror lets you see lateral position during side-lying work and check symmetry from more than one angle, which a narrow panel cannot do. Mount the bottom edge low, around 12 to 18 inches from the floor rather than the 30 inches typical for a domestic mirror, so floor work is actually visible. This is a two-person installation involving heavy glass and either adhesive or J-channel clips, and it is worth being honest with yourself about whether that is a job you want. Confirm the panels have a safety backing film before ordering.",
@@ -162,7 +162,7 @@ export default function BestMirrorForHomePilatesStudioPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Mirrors for a<br /><span style={{ color: "#a98a5f" }}>Home Pilates Studio</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

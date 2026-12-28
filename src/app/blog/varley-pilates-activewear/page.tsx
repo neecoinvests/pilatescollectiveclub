@@ -77,10 +77,10 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Varley Freesoft Harley Bralette",
-    price: "$66.00",
+    price: "$27.72",
     verdict: "Best Varley bra for studio wear",
     description:
-      "The Freesoft Harley Bralette is Varley&apos;s bralette, cut from the same Freesoft fabric as the Piped Full Legging above and shown here in the matching Marina colorway: an easy way to build a tonal, matching set. At $66.00 it&apos;s the most affordable piece on this list and a low-commitment way to try the Freesoft fabric before buying into a full legging.",
+      "The Freesoft Harley Bralette is Varley&apos;s bralette, cut from the same Freesoft fabric as the Piped Full Legging above and shown here in the matching Marina colorway: an easy way to build a tonal, matching set. At $27.72 it&apos;s the most affordable piece on this list and a low-commitment way to try the Freesoft fabric before buying into a full legging.",
     affiliateUrl: "https://www.amazon.com/dp/B0FXN42JWR?tag=pilatescollective-20",
     tag: "Matching Set",
   },
@@ -140,7 +140,7 @@ export default function VarleyPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Varley for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>The Boutique Studio Brand Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Varley's full-length Freesoft legging, sold by Shopbop on Amazon" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

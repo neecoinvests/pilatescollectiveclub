@@ -57,7 +57,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "YOGATI Yoga Mat with Alignment Lines (6mm)",
-    price: "$24.99",
+    price: "$22.49",
     verdict: "6mm with printed alignment lines for form cues",
     description:
       "From YOGATI, this 6mm mat adds printed alignment lines across the surface: a feature aimed at helping you check hand, foot, and hip placement during standing and mat exercises. At $24.99, it costs well under our overall pick while offering a feature the others in this lineup don't.",
@@ -172,7 +172,7 @@ export default function BestPilatesMatPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Mat<br /><span style={{ color: "#a98a5f" }}>(2027): 10 Verified Picks</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Gaiam's 6mm Premium mat, sold by Amazon.com" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

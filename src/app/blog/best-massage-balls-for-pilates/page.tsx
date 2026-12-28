@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "TriggerPoint MBX Extra Firm (2.6-inch)",
-    price: "$25.96",
+    price: "$25.45",
     verdict: "Best for aggressive, targeted deep-tissue work",
     description:
       "Sold by Amazon.com, the MBX has a foam surface rather than the cloth cover found on some trigger point balls, which makes it noticeably easier to clean between sessions. It's built extra firm, so it's better suited to aggressive deep-tissue work on small, dense areas like the calves and piriformis than to general full-body rolling.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Coniflor Deep Tissue Massage Ball (2.8-inch, Textured)",
-    price: "$8.52",
+    price: "$8.97",
     verdict: "Best textured surface for added fascia release",
     description:
       "SGS-certified EVA with a multi-dimensional textured surface rather than a smooth exterior, which adds a gripping, kneading sensation on top of straightforward pressure: a genuine step up from a plain tennis ball in terms of firmness and surface feedback, at a budget-friendly price.",
@@ -162,7 +162,7 @@ export default function BestMassageBallsForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Massage Balls<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): 6 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

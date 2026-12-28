@@ -4,8 +4,8 @@ import EquipmentGuide, { type EquipmentGuideProps, type GuideItem } from "@/comp
 const SLUG = "how-often-should-you-do-lagree";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-bench-towels.png";
-const CHECKED = "December 23, 2026";
-const CHECKED_ISO = "2026-12-23";
+const CHECKED = "December 28, 2026";
+const CHECKED_ISO = "2026-12-28";
 const TITLE = "How Often Should You Do Lagree? A Weekly Schedule by Level (2027)";
 const DESCRIPTION = "How many Lagree classes a week make sense for beginners and regulars, how to space them, sample weekly schedules, and the signs you need another rest day.";
 
@@ -28,7 +28,7 @@ const venu: GuideItem = {
 };
 
 const h10: GuideItem = {
-  id: "polar-h10", badge: "Class effort", name: "Polar H10 Heart Rate Monitor Chest Strap", brand: "Polar", price: "$103.90", url: amz("B07PM54P4N"),
+  id: "polar-h10", badge: "Class effort", name: "Polar H10 Heart Rate Monitor Chest Strap", brand: "Polar", price: "$88.70", url: amz("B07PM54P4N"),
   availability: "low-stock", soldBy: "Premier Retail USA",
   specs: ["Chest strap heart rate sensor", "Bluetooth and ANT+, usable at the same time", "Pro chest strap with silicone dots to stay in place", "Internal memory for multiple hours", "Size M-XXL"],
   body: "A chest strap records heart rate through a class full of gripping and planks, where wrist sensors can slip. Comparing the same class week to week shows whether it is getting easier or whether you are arriving tired.",
@@ -36,7 +36,7 @@ const h10: GuideItem = {
 };
 
 const theragun: GuideItem = {
-  id: "therabody-theragun-prime-plus", badge: "Rest-day tool", name: "Therabody Theragun Prime Plus (Heated)", brand: "Therabody", price: "$349.99", url: amz("B0DD1YS393"),
+  id: "therabody-theragun-prime-plus", badge: "Rest-day tool", name: "Therabody Theragun Prime Plus (Heated)", brand: "Therabody", price: "$369.99", url: amz("B0DD1YS393"),
   availability: "in-stock", soldBy: "TheraGun",
   specs: ["Heated massage gun with 3 heat levels", "5 speeds", "4 attachments", "Guided routines in the Therabody app over Bluetooth"],
   body: "A percussion massager with heat, for the days between classes when quads and glutes are tight. Features are as described on the listing; it is a comfort tool, not a way to skip rest.",

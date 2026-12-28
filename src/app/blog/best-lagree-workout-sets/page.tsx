@@ -4,8 +4,8 @@ import EquipmentGuide, { type EquipmentGuideProps, type GuideItem } from "@/comp
 const SLUG = "best-lagree-workout-sets";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-retail-activewear.png";
-const CHECKED = "December 14, 2026";
-const CHECKED_ISO = "2026-12-14";
+const CHECKED = "December 28, 2026";
+const CHECKED_ISO = "2026-12-28";
 const TITLE = "Best Lagree Workout Sets (2027): 5 Matching Outfits";
 const DESCRIPTION = "Matching legging and bra sets for Lagree: Beyond Yoga, Varley, Sweaty Betty, CRZ YOGA and SUUKSESS, with set prices from $39.95 to $148.40 on Amazon.";
 
@@ -13,19 +13,19 @@ const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescoll
 
 const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
   beyondLegging: {
-    id: "beyond-yoga-spacedye-caught-in-the-midi", name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging", brand: "Beyond Yoga", price: "$71.77", url: amz("B07663TDHG"),
+    id: "beyond-yoga-spacedye-caught-in-the-midi", name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging", brand: "Beyond Yoga", price: "$99.00", url: amz("B07663TDHG"),
     availability: "in-stock", soldBy: "Zappos",
     specs: ["Spacedye fabric: 87% polyester, 13% elastane", "5\" high waistband", "28\" midi inseam", "No outseam", "Machine washable"],
     body: "Beyond Yoga's best-known legging, in its signature soft Spacedye fabric. The high waistband stays put through planks and lunges, and there is no outside seam to rub on the carriage.",
   },
   beyondBra: {
-    id: "beyond-yoga-spacedye-lift-your-spirits-bra", name: "Beyond Yoga Spacedye Lift Your Spirits Bra", brand: "Beyond Yoga", price: "$55.66", url: amz("B07HRVHSST"),
+    id: "beyond-yoga-spacedye-lift-your-spirits-bra", name: "Beyond Yoga Spacedye Lift Your Spirits Bra", brand: "Beyond Yoga", price: "$53.36", url: amz("B07HRVHSST"),
     availability: "in-stock", soldBy: "Grivet Outdoors",
     specs: ["Spacedye fabric: 87% polyester, 13% elastane", "Medium support", "Removable pads", "4-way stretch", "Contouring seams"],
     body: "The matching bra in the same Spacedye fabric, with medium support and removable pads. Choose the same color as the legging for a true set.",
   },
   varleyLegging: {
-    id: "varley-freesoft-25-legging", name: "Varley FreeSoft 25\" High-Rise Leggings", brand: "Varley", price: "$98.00", url: amz("B0D673NJB4"),
+    id: "varley-freesoft-25-legging", name: "Varley FreeSoft 25\" High-Rise Leggings", brand: "Varley", price: "$88.20", url: amz("B0D673NJB4"),
     availability: "in-stock", soldBy: "Zappos",
     specs: ["FreeSoft fabric: 75% polyester, 25% elastane", "Light compression", "Minimal seams", "25\" inseam", "Machine washable"],
     body: "Varley's FreeSoft legging is soft with light compression and minimal seams, designed, per the listing, for intense training. The 25-inch inseam keeps fabric clear of the springs and straps.",
@@ -37,13 +37,13 @@ const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
     body: "The FreeSoft bra that matches the legging: soft but compressive, with removable cups. Stock was low in some sizes when we checked.",
   },
   sbLegging: {
-    id: "sweaty-betty-power-7-8-legging", name: "Sweaty Betty Power 7/8 Workout Leggings", brand: "Sweaty Betty", price: "$107.20", url: amz("B08HHTVMRX"),
+    id: "sweaty-betty-power-7-8-legging", name: "Sweaty Betty Power 7/8 Workout Leggings", brand: "Sweaty Betty", price: "$134.00", url: amz("B08HHTVMRX"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Sweat-wicking, quick-drying fabric", "Sculpting seams", "Side pocket and back zip pocket", "24\" inseam"],
     body: "Sweaty Betty's multi-sport legging is sweat-wicking and quick-drying, which matters in a class as sweaty as Lagree. The back zip pocket holds a key or card.",
   },
   sbBra: {
-    id: "sweaty-betty-power-medium-bra", name: "Sweaty Betty Power Medium Racer Back Sports Bra", brand: "Sweaty Betty", price: "$35.70", url: amz("B0BW197M92"),
+    id: "sweaty-betty-power-medium-bra", name: "Sweaty Betty Power Medium Racer Back Sports Bra", brand: "Sweaty Betty", price: "$35.68", url: amz("B0BW197M92"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Medium support", "Stretchy, sweat-wicking, quick-drying", "Scoop neck", "Looped back with adjustable T-bar strap"],
     body: "Sweaty Betty's bestselling Power Bra, with an adjustable strap. Sold and shipped by Amazon.com; colors and prices vary by size.",

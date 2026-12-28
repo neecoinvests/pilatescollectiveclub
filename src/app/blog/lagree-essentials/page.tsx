@@ -145,7 +145,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Varley Freesoft Harley Bralette",
-        price: "$66.00",
+        price: "$27.72",
         url: amz("B0FXN42JWR"),
         description:
           "Made in the same Freesoft fabric as the Varley leggings, so the two form a matching set. Sold through Shopbop. It is a light-support bralette, which suits the slow, controlled pace of Lagree rather than high-impact cardio.",
@@ -182,10 +182,10 @@ const CATEGORIES: Category[] = [
       {
         tier: "Budget",
         name: "Muezna Pilates Grip Socks (6 Pairs)",
-        price: "$7.19",
+        price: "$7.99",
         url: amz("B0DQ53GSP5"),
         description:
-          "Six pairs for $7.19. Because Lagree socks get soaked, a multi-pack that means you always have a clean, dry pair in your bag is worth more than it sounds.",
+          "Six pairs for $7.99. Because Lagree socks get soaked, a multi-pack that means you always have a clean, dry pair in your bag is worth more than it sounds.",
       },
       {
         tier: "Splurge",
@@ -238,7 +238,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)",
-        price: "$21.99",
+        price: "$19.99",
         url: amz("B06WV6XVV9"),
         description:
           "At 1\" (25mm) thick, this is the more cushioned of our two picks, and the one to choose if kneeling is already uncomfortable for you.",
@@ -335,7 +335,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Best",
         name: "Gaiam Core Sliding Discs (2)",
-        price: "$10.99",
+        price: "$9.88",
         url: amz("B0964G1N18"),
         description:
           "A pair of sliding discs from an established fitness brand. Two discs let you do both single-leg and two-hand moves.",
@@ -399,7 +399,7 @@ const CATEGORIES: Category[] = [
       {
         tier: "Splurge",
         name: "Therabody TheraGun Relief",
-        price: "$99.99",
+        price: "$129.99",
         url: amz("B0CNS894RH"),
         description:
           "Therabody's entry-level massage gun. It is simpler than the brand's pro models, which suits general post-class soreness.",
@@ -608,8 +608,8 @@ const QUICK_PICKS = [
   { name: "TAVI Half Finger Gym Gloves", price: "$31.99", url: "https://www.amazon.com/dp/B09GPVMF86?tag=pilatescollective-20", note: "Half-finger grip gloves for the handles" },
   { name: "CRZ YOGA Butterluxe Leggings 25\"", price: "$32.00", url: "https://www.amazon.com/dp/B09P1G2952?tag=pilatescollective-20", note: "Opaque, buttery leggings for the carriage" },
   { name: "Varley Freesoft Piped Full Leggings", price: "$49.00", url: "https://www.amazon.com/dp/B0FXN378H8?tag=pilatescollective-20", note: "Premium leggings from a studio-favorite brand" },
-  { name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)", price: "$21.99", url: "https://www.amazon.com/dp/B06WV6XVV9?tag=pilatescollective-20", note: "1-inch knee pad for kneeling work" },
-  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.19", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
+  { name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)", price: "$19.99", url: "https://www.amazon.com/dp/B06WV6XVV9?tag=pilatescollective-20", note: "1-inch knee pad for kneeling work" },
+  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
 ];
 
 export default function LagreeEssentialsPage() {
@@ -628,7 +628,7 @@ export default function LagreeEssentialsPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Essentials<br /><span style={{ color: "#a98a5f" }}>(2027): What to Wear, Bring &amp; Buy</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "RENRANRING Pilates Bar Kit",
-    price: "$27.99",
+    price: "$25.99",
     verdict: "Budget pick, most complete accessory set",
     description:
       "A 3-piece steel bar with three levels of bands (20lb, 30lb, 40lb), plus handles, a door anchor, and foot bands: none of which come included with the other kits in this roundup. The accessory set is genuinely the most complete of the five, extending the bar into standing band work and floor-anchored exercises the others can't do out of the box.",
@@ -152,7 +152,7 @@ export default function BestPilatesBarPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Bar<br /><span style={{ color: "#a98a5f" }}>(2027): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -71,7 +71,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "BCAN BT2 40\" Rebounder (Bungees, 450 lb)",
-    price: "$127.49",
+    price: "$129.99",
     verdict: "Best mid-price: bungee suspension under $150",
     description:
       "The BCAN BT2 is the cheapest way on this list to get bungee suspension. It is a 40-inch rebounder with bungees rather than springs, and its listing states a 450 lb rating, the highest on this page. That rating is useful context rather than a reason to buy on its own, but it does suggest a frame meant for sustained use. If the bellicon appeals but the price doesn't, this is the obvious alternative. The trade-off is the brand: BCAN is not a specialist name like bellicon or JumpSport, so read the listing&apos;s warranty and parts information before ordering.",
@@ -81,7 +81,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "ACWARM HOME 40\" Mini Rebounder (440 lb Load)",
-    price: "$69.96",
+    price: "$80.99",
     verdict: "Best budget: try rebounding for under $70",
     description:
       "Sold by Amazon.com. A 40-inch mini rebounder with a stated 440 lb load rating, at the lowest price on this page. This is the pick for finding out whether rebounder cardio fits your routine before spending more. Expect a budget build: the listing title doesn&apos;t say whether it uses springs or bungees, so check that detail if noise matters in your home. If you end up jumping several times a week and want a softer feel, you will know exactly what to upgrade to.",
@@ -165,7 +165,7 @@ export default function BestCardioRebounderPage() {
             <h1 className="mb-6 r-d r-h1" style={h2Style}>
               Best Rebounder for<br /><span style={{ color: "#a98a5f" }}>Lagree-Style Cardio (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ ...bodyStyle }}>

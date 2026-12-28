@@ -50,7 +50,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Mizuno T10 Plus Kneepad (Volleyball Sleeve)",
-    price: "$22.13",
+    price: "$21.26",
     verdict: "Best overall: padding that moves with your knee",
     description:
       "This is the recommendation most Lagree advice gets wrong. A loose cushion on a carriage that travels under load is a slip hazard: the moment the platform moves and the pad does not, your knee is on a sliding object rather than a stable one. Wearable padding removes that failure mode, because the cushioning moves with your leg. The Mizuno T10 Plus is a padded volleyball kneepad (a sleeve you pull on, with padding over the front of the knee) which is the right form factor for wheelbarrows, kneeling lunges and hands-and-knees work on a Megaformer. The listing gives a fit range of roughly 12 to 17.5 inches knee circumference, so measure around the middle of your kneecap before ordering. One important note: the listing does not say whether you get a single pad or a pair, so check the quantity on the product page before you buy. Sold by Amazon.com. Wash after every class; it sits against sweaty skin for the whole session.",
@@ -70,7 +70,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Gaiam Yoga Knee Pads (Set of 2)",
-    price: "$17.15",
+    price: "$19.99",
     verdict: "Best floor cushion for home work",
     description:
       "Loose cushions are the wrong tool on a moving carriage, but they are the right tool on the floor. If you do Lagree-style mat work at home (kneeling core work, bird dogs, tabletop holds, lunges between Megaformer sessions) a cushion you set down under each knee is simpler than wearing sleeves. The Gaiam set gives you two pads, so you can put one under each knee in tabletop or under knee and hand separately in a plank variation. Sold by Amazon.com. Keep these for floor work rather than taking them onto a studio carriage: a pad that does not travel with the platform is exactly the problem wearable sleeves solve, and many studios do not permit loose items on the machine anyway.",
@@ -80,7 +80,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)",
-    price: "$21.99",
+    price: "$19.99",
     verdict: "Thickest cushion for sensitive knees",
     description:
       "At 1 inch (25mm), this is the thickest option here and the one to consider if your knees are the actual reason you avoid kneeling work: bony knees with little natural padding, or simply a hard floor at home. Thickness is a double-edged feature, which is why this sits below the sleeves. A 25mm cushion spreads pressure well, but it also lifts the knee enough to change the geometry of a kneeling lunge, tipping the pelvis and shifting where the work lands. Use it for floor sequences where comfort is the priority, and treat it as the upper limit of how thick kneeling padding should be. As with any cushion, it belongs on the floor at home rather than on a moving carriage.",
@@ -180,7 +180,7 @@ export default function BestLagreeKneePadsPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree Knee Pads<br /><span style={{ color: "#a98a5f" }}>Best Picks for the Carriage (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

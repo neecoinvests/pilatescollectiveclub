@@ -69,9 +69,9 @@ const jsonLd = {
 
 const PRODUCTS = [
   { name: "Manduka PRO Yoga Mat (6mm)", description: "A firm, dense mat for osteoporosis Pilates work: joint protection and surface stability matter more here than plush cushioning. The Manduka PRO is the studio-standard dense mat: it resists sinking at the wrists and hips during weight-bearing exercises, and is a long-term purchase rather than a replacement item.", price: "$144.00", affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20" },
-  { name: "THERABAND Resistance Bands Set (Beginner Kit)", description: "Progressive resistance loading for bone density: the mechanical stimulus that drives osteoblast activity. The yellow/red/green beginner kit allows light-to-medium progressive loading appropriate for osteoporotic bone.", price: "$11.99", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
-  { name: "Black Mountain Products High Density Foam Roller (36-inch)", description: "For thoracic extension and mobility work. Note: spinal flexion over the roller is contraindicated with osteoporosis, extension work only.", price: "$29.72", affiliateUrl: "https://www.amazon.com/dp/B00DL7BH2O?tag=pilatescollective-20" },
-  { name: "Gaiam Pilates Ring Fitness Circle (15\")", description: "Light resistance for hip and arm strengthening in standing positions: weight-bearing exercises with a magic circle provide bone-loading stimulus without fracture risk.", price: "$18.04", affiliateUrl: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20" },
+  { name: "THERABAND Resistance Bands Set (Beginner Kit)", description: "Progressive resistance loading for bone density: the mechanical stimulus that drives osteoblast activity. The yellow/red/green beginner kit allows light-to-medium progressive loading appropriate for osteoporotic bone.", price: "$11.50", affiliateUrl: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20" },
+  { name: "Black Mountain Products High Density Foam Roller (36-inch)", description: "For thoracic extension and mobility work. Note: spinal flexion over the roller is contraindicated with osteoporosis, extension work only.", price: "$29.76", affiliateUrl: "https://www.amazon.com/dp/B00DL7BH2O?tag=pilatescollective-20" },
+  { name: "Gaiam Pilates Ring Fitness Circle (15\")", description: "Light resistance for hip and arm strengthening in standing positions: weight-bearing exercises with a magic circle provide bone-loading stimulus without fracture risk.", price: "$19.06", affiliateUrl: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20" },
   { name: "Balanced Body Pilates Arc (Step Barrel)", description: "The real Balanced Body-branded arc barrel, sold directly by the manufacturer on Amazon. Supports safe spinal extension exercises for osteoporosis: extension strengthens the posterior spinal muscles that protect vertebral bodies from compression fracture.", price: "$189.99", affiliateUrl: "https://www.amazon.com/dp/B002XVSNRG?tag=pilatescollective-20" },
 ];
 
@@ -102,7 +102,7 @@ export default function PilatesForOsteoporosisPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for<br />Osteoporosis:<br /><span style={{ color: "#a98a5f" }}>Safe Practice Guide</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 12 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Dense, studio-standard mat that resists sinking at the wrists and hips" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

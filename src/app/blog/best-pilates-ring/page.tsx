@@ -47,7 +47,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Gaiam Pilates Ring Fitness Circle (15-inch)",
-    price: "$18.04",
+    price: "$19.06",
     verdict: "Best all-rounder",
     description:
       "Sold directly by Amazon.com, the Gaiam ring is the most widely stocked option in the category for a reason: padded, non-slip foam handles, a lightweight build, and a 15-inch diameter that gives a bit more room for inner-thigh, lateral hip, and full-arm sequences than the smaller options here. A sensible default if you just want one reliable ring.",
@@ -165,7 +165,7 @@ export default function BestPilatesRingPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Ring &amp; Magic Circle<br /><span style={{ color: "#a98a5f" }}>(2027): 6 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

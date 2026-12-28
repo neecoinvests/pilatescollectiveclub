@@ -37,7 +37,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Under Armour Women's Infinity 2 High Impact Sports Bra",
-    price: "$46.53",
+    price: "$51.51",
     verdict: "Best high support: jump and lunge work",
     description:
       "If your studio programs jumping lunges, rebounder intervals or fast cardio blocks, start here. This is a bra Under Armour sells specifically as high impact, which is the support tier you want when the class stops being slow and controlled. Lagree is mostly slow tempo with long time under tension, but the moments that are not (a burst of jumps off the platform, a run of fast lunges) are exactly where an under-supportive bra becomes the only thing you can think about. It is sold and shipped by Amazon.com, which keeps returns simple if the band size is off. Before you commit, do the one check that matters for Lagree: lie back on the floor or a bench in it and see whether anything on the back presses into your spine, because a large share of the repertoire is performed supine on a firm carriage. If you only buy one supportive bra for Lagree, this is the one we would point most people to.",
@@ -47,7 +47,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Varley Freesoft Harley Bralette",
-    price: "$66.00",
+    price: "$27.72",
     verdict: "Premium matching-set pick: light support",
     description:
       "Varley has become a studio staple, and the Freesoft Harley is the bralette half of its Freesoft line: the same line and Marina colorway as the Varley Freesoft leggings in our Lagree leggings guide, so it makes a genuine matching set. Be clear about what it is: a bralette, which means light support. That makes it a good choice for smaller busts, for slower sessions built around long holds and controlled pulses, and for anyone who wants one set that works for class and coffee afterwards. It is the wrong choice for a class with jumps or rebounder work, where you want the Under Armour Infinity 2 above instead. On Amazon this listing is sold through Shopbop, an Amazon company, rather than a third-party reseller. If you like the look of matching sets, pair it with a high-impact bra in your rotation for your harder classes rather than asking one piece to do both jobs.",
@@ -167,7 +167,7 @@ export default function BestSportsBraForLagreePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Sports Bras<br /><span style={{ color: "#a98a5f" }}>for Lagree (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

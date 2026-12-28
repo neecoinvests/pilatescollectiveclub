@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const URL = "https://pilatescollectiveclub.com/blog/best-pilates-leggings";
 const HERO = "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg";
-const CHECKED = "December 14, 2026";
+const CHECKED = "December 28, 2026";
 const TITLE = "Best Pilates Leggings (2027): 5 Picks for Reformer & Mat";
 const DESCRIPTION = "The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and CRZ YOGA, compared on waistband, length and fabric.";
 
@@ -53,7 +53,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging",
-    price: "$71.77",
+    price: "$99.00",
     verdict: "Softest premium legging",
     description:
       "Beyond Yoga's Spacedye fabric is famous for its soft feel, and this is its best-known legging. Per the listing: a 5\" waistband that sits at your natural waist with gentle compression, 87% polyester and 13% elastane, no outseam for a smooth line on the carriage, and a 28\" midi inseam. Sold by Zappos, an Amazon company.",
@@ -63,7 +63,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Sweaty Betty Power 7/8 Workout Leggings",
-    price: "$107.20",
+    price: "$134.00",
     verdict: "Best for sweaty and dynamic classes",
     description:
       "A multi-sport legging that is sweat-wicking and quick-drying, which makes it a good choice for heated studios, jumpboard classes and Lagree. The listing mentions sculpting seams, a side pocket and a back zip pocket, and a 24\" inseam. Sold and shipped by Amazon.com.",
@@ -73,7 +73,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Varley FreeSoft 25\" High-Rise Leggings",
-    price: "$98.00",
+    price: "$88.20",
     verdict: "Best light compression",
     description:
       "Varley's FreeSoft legging is soft with light compression and minimal seams, made from 75% polyester and 25% elastane. Minimal seams matter in Pilates, where you spend a lot of time lying and kneeling on the carriage. The 25\" inseam keeps fabric clear of springs and straps. Sold by Zappos, an Amazon company.",
@@ -93,8 +93,8 @@ const PRODUCTS = [
 ];
 
 const BRAS = [
-  { name: "Beyond Yoga Spacedye Lift Your Spirits Bra", price: "$55.66", url: amz("B07HRVHSST"), note: "Matches the Beyond Yoga legging. Medium support, removable pads." },
-  { name: "Sweaty Betty Power Medium Racer Back Sports Bra", price: "$35.70", url: amz("B0BW197M92"), note: "Matches the Sweaty Betty legging. Adjustable T-bar strap; sold by Amazon.com." },
+  { name: "Beyond Yoga Spacedye Lift Your Spirits Bra", price: "$53.36", url: amz("B07HRVHSST"), note: "Matches the Beyond Yoga legging. Medium support, removable pads." },
+  { name: "Sweaty Betty Power Medium Racer Back Sports Bra", price: "$35.68", url: amz("B0BW197M92"), note: "Matches the Sweaty Betty legging. Adjustable T-bar strap; sold by Amazon.com." },
   { name: "CRZ YOGA Butterluxe Y Back Sports Bra", price: "$28.00", url: amz("B0B3CP6VY9"), note: "A soft, light-support bra for the budget rotation." },
 ];
 

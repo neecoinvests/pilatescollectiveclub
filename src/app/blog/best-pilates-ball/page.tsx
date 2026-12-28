@@ -59,7 +59,7 @@ const PRODUCTS = [
     rank: "03",
     name: "ProBody Pilates Ball Small (9-inch)",
     type: "Mini Ball",
-    price: "$9.95",
+    price: "$8.95",
     tag: "Best Budget Mini Ball",
     description:
       "A 9-inch mini ball for under $10, sold by ProBody Pilates. It covers the same core uses as the pricier picks above (inner-thigh squeezes, ball-supported bridges and thoracic extension) at a third of the price. If you just want to try small-ball work at home before spending more, start here.",
@@ -69,7 +69,7 @@ const PRODUCTS = [
     rank: "04",
     name: "ProBody Pilates Yoga Ball (65cm)",
     type: "Stability Ball",
-    price: "$19.95",
+    price: "$18.95",
     tag: "Best Stability Ball",
     description:
       "If you need the full-size stability ball rather than a mini ball, this 65cm anti-burst ball from ProBody Pilates is the pick. It comes with a dual-action pump and an illustrated exercise guide. A stability ball is a different tool entirely: it is for roll-outs, pikes, supported back extension, hamstring stretches and seated balance work. Sizing matters: ProBody recommends the 65cm for adults about 5'6\" to 6'1\", the 55cm for smaller frames and the 75cm for taller people.",
@@ -89,7 +89,7 @@ const PRODUCTS = [
     rank: "06",
     name: "BOSU Balance Ball Trainer (26-inch)",
     type: "Balance Trainer",
-    price: "$139.99",
+    price: "$139.98",
     tag: "Premium Balance Upgrade",
     description:
       "To be clear up front: the BOSU is not a classical Pilates prop. It is a 26-inch half-dome balance trainer, sold here by Amazon.com, and it is widely used in Pilates-fusion classes and balance-focused workouts. If you already own a mini ball and want to add unstable-surface work (planks, bridges, squats and balance holds on the dome) it is the premium step up. If you are after a traditional Pilates ball, one of the picks above is the better buy.",
@@ -197,7 +197,7 @@ export default function BestPilatesBallPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Ball<br /><span style={{ color: "#a98a5f" }}>(2027): 7 Picks, Mini to Stability</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -47,7 +47,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Girlfriend Collective Bike Short",
-    price: "$38.30",
+    price: "$36.12",
     verdict: "Best Short for Pilates",
     description:
       "The Girlfriend Collective Bike Short has a 5-inch inseam: long enough to provide full coverage during all reformer exercises including those where the legs are elevated, and short enough not to bunch behind the knee during seated or bent-leg positions. The fabric is the same recycled RPET construction as the Compressive Legging, which means the opacity and compression hold up wash after wash. No ride-up on the reformer carriage, which is the specific functional test a studio short needs to pass. At $38.30, this is fair value for a performance short.",
@@ -142,7 +142,7 @@ export default function GirlfriendCollectivePilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Girlfriend Collective<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): Honest Review</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

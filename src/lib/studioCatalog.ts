@@ -9,8 +9,8 @@ type Base = Omit<GuideItem, "badge">;
 
 export const STUDIO_ITEMS = {
   sonosEra100: {
-    id: "sonos-era-100-sl", name: "Sonos Era 100 SL", brand: "Sonos", price: "$159.00", url: amz("B0GJ78MX2P"),
-    availability: "in-stock", wasPrice: "$189.00", wasLabel: "List", pctOff: 16, soldBy: "Amazon.com",
+    id: "sonos-era-100-sl", name: "Sonos Era 100 SL", brand: "Sonos", price: "$189.00", url: amz("B0GJ78MX2P"),
+    availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Dual angled tweeters and a midwoofer", "Streams over WiFi, pairs via Bluetooth, and has a line in", "Pair two for stereo"],
     body: "A compact speaker that fills a small studio and can be paired for stereo. WiFi streaming means a playlist does not cut out when a phone rings.",
     pros: ["Clean sound at low volume", "Add a second later"], cons: ["Not built for very loud rooms"],
@@ -30,14 +30,14 @@ export const STUDIO_ITEMS = {
     pros: ["Built for sweat", "Stays put when you move"], cons: ["Needs a Shure bodypack and receiver"],
   },
   lucorbTimer: {
-    id: "lucorb-gym-timer", name: "LUCORB Gym Timer, 15 inch", brand: "LUCORB", price: "$45.99", url: amz("B0C4K9KS8C"),
-    availability: "in-stock", wasPrice: "$49.99", wasLabel: "Was", pctOff: 8, soldBy: "LUCORB",
+    id: "lucorb-gym-timer", name: "LUCORB Gym Timer, 15 inch", brand: "LUCORB", price: "$49.99", url: amz("B0C4K9KS8C"),
+    availability: "in-stock", soldBy: "LUCORB",
     specs: ["15 inch wall timer with 2.9 inch digits", "Interval mode with a progress bar", "Remote control; 6 brightness levels", "Must stay plugged in to run"],
     body: "A wall timer the whole room can read. Useful for timed holds and for keeping a class on schedule.",
     pros: ["Readable from across the room", "Interval mode"], cons: ["Needs a wall outlet nearby"],
   },
   trahomeMirror: {
-    id: "trahome-gym-mirror-3-pack", name: "TRAHOME Frameless Gym Mirror, 48 x 24 inch (3 Pack)", brand: "TRAHOME", price: "$129.98", url: amz("B0DFTYP5HR"),
+    id: "trahome-gym-mirror-3-pack", name: "TRAHOME Frameless Gym Mirror, 48 x 24 inch (3 Pack)", brand: "TRAHOME", price: "$149.99", url: amz("B0DFTYP5HR"),
     availability: "in-stock", soldBy: "TRAHOME DECOR",
     specs: ["Three 48 x 24 inch mirror tiles", "HD float glass with polished edges", "Wall mounted; needs a flat wall"],
     body: "Three tiles make a 6 x 4 foot mirror. A low-cost way to mirror one wall; for a full mirrored wall in a commercial unit, get a glazier to quote.",
@@ -51,15 +51,15 @@ export const STUDIO_ITEMS = {
     pros: ["Bulk price per wipe", "Made for gym equipment"], cons: ["Refills need a dispenser bucket"],
   },
   matCleanerGallon: {
-    id: "mat-cleaner-gallon", name: "Getcleaners Mat Cleaner Spray, 1 Gallon", brand: "Getcleaners", price: "$38.57", url: amz("B00NUQT3MM"),
+    id: "mat-cleaner-gallon", name: "Getcleaners Mat Cleaner Spray, 1 Gallon", brand: "Getcleaners", price: "$39.98", url: amz("B00NUQT3MM"),
     availability: "in-stock", soldBy: "Getcleaners",
     specs: ["One gallon refill size", "USDA Certified Biobased, per the listing", "Essential oils with a light citrus scent", "No sticky or slippery residue, per the listing"],
     body: "A gallon jug to refill small spray bottles around the room. Far cheaper per class than retail-size bottles.",
     pros: ["Refill size", "No slippery residue"], cons: ["Needs separate spray bottles"],
   },
   sharkCordless: {
-    id: "shark-powerpro-plus-cordless", name: "Shark PowerPro Plus Cordless Vacuum", brand: "Shark", price: "$219.99", url: amz("B0F2GRSBY2"),
-    availability: "in-stock", wasPrice: "$349.99", wasLabel: "List", pctOff: 37, soldBy: "Amazon.com",
+    id: "shark-powerpro-plus-cordless", name: "Shark PowerPro Plus Cordless Vacuum", brand: "Shark", price: "$312.02", url: amz("B0F2GRSBY2"),
+    availability: "in-stock", wasPrice: "$349.99", wasLabel: "List", pctOff: 11, soldBy: "Amazon.com",
     specs: ["Up to 50 minutes of runtime (measured at the hand vac in standard mode)", "Detects carpet or hard floor and adjusts", "Converts to a hand vac"],
     body: "A cordless vacuum for a quick pass between classes. Grip-sock lint and hair build up fast on a studio floor.",
     pros: ["No cord around machines", "Quick to grab"], cons: ["A household machine, not a commercial one"],
@@ -79,7 +79,7 @@ export const STUDIO_ITEMS = {
     pros: ["Dry fast", "Low cost per towel"], cons: ["Microfiber feel is not for everyone"],
   },
   storageworksHamper: {
-    id: "storageworks-rolling-hamper", name: "StorageWorks Rolling Laundry Hamper, 160 L", brand: "StorageWorks", price: "$39.98", url: amz("B0CHJ6XYF5"),
+    id: "storageworks-rolling-hamper", name: "StorageWorks Rolling Laundry Hamper, 160 L", brand: "StorageWorks", price: "$39.99", url: amz("B0CHJ6XYF5"),
     availability: "in-stock", wasPrice: "$59.99", wasLabel: "List", pctOff: 33, soldBy: "StorageWorks",
     specs: ["160 liter (42 gallon) capacity", "Metal frame on swivel wheels"],
     body: "A rolling hamper for used towels. Park it by the door so towels do not end up on the floor.",
@@ -114,7 +114,7 @@ export const STUDIO_ITEMS = {
     pros: ["Lockable", "Steel"], cons: ["Needs assembly"],
   },
   cubeStorage: {
-    id: "cahome-16-cube-organizer", name: "C&AHOME 16 Cube Storage Organizer", brand: "C&AHOME", price: "$35.95", url: amz("B085ZG27N1"),
+    id: "cahome-16-cube-organizer", name: "C&AHOME 16 Cube Storage Organizer", brand: "C&AHOME", price: "$56.99", url: amz("B085ZG27N1"),
     availability: "in-stock", soldBy: "C&AHOME",
     specs: ["16 cubes, each 11.8 inches", "48.4 x 12.4 x 48 inches overall", "Plastic panels on a metal frame"],
     body: "Open cubbies for props, towels or client bags where lockers are not needed.",
@@ -163,7 +163,7 @@ export const STUDIO_ITEMS = {
     pros: ["Low price per roller", "Full length"], cons: ["Firm, with no soft option"],
   },
   basicsDumbbells: {
-    id: "amazon-basics-neoprene-dumbbells", name: "Amazon Basics Neoprene Dumbbells with Stand (3, 5 and 8 lb pairs)", brand: "Amazon Basics", price: "$41.23", url: amz("B01LR5SM74"),
+    id: "amazon-basics-neoprene-dumbbells", name: "Amazon Basics Neoprene Dumbbells with Stand (3, 5 and 8 lb pairs)", brand: "Amazon Basics", price: "$41.46", url: amz("B01LR5SM74"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Pairs of 3, 5 and 8 lb weights", "Neoprene coating; hexagon ends that do not roll", "Storage stand included"],
     body: "A three-pair set with its own stand. Most group classes use light weights, so buy several sets.",
@@ -191,7 +191,7 @@ export const STUDIO_ITEMS = {
     pros: ["Holds mixed props", "Rolls out of the way"], cons: ["Sized for a small studio"],
   },
   gaiamSliders: {
-    id: "gaiam-core-sliding-discs", name: "Gaiam Core Sliding Discs, Set of 2", brand: "Gaiam", price: "$10.99", url: amz("B0964G1N18"),
+    id: "gaiam-core-sliding-discs", name: "Gaiam Core Sliding Discs, Set of 2", brand: "Gaiam", price: "$9.88", url: amz("B0964G1N18"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["Dual sided for carpet and hard floors", "Set of two"],
     body: "Sliding discs for lunges and plank work off the machine: warm-ups, overflow stations and floor classes.",
@@ -212,8 +212,8 @@ export const STUDIO_ITEMS = {
     pros: ["Adjustable", "Low price"], cons: ["Take a moment to put on"],
   },
   goveeLed: {
-    id: "govee-rgbic-led-strip", name: "Govee RGBIC LED Strip Lights, 16.4 ft", brand: "Govee", price: "$13.49", url: amz("B0991Q94KP"),
-    availability: "in-stock", wasPrice: "$14.99", wasLabel: "List", pctOff: 10, soldBy: "Govee US",
+    id: "govee-rgbic-led-strip", name: "Govee RGBIC LED Strip Lights, 16.4 ft", brand: "Govee", price: "$14.99", url: amz("B0991Q94KP"),
+    availability: "in-stock", soldBy: "Govee US",
     specs: ["16.4 ft strip showing several colors at once", "Controlled from the Govee Home app"],
     body: "Low-cost colored lighting for the dim, music-led look many high-intensity studios use.",
     pros: ["Costs very little", "App control"], cons: ["Consumer grade: plan proper lighting for the long term"],
@@ -226,7 +226,7 @@ export const STUDIO_ITEMS = {
     pros: ["Under a dollar a pair", "Saves a class for a client without socks"], cons: ["One size", "Basic quality"],
   },
   proBodyYogaBall: {
-    id: "probody-yoga-ball-65", name: "ProBody Pilates Yoga Ball, 65 cm", brand: "ProBody Pilates", price: "$19.95", url: amz("B01DVHNRVM"),
+    id: "probody-yoga-ball-65", name: "ProBody Pilates Yoga Ball, 65 cm", brand: "ProBody Pilates", price: "$18.95", url: amz("B01DVHNRVM"),
     availability: "in-stock", soldBy: "ProBody Pilates",
     specs: ["65 cm anti-burst PVC stability ball", "Static load tested to 660 lb; for users up to 270 lb, per the listing", "Pump, two plugs and an exercise guide included", "Also sold in 55 cm and 75 cm"],
     body: "A full-size stability ball for core, balance and prenatal work. The 65 cm suits most adults; smaller and taller clients need the 55 cm and 75 cm.",

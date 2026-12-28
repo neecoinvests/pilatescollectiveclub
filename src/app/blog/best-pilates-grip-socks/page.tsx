@@ -77,7 +77,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Gaiam Grippy Studio Yoga Socks",
-    price: "$8.96",
+    price: "$9.19",
     verdict: "Established brand, open-toe, non-slip: our budget pick",
     description:
       "Sold by Amazon.com, the Gaiam Grippy Studio Yoga Socks come from an established brand with a long track record in yoga and Pilates accessories. They're an open-toe style with a non-slip sole, which makes them a solid all-rounder for studio reformer classes or home mat work. At $8.96, they sit at a reasonable price for a single pair from a recognizable name.",
@@ -87,7 +87,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Muezna Pilates Grip Socks (6-pair)",
-    price: "$7.19",
+    price: "$7.99",
     verdict: "Six pairs for under $8: the multi-pack value pick",
     description:
       "The value pick: six pairs for $7.19, sold by UISIC. A multi-pack like this means you always have a fresh, dry pair on hand between studio sessions without needing to do laundry mid-week.",
@@ -97,10 +97,10 @@ const PRODUCTS = [
   {
     rank: "07",
     name: "Gaiam Grippy Crew Socks",
-    price: "$8.49",
+    price: "$9.99",
     verdict: "Best budget crew sock",
     description:
-      "A closed-toe crew sock from Gaiam with silicone grips on the sole, at $8.49 a pair. The listing gives the fabric as 47% polyester and 43% cotton, and the fit as one size for US women's 5 to 10 and men's 4 to 9. A crew cut covers the ankle, which some people prefer against reformer straps and a cold studio floor. Sold by Ecom Fitness LLC.",
+      "A closed-toe crew sock from Gaiam with silicone grips on the sole, at $9.99 a pair. The listing gives the fabric as 47% polyester and 43% cotton, and the fit as one size for US women's 5 to 10 and men's 4 to 9. A crew cut covers the ankle, which some people prefer against reformer straps and a cold studio floor. Sold by Ecom Fitness LLC.",
     affiliateUrl: "https://www.amazon.com/dp/B0F9LP2M5V?tag=pilatescollective-20",
     tag: "Best Budget Crew",
   },
@@ -117,10 +117,10 @@ const PRODUCTS = [
   {
     rank: "09",
     name: "Puedizux Dual Grip Pilates Socks",
-    price: "$12.99",
+    price: "$12.98",
     verdict: "Grip inside and outside the sock",
     description:
-      "Most grip socks only grip the floor. Per the listing, these add targeted grip zones inside the sock at key pressure points on top of the silicone traction outside, to reduce movement between foot and sock, and each pair has a dedicated left and right sock. The listing offers scrunch and crew styles. $12.99 a pair, sold by Puedizux.",
+      "Most grip socks only grip the floor. Per the listing, these add targeted grip zones inside the sock at key pressure points on top of the silicone traction outside, to reduce movement between foot and sock, and each pair has a dedicated left and right sock. The listing offers scrunch and crew styles. $12.98 a pair, sold by Puedizux.",
     affiliateUrl: "https://www.amazon.com/dp/B0HJW1LX42?tag=pilatescollective-20",
     tag: "Inside-and-Out Grip",
   },
@@ -239,7 +239,7 @@ export default function BestGripSocksPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Grip Socks<br /><span style={{ color: "#a98a5f" }}>(2027): 10 Verified Picks</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Full-toe 2-pack from the original studio grip-sock brand" url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

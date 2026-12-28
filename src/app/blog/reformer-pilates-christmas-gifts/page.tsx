@@ -94,10 +94,7 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best bag",
           "note": "A tote with space for shoes and a change of clothes.",
-          "price": "$26.38",
-          "wasPrice": "$28.49",
-          "wasLabel": "Was",
-          "pctOff": 7
+          "price": "$37.99"
         },
         {
           "asin": "B0BJ2G3JNW",
@@ -164,10 +161,10 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody TheraGun Relief Massage Gun",
           "badge": "Best massage gun",
           "note": "Therabody's three-speed massage gun.",
-          "price": "$99.99",
+          "price": "$129.99",
           "wasPrice": "$159.99",
           "wasLabel": "List",
-          "pctOff": 38
+          "pctOff": 19
         },
         {
           "asin": "B08HW7GXSQ",

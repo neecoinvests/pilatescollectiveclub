@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Yes4All Weighted Toning Ball (Diamond Knurl)",
-    price: "$10.34",
+    price: "$11.49",
     verdict: "Best wide-range line for instability training",
     description:
       "Sold by Amazon.com, this line comes in several weights (the link opens the 2lb ball), more options than the ProsourceFit set covers in one product family. It's a PVC shell with an iron-sand fill, which shifts slightly as you move it: a real plus for instability and balance drills where a rigid dumbbell feels too static, on top of the standard Pilates toning uses.",
@@ -152,7 +152,7 @@ export default function BestPilatesHandWeightsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Hand Weights<br /><span style={{ color: "#a98a5f" }}>(2027): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -72,7 +72,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "COSHNIBI Reformer Protective Cover",
-    price: "$40.90",
+    price: "$38.99",
     verdict: "A real, verified way to protect carriage padding between sessions",
     description: "We could not find a genuine \"universal carriage pad cover\" from any of the brands or aftermarket names commonly searched for. This full protective cover is a real, currently-sold Amazon accessory that does a related but different job from the pads and shoulder-block covers above: it covers the reformer's existing upholstery when not in use, protecting it from dust and general wear rather than adding cushioning or a softer surface during a session. Confirm sizing against your specific reformer's dimensions before ordering, since it is not marketed as model-specific.",
     affiliateUrl: "https://www.amazon.com/dp/B0G2LHY784?tag=pilatescollective-20",
@@ -193,7 +193,7 @@ export default function BestPilatesReformerPadsPage() {
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
               Best Pilates Reformer Pads (2027): Grip Pads &amp; Shoulder Block Covers
             </h1>
-            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 14, 2026 · 7 min read</p>
+            <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 28, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <hr style={{ borderColor: "#e8e0db" }} className="mb-8" />
             <p className="text-lg leading-relaxed" style={{ color: "#5c4a3d" }}>

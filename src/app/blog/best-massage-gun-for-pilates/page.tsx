@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Therabody TheraGun Relief",
-    price: "$99.99",
+    price: "$129.99",
     verdict: "Best trusted-brand pick for daily comfort",
     description:
       "The TheraGun Relief is Therabody's own entry point into percussion therapy, and buying it gets you the brand's build quality and motor engineering without the cost of their pro-tier devices. It runs a simple three-speed configuration built around daily comfort rather than deep clinical work, which suits practitioners who want reliable, consistent recovery after most Pilates sessions rather than occasional maximum-intensity treatment. If you already trust Therabody's ecosystem, or simply want a name-brand device you know will hold up, the Relief is the honest, right-sized way in.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "RENPHO Active Thermacool 2",
-    price: "$85.48",
+    price: "$89.98",
     verdict: "Best for heat and cold contrast therapy",
     description:
       "The RENPHO Active Thermacool 2 is the one device on this list built around thermal contrast rather than percussion alone: it offers both heat and cold control from a single handheld unit. That is a genuine convenience for Pilates recovery: heat before a session to loosen hip flexors and the thoracic spine, cold after an intense reformer block to help manage localized soreness, all without buying a separate compression or ice tool. Sitting in the middle of this list on price, it is the pick for practitioners who specifically want thermal variety in their recovery routine rather than raw percussion power.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Elefor Massage Gun",
-    price: "$26.96",
+    price: "$24.29",
     verdict: "Best budget pick for occasional use",
     description:
       "The Elefor is the cheapest device on this list and still ships with eight massage heads and 20 speed settings, which is a wide enough range to move from a gentle warm-up setting to firmer post-session work. It will not match the motor refinement or amplitude depth of the pricier options here, but for a practitioner who wants to try percussion therapy for the first time, or who only needs it occasionally after a hard reformer week, it removes the price barrier almost entirely.",
@@ -85,7 +85,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "arboleaf Mini ThermaCool Massage Gun",
-    price: "$63.98",
+    price: "$79.99",
     verdict: "A 0.9 lb mini with a hot and cold head",
     description:
       "A travel-size gun with a dedicated heating and cooling head. The listing gives the weight as 0.9 lb, the amplitude as 8 mm, five speeds from 1,700 to 3,200 RPM, up to 8 hours per charge and noise under 45 dB, with a 15-minute auto-off. Five heads are included, one of them the ThermaCool head. $63.98, sold by Arboleaf.",
@@ -161,7 +161,7 @@ export default function BestMassageGunForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Massage Gun<br /><span style={{ color: "#a98a5f" }}>for Pilates Recovery (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

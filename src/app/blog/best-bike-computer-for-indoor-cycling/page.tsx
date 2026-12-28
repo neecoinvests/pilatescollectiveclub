@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "CooSpo CS600 GPS Bike Computer",
-    price: "$100.00",
+    price: "$97.49",
     verdict: "Best overall cycling computer for indoor use",
     description:
       "The CooSpo CS600 pairs a full color touchscreen with both Bluetooth and ANT+ connectivity, so it reads sensors and apps most other computers can, and it adds bike radar support for anyone who also rides outdoors and wants rear-approach alerts built into the same device. The touchscreen makes navigating live data during a session more direct than button-only units, and the dual-protocol connectivity means it isn't locked into a single sensor ecosystem. The best all-round choice for riders who want one capable head unit rather than a phone mount or a stripped-down display.",
@@ -65,7 +65,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "iGPSPORT BSC200S",
-    price: "$66.49",
+    price: "$62.99",
     verdict: "Best for long sessions and route navigation",
     description:
       "The BSC200S sits between the ultra-budget and premium options here, with route navigation and long battery life as its standout features. For riders doing longer structured indoor sessions where battery life across back-to-back rides matters, or who want basic navigation without paying for the BSC500's larger touchscreen, this is the mid-tier pick from the same established brand.",
@@ -151,7 +151,7 @@ export default function BestBikeComputerPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Bike Computer<br /><span style={{ color: "#a98a5f" }}>for Indoor Cycling (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

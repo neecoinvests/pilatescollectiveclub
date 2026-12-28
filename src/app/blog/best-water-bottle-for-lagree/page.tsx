@@ -4,8 +4,8 @@ import EquipmentGuide, { type EquipmentGuideProps, type GuideItem } from "@/comp
 const SLUG = "best-water-bottle-for-lagree";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-water-towel-bench.png";
-const CHECKED = "December 14, 2026";
-const CHECKED_ISO = "2026-12-14";
+const CHECKED = "December 28, 2026";
+const CHECKED_ISO = "2026-12-28";
 const TITLE = "Best Water Bottle for Lagree (2027): 5 Bottles Ranked";
 const DESCRIPTION = "The best water bottles for sweaty Lagree classes: LARQ, YETI, Owala and Stanley, compared on one-handed drinking and cold, plus LMNT electrolytes.";
 
@@ -31,7 +31,7 @@ const ITEMS: Record<string, Omit<GuideItem, "badge">> = {
     body: "Tough, leakproof and dishwasher safe. The Chug Cap opens with a half twist for big gulps between sets.",
   },
   owala: {
-    id: "owala-freesip-32", name: "Owala FreeSip 32 oz Insulated Bottle", brand: "Owala", price: "$34.99", url: amz("B0BZYBSRNF"),
+    id: "owala-freesip-32", name: "Owala FreeSip 32 oz Insulated Bottle", brand: "Owala", price: "$39.99", url: amz("B0BZYBSRNF"),
     availability: "in-stock", soldBy: "Amazon.com",
     specs: ["32 oz", "FreeSip spout: sip through the straw or swig", "Push-button lid with lock", "Cold up to 24 hours", "Not compatible with standard car cup holders, per the listing"],
     body: "The best one-handed bottle for class: press the button, sip, and get back on the machine. 32 oz is enough for a sweaty class and the walk home.",

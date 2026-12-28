@@ -76,7 +76,7 @@ const TIERS: Tier[] = [
         badge: "Stocking Stuffer",
         shortName: "Bath soak",
         name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)",
-        price: "$6.16",
+        price: "$5.87",
         url: amz("B0092MG5JW"),
         description:
           "An Epsom salt (magnesium sulfate) soak scented with eucalyptus and spearmint essential oils, marketed for easing aches and relaxing. The science on soaking magnesium through skin is thin, but a 20-minute warm bath after the Lagree shakes is its own reward. Sold by Amazon.com. Pair it with any gift below.",
@@ -96,7 +96,7 @@ const TIERS: Tier[] = [
         badge: "For Home Workouts",
         shortName: "Core sliders",
         name: "Gaiam Core Sliding Discs (Set of 2)",
-        price: "$10.99",
+        price: "$9.88",
         url: amz("B0964G1N18"),
         description:
           "Sliders are the closest a floor gets to a moving carriage, which is why they are the backbone of Lagree-inspired home workouts. Dual-sided for carpet and hard floors, light enough to pack. Sold by Amazon.com.",
@@ -134,7 +134,7 @@ const TIERS: Tier[] = [
         badge: "Everyone Needs One",
         shortName: "Water bottle",
         name: "Owala FreeSip Insulated Water Bottle 32 oz",
-        price: "$34.99",
+        price: "$39.99",
         url: amz("B0BZYBSRNF"),
         description:
           "A 32 oz double-wall insulated bottle that keeps drinks cold for up to 24 hours. The FreeSip spout lets you sip through the built-in straw or tilt and swig, and the push-button lid locks closed for the gym bag. Sold by Amazon.com, in many colors.",
@@ -232,7 +232,7 @@ const TIERS: Tier[] = [
         badge: "The Gift Upgrade",
         shortName: "Premium massage gun",
         name: "TheraGun Mini (3rd Gen) Massage Gun",
-        price: "$149.99",
+        price: "$179.99",
         url: amz("B0DV7JN7ZD"),
         description:
           "The name most people recognize. It has three attachments, one-button control with three speeds, and Bluetooth for guided routines in the Therabody app. Compact enough for travel, and it comes in several colors. Sold by TheraGun.",
@@ -401,8 +401,8 @@ const QUICK_PICKS = [
   { name: "TAVI Stacy Slouch Grip Socks 2-Pack", price: "$40.00", url: "https://www.amazon.com/dp/B0GFPGMWWS?tag=pilatescollective-20", note: "Premium slouch grip socks, 2-pack" },
   { name: "Bala Bangles Wrist & Ankle Weights (1 lb, pair)", price: "$55.00", url: "https://www.amazon.com/dp/B0BQCJRL6Q?tag=pilatescollective-20", note: "1 lb wrist and ankle weights for home work" },
   { name: "Manduka Yogitoes Hot Yoga Mat Towel 71\"", price: "$72.00", url: "https://www.amazon.com/dp/B0D5ZR3R1M?tag=pilatescollective-20", note: "Non-slip mat towel for sweaty classes" },
-  { name: "Owala FreeSip Insulated Water Bottle 32 oz", price: "$34.99", url: "https://www.amazon.com/dp/B0BZYBSRNF?tag=pilatescollective-20", note: "Insulated 32 oz bottle for class" },
-  { name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)", price: "$6.16", url: "https://www.amazon.com/dp/B0092MG5JW?tag=pilatescollective-20", note: "A post-class Epsom soak" },
+  { name: "Owala FreeSip Insulated Water Bottle 32 oz", price: "$39.99", url: "https://www.amazon.com/dp/B0BZYBSRNF?tag=pilatescollective-20", note: "Insulated 32 oz bottle for class" },
+  { name: "Dr Teal's Relax & Relief Epsom Salt Soak (3 lb)", price: "$5.87", url: "https://www.amazon.com/dp/B0092MG5JW?tag=pilatescollective-20", note: "A post-class Epsom soak" },
 ];
 
 export default function BestLagreeGiftsPage() {
@@ -421,7 +421,7 @@ export default function BestLagreeGiftsPage() {
             <h1 className="mb-6 r-d r-h1">
               The Best Lagree Gifts<br /><span style={{ color: "#a98a5f" }}>(2026): 18 Ideas for Every Budget</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

@@ -84,13 +84,13 @@ const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescoll
 
 // ─── Individual verified products (prices verified 2026-09-27) ──────────────
 const P = {
-  sportsnewTote: { name: "Sportsnew Yoga Mat Tote with Wet Pocket", price: "$15.69", url: amz("B0FNWBLZPV") },
-  bagsmartDuffle: { name: "BAGSMART Duffle Bag (Gym / Weekender)", price: "$29.99", url: amz("B0CSYNW3X3") },
+  sportsnewTote: { name: "Sportsnew Yoga Mat Tote with Wet Pocket", price: "$29.99", url: amz("B0FNWBLZPV") },
+  bagsmartDuffle: { name: "BAGSMART Duffle Bag (Gym / Weekender)", price: "$24.21", url: amz("B0CSYNW3X3") },
   lululemonBelt: { name: "Lululemon Everywhere Belt Bag", price: "~$38", url: "https://shop.lululemon.com/", directSite: "lululemon.com" },
   owala: { name: "Owala FreeSip Stainless Steel Water Bottle, 24 oz", price: "$29.99", url: amz("B0BZYCJK89") },
   stanley: { name: "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz (Cream)", price: "$22.50", url: amz("B0CP9Y3152") },
   toesox: { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: amz("B07QHNDHW3") },
-  muezna: { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.19", url: amz("B0DQ53GSP5") },
+  muezna: { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: amz("B0DQ53GSP5") },
   tavi: { name: "TAVI Stacy Slouch Pilates Socks, 2-Pack", price: "$40.00", url: amz("B0GFPGMWWS") },
   tucketts: { name: "Tucketts Toeless Grip Socks (Allegro)", price: "$14.99", url: amz("B072F6QR84") },
   taviGloves: { name: "TAVI Half Finger Gym Gloves (Full-Coverage Grips)", price: "$31.99", url: amz("B09GPVMF86") },
@@ -98,13 +98,13 @@ const P = {
   varleyLeggings: { name: "Varley Freesoft Piped Full Leggings (Marina)", price: "$49.00", url: amz("B0FXN378H8") },
   crzLeggings: { name: "CRZ YOGA Butterluxe Leggings 25\"", price: "$32.00", url: amz("B09P1G2952") },
   alo: { name: "Alo Yoga Airbrush Legging", price: "~$128", url: "https://www.aloyoga.com/", directSite: "aloyoga.com" },
-  varleyBra: { name: "Varley Freesoft Harley Bralette (Marina)", price: "$66.00", url: amz("B0FXN42JWR") },
+  varleyBra: { name: "Varley Freesoft Harley Bralette (Marina)", price: "$27.72", url: amz("B0FXN42JWR") },
   crzBra: { name: "CRZ YOGA Butterluxe U Back Sports Bra", price: "$28.00", url: amz("B09ZP9VXLJ") },
   kitsch: { name: "Kitsch 5\" Large Claw Clips (Black & Tort)", price: "$11.99", url: amz("B09GYPV213") },
   shandali: { name: "Shandali Stickyfiber Yoga Towel (Mat-Size)", price: "$19.99", url: amz("B011IU43WG") },
   grid: { name: "TriggerPoint GRID 2.0 Foam Roller", price: "$74.99", url: amz("B006GUCAFG") },
   waveRoller: { name: "Therabody WaveRoller (Vibrating)", price: "$179.99", url: amz("B08HW7GXSQ") },
-  theragun: { name: "Therabody TheraGun Relief Massage Gun", price: "$99.99", url: amz("B0CNS894RH") },
+  theragun: { name: "Therabody TheraGun Relief Massage Gun", price: "$129.99", url: amz("B0CNS894RH") },
   windfoot: { name: "WINDFOOT Foldable Pilates Reformer", price: "$289.99", url: amz("B0D31767J1") },
   aero: { name: "AeroPilates Reformer by Stamina", price: "$539.99", url: amz("B07G5J3SKS") },
   spx: { name: "Merrithew At Home SPX Reformer Package", price: "$3,349.00", url: amz("B004FGT0TM") },
@@ -454,9 +454,9 @@ const QUICK_PICKS = [
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks from the original studio brand" },
   { name: "TAVI Half Finger Gym Gloves (Full-Coverage Grips)", price: "$31.99", url: "https://www.amazon.com/dp/B09GPVMF86?tag=pilatescollective-20", note: "Half-finger grip gloves" },
   { name: "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz (Cream)", price: "$22.50", url: "https://www.amazon.com/dp/B0CP9Y3152?tag=pilatescollective-20", note: "40 oz tumbler that fits most cup holders" },
-  { name: "Sportsnew Yoga Mat Tote with Wet Pocket", price: "$15.69", url: "https://www.amazon.com/dp/B0FNWBLZPV?tag=pilatescollective-20", note: "Tote with a wet pocket that carries a mat" },
+  { name: "Sportsnew Yoga Mat Tote with Wet Pocket", price: "$29.99", url: "https://www.amazon.com/dp/B0FNWBLZPV?tag=pilatescollective-20", note: "Tote with a wet pocket that carries a mat" },
   { name: "TAVI Stacy Slouch Pilates Socks, 2-Pack", price: "$40.00", url: "https://www.amazon.com/dp/B0GFPGMWWS?tag=pilatescollective-20", note: "Premium slouch grip socks" },
-  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.19", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
+  { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
 ];
 
 export default function ReformerPilatesEssentialsPage() {
@@ -478,7 +478,7 @@ export default function ReformerPilatesEssentialsPage() {
             <h1 className="mb-6 r-d r-h1">
               Reformer Pilates Essentials<br /><span style={{ color: "#a98a5f" }}>(2027): What to Bring &amp; Wear</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 12 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

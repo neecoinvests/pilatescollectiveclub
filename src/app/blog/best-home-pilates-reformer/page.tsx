@@ -99,7 +99,7 @@ const PRODUCTS = [
     rank: "06",
     name: "LeisureKing Foldable Pilates Reformer",
     tier: "Mid-Range",
-    price: "$849.99",
+    price: "$999.99",
     verdict: "Mid-range foldable with full accessories",
     description:
       "A foldable reformer that the listing says arrives 80% pre-assembled and goes together in 4 steps. It has 5 springs (3 red, 1 green, 1 yellow), adjustable foot bars and headrest, and comes with a sitting box, a jump board and a foot strap. It ships in two boxes of 120 lb and 79 lb. Stock was low when we checked, so confirm availability on the listing. Sold by LeisureKing.",
@@ -224,7 +224,7 @@ export default function BestHomeReformerPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Home Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>(2027): Honestly Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

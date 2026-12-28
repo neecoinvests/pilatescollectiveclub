@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "adidas Essentials Linear Duffel (XS)",
-    price: "$40.00",
+    price: "$41.00",
     verdict: "Best budget bag for men",
     description:
       "adidas's Essentials Linear Duffel is the entry-level option for men who need a studio bag without a significant outlay. This is the XS size, about 37 × 20 × 15 cm per the listing, which holds a standard Pilates kit (grip socks, a towel, a change of clothes and a water bottle) and little else, so it suits people who travel light to class. The exterior is 100% recycled polyester. Where it falls short of the premium options is organization: there is no separate shoe compartment, so footwear shares space with clean clothes unless you add a shoe bag. If you also carry studio shoes, size up or pick one of the larger bags above.",
@@ -161,7 +161,7 @@ export default function BestPilatesBagMenPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Bags<br /><span style={{ color: "#a98a5f" }}>for Men (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

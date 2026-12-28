@@ -45,17 +45,17 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "PAETA 86\" Foldable Reformer, Piano Wire Springs",
-    price: "$419.99",
+    price: "$429.99",
     verdict: "Best genuine spring resistance for the price",
     description:
-      "Uses actual piano-wire springs rather than elastic cord, a 500lb capacity across six legs, removable stands for quick height adjustment, and an 86in extended deck (versus roughly 75in on most foldables), which fits practitioners up to about 5'9\" more comfortably. A real, live Amazon listing at $419.99 from a generic brand with no established track record: the mechanism is genuine springs, but we can't vouch for how it holds up over years of use the way we could an established brand.",
+      "Uses actual piano-wire springs rather than elastic cord, a 500lb capacity across six legs, removable stands for quick height adjustment, and an 86in extended deck (versus roughly 75in on most foldables), which fits practitioners up to about 5'9\" more comfortably. A real, live Amazon listing at $429.99 from a generic brand with no established track record: the mechanism is genuine springs, but we can't vouch for how it holds up over years of use the way we could an established brand.",
     affiliateUrl: "https://www.amazon.com/dp/B0DFXQX3XV?tag=pilatescollective-20",
     tag: "Genuine Springs",
   },
   {
     rank: "03",
     name: "PAETA 86\" Foldable Reformer, Dual Resistance",
-    price: "$339.98",
+    price: "$359.99",
     verdict: "Best value genuine spring reformer",
     description:
       "Combines springs and cords in a reinforced carbon steel frame rated to 400lb, with adjustable shoulder rests and a stated 10,000+ use durability test. A genuine carriage-and-rail spring reformer, real and live on Amazon at $339.98, from a generic brand rather than an established maker.",
@@ -171,7 +171,7 @@ export default function BestPilatesReformerUnder2000Page() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>Under $2,000 (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

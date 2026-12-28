@@ -80,10 +80,10 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "Sportsnew Yoga Mat Tote with Wet Pocket",
-    price: "$15.69",
+    price: "$29.99",
     verdict: "Best tote",
     description:
-      "A tote is the right shape for people who would rather carry a shoulder bag than a duffle. Per the listing, this one is made from waterproof fabric, has a separate waterproof wet pocket for a damp towel or used grip socks, a stretch mesh pocket that takes a 40oz bottle, and a zippered pocket for small items, and it weighs 530g. It does not have a shoe compartment, so pick the BAGSMART or the Fitgriff if you need to keep trainers apart. It is also a yoga-mat bag, with a hook-and-loop holder that secures a rolled mat: you will not need one for Lagree itself, since you work on the machine, but it is handy if you take mat Pilates or yoga on other days. At $15.69 it is the cheapest bag here.",
+      "A tote is the right shape for people who would rather carry a shoulder bag than a duffle. Per the listing, this one is made from waterproof fabric, has a separate waterproof wet pocket for a damp towel or used grip socks, a stretch mesh pocket that takes a 40oz bottle, and a zippered pocket for small items, and it weighs 530g. It does not have a shoe compartment, so pick the BAGSMART or the Fitgriff if you need to keep trainers apart. It is also a yoga-mat bag, with a hook-and-loop holder that secures a rolled mat: you will not need one for Lagree itself, since you work on the machine, but it is handy if you take mat Pilates or yoga on other days. At $29.99 it is one of the cheaper bags here.",
     affiliateUrl: "https://www.amazon.com/dp/B0FNWBLZPV?tag=pilatescollective-20",
     brandDirect: false,
     tag: "Best Tote",
@@ -173,7 +173,7 @@ export default function BestLagreeBagPage() {
             <h1 className="mb-6 r-d r-h1">
               The Best Lagree Bag<br /><span style={{ color: "#a98a5f" }}>for Class (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

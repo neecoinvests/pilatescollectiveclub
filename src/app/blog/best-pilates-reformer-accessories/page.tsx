@@ -87,10 +87,10 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "HPYGN Exercise Handles (Pair)",
-    price: "$9.98",
+    price: "$9.99",
     verdict: "A cheap replacement for worn handles",
     description:
-      "Handles are the part of a reformer your hands wear out first. HPYGN's replacements are braided nylon straps with a wide rubber grip, which the brand rates to hold 260 kg, and the listing names Pilates reformers alongside cable machines among the equipment they fit. They are not a branded part for any one reformer, so check that your rope clips will take them before ordering. $9.98 is the list price; on November 24, 2026 they were $9.47 on an Amazon Black Friday Deal. Sold by HPYGN Store.",
+      "Handles are the part of a reformer your hands wear out first. HPYGN's replacements are braided nylon straps with a wide rubber grip, which the brand rates to hold 260 kg, and the listing names Pilates reformers alongside cable machines among the equipment they fit. They are not a branded part for any one reformer, so check that your rope clips will take them before ordering. $9.99 is the list price; on November 24, 2026 they were $9.47 on an Amazon Black Friday Deal. Sold by HPYGN Store.",
     affiliateUrl: "https://www.amazon.com/dp/B09VGPRVCJ?tag=pilatescollective-20",
     tag: "Replacement Part",
   },
@@ -182,7 +182,7 @@ export default function BestReformerAccessoriesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>Accessories (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

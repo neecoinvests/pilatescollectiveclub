@@ -82,7 +82,7 @@ const MODELS = [
       "To be clear upfront: this is not an Elina Pilates product. But Elina is known specifically for wood-framed reformers, and DELAVIN's Solid Wood Pilates Reformer is a genuinely comparable, currently-sold Amazon listing in that same material category: a one-piece solid wood frame rather than aluminum. It has a 7-level adjustable footbar and a 5-position pulley system. If you want the wood-reformer look and feel Elina is known for, but need a real, verifiable Amazon purchase rather than a dealer-quoted price, this is a legitimate alternative to consider, not a substitute for Elina's own engineering or finish.",
     tag: "Wood-Frame Alternative",
     affiliateUrl: "https://www.amazon.com/dp/B0D2ZT4Z5H?tag=pilatescollective-20",
-    price: "$1,149.99",
+    price: "$1,099.99",
   },
   {
     rank: "07",
@@ -158,7 +158,7 @@ const jsonLd = {
 };
 
 const QUICK_PICKS = [
-  { name: "DELAVIN Solid Wood Pilates Reformer", price: "$1,149.99", url: "https://www.amazon.com/dp/B0D2ZT4Z5H?tag=pilatescollective-20", note: "Solid wood reformer on Amazon" },
+  { name: "DELAVIN Solid Wood Pilates Reformer", price: "$1,099.99", url: "https://www.amazon.com/dp/B0D2ZT4Z5H?tag=pilatescollective-20", note: "Solid wood reformer on Amazon" },
   { name: "VEVOR Wooden Reformer with Sitting Box", price: "$1,309.90", url: "https://www.amazon.com/dp/B0F43LNJNM?tag=pilatescollective-20", note: "Wooden reformer with sitting box" },
   { name: "PAETA Wooden Foldable Reformer with Sitting Box", price: "$749.99", url: "https://www.amazon.com/dp/B0D7M7JNFV?tag=pilatescollective-20", note: "Foldable wooden reformer with sitting box" },
 ];
@@ -179,7 +179,7 @@ export default function ElinaPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Elina Pilates<br /><span style={{ color: "#a98a5f" }}>(2027): Equipment Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 12 min read</p>
             <TopPick label="Top Amazon alternative" name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

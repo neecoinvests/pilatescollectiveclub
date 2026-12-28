@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Leonisa Postpartum Belly Band",
-    price: "$50.00",
+    price: "$35.00",
     verdict: "Best abdominal support for early recovery",
     description:
       "A firm but comfortable postpartum belly band provides external support for the linea alba during early diastasis recti recovery, reducing strain on the separation during standing, walking, and gentle exercises. The Leonisa band uses a wide panel design that distributes compression evenly across the abdominal wall without digging into the hips or rolling down during movement. It is worn under clothing during the day and removed for Pilates sessions where intentional core activation is the goal. Evidence supports abdominal binders as a short-term adjunct to reduce discomfort and improve function in the early postpartum period, not as a substitute for progressive rehabilitation.",
@@ -139,7 +139,7 @@ export default function PilatesForDiastasisRectiPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for<br /><span style={{ color: "#a98a5f" }}>Diastasis Recti</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

@@ -35,10 +35,10 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "PAETA Foldable Pilates Reformer",
-    price: "$339.98",
+    price: "$359.99",
     verdict: "Not BASI: a real, budget-tier Amazon alternative for buyers who don't need the BASI name",
     description:
-      "To be clear: this is not a BASI Systems product, and it's a fundamentally different tier of machine, a budget foldable reformer, not a professional-grade apparatus built to BASI's curriculum specifications. We include it because BASI Systems has no verified Amazon listing at any price, and some readers specifically want a real, currently-sold, purchase-today option rather than a dealer-quoted machine. The PAETA is a genuine, live Amazon listing at $339.98 with a foldable frame for home storage. If you need BASI's actual engineering and reputation for professional or curriculum use, buy from BASI Systems or a dealer; if you just want a working reformer today at a fraction of the cost, this is a real, honestly-disclosed alternative.",
+      "To be clear: this is not a BASI Systems product, and it's a fundamentally different tier of machine, a budget foldable reformer, not a professional-grade apparatus built to BASI's curriculum specifications. We include it because BASI Systems has no verified Amazon listing at any price, and some readers specifically want a real, currently-sold, purchase-today option rather than a dealer-quoted machine. The PAETA is a genuine, live Amazon listing at $359.99 with a foldable frame for home storage. If you need BASI's actual engineering and reputation for professional or curriculum use, buy from BASI Systems or a dealer; if you just want a working reformer today at a fraction of the cost, this is a real, honestly-disclosed alternative.",
     affiliateUrl: "https://www.amazon.com/dp/B0FM7WLJ89?tag=pilatescollective-20",
     tag: "Budget Amazon Alternative",
   },
@@ -157,7 +157,7 @@ export default function BasiSystemsPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               BASI Systems<br /><span style={{ color: "#a98a5f" }}>(2027): Equipment Reviewed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

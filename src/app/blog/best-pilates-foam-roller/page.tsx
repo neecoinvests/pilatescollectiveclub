@@ -66,7 +66,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Black Mountain Products High Density Extra Firm Foam Roller (36\")",
-    price: "$29.72",
+    price: "$29.76",
     verdict: "Best for firmer pressure",
     description:
       "Also a full 36-inch length, sold directly by Amazon.com, but marketed as extra firm, for practitioners who find standard-density rollers too soft to feel meaningful pressure during myofascial release on the hip flexors, ITB, or calves. Its length also supports the full-spine opening sequence. As with any extra-firm roller, ease into it and check with your instructor if you have any bone-density concerns.",
@@ -126,7 +126,7 @@ const PRODUCTS = [
   {
     rank: "10",
     name: "THERABAND Roller Massager+ (19\")",
-    price: "$17.95",
+    price: "$17.20",
     verdict: "A handheld stick for legs and calves",
     description:
       "Not a floor roller: a handheld massage stick you roll over the muscle yourself. Per the listing, the handles retract from 19 to 12 inches for a gym bag, it needs no batteries, and it is meant for legs, back, arms, calves and neck. A cheap add-on for quads and calves after footwork-heavy sessions. $17.95, sold by Deep Roots Grow Tall.",
@@ -278,7 +278,7 @@ export default function BestFoamRollerPage() {
               title="Rolling covers the big muscles. This covers the rest."
               body="A roller is built for broad areas: back, quads, glutes. The spots that stay tight after reformer class (hip flexors, forearms, calves, the base of the neck) are where a percussion massager earns its place. It is the most common next purchase for people who roll regularly."
               picks={[
-                { name: "Therabody TheraGun Relief Massage Gun", price: "$99.99", url: "https://www.amazon.com/dp/B0CNS894RH?tag=pilatescollective-20", note: "Sold by Therabody. The brand's everyday 3-speed model, made for daily comfort rather than clinical intensity." },
+                { name: "Therabody TheraGun Relief Massage Gun", price: "$129.99", url: "https://www.amazon.com/dp/B0CNS894RH?tag=pilatescollective-20", note: "Sold by Therabody. The brand's everyday 3-speed model, made for daily comfort rather than clinical intensity." },
               ]}
               guideHref="/blog/best-massage-gun-for-pilates"
               guideLabel="Compare all 5 massage guns for Pilates recovery"

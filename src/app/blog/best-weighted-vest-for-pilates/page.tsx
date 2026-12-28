@@ -35,7 +35,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "ZELUS Weighted Vest",
-    price: "$27.98",
+    price: "$27.96",
     verdict: "Best overall starting point",
     description:
       "ZELUS sells this vest across a run of weight options from 6lb up to 30lb, so you pick the load that matches where you actually are rather than being locked into whatever a single fixed-weight vest ships with. For most people starting load-bearing walks alongside Pilates, that means choosing something in the 6 to 12lb range and knowing there is room to size up to a heavier version later rather than replacing the whole vest. It has a reflective stripe, which is a small but genuinely useful detail if your walks happen at dawn, dusk, or through a winter that gets dark by five. At under $30 it is priced to actually try the category rather than commit to it, which is the right way to find out whether you will wear a vest consistently before spending more.",
@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "RUNmax Weighted Vest (40 lb, Adjustable)",
-    price: "$57.62",
+    price: "$63.42",
     verdict: "Best expandable system for growing into heavier loads",
     description:
       "RUNmax sells this vest loaded to 40lb, with removable weights and a harness the listing rates for up to 140lb. That is a different proposition from a fixed vest: you buy the harness once and change the load over months or years. For Pilates-adjacent walking and standing work, take most of the weights out to begin with and add them back slowly. The listing describes a contoured fit with breathable mesh panels, adjustable straps for a 28 to 48 inch chest, and a 1000D nylon shell with individual weight pockets. The honest caveat is the same one that applies to any heavier vest: the capacity of the harness is not a target, and the useful range for most people stays far below it.",
@@ -152,7 +152,7 @@ export default function BestWeightedVestForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Weighted Vests<br /><span style={{ color: "#a98a5f" }}>for Pilates Practitioners</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

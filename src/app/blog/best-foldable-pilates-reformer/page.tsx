@@ -60,20 +60,20 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "PAETA 86\" Foldable Reformer, Dual Resistance",
-    price: "$339.98",
+    price: "$359.99",
     verdict: "Reinforced carbon steel frame, springs + cords, folds",
     description:
-      "PAETA's 86\" dual-resistance reformer, sold directly by PAETA US, is a real, live Amazon listing at $339.98. The listing specifies a reinforced carbon steel frame rated to support 400 lb, adjustable shoulder rests, a claim of testing for 10,000+ uses, an included storage box, and a design that folds for storage. Like the other budget entries here, PAETA is a generic brand without the instructor recognition or long track record of Balanced Body, Merrithew, or Align-Pilates: treat the 10,000-use and 400 lb figures as seller claims rather than independently verified specs, and check current owner reviews before ordering. The 86\" extended deck is notably longer than most foldable reformers in this price range, which matters if you're taller or prefer more carriage travel.",
+      "PAETA's 86\" dual-resistance reformer, sold directly by PAETA US, is a real, live Amazon listing at $359.99. The listing specifies a reinforced carbon steel frame rated to support 400 lb, adjustable shoulder rests, a claim of testing for 10,000+ uses, an included storage box, and a design that folds for storage. Like the other budget entries here, PAETA is a generic brand without the instructor recognition or long track record of Balanced Body, Merrithew, or Align-Pilates: treat the 10,000-use and 400 lb figures as seller claims rather than independently verified specs, and check current owner reviews before ordering. The 86\" extended deck is notably longer than most foldable reformers in this price range, which matters if you're taller or prefer more carriage travel.",
     affiliateUrl: "https://www.amazon.com/dp/B0FM7WLJ89?tag=pilatescollective-20",
     tag: "Longest Budget Deck",
   },
   {
     rank: "05",
     name: "PAETA 86\" Foldable Reformer, Piano Wire Springs",
-    price: "$419.99",
+    price: "$429.99",
     verdict: "Genuine piano-wire springs, not elastic cord, folds",
     description:
-      "This is PAETA's step-up model from the Dual Resistance version above, also sold directly by PAETA US and also a real, live Amazon listing, at $419.99. The listing describes genuine piano-wire springs rather than elastic cord or latex band resistance, closer in principle to the coil-spring systems used by established studio brands, with a 500 lb capacity distributed across six legs, removable stands for quick height adjustment, and the same 86\" extended deck (versus roughly 75\" on most foldable competitors), which the listing says comfortably fits practitioners up to about 5'9\". It folds for storage. As with the other PAETA and budget listings here, this is a generic brand: no established track record, no certification recognition among instructors, and unclear long-term spring durability or warranty support, but it's the closest thing in this guide's folding budget tier to a genuine spring-resistance feel.",
+      "This is PAETA's step-up model from the Dual Resistance version above, also sold directly by PAETA US and also a real, live Amazon listing, at $429.99. The listing describes genuine piano-wire springs rather than elastic cord or latex band resistance, closer in principle to the coil-spring systems used by established studio brands, with a 500 lb capacity distributed across six legs, removable stands for quick height adjustment, and the same 86\" extended deck (versus roughly 75\" on most foldable competitors), which the listing says comfortably fits practitioners up to about 5'9\". It folds for storage. As with the other PAETA and budget listings here, this is a generic brand: no established track record, no certification recognition among instructors, and unclear long-term spring durability or warranty support, but it's the closest thing in this guide's folding budget tier to a genuine spring-resistance feel.",
     affiliateUrl: "https://www.amazon.com/dp/B0DFXQX3XV?tag=pilatescollective-20",
     tag: "Best Genuine Springs",
   },
@@ -90,7 +90,7 @@ const PRODUCTS = [
   {
     rank: "07",
     name: "WNPANE 77\" Foldable Pilates Reformer",
-    price: "$289.99",
+    price: "$249.99",
     verdict: "Compact foldable under $300",
     description:
       "A 77-inch foldable reformer aimed at apartments and home gyms. The listing describes an adjustable resistance system, a smooth carriage and a folding frame for storage. It is a newer listing from a small brand, so read the current reviews and the return terms before you order. Sold by WNPANE-US.",
@@ -188,7 +188,7 @@ export default function BestFoldablePilatesReformerPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Foldable Pilates Reformer (2027):<br /><span style={{ color: "#a98a5f" }}>Which Folding Claims Actually Hold Up</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

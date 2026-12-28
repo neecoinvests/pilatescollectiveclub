@@ -55,7 +55,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "PhysFlex Calf Compression Sleeves",
-    price: "$9.99",
+    price: "$9.87",
     verdict: "Best budget calf sleeve",
     description:
       "PhysFlex is the lowest-priced option here and is built with shin splint and general lower-leg pain relief support in mind: a useful overlap for Pilates and Lagree practitioners managing calf or shin soreness from repeated footbar and carriage work. It's a low-commitment way to find out whether calf compression actually helps your recovery before spending more on a premium sleeve.",
@@ -151,7 +151,7 @@ export default function BestCompressionSleevesForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Compression Sleeves<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

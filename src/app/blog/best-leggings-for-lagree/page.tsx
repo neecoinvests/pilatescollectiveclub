@@ -156,7 +156,7 @@ export default function BestLeggingsForLagreePage() {
             <h1 className="mb-6 r-d r-h1">
               Best Leggings<br /><span style={{ color: "#a98a5f" }}>for Lagree (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
@@ -214,7 +214,7 @@ export default function BestLeggingsForLagreePage() {
               body="Two more pieces make the biggest difference on a Megaformer: grip socks, because most studios require them and bare feet slip on a sweaty platform, and a supportive sports bra for the jump and lunge sequences."
               picks={[
                 { name: "toesox Low Rise Grip Socks 2-Pack", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "The original studio grip-sock brand, full-toe." },
-                { name: "Under Armour Women's Infinity 2 High Impact Sports Bra", price: "$46.53", url: "https://www.amazon.com/dp/B0C12Q3L89?tag=pilatescollective-20", note: "Sold by Amazon.com. High-impact support for jump and lunge work." },
+                { name: "Under Armour Women's Infinity 2 High Impact Sports Bra", price: "$51.51", url: "https://www.amazon.com/dp/B0C12Q3L89?tag=pilatescollective-20", note: "Sold by Amazon.com. High-impact support for jump and lunge work." },
               ]}
               guideHref="/blog/lagree-essentials"
               guideLabel="See the complete Lagree essentials list"

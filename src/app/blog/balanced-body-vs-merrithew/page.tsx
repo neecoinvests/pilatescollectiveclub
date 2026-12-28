@@ -142,7 +142,7 @@ export default function BalancedBodyVsMerrithewPage() {
             <h1 className="mb-6 r-d r-h1">
               Balanced Body vs Merrithew:<br /><span style={{ color: "#a98a5f" }}>Which Reformer Is Right for You?</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 13 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 13 min read</p>
             <TopPick label="Top pick for home buyers" name={PRODUCTS[1].name} price={PRODUCTS[1].price} note="In stock on Amazon; sized to fit along a wall in most bedrooms" url={PRODUCTS[1].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

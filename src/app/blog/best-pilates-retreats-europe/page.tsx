@@ -130,7 +130,7 @@ export default function BestPilatesRetreatsEuropePage() {
           title={<>The Best Pilates Retreats<br /><span style={{ color: "#0a0a0a" }}>in Europe</span></>}
           date="May 2026"
           readTime="8 min read"
-          dateLabel="Prices checked December 14, 2026"
+          dateLabel="Prices checked December 28, 2026"
           topPick={<TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />}
         />
 

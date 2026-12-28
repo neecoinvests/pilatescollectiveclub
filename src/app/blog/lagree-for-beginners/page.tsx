@@ -91,10 +91,10 @@ const STUDIO_KIT: KitItem[] = [
       {
         tier: "Budget",
         name: "Muezna Grip Socks (6 Pairs)",
-        price: "$7.19",
+        price: "$7.99",
         url: amz("B0DQ53GSP5"),
         description:
-          "Six pairs for $7.19 is the low-risk way to find out whether Lagree is for you before investing in premium socks. Keep a pair in every bag so you never arrive without them.",
+          "Six pairs for $7.99 is the low-risk way to find out whether Lagree is for you before investing in premium socks. Keep a pair in every bag so you never arrive without them.",
       },
     ],
   },
@@ -175,7 +175,7 @@ const STUDIO_KIT: KitItem[] = [
       {
         tier: "Pick",
         name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)",
-        price: "$21.99",
+        price: "$19.99",
         url: amz("B06WV6XVV9"),
         description:
           "At 1\" (25mm) thick it offers real cushioning for kneeling holds. Check with your instructor before using your own pad on the machine so it does not get in the way of the carriage.",
@@ -204,7 +204,7 @@ const HOME_KIT: KitItem[] = [
       {
         tier: "Pick",
         name: "Gaiam Core Sliding Discs (2)",
-        price: "$10.99",
+        price: "$9.88",
         url: amz("B0964G1N18"),
         description:
           "A pair of dual-sided discs: one side for carpet, one for hard floors. They are small enough to keep in a drawer, which is half the battle for home practice.",
@@ -467,9 +467,9 @@ const QUICK_PICKS = [
   { name: "toesox Low Rise Grip Socks 2-Pack (Full Toe)", price: "$30.00", url: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20", note: "Full-toe grip socks for your first class" },
   { name: "CRZ YOGA Butterluxe Biker Shorts 6\"", price: "$24.00", url: "https://www.amazon.com/dp/B0B28B34XX?tag=pilatescollective-20", note: "Biker shorts that stay put on the carriage" },
   { name: "Shandali Stickyfiber Yoga Towel", price: "$19.99", url: "https://www.amazon.com/dp/B011IU43WG?tag=pilatescollective-20", note: "Grippy towel for a sweaty carriage" },
-  { name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)", price: "$21.99", url: "https://www.amazon.com/dp/B06WV6XVV9?tag=pilatescollective-20", note: "Knee pad for kneeling exercises" },
+  { name: "Impulse Yoga Knee Pad Cushion (1\" / 25mm)", price: "$19.99", url: "https://www.amazon.com/dp/B06WV6XVV9?tag=pilatescollective-20", note: "Knee pad for kneeling exercises" },
   { name: "Owala FreeSip 24 oz", price: "$29.99", url: "https://www.amazon.com/dp/B0BZYCJK89?tag=pilatescollective-20", note: "Leak-proof 24 oz bottle for class" },
-  { name: "Muezna Grip Socks (6 Pairs)", price: "$7.19", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
+  { name: "Muezna Grip Socks (6 Pairs)", price: "$7.99", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks on a budget" },
 ];
 
 export default function LagreeForBeginnersPage() {
@@ -488,7 +488,7 @@ export default function LagreeForBeginnersPage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree for Beginners<br /><span style={{ color: "#a98a5f" }}>(2027): Your First-Class Guide</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

@@ -66,7 +66,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Mizuno T10 Plus Kneepad (Padded Sleeve)",
-    price: "$22.13",
+    price: "$21.26",
     verdict: "Best fix for the kneeling sequences",
     description:
       "Kneeling work is a large share of the Lagree repertoire and the carriage is a thin vinyl pad over a rigid platform, which becomes uncomfortable within a minute or two. The instinct is to buy a cushion, and on a moving carriage that is the wrong answer: a loose pad stays put while the platform travels, leaving your knee balanced on a sliding object. Wearable padding moves with your leg, so the protection is present in every position and every transition. Keep it thin, around 10 to 25mm: thicker padding raises the knee enough to tip the pelvis and change the geometry of a kneeling lunge, trading a comfort problem for a technique one. The Mizuno T10 Plus, a volleyball kneepad sold by Amazon.com, is the verified pick: a high-density foam pad built into a moisture-wicking sleeve, one size for knees roughly 12 to 17.5 inches around. Check the listing's quantity before ordering: you want one for each knee.",
@@ -174,7 +174,7 @@ export default function LagreeAtHomePage() {
             <h1 className="mb-6 r-d r-h1">
               Lagree at Home:<br /><span style={{ color: "#a98a5f" }}>The Full Setup, Costed</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -30,10 +30,10 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "PAETA 86\" Foldable Reformer, Dual Resistance",
-    price: "$339.98",
+    price: "$359.99",
     verdict: "Best genuine spring reformer under $500",
     tag: "Top Pick",
-    description: "Genuine spring reformers do exist under $500: live Amazon listings include a real tier of budget, generic-brand full reformers with actual carriage-and-rail spring construction. The PAETA 86\" is the strongest of them: a reinforced carbon steel frame rated to 400lb, dual resistance combining springs and cords, adjustable shoulder rests, and a stated 10,000+ use durability test. PAETA is not an established Pilates equipment maker, there's no instructor-recognized track record and no long warranty history to point to, but this is a genuine spring-and-cord carriage reformer, not a cord-only toy, and it is currently sold live on Amazon at $339.98.",
+    description: "Genuine spring reformers do exist under $500: live Amazon listings include a real tier of budget, generic-brand full reformers with actual carriage-and-rail spring construction. The PAETA 86\" is the strongest of them: a reinforced carbon steel frame rated to 400lb, dual resistance combining springs and cords, adjustable shoulder rests, and a stated 10,000+ use durability test. PAETA is not an established Pilates equipment maker, there's no instructor-recognized track record and no long warranty history to point to, but this is a genuine spring-and-cord carriage reformer, not a cord-only toy, and it is currently sold live on Amazon at $359.99.",
     affiliateUrl: "https://www.amazon.com/dp/B0FM7WLJ89?tag=pilatescollective-20",
   },
   {
@@ -66,7 +66,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "WNPANE 77\" Foldable Pilates Reformer",
-    price: "$289.99",
+    price: "$249.99",
     verdict: "Compact foldable under $300",
     description:
       "A 77-inch foldable reformer aimed at apartments and home gyms. The listing describes an adjustable resistance system, a smooth carriage and a folding frame for storage. It is a newer listing from a small brand, so read the current reviews and the return terms before you order. Sold by WNPANE-US.",
@@ -165,7 +165,7 @@ export default function BestPilatesReformerUnder500Page() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Reformer Under $500 (2027):<br /><span style={{ color: "#a98a5f" }}>7 Real Picks</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

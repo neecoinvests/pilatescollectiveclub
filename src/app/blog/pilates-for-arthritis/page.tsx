@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "FUTURO Compression Stabilizing Wrist Brace",
-    price: "$23.49",
+    price: "$26.66",
     verdict: "Best wrist support for hand and wrist arthritis",
     description:
       "For practitioners with wrist or hand arthritis, a lightweight compression wrist brace during Pilates exercises that require wrist loading (quadruped, planks, push-up positions on the reformer) can meaningfully reduce pain and allow fuller participation. The brace provides proprioceptive feedback that reinforces neutral wrist positioning and reduces the micro-movements that provoke arthritic pain. Look for a design with a palmar stay for support and an open-finger configuration that does not restrict the grip needed for reformer straps. Most practitioners with moderate wrist arthritis find they can participate in exercises they would otherwise avoid with appropriate wrist support in place.",
@@ -139,7 +139,7 @@ export default function PilatesForArthritisPage() {
             <h1 className="mb-6 r-d r-h1">
               Pilates for Arthritis:<br /><span style={{ color: "#a98a5f" }}>Benefits, Safe Exercises & Modifications</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed mb-6" style={{ color: "#3a3530" }}>

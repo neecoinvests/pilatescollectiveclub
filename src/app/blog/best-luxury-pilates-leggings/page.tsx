@@ -44,7 +44,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Wolford Energy Leggings",
-    price: "$144.00",
+    price: "$124.80",
     verdict: "Most Luxurious",
     description: "Wolford, the Austrian hosiery house founded in 1950, applies its knitting expertise to activewear with the Energy Leggings. They're circular-knit, which means very few seams to press into you on the carriage, with a matt finish that reads more polished than typical gym leggings. They dry quickly, are sustainably dyed, and are made from recycled BLUFIBRE yarn derived from tire waste. Full length. Sold by Wolford's own shop on Amazon; stock by size can be thin, so check yours before ordering.",
     affiliateUrl: "https://www.amazon.com/dp/B0G43JFT1F?tag=pilatescollective-20",
@@ -62,7 +62,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Varley FreeSoft High-Rise Legging 25\"",
-    price: "$98",
+    price: "$88.20",
     verdict: "Best London Luxury",
     description: "Varley, the London-founded label beloved of boutique-studio regulars, built its reputation on leggings that look as good at lunch as they do in class. The FreeSoft is its current signature: a buttery-soft 75% polyester / 25% elastane fabric with light compression, minimal seams and a rolled waistband that won't dig in when you're folded forward. The 25-inch inseam is a clean 7/8 on most heights. Sold by Zappos on Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B0D673GY1H?tag=pilatescollective-20",
@@ -71,7 +71,7 @@ const PRODUCTS = [
   {
     rank: "04",
     name: "Sweaty Betty Power 7/8 Workout Legging",
-    price: "$107.20",
+    price: "$134.00",
     verdict: "Best Sculpting Legging",
     description: "Sweaty Betty's Power legging is the British brand's studio staple, and it's sold and shipped by Amazon.com directly. The fabric is super-stretchy with flattering seaming that sculpts through the seat and thigh, it's sweat-wicking and quick-drying, and it holds compression through deep flexion instead of relaxing over a class. A side pocket and a back zip pocket hold a key or a card, which none of the other leggings here offer.",
     affiliateUrl: "https://www.amazon.com/dp/B08HHTVMRX?tag=pilatescollective-20",
@@ -89,7 +89,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Beyond Yoga Spacedye Caught in the Midi High Waisted Legging",
-    price: "$71.77",
+    price: "$99.00",
     verdict: "Softest Fabric",
     description: "Beyond Yoga's Spacedye is the legging people describe as the softest they own. The heathered, space-dyed fabric (87% polyester, 13% elastane) prioritizes comfort over compression, and the 5-inch high waistband gives gentle smoothing without pressure points, which makes it ideal for longer, slower mat sessions and holds. It comes in a wide, inclusive size range and dozens of colors. Sold by Zappos on Amazon.",
     affiliateUrl: "https://www.amazon.com/dp/B07663TDHG?tag=pilatescollective-20",
@@ -156,7 +156,7 @@ export default function BestLuxuryPilatesLeggingsPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Luxury Pilates Leggings<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p style={{ fontSize: "17px", color: "#3a3530", lineHeight: 1.55, marginBottom: "16px" }}>

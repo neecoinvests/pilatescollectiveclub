@@ -44,7 +44,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Gaiam Premium Print Yoga Mat (6mm)",
-    price: "$19.07",
+    price: "$29.29",
     verdict: "Best Beginner-to-Intermediate Mat",
     description: "Gaiam is the brand that introduced millions of practitioners to quality mats, and their Premium Print line remains genuinely excellent for the price. At 6mm, it provides real joint cushioning for pilates floor work. The non-slip surface grips on both sides, the foam core holds its shape through years of use, and it rolls into a compact cylinder that fits any mat bag. For a gift under $40, this is the most practical choice: she'll use it for home practice immediately.",
     affiliateUrl: "https://www.amazon.com/dp/B09WF2LLWP?tag=pilatescollective-20",
@@ -60,7 +60,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Theraband Professional Resistance Band Set",
-    price: "$23.86",
+    price: "$24.19",
     verdict: "Best Accessory Under $30",
     description: "Theraband is the clinical gold standard in resistance bands: the same brand used in hospital physiotherapy departments and prescribed by sports medicine professionals. The professional set includes six resistance levels from yellow through black, covering every stage of pilates progression from gentle rehabilitation to advanced conditioning. Each band is color-coded, pre-cut to exercise length, and made from a latex blend that won't snap or degrade. For a practitioner of any level, this is the highest-value-for-money gift on this list.",
     affiliateUrl: "https://www.amazon.com/dp/B07RF9FYM6?tag=pilatescollective-20",
@@ -166,7 +166,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Gifts Under $100
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 8 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

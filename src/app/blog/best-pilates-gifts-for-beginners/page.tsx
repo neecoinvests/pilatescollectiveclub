@@ -76,7 +76,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "\"Pilates Anatomy\" by Rael Isacowitz & Karen Clippinger",
-    price: "$17.81",
+    price: "$16.99",
     verdict: "Best Book Gift for a Beginner",
     description: "Pilates Anatomy is the definitive book on understanding pilates from the inside: why each exercise works, which muscles are targeted, and how the method develops functional strength and mobility. Written by master instructor Rael Isacowitz and kinesiologist Karen Clippinger, it includes detailed anatomical illustrations of over 45 pilates exercises. For a beginner who wants to understand their practice rather than just follow instructions, this book accelerates their progress significantly. A thoughtful gift that pairs beautifully with any of the equipment picks above.",
     affiliateUrl: "https://www.amazon.com/dp/1492567701?tag=pilatescollective-20",
@@ -195,7 +195,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Gifts<br />for Beginners
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

@@ -61,7 +61,7 @@ const PRODUCTS = [
   {
     rank: "03",
     name: "Theragun Mini (3rd Gen)",
-    price: "$149.99 (List $219.99)",
+    price: "$179.99 (List $219.99)",
     verdict: "Best Recovery Gift",
     description: "A pocket-size Theragun that lives in a gym bag or carry-on. Three speeds, three attachments and guided routines in the Therabody app make it an easy recovery habit after a hard week of classes.",
     affiliateUrl: "https://www.amazon.com/dp/B0DV7JN7ZD?tag=pilatescollective-20",
@@ -85,7 +85,7 @@ const PRODUCTS = [
   {
     rank: "06",
     name: "Apple Watch SE 3 (GPS, 40mm)",
-    price: "$179.00 (List $249.00)",
+    price: "$199.00 (List $249.00)",
     verdict: "Best Tech Gift",
     description: "The most affordable current Apple Watch, with the essentials for tracking workouts and sleep. A safe choice for an iPhone user who wants to see what their Pilates and walking add up to.",
     affiliateUrl: "https://www.amazon.com/dp/B0HJ9ZNRKT?tag=pilatescollective-20",
@@ -238,7 +238,7 @@ export default function Page() {
           <h1 className="mb-6 r-d r-h1">
             Best Pilates Christmas Gifts
           </h1>
-          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+          <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
           <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
           <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
           <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

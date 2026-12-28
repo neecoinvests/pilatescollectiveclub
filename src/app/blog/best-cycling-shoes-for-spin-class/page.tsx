@@ -75,7 +75,7 @@ const PRODUCTS = [
   {
     rank: "05",
     name: "KESCOO Cycling Shoes",
-    price: "$39.50",
+    price: "$41.73",
     verdict: "Best budget pick",
     description:
       "KESCOO&apos;s cycling shoe is Peloton compatible and the least expensive option on this list, making it the entry point for riders who want to try clip-in shoes before committing to a pricier pair. For Peloton owners specifically looking to spend as little as possible while still getting a compatible clip-in shoe, this is the pick.",
@@ -151,7 +151,7 @@ export default function BestCyclingShoesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Cycling Shoes<br /><span style={{ color: "#a98a5f" }}>for Spin Class (2027)</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

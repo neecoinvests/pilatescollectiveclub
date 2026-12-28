@@ -45,7 +45,7 @@ const PRODUCTS = [
   {
     rank: "02",
     name: "Gaiam Core Sliding Discs (Set of 2)",
-    price: "$10.99",
+    price: "$9.88",
     verdict: "Best all-rounder",
     description:
       "Sold directly by Amazon.com, this Gaiam pair is dual-sided for both carpet and hard floors, purpose-built for core and ab engagement work: lunges, squats, mountain climbers, and the same hamstring-curl and pike patterns that translate directly from reformer footwork. The Gaiam name carries a level of build consistency that's reassuring for anyone building this into a regular routine.",
@@ -151,7 +151,7 @@ export default function BestExerciseSlidersForPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Exercise Sliders<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): 5 Real Options Compared</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

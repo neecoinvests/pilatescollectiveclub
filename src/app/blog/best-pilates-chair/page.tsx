@@ -110,7 +110,7 @@ const PRODUCTS = [
   {
     rank: "09",
     name: "PAETA Pilates Combo Chair",
-    price: "$359.98",
+    price: "$369.99",
     verdict: "Oak split-pedal chair with handles",
     description:
       "A split-pedal combo chair with a solid oak frame rated to 351 lb, per the listing. It has two color-coded spring weights (30 lb and 60 lb) with four spring positions, support handles with three height settings, extra resistance bands with two hook positions, and wheels for moving it. The listed size is 31.5 x 28.5 x 44 inches, and the listing states a two-year frame warranty. Sold by PAETA US.",
@@ -176,7 +176,7 @@ export default function BestPilatesChairPage() {
             <h1 className="mb-6 r-d r-h1">
               Best Pilates Wunda Chair (2027):<br /><span style={{ color: "#a98a5f" }}>A Guide to the Original Apparatus</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

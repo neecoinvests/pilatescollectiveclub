@@ -37,7 +37,7 @@ const PRODUCTS = [
   {
     rank: "01",
     name: "Sweaty Betty Power Workout Legging",
-    price: "$107.20",
+    price: "$134.00",
     verdict: "Best Overall Legging",
     description:
       "The Power is Sweaty Betty&apos;s most versatile Pilates legging and the piece most consistently recommended by UK studio instructors. The fabric has a firm, smooth compression that holds through spinal articulation and dynamic reformer sequences without the stiff, gym-adjacent feel of over-engineered compression leggings. The high waistband uses a double-layer construction that provides genuine hold through roll-ups and spine stretch without folding at the front: a failure mode that affects many mid-range leggings. Fully opaque in all Pilates positions, including the deep hip flexion of footwork. The Power sits at a price point below Lululemon Align ($98 vs SB&apos;s $120) in the US market, though the quality is comparable.",
@@ -142,7 +142,7 @@ export default function SweatyBettyPilatesPage() {
             <h1 className="mb-6 r-d r-h1">
               Sweaty Betty for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
+            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 28, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>

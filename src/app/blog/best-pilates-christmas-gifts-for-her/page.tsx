@@ -93,10 +93,7 @@ const GUIDE: DealsGuideProps = {
           "name": "BAGSMART Gym Tote Bag",
           "badge": "Best bag",
           "note": "A roomy tote with space for a mat and shoes.",
-          "price": "$26.38",
-          "wasPrice": "$28.49",
-          "wasLabel": "Was",
-          "pctOff": 7
+          "price": "$37.99"
         },
         {
           "asin": "B002YQW3IU",
@@ -117,17 +114,14 @@ const GUIDE: DealsGuideProps = {
           "name": "Beyond Yoga Spacedye Caught in the Midi Leggings",
           "badge": "Best high-waisted leggings",
           "note": "Beyond Yoga's high-waisted midi leggings.",
-          "price": "$71.77"
+          "price": "$99.00"
         },
         {
           "asin": "B0BQCG9VMY",
           "name": "Bala Bangles Wrist & Ankle Weights (2 lb pair)",
           "badge": "Best weights",
           "note": "Bala's 2 lb bangles, the most stylish small weights around.",
-          "price": "$62.00",
-          "wasPrice": "$65.00",
-          "wasLabel": "List",
-          "pctOff": 5
+          "price": "$65.00"
         },
         {
           "asin": "B002XVSNRG",
@@ -156,20 +150,17 @@ const GUIDE: DealsGuideProps = {
           "name": "Liforme Original Yoga Mat",
           "badge": "Best alignment mat",
           "note": "Liforme's mat with alignment markers and a bag.",
-          "price": "$140.00",
-          "wasPrice": "$164.95",
-          "wasLabel": "List",
-          "pctOff": 15
+          "price": "$165.00"
         },
         {
           "asin": "B0CNS894RH",
           "name": "Therabody TheraGun Relief Massage Gun",
           "badge": "Best recovery",
           "note": "Therabody's easy three-speed massage gun.",
-          "price": "$99.99",
+          "price": "$129.99",
           "wasPrice": "$159.99",
           "wasLabel": "List",
-          "pctOff": 38
+          "pctOff": 19
         }
       ]
     },
@@ -183,20 +174,20 @@ const GUIDE: DealsGuideProps = {
           "name": "Therabody TheraGun Mini (3rd Gen)",
           "badge": "Best massage gun",
           "note": "Therabody's compact Mini, easy to keep in a gym bag.",
-          "price": "$149.99",
+          "price": "$179.99",
           "wasPrice": "$219.99",
           "wasLabel": "List",
-          "pctOff": 32
+          "pctOff": 18
         },
         {
           "asin": "B0HJ9ZNRKT",
           "name": "Apple Watch SE 3 (GPS, 40mm)",
           "badge": "Best tech gift",
           "note": "The most affordable current Apple Watch, with the essentials for tracking workouts and sleep. Works best with an iPhone.",
-          "price": "$179.00",
+          "price": "$199.00",
           "wasPrice": "$249.00",
           "wasLabel": "List",
-          "pctOff": 28
+          "pctOff": 20
         },
         {
           "asin": "B0D9WW6RPJ",
