@@ -8,7 +8,7 @@ import CTASection from "@/components/CTASection";
 import { SaleCard } from "@/components/WinterSale";
 import { jsonLdHtml } from "@/lib/schema";
 import { winterSaleState } from "@/lib/seasonalGuides";
-import { checkedLabel, getWinterSale } from "@/lib/winterSale";
+import { asOfLabel, getWinterSale } from "@/lib/winterSale";
 
 // Evergreen Winter Sale hub: the same URL every winter. Prices are read from the Amazon
 // Creators API when the page is regenerated (every three hours at most, and by a daily cron).
@@ -29,10 +29,10 @@ const GUIDES = [
 
 const FAQS = [
   { q: "How are the products on this page chosen?", a: "They come from the home Pilates and Lagree gear our guides already cover. During the sale a product is shown only while Amazon's own product data reports it in stock, with a current price and a reference price that is at least 10% higher. We keep to established brands sold by Amazon or by the brand itself." },
-  { q: "How often are the prices updated?", a: "The page reads prices from Amazon several times a day, and the time of the last check is printed above the products. If a price is more than 24 hours old, the page hides it and shows \"Check price on Amazon\" instead. The price on Amazon's own page is always the one you pay." },
+  { q: "How often are the prices updated?", a: "The page reads prices from Amazon several times a day, and the time of the last check is printed just above the products. If a price is more than 24 hours old, the page hides it and shows \"Check price on Amazon\" instead. The price on Amazon's own page is always the one you pay." },
   { q: "What does the crossed-out price mean?", a: "It is the reference price Amazon reports for that listing. \"List price\" is the manufacturer's suggested price. \"Was\" is a recent price on Amazon. We print whichever one Amazon returns, with its label, and the percentage is Amazon's figure, not ours." },
   { q: "What do I need to start Pilates at home in January?", a: "A mat is enough for mat Pilates. A small ball, a pair of light hand weights and a set of bands add variety for little money. Grip socks matter if you are also booking studio classes. A reformer is optional and a much bigger decision: our guide to reformers under $3,000 compares the home machines." },
-  { q: "Why is there no Lagree machine on this page?", a: "The Micro by Lagree Fitness showed no saving against a reference price on Amazon when we built this page on December 26, 2026, so it does not qualify. Our Lagree cost guide lists its regular price." },
+  { q: "Why is there no Lagree machine on this page?", a: "The Micro by Lagree Fitness shows no saving against a reference price on Amazon, so it does not qualify. Our Lagree cost guide lists its regular price." },
 ];
 
 const ON_INTRO = "January is when a lot of people book a first reformer or Lagree class, or clear a corner at home to practice in. These are the pieces of home Pilates and Lagree kit from our guides that Amazon lists below their reference price right now, from a folding reformer to a $9 ball.";
@@ -122,7 +122,6 @@ export default async function WinterSalePage() {
                 ) : "Home Pilates and Lagree Picks"}
               </span>
             </h1>
-            <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked {checkedLabel(data.checkedAt)}</p>
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             {on ? (
               <>
@@ -153,6 +152,7 @@ export default async function WinterSalePage() {
                   </>
                 ) : "The picks"}
               </h2>
+              <p className="r-ws-asof">Amazon prices as of {asOfLabel(data.checkedAt)}. Prices and availability can change.</p>
               <div className="space-y-12">
                 {items.map((it) => <SaleCard key={it.asin} item={it} checkedAt={data.checkedAt} showSaving={on} />)}
               </div>

@@ -209,10 +209,10 @@ export async function getWinterSale(): Promise<SaleData> {
   };
 }
 
-/** "December 26, 2026 at 2:14 PM PT" */
-export function checkedLabel(ms: number): string {
+/** "Dec 28, 2:11 PM ET": the time of the last Amazon API check, for the one price line on each page. */
+export function asOfLabel(ms: number): string {
   const d = new Date(ms);
-  const date = d.toLocaleDateString("en-US", { timeZone: "America/Los_Angeles", month: "long", day: "numeric", year: "numeric" });
-  const time = d.toLocaleTimeString("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", minute: "2-digit" });
-  return `${date} at ${time} PT`;
+  const date = d.toLocaleDateString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric" });
+  const time = d.toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" });
+  return `${date}, ${time} ET`;
 }

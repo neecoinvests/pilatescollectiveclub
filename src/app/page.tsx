@@ -12,7 +12,7 @@ import type { FeaturedItem } from "@/components/FeaturedRotator";
 import { jsonLdHtml } from "@/lib/schema";
 import { SaleCard } from "@/components/WinterSale";
 import { WINTER_SALE, inSeason, winterSaleState } from "@/lib/seasonalGuides";
-import { checkedLabel, getWinterSale } from "@/lib/winterSale";
+import { asOfLabel, getWinterSale } from "@/lib/winterSale";
 import Reveal from "@/components/rail/Reveal";
 import Marquee from "@/components/rail/Marquee";
 import WordFill from "@/components/rail/WordFill";
@@ -522,9 +522,9 @@ export default async function Home() {
                   <p className="r-sm">Winter Sale</p>
                   <h2 className="r-d">On sale at Amazon</h2>
                 </div>
-                <p className="r-sm">Prices checked {checkedLabel(sale.checkedAt)}.</p>
               </div>
-              <AffiliateNote className="mb-8" />
+              <AffiliateNote className="mb-6" />
+              <p className="r-ws-asof">Amazon prices as of {asOfLabel(sale.checkedAt)}. Prices and availability can change.</p>
               <div className="r-eg">
                 {saleStrip.map((it) => <SaleCard key={it.asin} item={it} checkedAt={sale.checkedAt} showSaving compact />)}
               </div>
