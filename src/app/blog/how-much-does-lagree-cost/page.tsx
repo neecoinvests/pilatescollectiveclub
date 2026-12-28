@@ -199,6 +199,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Do Lagree studios charge cancellation fees?", a: "Many do. Lagree MT, for example, lists $20 for a late cancellation and $25 for a no-show. Policies differ by studio." },
   ],
   related: [
+    { title: "Switching From Lagree Classes to Lagree at Home", excerpt: "From the Megaformer to the Micro: what changes and a first month plan.", href: "/blog/lagree-at-home-from-studio-classes", imageUrl: "/pictures/stitch-white-reformer-plaster.png", category: "Lagree", readTime: "9 min read" },
     { title: "Lagree at Home", excerpt: "How to set up Lagree-style training at home.", href: "/blog/lagree-at-home", imageUrl: "/pictures/stitch-reformer-morning-light.png", category: "Lagree", readTime: "10 min read" },
     { title: "Lagree Micro Review", excerpt: "What the Micro is, what it includes and who it suits.", href: "/blog/lagree-micro-review", imageUrl: "/pictures/stitch-hands-on-carriage.png", category: "Lagree", readTime: "10 min read" },
     { title: "How Often Should You Do Lagree?", excerpt: "A weekly schedule by level, and how to plan rest days.", href: "/blog/how-often-should-you-do-lagree", imageUrl: "/pictures/stitch-studio-bench-towels.png", category: "Lagree", readTime: "9 min read" },

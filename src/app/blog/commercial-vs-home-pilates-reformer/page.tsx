@@ -175,7 +175,9 @@ export default function CommercialVsHomePilatesReformerPage() {
             <div className="mb-14 mt-4 rounded-2xl p-7" style={{ backgroundColor: "#fff4f1", border: "1px solid #ddd6cc" }}>
               <p className="text-[12.5px] font-bold mb-3" style={{ color: "#0a0a0a" }}>The short version</p>
               <p className="text-base leading-relaxed mb-0" style={{ color: "#3a3530" }}>
-                Teaching for money: buy commercial, because a domestic warranty almost certainly excludes commercial use and you lose cover on day one. Practicing at home and taking studio classes regularly: commercial grade is a real upgrade, but for carriage travel and spring range rather than durability. Practicing at home a couple of times a week: a good home reformer is the correct machine and the commercial premium buys you nothing you will use.
+                Teaching for money: buy commercial, because a domestic warranty almost certainly excludes commercial use and you lose cover on day one. Practicing at home and taking studio classes regularly: commercial grade is a real upgrade, but for carriage travel and spring range rather than durability. Practicing at home a couple of times a week: a good home reformer is the correct machine and the commercial premium buys you nothing you will use. If you are moving from studio classes to practicing at home, our guide to{" "}
+                <Link href="/blog/reformer-pilates-at-home-from-studio-classes" style={{ color: "#0a0a0a", textDecoration: "underline" }}>reformer Pilates at home after studio classes</Link>{" "}
+                covers what will feel different and which classes to keep.
               </p>
             </div>
 
@@ -317,6 +319,8 @@ export default function CommercialVsHomePilatesReformerPage() {
                 <ArticleCard title="Best Studio Pilates Reformers" excerpt="Commercial-grade machines reviewed on durability, spring range and long-term value." href="/blog/best-studio-pilates-reformers" category="Equipment" readTime="12 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
                 <ArticleCard title="Best Home Pilates Reformer" excerpt="Start from your constraint, not the price list. Every home reformer bracket compared." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="12 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-morning-light.png" />
                 <ArticleCard title="Pilates Studio Equipment Cost Breakdown" excerpt="Itemized budgets for a 3, 6 and 10 reformer studio at real list prices." href="/blog/pilates-studio-equipment-cost-breakdown" category="Guide" readTime="12 min read" date="September 2026" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
+                <ArticleCard title="Reformer Pilates at Home: Moving From Studio Classes" excerpt="What will feel different on a home machine, which classes to keep and a first month checklist." href="/blog/reformer-pilates-at-home-from-studio-classes" category="Reformers" readTime="11 min read" date="December 2026" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
+                <ArticleCard title="Reformer Springs Explained: Studio vs Home" excerpt="Spring colors by brand from each maker's own pages, and why they do not match." href="/blog/reformer-spring-settings-studio-vs-home" category="Reformers" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
               </div>
             </div>
           </div>

@@ -164,6 +164,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "What should I look for in a reformer for Lagree-style workouts?", a: "A long frame (around 89 inches or more), several springs including a heavy one, a high maximum user weight (400 to 500 lb), and a sitting box or standing platform to lunge from." },
   ],
   related: [
+    { title: "Switching From Lagree Classes to Lagree at Home", excerpt: "From the Megaformer to the Micro: what changes and a first month plan.", href: "/blog/lagree-at-home-from-studio-classes", imageUrl: "/pictures/stitch-white-reformer-plaster.png", category: "Lagree", readTime: "9 min read" },
     { title: "Lagree at Home: The Full Setup", excerpt: "What a home Lagree setup really costs.", href: "/blog/lagree-at-home", imageUrl: "/pictures/stitch-reformer-morning-light.png", category: "Lagree", readTime: "10 min read" },
     { title: "Lagree Micro vs Megaformer", excerpt: "The home machine and the studio machine compared.", href: "/blog/lagree-micro-vs-megaformer", imageUrl: "/pictures/stitch-reformer-spring-detail.png", category: "Lagree", readTime: "9 min read" },
     { title: "Best Megaformer Machine", excerpt: "Megaformers and Lagree-style machines compared.", href: "/blog/best-megaformer-machine", imageUrl: "/pictures/stitch-reformer-loops-hooks.png", category: "Equipment", readTime: "12 min read" },

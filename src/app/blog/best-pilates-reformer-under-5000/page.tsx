@@ -170,6 +170,7 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Why are so many of these made to order?", a: "Balanced Body builds many reformers to order. Expect a lead time before shipping; if you need a machine quickly, the Merrithew At Home SPX and Align C8-PRO were in stock when we checked." },
   ],
   related: [
+    { title: "NordicTrack Ultra 1 vs Balanced Body", excerpt: "Push-button springs and a screen against manual springs.", href: "/blog/nordictrack-ultra-1-vs-balanced-body", imageUrl: "/pictures/stitch-white-reformer-plaster.png", category: "Reformers", readTime: "9 min read" },
     { title: "Best Pilates Reformer Under $3,000", excerpt: "Align C8-PRO, Metro IQ, PersonalHour and wood reformers with towers.", href: "/blog/best-pilates-reformer-under-3000", imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png", category: "Equipment", readTime: "14 min read" },
     { title: "Merrithew SPX Max vs V2 Max", excerpt: "Carriage width, height, springs and price compared.", href: "/blog/merrithew-spx-max-vs-v2-max", imageUrl: "/pictures/stitch-reformer-spring-detail.png", category: "Comparison", readTime: "11 min read" },
     { title: "Wood vs Aluminum Pilates Reformer", excerpt: "Which frame suits your home and your practice.", href: "/blog/wood-vs-aluminium-pilates-reformer", imageUrl: "/pictures/stitch-white-reformer-plaster.png", category: "Equipment", readTime: "11 min read" },

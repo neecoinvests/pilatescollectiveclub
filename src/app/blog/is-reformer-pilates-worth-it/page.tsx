@@ -252,6 +252,7 @@ export default function IsReformerPilatesWorthItPage() {
                   <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="Every budget from $299 to $3,500+: the complete guide to home reformers." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                   <ArticleCard title="Best Pilates Equipment for Home Practice (2026)" excerpt="The complete home Pilates equipment list: mat, ring, bands, roller, and reformer options ranked." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
                   <ArticleCard title="Pilates Reformer vs Mat" excerpt="What's actually different, which is harder, and what you get from each." href="/blog/pilates-reformer-vs-mat" category="Method" readTime="10 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
+                  <ArticleCard title="Home Reformer vs Studio Membership: The Break-Even" excerpt="Real studio prices, real machine prices and the months to break even." href="/blog/home-reformer-vs-studio-membership-cost" category="Reformers" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-reception.png" />
                 </div>
               </div>
             </section>

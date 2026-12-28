@@ -260,6 +260,7 @@ export default function ReformerMaintenancePage() {
                 <ArticleCard title="Commercial vs Home Pilates Reformer" excerpt="Why serviceability and warranty separate the tiers more than the frame does." href="/blog/commercial-vs-home-pilates-reformer" category="Comparison" readTime="11 min read" date="September 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
                 <ArticleCard title="Pilates Studio Equipment Cost Breakdown" excerpt="Itemized budgets at three studio sizes, with consumables as a recurring line." href="/blog/pilates-studio-equipment-cost-breakdown" category="Guide" readTime="12 min read" date="September 2026" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
                 <ArticleCard title="Best Pilates Reformer Accessories" excerpt="The add-ons that genuinely expand the repertoire, and the ones that do not." href="/blog/best-pilates-reformer-accessories" category="Equipment" readTime="9 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
+                <ArticleCard title="Reformer Springs Explained: Studio vs Home" excerpt="Spring colors by brand from each maker's own pages, and why they do not match." href="/blog/reformer-spring-settings-studio-vs-home" category="Reformers" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
               </div>
             </div>
           </div>
