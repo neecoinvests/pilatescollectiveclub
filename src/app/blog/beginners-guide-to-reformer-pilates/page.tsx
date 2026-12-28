@@ -36,6 +36,30 @@ export const metadata: Metadata = {
 
 const RELATED = [
   {
+    title: "Your First Pilates Class: What to Expect, Wear and Bring",
+    excerpt: "What to wear, what to bring, when to arrive and what happens in the room.",
+    href: "/blog/first-pilates-class-what-to-expect",
+    category: "Beginners",
+    readTime: "9 min read",
+    date: "December 2026",
+  },
+  {
+    title: "Pilates Terms Explained: 44 Words Beginners Hear in Class",
+    excerpt: "Powerhouse, imprint, tabletop, footbar: the vocabulary in plain English.",
+    href: "/blog/pilates-terms",
+    category: "Beginners",
+    readTime: "10 min read",
+    date: "December 2026",
+  },
+  {
+    title: "Types of Pilates: Mat, Reformer, Classical and More",
+    excerpt: "Every type of Pilates class explained, and which suits a beginner.",
+    href: "/blog/types-of-pilates",
+    category: "Beginners",
+    readTime: "11 min read",
+    date: "December 2026",
+  },
+  {
     title: "Classical vs Contemporary Pilates: Which Style Is Right for You?",
     excerpt: "Understanding the key differences between the original method and modern interpretations.",
     href: "/blog/classical-vs-contemporary-pilates",

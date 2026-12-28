@@ -171,6 +171,8 @@ const GUIDE: EquipmentGuideProps = {
     { q: "Are these prices final?", a: `They are the Amazon prices we checked on ${CHECKED}. Where Amazon shows a list price, we show it next to the current price. Prices change often, so check the listing before you buy.` },
   ],
   related: [
+    { title: "Your First Pilates Class: What to Expect, Wear and Bring", excerpt: "What to wear, what to bring, when to arrive and what happens in the room.", href: "/blog/first-pilates-class-what-to-expect", imageUrl: "/pictures/stitch-studio-entryway.png", category: "Beginners", readTime: "9 min read" },
+    { title: "Pilates at Home for Beginners: How to Start", excerpt: "The space, mat and first-month plan you need to start at home.", href: "/blog/pilates-at-home-for-beginners", imageUrl: "/pictures/stitch-mat-setup-beige.png", category: "Beginners", readTime: "10 min read" },
     { title: "Pilates Exercises for Beginners", excerpt: "The first mat exercises to learn, in order.", href: "/blog/pilates-exercises-for-beginners", imageUrl: "/pictures/stitch-mat-setup-beige.png", category: "Guide", readTime: "10 min read" },
     { title: "Beginner's Guide to Reformer Pilates", excerpt: "What to expect in your first reformer class.", href: "/blog/beginners-guide-to-reformer-pilates", imageUrl: "/pictures/stitch-reformer-morning-light.png", category: "Guide", readTime: "10 min read" },
     { title: "Best Pilates Starter Kit", excerpt: "Everything a beginner needs, and nothing else.", href: "/blog/best-pilates-starter-kit", imageUrl: "/pictures/stitch-props-cork-ring.png", category: "Gear", readTime: "10 min read" },

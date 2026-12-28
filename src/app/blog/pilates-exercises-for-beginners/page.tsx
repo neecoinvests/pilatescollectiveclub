@@ -293,6 +293,8 @@ export default function PilatesExercisesForBeginnersPage() {
               <div>
                 <h2 className="mb-8 r-d r-h2">Further reading</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <ArticleCard title="Pilates at Home for Beginners (2027): How to Start" excerpt="The space, mat and first-month plan you need to start at home." href="/blog/pilates-at-home-for-beginners" category="Beginners" readTime="10 min read" date="December 2026" imageUrl="/pictures/stitch-mat-setup-beige.png" />
+                  <ArticleCard title="12 Common Pilates Mistakes Beginners Make" excerpt="Holding your breath, rushing, heavy springs: the errors instructors see and how to fix them." href="/blog/common-pilates-mistakes" category="Beginners" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-teaser-pose-back.png" />
                   <ArticleCard title="Best Pilates Mat (2027)" excerpt="Five mats ranked for beginners: firmness, grip, and spinal cushioning." href="/blog/best-pilates-mat" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
                   <ArticleCard title="Best Pilates Starter Kit (2027)" excerpt="Everything to buy first (mat, grip socks, bands, ring) in the right order." href="/blog/best-pilates-starter-kit" category="Beginners" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" />
                 </div>
