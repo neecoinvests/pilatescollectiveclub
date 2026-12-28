@@ -35,6 +35,7 @@ const STUDIOS = [
   {
     number: "01",
     name: "Mena Reformer Pilates + co",
+    websiteUrl: "https://www.mena-pilates.com/",
     neighborhood: "New Town (West End)",
     priceLevel: "$$$",
     review: "Mena is a boutique reformer Pilates and barre studio on Saint Colme Street, just off Charlotte Square. It ranks near the top of ClassPass's UK reformer list, and its classes run from an open-level Reformer Foundation to Barre Sculpt.",
@@ -47,11 +48,12 @@ const STUDIOS = [
   {
     number: "02",
     name: "Luma Pilates",
+    websiteUrl: "https://www.lumapilates.co.uk/",
     neighborhood: "New Town",
     priceLevel: "$$$",
-    review: "Luma Pilates on Northumberland Street was co-founded by Lucia Poulter, an advanced BASI-certified Pilates instructor with more than two decades of experience. Teaching is rooted in classical Pilates, with reformer, barre, mat Pilates and yoga, and Fundamentals classes for beginners.",
+    review: "Luma Pilates on Northumberland Street North East Lane was co-founded by Lucia Poulter, an advanced BASI-certified Pilates instructor with more than two decades of experience. Teaching is rooted in classical Pilates, with reformer, barre, mat Pilates and yoga, and Fundamentals classes for beginners.",
     caveat: "a technique-focused studio; choose it for precision rather than a high-energy class.",
-    address: "15 Northumberland Street, Edinburgh EH3 6LN",
+    address: "15 Northumberland Street North East Lane, Edinburgh EH3 6LN",
     bestFor: "Classically rooted reformer teaching",
     signatureClass: "Reformer Fundamentals",
     bookingTip: "Start with Fundamentals, even if you have done Pilates elsewhere.",
@@ -59,6 +61,7 @@ const STUDIOS = [
   {
     number: "03",
     name: "The Pilates Hub",
+    websiteUrl: "https://www.thepilateshub.co.uk/",
     neighborhood: "Leith (The Shore)",
     priceLevel: "$$$",
     review: "The Pilates Hub teaches classical Pilates in a light-filled warehouse near The Shore in Leith. Edinburgh's official visitor guide describes it as one of a handful of studios in Scotland teaching the original Pilates system on apparatus made the traditional way, with group classes on the reformer, tower and chair.",
@@ -71,6 +74,7 @@ const STUDIOS = [
   {
     number: "04",
     name: "Hone Pilates",
+    websiteUrl: "https://www.honepilates.com/",
     neighborhood: "New Town (Stockbridge edge)",
     priceLevel: "$$$",
     review: "Hone is a boutique reformer studio in a bright, open first-floor space in a Georgian building on Howe Street, between the New Town and Stockbridge. Its timetable includes an Apprentice Reformer class for newcomers.",
@@ -83,6 +87,7 @@ const STUDIOS = [
   {
     number: "05",
     name: "Tribe Leith Walk",
+    websiteUrl: "https://tribe.yoga/leith-walk/",
     neighborhood: "Leith Walk",
     priceLevel: "$$",
     review: "Tribe is one of Edinburgh's most popular boutique fitness brands, and its Leith Walk studio on Haddington Place runs 45-minute reformer classes. It has tens of thousands of reviews on ClassPass, and Tribe also has studios in the New Town and Stockbridge.",
@@ -95,6 +100,7 @@ const STUDIOS = [
   {
     number: "06",
     name: "Tallie Lagree Fitness Studio",
+    websiteUrl: "https://www.meettallie.co.uk/",
     neighborhood: "Top of Leith Walk (Picardy Place)",
     priceLevel: "$$$",
     review: "Tallie teaches the Lagree method on the Megaformer from Greenside Place, at the top of Leith Walk. It is one of the most-reviewed boutique studios in Edinburgh, and a strong choice if you want a slow, high-tension strength workout.",
