@@ -11,10 +11,10 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Sports Bras (2026): 5 Picks for Reformer",
+  title: "Best Pilates Sports Bras (2027): 5 Picks for Reformer",
   description: "Eight sports bras compared on Pilates: light to medium support judged on reformer coverage, strap stability and how the back feels lying down.",
   openGraph: {
-    title: "Best Sports Bras for Pilates (2026): Coverage & Studio Style",
+    title: "Best Sports Bras for Pilates (2027): Coverage & Studio Style",
     description: "The bra your instructor is wearing, and the four alternatives worth considering across every price point.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-sports-bra",
@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Sports Bras for Pilates (2026)",
+    title: "Best Sports Bras for Pilates (2027)",
     description: "The best sports bras for Pilates: honest reviews from Lululemon to Alo to Girlfriend Collective.",
     images: ["https://pilatescollectiveclub.com/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg"],
   },
-  keywords: ["best pilates sports bra", "sports bra for pilates 2026", "best bra for reformer pilates", "pilates sports bra coverage", "lululemon sports bra pilates", "alo sports bra pilates", "sweaty betty bra pilates", "light support bra pilates"],
+  keywords: ["best pilates sports bra", "sports bra for pilates 2027", "best bra for reformer pilates", "pilates sports bra coverage", "lululemon sports bra pilates", "alo sports bra pilates", "sweaty betty bra pilates", "light support bra pilates"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-pilates-sports-bra",
   },
@@ -107,7 +107,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-pilates-sports-bra/#article",
-      "headline": "Best Sports Bras for Pilates (2026): Coverage, Support & Studio-Ready Style",
+      "headline": "Best Sports Bras for Pilates (2027): Coverage, Support & Studio-Ready Style",
       "description": "The best sports bras for Pilates compared on instructor visibility, reformer comfort, and coverage in inversions.",
       "image": {
         "@type": "ImageObject",
@@ -152,7 +152,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Sports Bras for Pilates (2026)",
+      "name": "Best Sports Bras for Pilates (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -192,7 +192,7 @@ export default function BestPilatesSportsBraPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Sports Bras</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Sports Bras for Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): Coverage & Style</span>
+              Best Sports Bras for Pilates<br /><span style={{ color: "#a98a5f" }}>(2027): Coverage & Style</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated May 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[2].name} price={PRODUCTS[2].price} note={QP_NOTES[2]} url={PRODUCTS[2].affiliateUrl} />
@@ -293,7 +293,7 @@ export default function BestPilatesSportsBraPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Leggings (2026)" excerpt="The leggings that serve the method: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Apparel" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027)" excerpt="The leggings that serve the method: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Apparel" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
                 <ArticleCard title="What to Wear to Pilates" excerpt="The complete guide to choosing the right clothes for studio and reformer classes." href="/blog/what-to-wear-to-pilates" category="Guide" readTime="6 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks" excerpt="The essential studio accessory: five options across every price point." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>

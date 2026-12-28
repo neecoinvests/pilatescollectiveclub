@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Hong Kong (2026)",
+  title: "Best Pilates Studios in Hong Kong (2027)",
   description: "The best Pilates studios in Hong Kong, from Central reformer boutiques to studios in Wan Chai and Causeway Bay. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates hong kong", "reformer pilates hong kong", "best pilates studios hong kong", "pilates studio hong kong", "pilates central hk", "pilates wan chai", "pilates causeway bay", "pilates hk", "best reformer pilates hong kong", "pilates classes hong kong"],
   openGraph: {
-    title: "Best Pilates Studios in Hong Kong (2026)",
+    title: "Best Pilates Studios in Hong Kong (2027)",
     description: "Six curated Pilates studios in Hong Kong: Central, Wan Chai, and Causeway Bay reformer picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/hong-kong",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Hong Kong (2026)",
+    title: "Best Pilates Studios in Hong Kong (2027)",
     description: "Our curated guide to Hong Kong's six best Pilates studios: verified for 2026.",
     images: ["https://images.unsplash.com/photo-1532986374557-50e0d7c07a42?w=1200&q=80"],
   },
@@ -192,7 +192,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Hong Kong (2026)",
+      "headline": "Best Pilates Studios in Hong Kong (2027)",
       "description": "The best Pilates studios in Hong Kong, from Central reformer boutiques to studios in Wan Chai and Causeway Bay. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/hong-kong",
       "datePublished": "2026-06-28",

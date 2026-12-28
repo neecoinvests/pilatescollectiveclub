@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Stretch Strap for Pilates (2026): 6 Picks Compared",
+  title: "Best Stretch Strap for Pilates (2027): 6 Picks Compared",
   description: "Six stretch straps for Pilates: Gaiam, OPTP Stretch Out Strap, Oak-Sports, CTRL Sports and Acozycoo, compared with live prices for flexibility work.",
-  keywords: ["best stretch strap pilates", "gaiam yoga strap", "optp stretch out strap", "pilates stretch strap 2026", "flexibility strap pilates", "pilates hamstring strap"],
+  keywords: ["best stretch strap pilates", "gaiam yoga strap", "optp stretch out strap", "pilates stretch strap 2027", "flexibility strap pilates", "pilates hamstring strap"],
   openGraph: {
-    title: "Best Stretch Strap for Pilates (2026): 6 Real Options Compared",
+    title: "Best Stretch Strap for Pilates (2027): 6 Real Options Compared",
     description: "Five real, in-stock Amazon stretch strap listings compared for Pilates flexibility work.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-stretch-strap-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Stretch Strap for Pilates (2026)",
+    title: "Best Stretch Strap for Pilates (2027)",
     description: "Real, in-stock Amazon listings, compared.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Stretch Strap for Pilates (2026): 6 Real Options Compared",
+      "headline": "Best Stretch Strap for Pilates (2027): 6 Real Options Compared",
       "description": "The Gaiam Yoga Strap, OPTP Original Stretch Out Strap, Oak-Sports Strap, CTRL Sports Strap, and Acozycoo Strap, all verified as live Amazon listings, compared for Pilates flexibility work.",
       "url": "https://pilatescollectiveclub.com/blog/best-stretch-strap-for-pilates",
       "datePublished": "2026-06-28",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Stretch Strap for Pilates (2026)",
+      "name": "Best Stretch Strap for Pilates (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -160,7 +160,7 @@ export default function BestStretchStrapForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Stretch Strap<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 6 Real Options Compared</span>
+              Best Stretch Strap<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): 6 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -240,11 +240,11 @@ export default function BestStretchStrapForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Resistance Bands (2026)" excerpt="Loop bands, long bands, and tube bands: the accessories that extend mat training most effectively." href="/blog/best-pilates-resistance-bands" category="Equipment" readTime="7 min read" date="April 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Resistance Bands (2027)" excerpt="Loop bands, long bands, and tube bands: the accessories that extend mat training most effectively." href="/blog/best-pilates-resistance-bands" category="Equipment" readTime="7 min read" date="April 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
                 <ArticleCard title="Pilates for Hip Pain" excerpt="The exercises that work, the ones to avoid, and how Pilates addresses hip impingement, bursitis, and labral issues." href="/blog/pilates-for-hip-pain" category="Health" readTime="9 min read" date="May 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ankle Weights (2026): 6 Real Options Compared" excerpt="Five real, live Amazon ankle weight listings for Pilates, Sportneer, BECOJADDE, nooncrazy, BAGAIL, and GALLIA…" href="/blog/best-pilates-ankle-weights" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Exercise Sliders for Pilates (2027): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Mini Resistance Loops for Pilates (2027): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ankle Weights (2027): 6 Real Options Compared" excerpt="Five real, live Amazon ankle weight listings for Pilates, Sportneer, BECOJADDE, nooncrazy, BAGAIL, and GALLIA…" href="/blog/best-pilates-ankle-weights" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>
           </div>

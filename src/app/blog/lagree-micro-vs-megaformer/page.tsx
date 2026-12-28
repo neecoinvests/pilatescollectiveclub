@@ -13,7 +13,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/lagree-micro-vs-megaformer";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-reformers-aerial-row.png";
-const TITLE = "Lagree Micro vs Megaformer (2026): Home Machine or Studio?";
+const TITLE = "Lagree Micro vs Megaformer (2027): Home Machine or Studio?";
 const DESCRIPTION =
   "Lagree Micro vs Megaformer: the $990 home machine against the studio machine. Size, platforms, handles, what carries over from class, and the cost per workout.";
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Micro vs Megaformer (2026)",
+    title: "Lagree Micro vs Megaformer (2027)",
     description: "The $990 home machine vs the studio Megaformer: what carries over, what doesn't, and the cost per workout.",
     images: [HERO_IMAGE],
   },
@@ -252,7 +252,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Lagree Micro vs Megaformer: The Machines and Micro Add-Ons (2026)",
+      "name": "Lagree Micro vs Megaformer: The Machines and Micro Add-Ons (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -335,7 +335,7 @@ export default function LagreeMicroVsMegaformerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree Fitness</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree Micro vs Megaformer<br /><span style={{ color: "#a98a5f" }}>(2026): Home Machine or Studio?</span>
+              Lagree Micro vs Megaformer<br /><span style={{ color: "#a98a5f" }}>(2027): Home Machine or Studio?</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

@@ -11,10 +11,10 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Ankle Weights (2026): 5 Real Options Compared",
+  title: "Best Pilates Ankle Weights (2027): 5 Real Options Compared",
   description: "Five real, live Amazon ankle weight listings for Pilates (Sportneer, BECOJADDE, nooncrazy, BAGAIL, and GALLIA) compared with verified prices and specs.",
   openGraph: {
-    title: "Best Pilates Ankle Weights (2026): 5 Real Options Compared",
+    title: "Best Pilates Ankle Weights (2027): 5 Real Options Compared",
     description: "Five real, in-stock Amazon ankle weight listings compared for Pilates use, across every price point.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-ankle-weights",
@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Ankle Weights (2026)",
+    title: "Best Pilates Ankle Weights (2027)",
     description: "Real, in-stock Amazon listings, compared.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
-  keywords: ["best pilates ankle weights", "sportneer ankle weights", "becojadde ankle weights", "ankle weights for pilates 2026", "pilates leg weights"],
+  keywords: ["best pilates ankle weights", "sportneer ankle weights", "becojadde ankle weights", "ankle weights for pilates 2027", "pilates leg weights"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-pilates-ankle-weights",
   },
@@ -111,7 +111,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-pilates-ankle-weights/#article",
-      "headline": "Best Pilates Ankle Weights (2026): 5 Real Options Compared",
+      "headline": "Best Pilates Ankle Weights (2027): 5 Real Options Compared",
       "description": "The Sportneer Adjustable Ankle Weights, BECOJADDE Ankle Weights, nooncrazy set, BAGAIL set, and GALLIA set, all verified as live Amazon listings, compared for Pilates use.",
       "image": {
         "@type": "ImageObject",
@@ -140,7 +140,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Ankle Weights (2026)",
+      "name": "Best Pilates Ankle Weights (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -188,7 +188,7 @@ export default function BestPilatesAnkleWeightsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Ankle Weights</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Ankle Weights<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Real Options Compared</span>
+              Best Pilates Ankle Weights<br /><span style={{ color: "#a98a5f" }}>(2027): 5 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Adjustable 2 to 10 lb per pair for progressive loading" url={PRODUCTS[0].affiliateUrl} />
@@ -268,7 +268,7 @@ export default function BestPilatesAnkleWeightsPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Equipment for Home Practice" excerpt="Everything beyond the reformer: mats, bands, rings, and accessories." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Resistance Bands (2026)" excerpt="Long bands, loop bands, and fabric options for a serious Pilates context." href="/blog/best-pilates-resistance-bands" category="Equipment" readTime="8 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Resistance Bands (2027)" excerpt="Long bands, loop bands, and fabric options for a serious Pilates context." href="/blog/best-pilates-resistance-bands" category="Equipment" readTime="8 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks" excerpt="The essential studio accessory: five options across every price point." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>

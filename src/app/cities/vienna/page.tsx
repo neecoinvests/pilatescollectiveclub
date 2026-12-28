@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Vienna (2026)",
-  description: "The best Pilates studios in Vienna: reformer studios in the Innere Stadt, Neubau, Mariahilf, Josefstadt and Alsergrund, plus Lagree. Six picks for 2026.",
+  title: "Best Pilates Studios in Vienna (2027)",
+  description: "The best Pilates studios in Vienna: reformer studios in the Innere Stadt, Neubau, Mariahilf, Josefstadt and Alsergrund, plus Lagree. Six picks for 2027.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates vienna", "pilates wien", "reformer pilates wien", "best pilates studios vienna", "reformer pilates vienna", "lagree wien", "pilates studio wien", "pilates 1010 wien", "pilates classes vienna english"],
   openGraph: {
-    title: "Best Pilates Studios in Vienna (2026)",
+    title: "Best Pilates Studios in Vienna (2027)",
     description: "Six curated Pilates studios in Vienna: Innere Stadt, Neubau, Mariahilf, Josefstadt and Alsergrund. Checked October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/vienna",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Vienna (2026)",
+    title: "Best Pilates Studios in Vienna (2027)",
     description: "Six curated Pilates studios in Vienna: Innere Stadt, Neubau, Mariahilf, Josefstadt and Alsergrund. Checked October 2026.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-bench-towels.png"],
   },
@@ -114,7 +114,7 @@ const GEAR = [{"name": "Pilates Grip Socks", "note": "Our pick: toesox Low Rise 
 
 const RELATED_CITIES = [{"city": "Munich", "country": "Germany", "href": "/cities/munich", "studioCount": 6}, {"city": "Zurich", "country": "Switzerland", "href": "/cities/zurich", "studioCount": 6}, {"city": "Berlin", "country": "Germany", "href": "/cities/berlin", "studioCount": 6}, {"city": "Milan", "country": "Italy", "href": "/cities/milan", "studioCount": 6}];
 
-const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Megaformer Machine (2026)", "excerpt": "The machines behind Lagree classes, and what a home Megaformer setup really costs.", "href": "/blog/best-megaformer-machine", "category": "Lagree", "readTime": "12 min read"}, {"title": "Best Pilates Grip Socks (2026)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}];
+const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Megaformer Machine (2027)", "excerpt": "The machines behind Lagree classes, and what a home Megaformer setup really costs.", "href": "/blog/best-megaformer-machine", "category": "Lagree", "readTime": "12 min read"}, {"title": "Best Pilates Grip Socks (2027)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}];
 
 const CITY_FAQS = [{"q": "What are the best Pilates studios in Vienna?", "a": "Our 6 picks are JUNE (Innere Stadt (1st district)), Maité (Neubau (7th district)), PY Studio (Alsergrund (9th district) · 1st district), DIE DER Studio (Mariahilf (6th district)), BÅL Studios (Josefstadt (8th district)) and MOVEHAUS Lagree (Alsergrund (9th district)). Each listing above covers what the studio is best for, its signature class and a booking tip."}, {"q": "Which Vienna neighborhoods are best for Pilates?", "a": "This guide covers Innere Stadt (1st district), Neubau & Mariahilf (6th and 7th), Josefstadt (8th) and Alsergrund (9th). Polished studios near the Ring and Parliament, including Dynamic Reformer classes taught in German and English."}, {"q": "What should I know about booking Pilates classes in Vienna?", "a": "Book through Eversports, ClassPass or Urban Sports Club. Look for English-language classes. Watch cancellation windows."}, {"q": "What should I bring to a Pilates class in Vienna?", "a": "Grip socks are required at most reformer studios. Our gear list for Vienna covers grip socks, a Pilates mat, a magic circle, resistance bands, a foam roller and a home reformer."}, {"q": "Can I take Pilates classes in English in Vienna?", "a": "Yes. Several studios, including JUNE on Reichsratsstraße, run classes in English as well as German. Check the class description on the booking platform."}];
 
@@ -125,8 +125,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Vienna (2026)",
-      "description": "The best Pilates studios in Vienna: reformer studios in the Innere Stadt, Neubau, Mariahilf, Josefstadt and Alsergrund, plus Lagree. Six picks for 2026.",
+      "headline": "Best Pilates Studios in Vienna (2027)",
+      "description": "The best Pilates studios in Vienna: reformer studios in the Innere Stadt, Neubau, Mariahilf, Josefstadt and Alsergrund, plus Lagree. Six picks for 2027.",
       "url": "https://pilatescollectiveclub.com/cities/vienna",
       "datePublished": "2026-10-29",
       "dateModified": "2026-10-29",

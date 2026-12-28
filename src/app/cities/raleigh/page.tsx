@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Raleigh, NC (2026)",
+  title: "Best Pilates Studios in Raleigh, NC (2027)",
   description: "The best Pilates studios in Raleigh: top-rated reformer boutiques plus Club Pilates across Raleigh, Durham and Chapel Hill. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates raleigh", "reformer pilates raleigh", "best pilates studios raleigh nc", "pilates studio raleigh", "pilates classes raleigh", "north hills pilates raleigh", "pilates cary nc", "pilates north carolina", "best reformer pilates raleigh", "pilates durham nc"],
   openGraph: {
-    title: "Best Pilates Studios in Raleigh, NC (2026)",
+    title: "Best Pilates Studios in Raleigh, NC (2027)",
     description:
       "Six curated Pilates studios in Raleigh: North Hills and Five Points reformer boutiques. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Raleigh (2026)",
+    title: "Best Pilates Studios in Raleigh (2027)",
     description:
       "The 6 best Pilates studios in Raleigh: curated, verified, and reviewed for 2026.",
     images: [
@@ -302,7 +302,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Raleigh, NC (2026)",
+      headline: "Best Pilates Studios in Raleigh, NC (2027)",
       url: "https://pilatescollectiveclub.com/cities/raleigh",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },

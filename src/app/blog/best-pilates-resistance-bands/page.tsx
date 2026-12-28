@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Resistance Bands (2026): 5 Picks Compared",
+  title: "Best Pilates Resistance Bands (2027): 5 Picks Compared",
   description: "Five resistance band sets for Pilates: Fit Simplify, Synergee, Perform Better, WIKDAY and Tribe, compared for resistance range, build and price from $4.99.",
-  keywords: ["best pilates resistance bands", "pilates resistance bands 2026", "resistance band pilates exercises", "fit simplify resistance bands", "synergee mini bands"],
+  keywords: ["best pilates resistance bands", "pilates resistance bands 2027", "resistance band pilates exercises", "fit simplify resistance bands", "synergee mini bands"],
   openGraph: {
-    title: "Best Pilates Resistance Bands (2026): 5 Real Options Compared",
+    title: "Best Pilates Resistance Bands (2027): 5 Real Options Compared",
     description: "Fit Simplify, Synergee, Perform Better, WIKDAY, and Tribe: five real, well-reviewed resistance band sets compared for Pilates use.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-resistance-bands",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Resistance Bands (2026)",
+    title: "Best Pilates Resistance Bands (2027)",
     description: "Five real band sets compared for Pilates use, from $4.99 to $19.97.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg"],
   },
@@ -91,7 +91,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Resistance Bands (2026): 5 Real Options Compared",
+      "headline": "Best Pilates Resistance Bands (2027): 5 Real Options Compared",
       "description": "Five real, currently-sold resistance band sets for Pilates (Fit Simplify, Synergee, Perform Better, WIKDAY, and Tribe) compared for resistance range, build quality, and price.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-resistance-bands",
       "datePublished": "2026-05-12",
@@ -103,7 +103,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Resistance Bands (2026)",
+      "name": "Best Pilates Resistance Bands (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -153,7 +153,7 @@ export default function BestResistanceBandsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Home Practice</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Resistance Bands<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Real Options Compared</span>
+              Best Pilates Resistance Bands<br /><span style={{ color: "#a98a5f" }}>(2027): 5 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -259,9 +259,9 @@ export default function BestResistanceBandsPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Equipment for Home Practice" excerpt="Mats, resistance rings, foam rollers, and more for a complete home setup." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
                 <ArticleCard title="Pilates Reformer vs Mat" excerpt="What's actually different between reformer and mat Pilates, and how to choose." href="/blog/pilates-reformer-vs-mat" category="Method" readTime="10 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
-                <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Lagree & Megaformer Replacement Springs (2026)" excerpt="The best third-party replacement springs for Megaformer and Lagree-style reformers, compared for tension range and…" href="/blog/best-lagree-resistance-springs-cables" category="Lagree" readTime="9 min read" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
-                <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Mini Resistance Loops for Pilates (2027): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Lagree & Megaformer Replacement Springs (2027)" excerpt="The best third-party replacement springs for Megaformer and Lagree-style reformers, compared for tension range and…" href="/blog/best-lagree-resistance-springs-cables" category="Lagree" readTime="9 min read" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
+                <ArticleCard title="Best Exercise Sliders for Pilates (2027): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
               </div>
             </div>
           </div>

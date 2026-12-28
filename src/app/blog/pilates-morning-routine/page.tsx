@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates Morning Routine (2026): 10, 20 & 30-Minute Options",
-  description: "The best Pilates morning routines for 2026, 10, 20, and 30-minute options for before work, with equipment recommendations and the science behind morning practice.",
-  keywords: ["pilates morning routine", "morning pilates workout", "pilates before work", "10 minute morning pilates", "20 minute pilates routine", "pilates morning exercises", "morning pilates for beginners", "pilates waking up", "best morning pilates 2026", "pilates daily routine morning"],
+  title: "Pilates Morning Routine (2027): 10, 20 & 30-Minute Options",
+  description: "The best Pilates morning routines for 2027, 10, 20, and 30-minute options for before work, with equipment recommendations and the science behind morning practice.",
+  keywords: ["pilates morning routine", "morning pilates workout", "pilates before work", "10 minute morning pilates", "20 minute pilates routine", "pilates morning exercises", "morning pilates for beginners", "pilates waking up", "best morning pilates 2027", "pilates daily routine morning"],
   openGraph: {
-    title: "Pilates Morning Routine (2026): 10, 20 & 30-Minute Options",
+    title: "Pilates Morning Routine (2027): 10, 20 & 30-Minute Options",
     description: "Science-backed morning Pilates routines for every schedule, from a 10-minute pre-work wake-up to a full 30-minute session.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-morning-routine",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Morning Routine (2026): 10, 20 & 30-Minute Options",
+    title: "Pilates Morning Routine (2027): 10, 20 & 30-Minute Options",
     description: "The best morning Pilates routines for every schedule and level.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-morning-light.png"],
   },
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates Morning Routine (2026): 10, 20 & 30-Minute Options",
+      "headline": "Pilates Morning Routine (2027): 10, 20 & 30-Minute Options",
       "description": "Science-backed morning Pilates routines, from a 10-minute pre-work wake-up to a 30-minute full-body session, with equipment recommendations.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-morning-routine",
       "datePublished": "2026-06-14",
@@ -83,7 +83,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Leave it unrolled to make mornings easier", "A gentle spinal opener to start the day", "Wakes up postural muscles before the day", "No set-up; adds resistance to morning core work", "For breathing and balance drills first thing"];
 
-const ITEM_LIST = productItemList("Pilates Morning Routine (2026): 10, 20 & 30-Minute Options", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates Morning Routine (2027): 10, 20 & 30-Minute Options", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesMorningRoutinePage() {
   return (
@@ -284,8 +284,8 @@ export default function PilatesMorningRoutinePage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="How Often Should You Do Pilates?" excerpt="Research-backed frequency recommendations for beginners, regulars, and advanced practitioners." href="/blog/how-often-should-you-do-pilates" category="Guide" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-studio-modern-row.png" />
                 <ArticleCard title="How Long to See Results from Pilates?" excerpt="Realistic timelines, when you will feel, see, and sustain the changes from Pilates practice." href="/blog/how-long-to-see-results-pilates" category="Guide" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-teaser-pose-back.png" />
-                <ArticleCard title="How to Build a Consistent Pilates Practice (2026)" excerpt="How to build a consistent Pilates practice: scheduling, progressive programming, home vs. studio balance, and…" href="/blog/how-to-build-a-consistent-pilates-practice" category="Guide" readTime="10 min read" imageUrl="/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg" />
-                <ArticleCard title="Wall Pilates Guide (2026): Does It Work & What to Buy" excerpt="Wall Pilates explained: what the exercises actually are, whether they produce real results, and the resistance…" href="/blog/wall-pilates-guide" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-wall-art-line-drawing.png" />
+                <ArticleCard title="How to Build a Consistent Pilates Practice (2027)" excerpt="How to build a consistent Pilates practice: scheduling, progressive programming, home vs. studio balance, and…" href="/blog/how-to-build-a-consistent-pilates-practice" category="Guide" readTime="10 min read" imageUrl="/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg" />
+                <ArticleCard title="Wall Pilates Guide (2027): Does It Work & What to Buy" excerpt="Wall Pilates explained: what the exercises actually are, whether they produce real results, and the resistance…" href="/blog/wall-pilates-guide" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-wall-art-line-drawing.png" />
                 <ArticleCard title="Best Pilates Mat (2026): 7 Verified Picks" excerpt="5 verified, in-stock Pilates mats on Amazon, from thickness tiers to alignment lines and eco-friendlier TPE, led…" href="/blog/best-pilates-mat" category="Guide" readTime="8 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
               </div>
             </div>

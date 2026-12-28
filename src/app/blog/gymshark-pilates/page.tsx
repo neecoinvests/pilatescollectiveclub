@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Gymshark for Pilates (2026): Best Leggings & Sets Reviewed",
+  title: "Gymshark for Pilates (2027): Best Leggings & Sets Reviewed",
   description: "Gymshark for Pilates: Vital, Whitney, and FLX leggings reviewed for reformer grip, compression, opacity, and value compared to Lululemon and Alo.",
-  keywords: ["gymshark pilates", "gymshark leggings pilates review", "gymshark vital legging pilates", "gymshark vs lululemon pilates", "best gymshark for reformer pilates", "gymshark activewear pilates 2026", "gymshark training leggings pilates"],
+  keywords: ["gymshark pilates", "gymshark leggings pilates review", "gymshark vital legging pilates", "gymshark vs lululemon pilates", "best gymshark for reformer pilates", "gymshark activewear pilates 2027", "gymshark training leggings pilates"],
   openGraph: {
-    title: "Gymshark for Pilates (2026): Best Pieces & Honest Review",
+    title: "Gymshark for Pilates (2027): Best Pieces & Honest Review",
     description: "The best Gymshark pieces for Pilates: training leggings, seamless sets, and sports bras compared on reformer and mat classes.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/gymshark-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gymshark for Pilates (2026): Best Pieces & Honest Review",
+    title: "Gymshark for Pilates (2027): Best Pieces & Honest Review",
     description: "The best Gymshark pieces for Pilates: compared on reformer and mat classes.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg"],
   },
@@ -91,7 +91,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Gymshark for Pilates (2026): Best Pieces & Honest Review",
+      "headline": "Gymshark for Pilates (2027): Best Pieces & Honest Review",
       "description": "The best Gymshark pieces for Pilates: training leggings, seamless sets, and sports bras compared on reformer and mat classes.",
       "url": "https://pilatescollectiveclub.com/blog/gymshark-pilates",
       "datePublished": "2026-05-14",
@@ -123,7 +123,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Bra", "Best Overall", "Best Seamless", "Best Tank", "Best Shorts"];
 
-const ITEM_LIST = productItemList("Gymshark for Pilates (2026): Best Leggings & Sets Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Gymshark for Pilates (2027): Best Leggings & Sets Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function GymsharkPilatesPage() {
   return (
@@ -140,7 +140,7 @@ export default function GymsharkPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Gymshark</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Gymshark for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
+              Gymshark for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -240,10 +240,10 @@ export default function GymsharkPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Leggings (2026)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Lululemon for Pilates (2026)" excerpt="The best Lululemon pieces for Pilates: chosen for reformer, mat, and barre classes." href="/blog/lululemon-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Athleta for Pilates (2026): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Seamless Sports Bras for Pilates (2026)" excerpt="The best seamless sports bras for Pilates, no pressure points, no chafing, full movement. Picks from Lululemon…" href="/blog/best-pilates-seamless-sports-bra" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Lululemon for Pilates (2027)" excerpt="The best Lululemon pieces for Pilates: chosen for reformer, mat, and barre classes." href="/blog/lululemon-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Athleta for Pilates (2027): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Seamless Sports Bras for Pilates (2027)" excerpt="The best seamless sports bras for Pilates, no pressure points, no chafing, full movement. Picks from Lululemon…" href="/blog/best-pilates-seamless-sports-bra" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>

@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "How to Become a Pilates Instructor (2026): Cost & Timeline",
+  title: "How to Become a Pilates Instructor (2027): Cost & Timeline",
   description: "Pilates teacher training explained: mat versus comprehensive certification, what the major schools cost, hours required, exams, and what the job actually pays.",
   keywords: ["how to become a pilates instructor", "pilates teacher training", "pilates certification", "pilates instructor course", "comprehensive pilates certification", "pilates teacher training cost", "NPCP certification", "balanced body teacher training", "BASI pilates training", "pilates instructor salary"],
   openGraph: {
-    title: "How to Become a Pilates Instructor (2026): The Complete Guide",
+    title: "How to Become a Pilates Instructor (2027): The Complete Guide",
     description: "Mat versus comprehensive training, what the major schools cost, the hours involved, and whether the career pays.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/how-to-become-a-pilates-instructor",
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "How to Become a Pilates Instructor (2026): Training, Cost & Timeline",
+      "headline": "How to Become a Pilates Instructor (2027): Training, Cost & Timeline",
       "description": "A practical guide to Pilates teacher training: mat versus comprehensive certification, the major schools, costs, hours, exams, and career realities.",
       "url": "https://pilatescollectiveclub.com/blog/how-to-become-a-pilates-instructor",
       "datePublished": "2026-09-09",
@@ -76,7 +76,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["The anatomy reference most training programs assign", "Joseph Pilates' own 1945 text", "Functional anatomy that explains movement", "A 6mm mat for hundreds of training hours", "The small apparatus programs expect you to own"];
 
-const ITEM_LIST = productItemList("How to Become a Pilates Instructor (2026): Cost & Timeline", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("How to Become a Pilates Instructor (2027): Cost & Timeline", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function HowToBecomeAPilatesInstructorPage() {
   return (
@@ -273,9 +273,9 @@ export default function HowToBecomeAPilatesInstructorPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="How to Choose a Pilates Instructor" excerpt="What certifications actually mean when you are the one hiring a teacher." href="/blog/how-to-choose-a-pilates-instructor" category="Guide" readTime="9 min read" date="June 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
                 <ArticleCard title="Classical vs Contemporary Pilates" excerpt="The two main lineages, what separates them, and which training route suits you." href="/blog/classical-vs-contemporary-pilates" category="Method" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
-                <ArticleCard title="Best Pilates Books (2026): Classics & Modern Guides Reviewed" excerpt="The best Pilates books, from Joseph Pilates originals to modern reformer guides, reviewed for depth, clarity, and…" href="/blog/best-pilates-books" category="Guide" readTime="8 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Pilates Exercises for Beginners (2026): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Beginner's Guide to Reformer Pilates (2026): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Books (2027): Classics & Modern Guides Reviewed" excerpt="The best Pilates books, from Joseph Pilates originals to modern reformer guides, reviewed for depth, clarity, and…" href="/blog/best-pilates-books" category="Guide" readTime="8 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Pilates Exercises for Beginners (2027): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Beginner's Guide to Reformer Pilates (2027): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
               </div>
             </div>
           </div>

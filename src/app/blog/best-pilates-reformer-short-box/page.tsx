@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer Short Box (2026): 4 Picks Compared",
+  title: "Best Pilates Reformer Short Box (2027): 4 Picks Compared",
   description: "The best reformer short boxes on Amazon: Balanced Body's Sitting Box Lite plus budget options from VEVOR, WINDFOOT and Murago, compared at every price.",
   keywords: [
     "best pilates reformer short box",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "reformer box pilates",
   ],
   openGraph: {
-    title: "Best Pilates Reformer Short Box (2026): Professional to Budget",
+    title: "Best Pilates Reformer Short Box (2027): Professional to Budget",
     description: "The real, verified reformer sitting/short boxes sold on Amazon, from Balanced Body's professional tier to real budget options around $55-60.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-short-box",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Reformer Short Box (2026): Professional to Budget",
+    title: "Best Pilates Reformer Short Box (2027): Professional to Budget",
     description: "The real, verified reformer sitting/short boxes sold on Amazon, from professional tier to real budget options around $55-60.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-sunlit-minimal.png"],
   },
@@ -85,7 +85,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Pilates Reformer Short Box (2026): Professional to Budget, 4 Real Options",
+      headline: "Best Pilates Reformer Short Box (2027): Professional to Budget, 4 Real Options",
       description: "The real, verified reformer sitting/short boxes sold on Amazon (Balanced Body's professional Sitting Box Lite plus real budget alternatives from VEVOR, WINDFOOT and Murago around $55-60) and an honest note on the brand-specific boxes we could not verify.",
       url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-short-box",
       datePublished: "2026-06-28",
@@ -97,7 +97,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      name: "Best Pilates Reformer Short Box 2026",
+      name: "Best Pilates Reformer Short Box 2027",
       numberOfItems: PRODUCTS.length,
       itemListElement: PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -161,7 +161,7 @@ export default function BestPilatesReformerShortBoxPage() {
               <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold tracking-wide" style={{ backgroundColor: "#f0ebe8", color: "#5c4a3d" }}>Reformer Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
-              Best Pilates Reformer Short Box (2026): Professional to Budget
+              Best Pilates Reformer Short Box (2027): Professional to Budget
             </h1>
             <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -243,7 +243,7 @@ export default function BestPilatesReformerShortBoxPage() {
               <h2 className="mb-6 r-d r-h2" style={{ color: "#2d1f17" }}>Further Reading</h2>
               <div className="grid md:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Best Pilates Reformer Accessories (2026): Springs, Boxes & More"
+                  title="Best Pilates Reformer Accessories (2027): Springs, Boxes & More"
                   excerpt="The accessories that expand what your home reformer can do, from jump boards to tower attachments."
                   href="/blog/best-pilates-reformer-accessories"
                   category="Equipment"
@@ -252,7 +252,7 @@ export default function BestPilatesReformerShortBoxPage() {
                   imageUrl="/pictures/stitch-reformer-loops-hooks.png"
                 />
                 <ArticleCard
-                  title="Best Pilates Jumpboard (2026): Cardio Attachment Reviewed"
+                  title="Best Pilates Jumpboard (2027): Cardio Attachment Reviewed"
                   excerpt="The jumpboards that add low-impact cardio to your reformer: Balanced Body, Merrithew, and universal options compared."
                   href="/blog/best-pilates-jumpboard"
                   category="Equipment"
@@ -260,9 +260,9 @@ export default function BestPilatesReformerShortBoxPage() {
                   date="2026-06-28"
                   imageUrl="/pictures/stitch-reformer-row-studio.png"
                 />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
           </div>

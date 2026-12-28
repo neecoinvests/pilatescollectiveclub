@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Flooring for a Home Pilates Studio (2026)",
+  title: "Best Flooring for a Home Pilates Studio (2027)",
   description: "Home Pilates studio flooring compared: interlocking EVA foam tiles ranked by price, coverage and durability, including a heavier rubber-top option for equipment.",
-  keywords: ["best flooring for home pilates studio", "pilates studio flooring", "home gym flooring pilates", "interlocking foam tiles pilates", "EVA foam floor tiles", "reformer flooring", "pilates floor mat large room", "home pilates room floor", "rubber top exercise mat", "pilates flooring 2026"],
+  keywords: ["best flooring for home pilates studio", "pilates studio flooring", "home gym flooring pilates", "interlocking foam tiles pilates", "EVA foam floor tiles", "reformer flooring", "pilates floor mat large room", "home pilates room floor", "rubber top exercise mat", "pilates flooring 2027"],
   openGraph: {
-    title: "Best Flooring for a Home Pilates Studio (2026)",
+    title: "Best Flooring for a Home Pilates Studio (2027)",
     description: "Interlocking EVA foam tiles compared by price, coverage and durability, plus a rubber-top option for equipment.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-flooring-for-home-pilates-studio",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Flooring for a Home Pilates Studio (2026)",
+    title: "Best Flooring for a Home Pilates Studio (2027)",
     description: "Interlocking EVA foam tiles compared for home Pilates rooms, from budget starter packs to full-room coverage.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-mats-corner-sunlit.png"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Flooring for a Home Pilates Studio (2026)",
+      "headline": "Best Flooring for a Home Pilates Studio (2027)",
       "description": "Interlocking EVA foam tiles compared for home Pilates studios by price, coverage and durability, including a heavier rubber-top option for equipment.",
       "url": "https://pilatescollectiveclub.com/blog/best-flooring-for-home-pilates-studio",
       "datePublished": "2026-09-09",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Flooring for a Home Pilates Studio (2026)",
+      "name": "Best Flooring for a Home Pilates Studio (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -228,9 +228,9 @@ export default function BestFlooringForHomePilatesStudioPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Home Pilates Studio Setup" excerpt="Space, flooring, equipment and lighting: how to plan a home studio that actually gets used." href="/blog/home-pilates-studio-setup" category="Guide" readTime="11 min read" date="June 2026" imageUrl="/pictures/stitch-studio-open-window.png" />
                 <ArticleCard title="Best Pilates Reformer for Small Spaces" excerpt="Foldable and compact machines that fit a flat without dominating it." href="/blog/best-pilates-reformer-for-small-spaces" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
-                <ArticleCard title="Best Mirrors for a Home Pilates Studio (2026)" excerpt="Home Pilates studio mirrors compared, leaning, frameless wall panels, shatterproof acrylic and rolling gym…" href="/blog/best-mirror-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-luxury-studio-wide.png" />
-                <ArticleCard title="Best Lighting for a Home Pilates Studio (2026)" excerpt="Home Pilates studio lighting ranked, dimmable ceiling fixtures, indirect floor lamps, LED strips and smart bulbs…" href="/blog/best-lighting-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-studio-arched-windows.png" />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Mirrors for a Home Pilates Studio (2027)" excerpt="Home Pilates studio mirrors compared, leaning, frameless wall panels, shatterproof acrylic and rolling gym…" href="/blog/best-mirror-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-luxury-studio-wide.png" />
+                <ArticleCard title="Best Lighting for a Home Pilates Studio (2027)" excerpt="Home Pilates studio lighting ranked, dimmable ceiling fixtures, indirect floor lamps, LED strips and smart bulbs…" href="/blog/best-lighting-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-studio-arched-windows.png" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
               </div>
             </div>
           </div>

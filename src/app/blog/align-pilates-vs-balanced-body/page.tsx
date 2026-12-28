@@ -5,7 +5,7 @@ import { item, PRICES_CHECKED, PRICES_CHECKED_ISO } from "@/lib/reformerCatalog"
 const SLUG = "align-pilates-vs-balanced-body";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-reformer-row-studio.png";
-const TITLE = "Align Pilates vs Balanced Body (2026): Price, Build, Verdict";
+const TITLE = "Align Pilates vs Balanced Body (2027): Price, Build, Verdict";
 const DESCRIPTION = "Align-Pilates C8-PRO vs Balanced Body Metro IQ, Allegro Stretch, Rialto and Studio Reformer: specs, storage, accessories and live prices, with a clear verdict.";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   keywords: ["align pilates vs balanced body", "align pilates reformer review", "align c8 pro review", "align c8 pro vs balanced body", "align c8 pro vs allegro stretch", "balanced body metro iq vs align c8 pro", "balanced body reformer comparison", "best pilates reformer brand", "balanced body studio reformer"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "A row of Pilates reformers in a studio" }] },
-  twitter: { card: "summary_large_image", title: "Align Pilates vs Balanced Body (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "Align Pilates vs Balanced Body (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -26,7 +26,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Comparison",
   eyebrowAccent: "Brands",
   h1: "Align Pilates vs Balanced Body",
-  h1Accent: "(2026): Price, Build, Verdict",
+  h1Accent: "(2027): Price, Build, Verdict",
   readTime: "13 min read",
   updatedLabel: `Prices checked ${PRICES_CHECKED}`,
   datePublished: "2026-09-16",

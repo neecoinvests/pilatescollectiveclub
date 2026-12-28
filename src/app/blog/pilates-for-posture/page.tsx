@@ -10,7 +10,7 @@ import BlogSidebar from "@/components/BlogSidebar";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Posture (2026): Best Exercises for Alignment",
+  title: "Pilates for Posture (2027): Best Exercises for Alignment",
   description: "Pilates for posture: the best reformer and mat exercises for forward head posture, rounded shoulders and anterior pelvic tilt. An evidence-based guide.",
   openGraph: {
     title: "Pilates for Better Posture: The Exercises That Work",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: "The Pilates exercises that specifically address the most common postural deviations.",
     images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"],
   },
-  keywords: ["pilates for posture", "pilates posture improvement 2026", "reformer pilates posture", "pilates for rounded shoulders", "pilates for forward head posture", "pilates alignment exercises", "pilates posture correction", "best pilates posture exercises"],
+  keywords: ["pilates for posture", "pilates posture improvement 2027", "reformer pilates posture", "pilates for rounded shoulders", "pilates for forward head posture", "pilates alignment exercises", "pilates posture correction", "best pilates posture exercises"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/pilates-for-posture",
   },
@@ -135,7 +135,7 @@ const QUICK_PICKS = [
   { name: "Gaiam Pilates Ring Fitness Circle (15-inch)", price: "$18.04", url: "https://www.amazon.com/dp/B086HNGNFZ?tag=pilatescollective-20", note: "Ring work for shoulder and core control" },
 ];
 
-const ITEM_LIST = productItemList("Quick picks: Pilates for Posture (2026): Best Exercises for Alignment", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Pilates for Posture (2027): Best Exercises for Alignment", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function PilatesForPosturePage() {
   return (
@@ -236,7 +236,7 @@ export default function PilatesForPosturePage() {
               <div>
                 <h2 className="mb-8 r-d r-h2">Further reading</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <ArticleCard title="Best Foam Roller for Pilates (2026)" excerpt="Spinal mobilization, myofascial release: the foam rollers that actually perform." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="8 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                  <ArticleCard title="Best Foam Roller for Pilates (2027)" excerpt="Spinal mobilization, myofascial release: the foam rollers that actually perform." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="8 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
                   <ArticleCard title="Pilates for Back Pain" excerpt="Clinical research meets practical guidance on using Pilates for chronic lower back pain." href="/blog/pilates-for-back-pain" category="Health" readTime="10 min read" date="May 2026" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
                 </div>
               </div>
@@ -246,10 +246,10 @@ export default function PilatesForPosturePage() {
           <BlogSidebar related={[
             { title: "Best Foam Roller for Pilates", href: "/blog/best-pilates-foam-roller", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" },
             { title: "Pilates for Back Pain", href: "/blog/pilates-for-back-pain", readTime: "10 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
-            { title: "Best Pilates Mat (2026)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
-            { title: "Pilates for Office Workers (2026): Fix Desk Posture & Pain", href: "/blog/pilates-for-office-workers", readTime: "11 min read", imageUrl: "/pictures/stitch-studio-bench-towels.png" },
-            { title: "Pilates for Neck & Shoulder Pain (2026): Exercises That Help", href: "/blog/pilates-for-neck-pain", readTime: "11 min read", imageUrl: "/pictures/stitch-hands-on-carriage.png" },
-            { title: "Pilates for Osteoporosis (2026): Safe Exercise Guide", href: "/blog/pilates-for-osteoporosis", readTime: "12 min read", imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" },
+            { title: "Best Pilates Mat (2027)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
+            { title: "Pilates for Office Workers (2027): Fix Desk Posture & Pain", href: "/blog/pilates-for-office-workers", readTime: "11 min read", imageUrl: "/pictures/stitch-studio-bench-towels.png" },
+            { title: "Pilates for Neck & Shoulder Pain (2027): Exercises That Help", href: "/blog/pilates-for-neck-pain", readTime: "11 min read", imageUrl: "/pictures/stitch-hands-on-carriage.png" },
+            { title: "Pilates for Osteoporosis (2027): Safe Exercise Guide", href: "/blog/pilates-for-osteoporosis", readTime: "12 min read", imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" },
           ]} />
         </div>
       </main>

@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Equipment for Men (2026): Reformers & Gear",
+  title: "Best Pilates Equipment for Men (2027): Reformers & Gear",
   description: "The best Pilates equipment for men: reformers, mats, resistance bands, and accessories reviewed for male practitioners at every experience level.",
-  keywords: ["best pilates equipment for men", "men pilates equipment 2026", "pilates reformer for men", "men home pilates setup", "pilates gear men", "best pilates mat for men", "pilates resistance bands men"],
+  keywords: ["best pilates equipment for men", "men pilates equipment 2027", "pilates reformer for men", "men home pilates setup", "pilates gear men", "best pilates mat for men", "pilates resistance bands men"],
   openGraph: {
-    title: "Best Pilates Equipment for Men (2026): Compared and Ranked",
+    title: "Best Pilates Equipment for Men (2027): Compared and Ranked",
     description: "Six essential Pilates equipment picks for men: mat, foam roller, magic circle, resistance bands, arc barrel, and home reformer.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-equipment-for-men",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Equipment for Men (2026)",
+    title: "Best Pilates Equipment for Men (2027)",
     description: "Everything a man needs for serious Pilates practice at home: mat, foam roller, magic circle, arc barrel, and reformer.",
     images: ["https://pilatescollectiveclub.com/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg"],
   },
@@ -102,7 +102,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Equipment for Men (2026): Mat, Reformer and More Ranked",
+      "headline": "Best Pilates Equipment for Men (2027): Mat, Reformer and More Ranked",
       "description": "The best Pilates equipment for men: mats, foam rollers, magic circles, resistance bands, arc barrels, and home reformers reviewed honestly.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-equipment-for-men",
       "datePublished": "2026-05-21",
@@ -114,7 +114,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Equipment for Men 2026",
+      "name": "Best Pilates Equipment for Men 2027",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-equipment-for-men",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({ "@type": "ListItem", "position": i + 1, "name": p.name, "url": p.affiliateUrl })),
@@ -136,7 +136,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Pilates mat for men", "Best Pilates ring for men", "Best foam roller for Pilates men", "Best home reformer for men", "Best resistance bands for Pilates men", "Best Pilates arc barrel for men"];
 
-const ITEM_LIST = productItemList("Best Pilates Equipment for Men (2026): Reformers & Gear", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Pilates Equipment for Men (2027): Reformers & Gear", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestPilatesEquipmentForMenPage() {
   return (
@@ -153,7 +153,7 @@ export default function BestPilatesEquipmentForMenPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Men</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Equipment<br /><span style={{ color: "#a98a5f" }}>for Men (2026)</span>
+              Best Pilates Equipment<br /><span style={{ color: "#a98a5f" }}>for Men (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

@@ -6,7 +6,7 @@ const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-round-mirror.png";
 const CHECKED = "December 14, 2026";
 const CHECKED_ISO = "2026-12-14";
-const TITLE = "Best Headband for Lagree (2026): 6 Sweatproof, No-Slip Picks";
+const TITLE = "Best Headband for Lagree (2027): 6 Sweatproof, No-Slip Picks";
 const DESCRIPTION = "The best sweatproof, no-slip headbands for Lagree: Halo, Sweaty Bands, Nike, Under Armour, Bondi Band and a 6-pack, compared on grip and sweat control.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
@@ -60,7 +60,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Lagree",
   eyebrowAccent: "Accessories",
   h1: "The Best Headband for Lagree",
-  h1Accent: "6 Sweatproof, No-Slip Picks (2026)",
+  h1Accent: "6 Sweatproof, No-Slip Picks (2027)",
   readTime: "7 min read",
   updatedLabel: `Prices checked ${CHECKED}`,
   datePublished: "2026-12-04",
@@ -142,7 +142,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   keywords: ["best headband for lagree", "lagree headband", "sweatproof headband for lagree", "non slip workout headband", "halo headband lagree", "sweaty bands lagree", "best sweatband for lagree", "headband that doesn't slip"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "A round mirror in a studio" }] },
-  twitter: { card: "summary_large_image", title: "Best Headband for Lagree (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "Best Headband for Lagree (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };

@@ -12,11 +12,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Balanced Body vs Merrithew (2026): Studio vs At Home SPX",
+  title: "Balanced Body vs Merrithew (2027): Studio vs At Home SPX",
   description: "Balanced Body Studio Reformer vs Merrithew At Home SPX: the two big-brand reformers sold on Amazon, compared on springs, frame, accessories and price.",
   keywords: ["balanced body studio reformer vs merrithew at home spx", "balanced body vs merrithew reformer", "best home reformer comparison", "studio reformer review", "at home spx review", "which reformer to buy", "balanced body reformer price", "merrithew reformer price"],
   openGraph: {
-    title: "Balanced Body Studio Reformer vs Merrithew At Home SPX (2026)",
+    title: "Balanced Body Studio Reformer vs Merrithew At Home SPX (2027)",
     description: "Springs, frame material, accessory ecosystem and price, with a verdict for each buyer, both machines actually available on Amazon.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/balanced-body-allegro-2-vs-merrithew-spx-max",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Balanced Body vs Merrithew (2026)",
+    title: "Balanced Body vs Merrithew (2027)",
     description: "The two commercial reformer brands, compared through the machines you can actually buy on Amazon.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-morning-light.png"],
   },
@@ -37,7 +37,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Balanced Body Studio Reformer vs Merrithew At Home SPX (2026)",
+      "headline": "Balanced Body Studio Reformer vs Merrithew At Home SPX (2027)",
       "description": "A head-to-head comparison of the Balanced Body Studio Reformer and the Merrithew At Home SPX Reformer Package, the two commercial-brand machines actually sold on Amazon, across spring systems, frame material, accessory ecosystem and price.",
       "url": "https://pilatescollectiveclub.com/blog/balanced-body-allegro-2-vs-merrithew-spx-max",
       "datePublished": "2026-09-16",
@@ -116,7 +116,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Balanced Body's own jumpboard for the Studio Reformer line", "The Merrithew-specific jumpboard sized for the SPX and SPX Max carriage", "Opens the short box, long box and overhead series on the Studio Reformer", "Non-slip pads for standing and kneeling work on either machine's carriage", "Genuine Balanced Body replacement ropes for the Studio Reformer and Allegro line", "A vinyl-safe cleaner for either machine's upholstery"];
 
-const ITEM_LIST = productItemList("Balanced Body vs Merrithew (2026): Studio vs At Home SPX", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Balanced Body vs Merrithew (2027): Studio vs At Home SPX", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function Allegro2VsSpxMaxPage() {
   return (

@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer for Small Spaces (2026): 7 Picks",
+  title: "Best Pilates Reformer for Small Spaces (2027): 7 Picks",
   description: "The best Pilates reformers for small spaces: seven foldable and compact Amazon picks, from a $289.99 budget machine to established-brand studio models.",
-  keywords: ["best pilates reformer for small spaces", "compact pilates reformer 2026", "small space reformer pilates", "foldable reformer small apartment", "best folding pilates reformer", "pilates reformer small room", "portable pilates reformer", "pilates reformer apartment", "budget folding reformer"],
+  keywords: ["best pilates reformer for small spaces", "compact pilates reformer 2027", "small space reformer pilates", "foldable reformer small apartment", "best folding pilates reformer", "pilates reformer small room", "portable pilates reformer", "pilates reformer apartment", "budget folding reformer"],
   openGraph: {
-    title: "Best Pilates Reformers for Small Spaces (2026): 7 Compact Picks",
+    title: "Best Pilates Reformers for Small Spaces (2027): 7 Compact Picks",
     description: "The best compact Pilates reformers for apartments: foldable and short-footprint options ranked, real Amazon listings only.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-for-small-spaces",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Reformers for Small Spaces (2026)",
+    title: "Best Pilates Reformers for Small Spaces (2027)",
     description: "Seven real, verified compact Pilates reformers: foldable options ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"],
   },
@@ -109,7 +109,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Reformers for Small Spaces (2026): 7 Compact Picks",
+      "headline": "Best Pilates Reformers for Small Spaces (2027): 7 Compact Picks",
       "description": "The best compact Pilates reformers for small spaces and apartments: seven real, verified Amazon listings, foldable, portable, and short-footprint options, from $289.99 to established-brand studio-grade machines.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-reformer-for-small-spaces",
       "datePublished": "2026-05-21",
@@ -121,7 +121,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Reformers for Small Spaces (2026)",
+      "name": "Best Pilates Reformers for Small Spaces (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -170,7 +170,7 @@ export default function BestPilatesReformerSmallSpacesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Reformers</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>for Small Spaces (2026)</span>
+              Best Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>for Small Spaces (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

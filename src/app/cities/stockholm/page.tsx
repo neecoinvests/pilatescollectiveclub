@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Stockholm (2026)",
+  title: "Best Pilates Studios in Stockholm (2027)",
   description: "The best Pilates studios in Stockholm: reformer studios in Östermalm, Vasastan and Norrmalm. Four curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates stockholm", "reformer pilates stockholm", "best pilates studios stockholm", "pilates studio stockholm", "pilates sweden", "pilates östermalm", "pilates södermalm", "pilates vasastan", "best reformer pilates stockholm", "pilates classes stockholm"],
   openGraph: {
-    title: "Best Pilates Studios in Stockholm (2026)",
+    title: "Best Pilates Studios in Stockholm (2027)",
     description:
       "Four curated Pilates studios in Stockholm, Östermalm, Södermalm, and Vasastan reformer picks. Verified 2026.",
     type: "article",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Stockholm (2026)",
+    title: "Best Pilates Studios in Stockholm (2027)",
     description:
-      "Find the best Pilates studios in Stockholm: four curated picks with booking tips for 2026.",
+      "Find the best Pilates studios in Stockholm: four curated picks with booking tips for 2027.",
     images: ["https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=1200&q=80"],
   },
   alternates: {
@@ -224,7 +224,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Stockholm (2026)",
+      "headline": "Best Pilates Studios in Stockholm (2027)",
       "description": "The best Pilates studios in Stockholm: reformer studios in Östermalm, Vasastan and Norrmalm. Four curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/stockholm",
       "datePublished": "2026-06-28",

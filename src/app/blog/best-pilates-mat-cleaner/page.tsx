@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Mat Cleaner (2026): Sprays & Wipes",
+  title: "Best Pilates Mat Cleaner (2027): Sprays & Wipes",
   description: "The best Pilates mat cleaners for rubber, PU and TPE mats: Manduka, Gaiam, Branch Basics and more. What cleans well without damaging your mat.",
   keywords: [
     "best pilates mat cleaner",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "pilates mat wipes",
   ],
   openGraph: {
-    title: "Best Pilates Mat Cleaner (2026): Sprays & Wipes for Every Mat",
+    title: "Best Pilates Mat Cleaner (2027): Sprays & Wipes for Every Mat",
     description: "The best Pilates mat cleaners: Manduka, Gaiam, Branch Basics, and more. What actually cleans without degrading your mat.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-mat-cleaner",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Mat Cleaner (2026): Sprays & Wipes for Every Mat",
+    title: "Best Pilates Mat Cleaner (2027): Sprays & Wipes for Every Mat",
     description: "The best Pilates mat cleaners: Manduka, Gaiam, Branch Basics, and more. What actually cleans without degrading your mat.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-mats-corner-sunlit.png"],
   },
@@ -104,7 +104,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Pilates Mat Cleaner (2026): Sprays & Wipes for Every Mat",
+      headline: "Best Pilates Mat Cleaner (2027): Sprays & Wipes for Every Mat",
       description: "The best Pilates mat cleaners: Manduka, Gaiam, Branch Basics, and more. What actually cleans without degrading your mat.",
       url: "https://pilatescollectiveclub.com/blog/best-pilates-mat-cleaner",
       datePublished: "2026-06-28",
@@ -116,7 +116,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      name: "Best Pilates Mat Cleaner 2026",
+      name: "Best Pilates Mat Cleaner 2027",
       numberOfItems: PRODUCTS.length,
       itemListElement: PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -175,7 +175,7 @@ export default function BestPilatesMatCleanerPage() {
               <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold tracking-wide" style={{ backgroundColor: "#f0ebe8", color: "#5c4a3d" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
-              Best Pilates Mat Cleaner (2026): Sprays &amp; Wipes for Every Mat
+              Best Pilates Mat Cleaner (2027): Sprays &amp; Wipes for Every Mat
             </h1>
             <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -247,7 +247,7 @@ export default function BestPilatesMatCleanerPage() {
               <h2 className="mb-6 r-d r-h2" style={{ color: "#2d1f17" }}>Further Reading</h2>
               <div className="grid md:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Best Pilates Mat (2026): Manduka, Liforme & More Compared"
+                  title="Best Pilates Mat (2027): Manduka, Liforme & More Compared"
                   excerpt="The mats worth spending money on: thickness, grip, durability, and material honesty from Manduka PRO to budget TPE options."
                   href="/blog/best-pilates-mat"
                   category="Equipment"
@@ -256,7 +256,7 @@ export default function BestPilatesMatCleanerPage() {
                   imageUrl="/pictures/stitch-mat-setup-beige.png"
                 />
                 <ArticleCard
-                  title="Best Yoga Mat Towel for Pilates (2026): Non-Slip Picks Ranked"
+                  title="Best Yoga Mat Towel for Pilates (2027): Non-Slip Picks Ranked"
                   excerpt="Manduka eQua, Liforme, Gaiam: the mat towels that turn any surface into a non-slip Pilates platform."
                   href="/blog/best-yoga-mat-towel-for-pilates"
                   category="Equipment"
@@ -264,9 +264,9 @@ export default function BestPilatesMatCleanerPage() {
                   date="2026-06-28"
                   imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg"
                 />
-                <ArticleCard title="Manduka PRO Mat Review (2026): Worth $144 for Pilates?" excerpt="Manduka PRO and eKO mats reviewed for Pilates at $144, thickness, grip, weight, and whether a cheaper mat does the…" href="/blog/manduka-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                <ArticleCard title="Best Luxury Pilates Mats (2026)" excerpt="The finest Pilates mats for serious practitioners, Manduka PRO, Liforme, Hugger Mugger Para Rubber, Manduka…" href="/blog/best-luxury-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/stitch-mat-setup-beige.png" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Manduka PRO Mat Review (2027): Worth $144 for Pilates?" excerpt="Manduka PRO and eKO mats reviewed for Pilates at $144, thickness, grip, weight, and whether a cheaper mat does the…" href="/blog/manduka-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Luxury Pilates Mats (2027)" excerpt="The finest Pilates mats for serious practitioners, Manduka PRO, Liforme, Hugger Mugger Para Rubber, Manduka…" href="/blog/best-luxury-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/stitch-mat-setup-beige.png" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>
           </div>

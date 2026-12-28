@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Yoga Wheel for Pilates (2026): Compared & Ranked",
+  title: "Best Yoga Wheel for Pilates (2027): Compared & Ranked",
   description: "The best yoga wheels for Pilates thoracic extension: standard, cork, padded and mini wheels compared for spinal mobility, weight rating and comfort.",
-  keywords: ["best yoga wheel for pilates", "yoga wheel pilates", "thoracic extension wheel", "cork yoga wheel", "padded yoga wheel", "mini yoga wheel", "yoga wheel for back", "pilates spinal mobility wheel", "yoga wheel set", "yoga wheel 2026"],
+  keywords: ["best yoga wheel for pilates", "yoga wheel pilates", "thoracic extension wheel", "cork yoga wheel", "padded yoga wheel", "mini yoga wheel", "yoga wheel for back", "pilates spinal mobility wheel", "yoga wheel set", "yoga wheel 2027"],
   openGraph: {
-    title: "Best Yoga Wheel for Pilates (2026): Compared & Ranked",
+    title: "Best Yoga Wheel for Pilates (2027): Compared & Ranked",
     description: "Standard, cork, padded and mini wheels compared for thoracic extension and spinal mobility in Pilates.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-yoga-wheel-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Yoga Wheel for Pilates (2026)",
+    title: "Best Yoga Wheel for Pilates (2027)",
     description: "The wheels worth buying for thoracic extension and spinal mobility work.",
     images: ["https://pilatescollectiveclub.com/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Yoga Wheel for Pilates (2026): Compared & Ranked",
+      "headline": "Best Yoga Wheel for Pilates (2027): Compared & Ranked",
       "description": "Standard, cork, extra-wide and mini yoga wheels compared for Pilates thoracic extension, spinal mobility and myofascial release.",
       "url": "https://pilatescollectiveclub.com/blog/best-yoga-wheel-for-pilates",
       "datePublished": "2026-09-09",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Yoga Wheels for Pilates (2026)",
+      "name": "Best Yoga Wheels for Pilates (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -150,7 +150,7 @@ export default function BestYogaWheelForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Yoga Wheel<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
+              Best Yoga Wheel<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -228,11 +228,11 @@ export default function BestYogaWheelForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Foam Roller (2026)" excerpt="Density, length and texture compared for thoracic mobility and myofascial release." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="8 min read" date="June 2026" imageUrl="/pictures/stitch-mat-setup-beige.png" />
+                <ArticleCard title="Best Pilates Foam Roller (2027)" excerpt="Density, length and texture compared for thoracic mobility and myofascial release." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="8 min read" date="June 2026" imageUrl="/pictures/stitch-mat-setup-beige.png" />
                 <ArticleCard title="Pilates for Office Workers" excerpt="A desk-worker's routine for thoracic stiffness, hip flexor tightness and postural fatigue." href="/blog/pilates-for-office-workers" category="Health" readTime="10 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Yoga Blocks for Pilates (2026): 5 Real Options Compared" excerpt="Five real, in-stock Amazon yoga blocks for Pilates, Gaiam, Septo, Fitvids, KEEP, and POUYRBA, compared by price…" href="/blog/best-yoga-blocks-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Best Stretch Strap for Pilates (2026): 6 Picks Compared" excerpt="The Gaiam Yoga Strap, OPTP Original Stretch Out Strap, Oak-Sports Strap, CTRL Sports Strap, and Acozycoo Strap are…" href="/blog/best-stretch-strap-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Best Yoga Blocks for Pilates (2027): 5 Real Options Compared" excerpt="Five real, in-stock Amazon yoga blocks for Pilates, Gaiam, Septo, Fitvids, KEEP, and POUYRBA, compared by price…" href="/blog/best-yoga-blocks-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Best Stretch Strap for Pilates (2027): 6 Picks Compared" excerpt="The Gaiam Yoga Strap, OPTP Original Stretch Out Strap, Oak-Sports Strap, CTRL Sports Strap, and Acozycoo Strap are…" href="/blog/best-stretch-strap-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>
           </div>

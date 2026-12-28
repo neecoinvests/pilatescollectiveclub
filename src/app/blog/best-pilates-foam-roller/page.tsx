@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Best Foam Roller for Pilates (2026): 10 Verified Picks",
   description: "Ten verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24 Amazon Basics roller.",
-  keywords: ["best foam roller for pilates", "pilates foam roller 2026", "triggerpoint grid 2.0 pilates", "foam roller pilates review", "foam roller pilates exercises"],
+  keywords: ["best foam roller for pilates", "pilates foam roller 2027", "triggerpoint grid 2.0 pilates", "foam roller pilates review", "foam roller pilates exercises"],
   openGraph: {
     title: "Best Foam Roller for Pilates (2026): 10 Verified Picks",
     description: "Seven real, currently-sold Amazon foam rollers for Pilates, ranked and compared, from premium textured rollers to budget-friendly options.",
@@ -152,7 +152,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Foam Roller for Pilates (2026)",
+      "name": "Best Foam Roller for Pilates (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",

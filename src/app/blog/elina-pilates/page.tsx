@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Elina Pilates Review (2026): Is It Sold on Amazon?",
+  title: "Elina Pilates Review (2027): Is It Sold on Amazon?",
   description: "Elina Pilates reformers and chair reviewed against their published specs, plus three genuine wood-frame reformer alternatives that are actually sold on Amazon today.",
-  keywords: ["elina pilates review", "elina pilates reformer 2026", "elina pilates vs balanced body", "is elina pilates good", "elina pilates elite reformer review", "elina pilates buy", "elina pilates wood reformer", "elina pilates amazon", "wood pilates reformer alternative"],
+  keywords: ["elina pilates review", "elina pilates reformer 2027", "elina pilates vs balanced body", "is elina pilates good", "elina pilates elite reformer review", "elina pilates buy", "elina pilates wood reformer", "elina pilates amazon", "wood pilates reformer alternative"],
   openGraph: {
-    title: "Elina Pilates (2026): Equipment Review, Honestly Assessed",
+    title: "Elina Pilates (2027): Equipment Review, Honestly Assessed",
     description: "Elina Pilates reviewed: Elite and HL1 reformers, whether they're genuinely available on Amazon, and real wood-frame alternatives that are.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/elina-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Elina Pilates (2026): Equipment Review",
+    title: "Elina Pilates (2027): Equipment Review",
     description: "Elina Pilates Elite and HL1 reformers: an honest review, plus real wood-reformer alternatives sold on Amazon.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg"],
   },
@@ -111,7 +111,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Elina Pilates (2026): Equipment Reviewed, Amazon Availability Checked",
+      "headline": "Elina Pilates (2027): Equipment Reviewed, Amazon Availability Checked",
       "description": "Elina Pilates' published models reviewed against their claimed specs, an honest check of Amazon availability, and three genuine wood-frame reformer alternatives that are actually sold on Amazon.",
       "url": "https://pilatescollectiveclub.com/blog/elina-pilates",
       "datePublished": "2026-05-21",
@@ -177,7 +177,7 @@ export default function ElinaPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Equipment</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Elina Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): Equipment Reviewed</span>
+              Elina Pilates<br /><span style={{ color: "#a98a5f" }}>(2027): Equipment Reviewed</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
             <TopPick label="Top Amazon alternative" name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

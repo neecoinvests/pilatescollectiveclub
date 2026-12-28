@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Arthritis (2026): Safe Exercises & What to Avoid",
+  title: "Pilates for Arthritis (2027): Safe Exercises & What to Avoid",
   description: "Pilates for arthritis: the evidence on benefits, the safest exercises for OA and RA, modifications for joint pain and equipment that makes practice easier.",
   keywords: ["pilates for arthritis", "pilates osteoarthritis", "pilates rheumatoid arthritis", "pilates for joint pain", "gentle pilates for arthritis", "pilates for arthritis in knees", "pilates for arthritis in hands", "reformer pilates arthritis"],
   openGraph: {
@@ -120,7 +120,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best mat for arthritic joints", "Best wrist support for hand and wrist arthritis", "Best knee support for Pilates", "Best low-impact prop for joint-friendly Pilates", "Best pre-session joint preparation"];
 
-const ITEM_LIST = productItemList("Pilates for Arthritis (2026): Safe Exercises & What to Avoid", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Arthritis (2027): Safe Exercises & What to Avoid", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesForArthritisPage() {
   return (
@@ -240,9 +240,9 @@ export default function PilatesForArthritisPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates for Seniors" excerpt="Age-appropriate Pilates: safe exercises, modifications, and the genuine benefits of practice over 60." href="/blog/pilates-for-seniors" category="Health" readTime="8 min read" date="April 2026" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
                 <ArticleCard title="Pilates for Back Pain" excerpt="Evidence-based Pilates for chronic and acute back pain: what works and what the research says." href="/blog/pilates-for-back-pain" category="Health" readTime="9 min read" date="March 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Pilates for Knee Pain (2026): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Pilates for Fibromyalgia (2026): Gentle Exercises & Tips" excerpt="How Pilates helps fibromyalgia, the evidence on pain reduction, fatigue management, and sleep improvement, plus…" href="/blog/pilates-for-fibromyalgia" category="Health" readTime="9 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Pilates for Osteoporosis (2026): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Pilates for Knee Pain (2027): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Pilates for Fibromyalgia (2027): Gentle Exercises & Tips" excerpt="How Pilates helps fibromyalgia, the evidence on pain reduction, fatigue management, and sleep improvement, plus…" href="/blog/pilates-for-fibromyalgia" category="Health" readTime="9 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Pilates for Osteoporosis (2027): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
               </div>
             </div>
           </div>

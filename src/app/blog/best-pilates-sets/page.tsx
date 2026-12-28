@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Sets & Matching Outfits (2026)",
-  description: "The best matching Pilates sets of 2026: legging and bra sets from Lululemon, Alo, and Varley reviewed for reformer class performance and color range.",
-  keywords: ["best pilates sets", "pilates matching sets 2026", "pilates outfit set", "lululemon pilates set", "alo yoga pilates set", "matching pilates leggings bra", "pilates activewear sets", "best workout set pilates"],
+  title: "Best Pilates Sets & Matching Outfits (2027)",
+  description: "The best matching Pilates sets of 2027: legging and bra sets from Lululemon, Alo, and Varley reviewed for reformer class performance and color range.",
+  keywords: ["best pilates sets", "pilates matching sets 2027", "pilates outfit set", "lululemon pilates set", "alo yoga pilates set", "matching pilates leggings bra", "pilates activewear sets", "best workout set pilates"],
   openGraph: {
-    title: "Best Pilates Sets (2026): Matching Two-Piece Outfits Ranked",
+    title: "Best Pilates Sets (2027): Matching Two-Piece Outfits Ranked",
     description: "The best matching sets for Pilates: compared for reformer performance and studio style.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-sets",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Sets (2026)",
+    title: "Best Pilates Sets (2027)",
     description: "The best matching sets for Pilates, compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg"],
   },
@@ -127,7 +127,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Sets (2026): Matching Two-Piece Outfits Ranked",
+      "headline": "Best Pilates Sets (2027): Matching Two-Piece Outfits Ranked",
       "description": "The best matching Pilates sets compared for reformer performance, fabric quality, and studio style.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-sets",
       "datePublished": "2026-05-21",
@@ -139,7 +139,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Sets (2026)",
+      "name": "Best Pilates Sets (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -187,7 +187,7 @@ export default function BestPilatesSetsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Apparel</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Sets<br /><span style={{ color: "#a98a5f" }}>(2026): Ranked & Compared</span>
+              Best Pilates Sets<br /><span style={{ color: "#a98a5f" }}>(2027): Ranked & Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[2].name} price={PRODUCTS[2].price} note={QP_NOTES[2]} url={PRODUCTS[2].affiliateUrl} />

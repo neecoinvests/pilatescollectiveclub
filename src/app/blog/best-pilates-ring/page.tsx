@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Ring (2026): 6 Real Options Compared",
+  title: "Best Pilates Ring (2027): 6 Real Options Compared",
   description: "Six real Pilates rings sold on Amazon, compared by price: Gaiam ($18.04), ProBody ($22.95), URBNFit ($17.05), LIONSCOOL ($21.99), JKSHMYT ($9.99) and the Balanced Body Flex Ring Toner ($67.99).",
-  keywords: ["best pilates ring", "pilates magic circle 2026", "pilates ring review", "pilates ring resistance", "pilates ring exercises", "gaiam pilates ring", "probody pilates circle", "urbnfit pilates circle"],
+  keywords: ["best pilates ring", "pilates magic circle 2027", "pilates ring review", "pilates ring resistance", "pilates ring exercises", "gaiam pilates ring", "probody pilates circle", "urbnfit pilates circle"],
   openGraph: {
-    title: "Best Pilates Ring / Magic Circle (2026): 6 Real Options Compared",
+    title: "Best Pilates Ring / Magic Circle (2027): 6 Real Options Compared",
     description: "Six real, currently-sold Pilates rings compared across budget, mid-range, and premium price points.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-ring",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Ring / Magic Circle (2026)",
+    title: "Best Pilates Ring / Magic Circle (2027)",
     description: "Six real, currently-sold Pilates rings compared across price points.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg"],
   },
@@ -101,7 +101,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Ring / Magic Circle (2026): 6 Real Options Compared",
+      "headline": "Best Pilates Ring / Magic Circle (2027): 6 Real Options Compared",
       "description": "The best Pilates rings and magic circles actually sold on Amazon in 2026: Gaiam, ProBody, URBNFit, LIONSCOOL, and JKSHMYT compared across budget, all-rounder, bundle, and premium price points.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-ring",
       "datePublished": "2026-05-14",
@@ -113,7 +113,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Ring (2026)",
+      "name": "Best Pilates Ring (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -163,7 +163,7 @@ export default function BestPilatesRingPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Props</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Ring &amp; Magic Circle<br /><span style={{ color: "#a98a5f" }}>(2026): 6 Real Options Compared</span>
+              Best Pilates Ring &amp; Magic Circle<br /><span style={{ color: "#a98a5f" }}>(2027): 6 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -261,9 +261,9 @@ export default function BestPilatesRingPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Starter Kit" excerpt="Everything a beginner needs, in the right order, at the right price." href="/blog/best-pilates-starter-kit" category="Beginners" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" />
                 <ArticleCard title="6 Core Principles of Pilates Explained" excerpt="Breath, concentration, control, centring, precision, flow: the method's foundations." href="/blog/6-core-principles-of-pilates-explained" category="Method" readTime="7 min read" date="May 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ball (2026): 7 Picks, Mini to Stability" excerpt="Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Best Pilates Ball (2027): 7 Picks, Mini to Stability" excerpt="Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Mini Resistance Loops for Pilates (2027): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>
           </div>

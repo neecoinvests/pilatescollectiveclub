@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer Under $2,000 (2026): 6 Real Picks",
+  title: "Best Pilates Reformer Under $2,000 (2027): 6 Real Picks",
   description: "Six genuine reformers under $2,000: budget spring picks from WINDFOOT, DWKWE, and PAETA, plus two established-brand AeroPilates cord machines.",
-  keywords: ["best pilates reformer under 2000", "pilates reformer under 2000 dollars", "spring reformer under 2000", "mid-range pilates reformer 2026", "paeta reformer review", "windfoot reformer review", "best reformer $1000-$2000", "pilates reformer mid-range buy"],
+  keywords: ["best pilates reformer under 2000", "pilates reformer under 2000 dollars", "spring reformer under 2000", "mid-range pilates reformer 2027", "paeta reformer review", "windfoot reformer review", "best reformer $1000-$2000", "pilates reformer mid-range buy"],
   openGraph: {
-    title: "Best Pilates Reformer Under $2,000 (2026): 6 Real Picks",
+    title: "Best Pilates Reformer Under $2,000 (2027): 6 Real Picks",
     description: "Six genuine, live Amazon listings under $2,000: genuine budget spring reformers plus established-brand cord machines.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-under-2000",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Reformer Under $2,000 (2026)",
+    title: "Best Pilates Reformer Under $2,000 (2027)",
     description: "Six real picks under $2,000: genuine budget spring reformers and established-brand cord machines, reviewed honestly.",
     images: ["https://pilatescollectiveclub.com/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg"],
   },
@@ -107,7 +107,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Reformer Under $2,000 (2026): 6 Real Picks",
+      "headline": "Best Pilates Reformer Under $2,000 (2027): 6 Real Picks",
       "description": "Six genuine, currently-sold reformers under $2,000: a real tier of budget spring reformers from generic brands, plus established-brand AeroPilates cord machines. The cheapest verified established-brand spring reformer, the Balanced Body Metro IQ, is $2,524, just over budget.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-reformer-under-2000",
       "datePublished": "2026-05-21",
@@ -119,7 +119,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Reformers Under $2,000 (2026)",
+      "name": "Best Pilates Reformers Under $2,000 (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -169,7 +169,7 @@ export default function BestPilatesReformerUnder2000Page() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Reformers</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>Under $2,000 (2026)</span>
+              Best Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>Under $2,000 (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

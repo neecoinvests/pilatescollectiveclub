@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Salt Lake City, UT (2026)",
+  title: "Best Pilates Studios in Salt Lake City, UT (2027)",
   description: "The best Pilates studios in Salt Lake City: reformer and mat studios in Sugar House, the Granary District and downtown. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates salt lake city", "reformer pilates salt lake city", "best pilates studios slc", "pilates studio salt lake city ut", "pilates classes utah", "sugar house pilates slc", "pilates avenues slc", "pilates utah", "best reformer pilates salt lake city"],
   openGraph: {
-    title: "Best Pilates Studios in Salt Lake City, UT (2026)",
+    title: "Best Pilates Studios in Salt Lake City, UT (2027)",
     description:
       "Six curated Pilates studios in Salt Lake City: Sugar House and Avenues reformer boutiques. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Salt Lake City (2026)",
+    title: "Best Pilates Studios in Salt Lake City (2027)",
     description:
       "The 6 best Pilates studios in Salt Lake City: curated, verified, and reviewed for 2026.",
     images: [
@@ -302,7 +302,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Salt Lake City, UT (2026)",
+      headline: "Best Pilates Studios in Salt Lake City, UT (2027)",
       url: "https://pilatescollectiveclub.com/cities/salt-lake-city",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -335,7 +335,7 @@ export default function SaltLakeCityPage() {
               Pilates scene unlike anywhere else in the Mountain West: studios that understand skiers,
               trail runners, and cyclists as well as they understand classical movement principles. From the
               charming boutiques of the 9th & 9th District to the ski-focused studios at the base of the
-              Cottonwood Canyons, we've identified the six SLC studios that genuinely deliver in 2026.
+              Cottonwood Canyons, we've identified the six SLC studios that genuinely deliver in 2027.
             </p>
           </div>
         </section>

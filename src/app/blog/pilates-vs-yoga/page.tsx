@@ -11,7 +11,7 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates vs Yoga (2026): Key Differences & How to Choose",
+  title: "Pilates vs Yoga (2027): Key Differences & How to Choose",
   description: "Pilates vs. yoga: core focus, flexibility, mindfulness, and physical demands compared. Which practice suits your body, goals, and weekly schedule?",
   openGraph: {
     title: "Pilates vs Yoga: Key Differences and How to Choose",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description: "A clear, honest comparison of Pilates and yoga: what each practice develops and how to choose between them.",
     images: ["https://pilatescollectiveclub.com/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg"],
   },
-  keywords: ["pilates vs yoga", "pilates or yoga", "difference between pilates and yoga", "pilates vs yoga for core strength", "pilates vs yoga for back pain", "pilates vs yoga for weight loss", "should I do pilates or yoga", "pilates yoga comparison 2026", "pilates vs yoga flexibility", "pilates vs yoga beginners"],
+  keywords: ["pilates vs yoga", "pilates or yoga", "difference between pilates and yoga", "pilates vs yoga for core strength", "pilates vs yoga for back pain", "pilates vs yoga for weight loss", "should I do pilates or yoga", "pilates yoga comparison 2027", "pilates vs yoga flexibility", "pilates vs yoga beginners"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/pilates-vs-yoga",
   },
@@ -115,7 +115,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Works equally well for Pilates and yoga", "Adds the spring-style resistance yoga lacks", "Cork blocks used in both disciplines", "A Pilates prop with no yoga equivalent", "Grip for studio floors in either class"];
 
-const ITEM_LIST = productItemList("Pilates vs Yoga (2026): Key Differences & How to Choose", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates vs Yoga (2027): Key Differences & How to Choose", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
@@ -226,9 +226,9 @@ export default function PilatesVsYogaPage() {
             { title: "The Beginner's Guide to Reformer Pilates", href: "/blog/beginners-guide-to-reformer-pilates", readTime: "8 min read", imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
             { title: "Classical vs Contemporary Pilates", href: "/blog/classical-vs-contemporary-pilates", readTime: "7 min read", imageUrl: "/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" },
             { title: "The 6 Core Principles of Pilates, Explained", href: "/blog/6-core-principles-of-pilates-explained", readTime: "6 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
-            { title: "Pilates vs Barre (2026): Which Workout Is Right for You?", href: "/blog/pilates-vs-barre", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" },
-            { title: "Pilates vs Gym (2026): Which is Right for You?", href: "/blog/pilates-vs-gym", readTime: "10 min read", imageUrl: "/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" },
-            { title: "Lagree vs Pilates (2026): Differences & Which to Choose", href: "/blog/lagree-vs-pilates", readTime: "9 min read", imageUrl: "/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg" },
+            { title: "Pilates vs Barre (2027): Which Workout Is Right for You?", href: "/blog/pilates-vs-barre", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" },
+            { title: "Pilates vs Gym (2027): Which is Right for You?", href: "/blog/pilates-vs-gym", readTime: "10 min read", imageUrl: "/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" },
+            { title: "Lagree vs Pilates (2027): Differences & Which to Choose", href: "/blog/lagree-vs-pilates", readTime: "9 min read", imageUrl: "/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg" },
           ]} />
         </div>
       </main>

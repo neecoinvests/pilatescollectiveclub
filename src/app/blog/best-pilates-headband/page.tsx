@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Headbands (2026): Non-Slip & Studio-Ready",
+  title: "Best Pilates Headbands (2027): Non-Slip & Studio-Ready",
   description: "The best headbands for Pilates: non-slip, sweat-wicking, and secure through reformer inversions. Lululemon, Alo, Nike, Sweaty Betty and more compared on studio use.",
-  keywords: ["best pilates headband", "pilates headband 2026", "non slip headband pilates", "best workout headband women", "headband for reformer pilates", "lululemon headband pilates", "alo yoga headband pilates", "sweat headband pilates studio"],
+  keywords: ["best pilates headband", "pilates headband 2027", "non slip headband pilates", "best workout headband women", "headband for reformer pilates", "lululemon headband pilates", "alo yoga headband pilates", "sweat headband pilates studio"],
   openGraph: {
-    title: "Best Pilates Headbands (2026): Non-Slip & Studio-Ready",
+    title: "Best Pilates Headbands (2027): Non-Slip & Studio-Ready",
     description: "The best headbands for Pilates: non-slip, sweat-wicking, secure through every exercise.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-headband",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Headbands (2026)",
+    title: "Best Pilates Headbands (2027)",
     description: "The best headbands for Pilates: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Headbands (2026): Non-Slip & Studio-Ready",
+      "headline": "Best Pilates Headbands (2027): Non-Slip & Studio-Ready",
       "description": "The best headbands for Pilates: non-slip, sweat-wicking, and secure through every exercise.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-headband",
       "datePublished": "2026-06-26",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Headbands (2026)",
+      "name": "Best Pilates Headbands (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,7 +159,7 @@ export default function BestPilatesHeadbandPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Headbands<br /><span style={{ color: "#a98a5f" }}>(2026): Non-Slip & Ranked</span>
+              Best Pilates Headbands<br /><span style={{ color: "#a98a5f" }}>(2027): Non-Slip & Ranked</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -219,9 +219,9 @@ export default function BestPilatesHeadbandPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="What to Wear to Pilates" excerpt="A complete guide to studio-appropriate clothing, grip socks, and accessories." href="/blog/what-to-wear-to-pilates" category="Guide" readTime="6 min read" date="March 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks" excerpt="The essential studio accessory: five options across every price point." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Headband for Lagree (2026): 6 Sweatproof, No-Slip Picks" excerpt="The best sweatproof, no-slip headbands for Lagree: Halo, Sweaty Bands, Nike, Under Armour, Bondi Band and a…" href="/blog/best-headband-for-lagree" category="Lagree" readTime="7 min read" imageUrl="/pictures/stitch-studio-round-mirror.png" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Athleta for Pilates (2026): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Headband for Lagree (2027): 6 Sweatproof, No-Slip Picks" excerpt="The best sweatproof, no-slip headbands for Lagree: Halo, Sweaty Bands, Nike, Under Armour, Bondi Band and a…" href="/blog/best-headband-for-lagree" category="Lagree" readTime="7 min read" imageUrl="/pictures/stitch-studio-round-mirror.png" />
+                <ArticleCard title="Best Pilates Leggings (2027): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Athleta for Pilates (2027): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>
           </div>

@@ -5,7 +5,7 @@ import { item, PRICES_CHECKED, PRICES_CHECKED_ISO } from "@/lib/reformerCatalog"
 const SLUG = "wood-vs-aluminium-pilates-reformer";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-white-reformer-plaster.png";
-const TITLE = "Wood vs Aluminum Pilates Reformer (2026): Which Is Better?";
+const TITLE = "Wood vs Aluminum Pilates Reformer (2027): Which Is Better?";
 const DESCRIPTION = "Wood vs aluminum Pilates reformers compared on weight, feel, storage, care and price, with the best maple, walnut and aluminum reformers to buy now.";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   keywords: ["wood vs aluminum pilates reformer", "wood vs aluminum reformer", "maple pilates reformer", "aluminum pilates reformer", "wooden reformer vs metal", "best wood pilates reformer", "best aluminum pilates reformer", "balanced body studio reformer maple", "allegro aluminum reformer"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "A Pilates reformer in a bright room" }] },
-  twitter: { card: "summary_large_image", title: "Wood vs Aluminum Pilates Reformer (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "Wood vs Aluminum Pilates Reformer (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -26,7 +26,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Buying Guide",
   eyebrowAccent: "Frame Materials",
   h1: "Wood vs Aluminum Pilates Reformer",
-  h1Accent: "(2026): Which Frame Is Better?",
+  h1Accent: "(2027): Which Frame Is Better?",
   readTime: "11 min read",
   updatedLabel: `Prices checked ${PRICES_CHECKED}`,
   datePublished: "2026-10-12",

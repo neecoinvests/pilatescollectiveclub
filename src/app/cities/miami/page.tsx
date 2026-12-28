@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Miami, FL (2026)",
+  title: "Best Pilates Studios in Miami, FL (2027)",
   description: "The best Pilates studios in Miami: reformer boutiques in Brickell, Coconut Grove, South Beach, and Coral Gables. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates miami", "reformer pilates miami", "best pilates studios miami", "pilates studio miami fl", "pilates classes miami", "brickell pilates", "south beach pilates", "pilates coral gables", "pilates coconut grove", "best reformer pilates miami"],
   openGraph: {
-    title: "Best Pilates Studios in Miami, FL (2026)",
+    title: "Best Pilates Studios in Miami, FL (2027)",
     description: "Six curated Pilates studios in Miami: Brickell, South Beach, and Coconut Grove reformer picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/miami",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Miami (2026)",
+    title: "Best Pilates Studios in Miami (2027)",
     description: "Our curated guide to Miami's finest Pilates studios: six verified picks with booking tips.",
     images: ["https://images.unsplash.com/photo-1533106497176-45ae19e68ba2?w=1200&q=80"],
   },
@@ -242,7 +242,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Miami, FL (2026)",
+      "headline": "Best Pilates Studios in Miami, FL (2027)",
       "description": "The best Pilates studios in Miami: reformer boutiques in Brickell, Coconut Grove, South Beach, and Coral Gables. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/miami",
       "datePublished": "2026-06-28",

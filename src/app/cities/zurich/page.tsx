@@ -10,7 +10,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Zurich (2026)",
+  title: "Best Pilates Studios in Zurich (2027)",
   description: "The best Pilates studios in Zurich: reformer boutiques in Seefeld, Hottingen, and the city center. Six curated picks, verified June 2026.",
   robots: {
     index: true,
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates zürich", "pilates zurich", "reformer pilates zurich", "best pilates studios zurich", "pilates studio zürich", "pilates seefeld zürich", "pilates hottingen", "pilates switzerland", "best reformer pilates zurich", "pilates classes zurich"],
   openGraph: {
-    title: "Best Pilates Studios in Zurich (2026)",
+    title: "Best Pilates Studios in Zurich (2027)",
     description: "Six curated Pilates studios in Zurich: Seefeld, Hottingen, and city center reformer picks. Verified June 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/zurich",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Zurich (2026)",
+    title: "Best Pilates Studios in Zurich (2027)",
     description: "Our curated guide to the best Pilates studios in Zurich: six verified studios with booking tips.",
     images: ["https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?w=1200&q=80"],
   },
@@ -224,7 +224,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Zurich (2026)",
+      "headline": "Best Pilates Studios in Zurich (2027)",
       "description": "The best Pilates studios in Zurich: reformer boutiques in Seefeld, Hottingen, and the city center. Six curated picks, verified June 2026.",
       "url": "https://pilatescollectiveclub.com/cities/zurich",
       "datePublished": "2026-06-28",

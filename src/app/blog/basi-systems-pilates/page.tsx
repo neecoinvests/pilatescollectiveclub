@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "BASI Systems Pilates (2026): Equipment Review",
+  title: "BASI Systems Pilates (2027): Equipment Review",
   description: "BASI Systems reviewed: the reformer line associated with Rael Isacowitz, sold direct and through dealers, plus a budget Amazon alternative you can buy today.",
-  keywords: ["basi systems pilates", "basi systems reformer", "basi pilates equipment", "rael isacowitz reformer", "basi systems review", "basi pilates reformer", "basi f2 system", "basi systems 2026", "budget pilates reformer amazon"],
+  keywords: ["basi systems pilates", "basi systems reformer", "basi pilates equipment", "rael isacowitz reformer", "basi systems review", "basi pilates reformer", "basi f2 system", "basi systems 2027", "budget pilates reformer amazon"],
   openGraph: {
-    title: "BASI Systems Pilates (2026): Honestly Assessed",
+    title: "BASI Systems Pilates (2027): Honestly Assessed",
     description: "BASI Systems reviewed: the reformer line associated with Rael Isacowitz, sold direct and through dealers, plus a real budget Amazon alternative.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/basi-systems-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "BASI Systems Pilates (2026): Honestly Assessed",
+    title: "BASI Systems Pilates (2027): Honestly Assessed",
     description: "BASI Systems: the reformer line associated with Rael Isacowitz, reviewed honestly, plus a real budget Amazon alternative.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "BASI Systems Pilates (2026): Equipment Review & Brand Guide",
+      "headline": "BASI Systems Pilates (2027): Equipment Review & Brand Guide",
       "description": "BASI Systems Pilates equipment reviewed honestly: the reformer, F2 tower, Arc, and Stability Chair associated with Rael Isacowitz's BASI Pilates, sold direct or through dealers rather than on Amazon, plus one real budget-tier Amazon reformer alternative.",
       "url": "https://pilatescollectiveclub.com/blog/basi-systems-pilates",
       "datePublished": "2026-05-21",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "BASI Systems Equipment (2026)",
+      "name": "BASI Systems Equipment (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -155,7 +155,7 @@ export default function BasiSystemsPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Equipment</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              BASI Systems<br /><span style={{ color: "#a98a5f" }}>(2026): Equipment Reviewed</span>
+              BASI Systems<br /><span style={{ color: "#a98a5f" }}>(2027): Equipment Reviewed</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

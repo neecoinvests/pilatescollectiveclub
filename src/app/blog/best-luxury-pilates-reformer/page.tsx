@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Luxury Pilates Reformers for Home Studios (2026)",
+  title: "Best Luxury Pilates Reformers for Home Studios (2027)",
   description: "The best luxury Pilates reformers on Amazon: Balanced Body's Studio and Rialto line and Merrithew's Rehab V2 Max Plus, compared for build and value.",
   keywords: [
     "best luxury pilates reformer",
@@ -20,19 +20,19 @@ export const metadata: Metadata = {
     "balanced body rialto reformer",
     "merrithew rehab v2 max plus",
     "reformer with tower and mat conversion",
-    "investment pilates reformer 2026",
+    "investment pilates reformer 2027",
     "professional grade pilates reformer home studio",
   ],
   openGraph: {
-    title: "Best Luxury Pilates Reformers for Home Studios (2026)",
+    title: "Best Luxury Pilates Reformers for Home Studios (2027)",
     description: "Balanced Body's Studio and Rialto luxury line, plus Merrithew's Rehab V2 Max Plus: the investment-grade reformers for the serious home studio, all available on Amazon.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-luxury-pilates-reformer",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-reformer-morning-light.png", width: 1200, height: 630, alt: "Best Luxury Pilates Reformers 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-reformer-morning-light.png", width: 1200, height: 630, alt: "Best Luxury Pilates Reformers 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Luxury Pilates Reformers for Home Studios (2026)",
+    title: "Best Luxury Pilates Reformers for Home Studios (2027)",
     description: "Balanced Body Studio and Rialto, plus Merrithew Rehab V2 Max Plus: investment-grade reformers for the serious home studio.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-morning-light.png"],
   },
@@ -117,7 +117,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Luxury Pilates Reformers for Home Studios (2026)",
+      headline: "Best Luxury Pilates Reformers for Home Studios (2027)",
       description: "The finest Pilates reformers available on Amazon: Balanced Body's Studio and Rialto luxury line, plus Merrithew's Rehab V2 Max Plus, compared for craftsmanship, performance, and investment value.",
       url: "https://pilatescollectiveclub.com/blog/best-luxury-pilates-reformer",
       datePublished: "2026-07-06",
@@ -154,7 +154,7 @@ const jsonLd = {
 
 const QP_NOTES = ["The Most Complete Apparatus", "Best Clinical Pedigree", "Most Adjustable Footbar", "Best Professional Studio Grade", "Best 3-in-1 at a Lower Price", "Most Accessible Luxury Entry Point"];
 
-const ITEM_LIST = productItemList("Best Luxury Pilates Reformers for Home Studios (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Luxury Pilates Reformers for Home Studios (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestLuxuryPilatesReformerPage() {
   return (
@@ -173,7 +173,7 @@ export default function BestLuxuryPilatesReformerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Luxury Reformers</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Luxury Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>for Home Studios (2026)</span>
+              Best Luxury Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>for Home Studios (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -191,7 +191,7 @@ export default function BestLuxuryPilatesReformerPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/stitch-reformer-morning-light.png" alt="Best Luxury Pilates Reformers 2026" fill className="object-cover" />
+              <Image src="/pictures/stitch-reformer-morning-light.png" alt="Best Luxury Pilates Reformers 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -245,9 +245,9 @@ export default function BestLuxuryPilatesReformerPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Luxury Pilates Accessories" excerpt="STOTT Fitness Circle Pro, TriggerPoint GRID 2.0, the Balanced Body Pilates Arc: premium small equipment for the serious practitioner." href="/blog/best-luxury-pilates-accessories" category="Equipment" readTime="9 min" imageUrl="/pictures/stitch-props-cork-ring.png" />
                 <ArticleCard title="Best Premium Pilates Reformer" excerpt="The best reformers at the $800–$2,500 tier: Merrithew SPX, Align Pilates, and more for serious home practitioners." href="/blog/best-premium-pilates-reformer" category="Equipment" readTime="10 min" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
 

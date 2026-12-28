@@ -13,7 +13,7 @@ import BlogSidebar from "@/components/BlogSidebar";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Lagree vs Pilates (2026): Differences & Which to Choose",
+  title: "Lagree vs Pilates (2027): Differences & Which to Choose",
   description: "Lagree vs. Pilates: Megaformer vs. reformer, intensity, muscle activation, and injury risk compared. Which method is better for your fitness goals?",
   keywords: [
     "lagree vs pilates",
@@ -25,10 +25,10 @@ export const metadata: Metadata = {
     "pilates vs lagree for weight loss",
     "lagree vs pilates reformer",
     "sebastien lagree pilates",
-    "lagree fitness 2026",
+    "lagree fitness 2027",
   ],
   openGraph: {
-    title: "Lagree vs Pilates (2026): What's Actually Different?",
+    title: "Lagree vs Pilates (2027): What's Actually Different?",
     description: "Both use reformer-style machines. But Lagree and Pilates are fundamentally different methods: this guide explains the real distinctions.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/lagree-vs-pilates",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree vs Pilates (2026)",
+    title: "Lagree vs Pilates (2027)",
     description: "Lagree and Pilates both use machines. They're fundamentally different. Here's what you need to know.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg"],
   },
@@ -58,7 +58,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Lagree vs Pilates (2026): What's the Difference and Which Should You Choose?",
+      "headline": "Lagree vs Pilates (2027): What's the Difference and Which Should You Choose?",
       "url": "https://pilatescollectiveclub.com/blog/lagree-vs-pilates",
       "datePublished": "2026-05-16",
       "dateModified": "2026-10-20",
@@ -146,7 +146,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Where mat Pilates begins", "Spring-style resistance work at home", "A Pilates prop with no Lagree equivalent", "Required for both Pilates and Lagree", "Thoracic mobility that complements both methods"];
 
-const ITEM_LIST = productItemList("Lagree vs Pilates (2026): Differences & Which to Choose", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Lagree vs Pilates (2027): Differences & Which to Choose", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function LagreevsPilatesPage() {
   return (
@@ -162,7 +162,7 @@ export default function LagreevsPilatesPage() {
           subcategory="Equipment & Method"
           title={
             <>
-              Lagree vs Pilates (2026):<br />
+              Lagree vs Pilates (2027):<br />
               <span style={{ color: "#c5a882" }}>What&rsquo;s the Difference and Which Should You Choose?</span>
             </>
           }
@@ -475,7 +475,7 @@ export default function LagreevsPilatesPage() {
                 <ArticleCard title="Lagree for Beginners" excerpt="What your first Lagree class really feels like, the mistakes to avoid, and the short kit worth buying." href="/blog/lagree-for-beginners" category="Lagree" readTime="11 min read" date="September 2026" />
                 <ArticleCard title="Lagree Fitness: The Brand Guide" excerpt="The company behind the Megaformer, and the compact Micro home machine it sells on Amazon." href="/blog/lagree-fitness" category="Lagree" readTime="12 min read" date="September 2026" />
                 <ArticleCard
-                  title="Best Home Pilates Reformer (2026)"
+                  title="Best Home Pilates Reformer (2027)"
                   excerpt="Every price point honestly reviewed: AeroPilates to Balanced Body to Merrithew."
                   href="/blog/best-home-pilates-reformer"
                   category="Equipment Guide"
@@ -501,7 +501,7 @@ export default function LagreevsPilatesPage() {
           <BlogSidebar
             related={[
               {
-                title: "Best Home Pilates Reformer (2026)",
+                title: "Best Home Pilates Reformer (2027)",
                 href: "/blog/best-home-pilates-reformer",
                 readTime: "10 min read",
                 imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",

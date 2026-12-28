@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Anxiety & Stress (2026): How It Helps",
+  title: "Pilates for Anxiety & Stress (2027): How It Helps",
   description: "How Pilates reduces anxiety and stress: the neuroscience, the breath mechanics, and the specific practice patterns that produce measurable mental health benefits.",
-  keywords: ["pilates for anxiety", "pilates stress relief", "pilates mental health", "pilates anxiety benefits", "pilates for stress 2026", "pilates nervous system", "pilates breathwork anxiety", "pilates cortisol", "pilates depression", "mindful movement anxiety"],
+  keywords: ["pilates for anxiety", "pilates stress relief", "pilates mental health", "pilates anxiety benefits", "pilates for stress 2027", "pilates nervous system", "pilates breathwork anxiety", "pilates cortisol", "pilates depression", "mindful movement anxiety"],
   openGraph: {
-    title: "Pilates for Anxiety & Stress (2026): The Science of How It Helps",
+    title: "Pilates for Anxiety & Stress (2027): The Science of How It Helps",
     description: "The neuroscience behind why Pilates reduces anxiety, and which specific practice patterns produce the strongest mental health benefits.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-for-anxiety",
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates for Anxiety & Stress (2026): The Science of How It Helps",
+      "headline": "Pilates for Anxiety & Stress (2027): The Science of How It Helps",
       "description": "How Pilates reduces anxiety: the neuroscience of breath, nervous system regulation, and mindful movement in Pilates practice.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-for-anxiety",
       "datePublished": "2026-06-01",
@@ -76,7 +76,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["A firm, non-slip surface for focused practice", "Supine chest opening for calming breath work", "Resistance work for home sessions", "Feedback that improves breath awareness", "Rhythmic engage-and-release work at home"];
 
-const ITEM_LIST = productItemList("Pilates for Anxiety & Stress (2026): How It Helps", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Anxiety & Stress (2027): How It Helps", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesForAnxietyPage() {
   return (
@@ -231,9 +231,9 @@ export default function PilatesForAnxietyPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates for Menopause" excerpt="How Pilates addresses the physical and psychological symptoms of perimenopause and menopause." href="/blog/pilates-for-menopause" category="Health" readTime="9 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Pilates vs Yoga" excerpt="A clear comparison of both methods: philosophy, physical outcomes, and how to choose." href="/blog/pilates-vs-yoga" category="Comparison" readTime="9 min read" date="June 2026" imageUrl="/pictures/stitch-mat-setup-beige.png" />
-                <ArticleCard title="Pilates Breathing Techniques (2026): Lateral Breathing" excerpt="How to breathe in Pilates: lateral ribcage breathing, why it differs from belly breathing, the exhale-on-effort…" href="/blog/pilates-breathing-techniques" category="Guide" readTime="10 min read" imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" />
-                <ArticleCard title="Pilates Morning Routine (2026): 10, 20 & 30-Minute Options" excerpt="The best Pilates morning routines for 2026, 10, 20, and 30-minute options for before work, with equipment…" href="/blog/pilates-morning-routine" category="Guide" readTime="10 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
-                <ArticleCard title="Pilates for Fibromyalgia (2026): Gentle Exercises & Tips" excerpt="How Pilates helps fibromyalgia, the evidence on pain reduction, fatigue management, and sleep improvement, plus…" href="/blog/pilates-for-fibromyalgia" category="Health" readTime="9 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Pilates Breathing Techniques (2027): Lateral Breathing" excerpt="How to breathe in Pilates: lateral ribcage breathing, why it differs from belly breathing, the exhale-on-effort…" href="/blog/pilates-breathing-techniques" category="Guide" readTime="10 min read" imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" />
+                <ArticleCard title="Pilates Morning Routine (2027): 10, 20 & 30-Minute Options" excerpt="The best Pilates morning routines for 2027, 10, 20, and 30-minute options for before work, with equipment…" href="/blog/pilates-morning-routine" category="Guide" readTime="10 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
+                <ArticleCard title="Pilates for Fibromyalgia (2027): Gentle Exercises & Tips" excerpt="How Pilates helps fibromyalgia, the evidence on pain reduction, fatigue management, and sleep improvement, plus…" href="/blog/pilates-for-fibromyalgia" category="Health" readTime="9 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
               </div>
             </div>
           </div>

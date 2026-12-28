@@ -13,7 +13,7 @@ import { jsonLdHtml } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Best Pilates Jumpboard (2026): Honestly Verified",
   description: "The two Pilates jumpboards verified live on Amazon: Balanced Body Padded ($280) and Merrithew 22\" ($521.83). AeroPilates and Align couldn't be confirmed.",
-  keywords: ["best pilates jumpboard", "pilates jumpboard review 2026", "pilates jumpboard cardio", "balanced body jumpboard review", "merrithew jumpboard pilates", "pilates cardio jumpboard", "jumpboard pilates workout"],
+  keywords: ["best pilates jumpboard", "pilates jumpboard review 2027", "pilates jumpboard cardio", "balanced body jumpboard review", "merrithew jumpboard pilates", "pilates cardio jumpboard", "jumpboard pilates workout"],
   openGraph: {
     title: "Best Pilates Jumpboard (2026): Honestly Verified",
     description: "The real, live Amazon-sold Pilates jumpboards, Balanced Body and Merrithew, compared, with unverified brand claims disclosed rather than linked.",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Jumpboard (2026)",
+    title: "Best Pilates Jumpboard (2027)",
     description: "The real, live Amazon-sold Pilates jumpboards: honestly verified.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"],
   },
@@ -59,7 +59,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Jumpboards (2026): Compared & Ranked",
+      "headline": "Best Pilates Jumpboards (2027): Compared & Ranked",
       "description": "The best jumpboards for Pilates reformers: compared on compatibility, bounce quality, and build.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-jumpboard",
       "datePublished": "2026-05-21",
@@ -71,7 +71,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Jumpboards (2026)",
+      "name": "Best Pilates Jumpboards (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",

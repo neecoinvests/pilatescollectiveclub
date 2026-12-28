@@ -9,11 +9,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Lululemon Align vs Alo Airbrush (2026): Best for Pilates?",
+  title: "Lululemon Align vs Alo Airbrush (2027): Best for Pilates?",
   description: "Lululemon Align vs Alo Airbrush legging compared for Pilates: fabric feel, compression, opacity on the reformer, waistband stability, and price value.",
-  keywords: ["lululemon align vs alo airbrush", "align vs airbrush pilates 2026", "best legging for pilates lululemon vs alo", "alo airbrush vs lululemon align comparison", "which is better lululemon or alo pilates", "pilates legging showdown lululemon alo"],
+  keywords: ["lululemon align vs alo airbrush", "align vs airbrush pilates 2027", "best legging for pilates lululemon vs alo", "alo airbrush vs lululemon align comparison", "which is better lululemon or alo pilates", "pilates legging showdown lululemon alo"],
   openGraph: {
-    title: "Lululemon Align vs Alo Airbrush (2026): Compared on Pilates",
+    title: "Lululemon Align vs Alo Airbrush (2027): Compared on Pilates",
     description: "Lululemon Align vs Alo Airbrush compared head-to-head across 8 criteria for reformer and mat Pilates. Fabric, compression, opacity, and our honest pick.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/lululemon-align-vs-alo-airbrush",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lululemon Align vs Alo Airbrush (2026): The Honest Verdict",
+    title: "Lululemon Align vs Alo Airbrush (2027): The Honest Verdict",
     description: "Compared head-to-head for reformer Pilates. Which legging actually wins?",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg"],
   },
@@ -43,7 +43,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Lululemon Align vs Alo Airbrush Leggings (2026): The Honest Verdict",
+      "headline": "Lululemon Align vs Alo Airbrush Leggings (2027): The Honest Verdict",
       "description": "A detailed head-to-head comparison of the Lululemon Align and Alo Airbrush leggings compared specifically for reformer Pilates: fabric, compression, opacity, waistband, price, and durability.",
       "url": "https://pilatescollectiveclub.com/blog/lululemon-align-vs-alo-airbrush",
       "datePublished": "2026-05-16",
@@ -893,7 +893,7 @@ export default function LululemonAlignVsAloAirbrushPage() {
                 Further reading
               </h2>
               <ArticleCard
-                title="Best Pilates Leggings (2026)"
+                title="Best Pilates Leggings (2027)"
                 excerpt="The five best leggings for Pilates across reformer, mat, and tower: ranked by opacity, waistband stability, and overall value."
                 href="/blog/best-pilates-leggings"
                 category="Equipment Guide"
@@ -910,8 +910,8 @@ export default function LululemonAlignVsAloAirbrushPage() {
                 date="May 2026"
                 imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg"
               />
-              <ArticleCard title="Lululemon Align Review (2026): Is It Opaque Enough?" excerpt="Lululemon Align reviewed for Pilates, is Nulu opaque enough on a reformer? Waistband hold, sizing, and an honest…" href="/blog/lululemon-align-review" category="Activewear" readTime="10 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-              <ArticleCard title="Lululemon for Pilates (2026): Align vs Wunder Train" excerpt="Which Lululemon lines suit Pilates, Align, Wunder Train and Define compared on opacity, compression and how they…" href="/blog/lululemon-pilates" category="Activewear" readTime="10 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+              <ArticleCard title="Lululemon Align Review (2027): Is It Opaque Enough?" excerpt="Lululemon Align reviewed for Pilates, is Nulu opaque enough on a reformer? Waistband hold, sizing, and an honest…" href="/blog/lululemon-align-review" category="Activewear" readTime="10 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+              <ArticleCard title="Lululemon for Pilates (2027): Align vs Wunder Train" excerpt="Which Lululemon lines suit Pilates, Align, Wunder Train and Define compared on opacity, compression and how they…" href="/blog/lululemon-pilates" category="Activewear" readTime="10 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
               <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
             </div>
 

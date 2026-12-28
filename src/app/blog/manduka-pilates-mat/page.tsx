@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Manduka PRO Mat Review (2026): Worth $144 for Pilates?",
+  title: "Manduka PRO Mat Review (2027): Worth $144 for Pilates?",
   description: "Manduka PRO and eKO mats reviewed for Pilates at $144: thickness, grip, weight, and whether a cheaper mat does the same job just as well.",
-  keywords: ["manduka pilates mat review", "manduka pro pilates 2026", "manduka eko pilates mat", "is manduka worth it for pilates", "manduka pro vs lululemon mat pilates", "best thick pilates mat manduka", "manduka 6mm pilates review"],
+  keywords: ["manduka pilates mat review", "manduka pro pilates 2027", "manduka eko pilates mat", "is manduka worth it for pilates", "manduka pro vs lululemon mat pilates", "best thick pilates mat manduka", "manduka 6mm pilates review"],
   openGraph: {
-    title: "Manduka Pilates Mat (2026): PRO, eKO, and PRO Lite Compared",
+    title: "Manduka Pilates Mat (2027): PRO, eKO, and PRO Lite Compared",
     description: "The complete guide to Manduka mats for Pilates: PRO vs eKO vs PRO Lite vs eKO Superlite. Which Manduka mat is best for Pilates practice, home studio, and travel.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/manduka-pilates-mat",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Manduka Pilates Mat (2026): PRO, eKO, and PRO Lite Compared",
+    title: "Manduka Pilates Mat (2027): PRO, eKO, and PRO Lite Compared",
     description: "The complete guide to Manduka mats for Pilates: PRO vs eKO vs PRO Lite vs eKO Superlite.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg"],
   },
@@ -91,7 +91,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Manduka Pilates Mat (2026): PRO, eKO, and PRO Lite Compared",
+      "headline": "Manduka Pilates Mat (2027): PRO, eKO, and PRO Lite Compared",
       "description": "The complete guide to Manduka mats for Pilates: PRO vs eKO vs PRO Lite vs eKO Superlite. Which Manduka mat is best for Pilates practice, home studio, and travel.",
       "url": "https://pilatescollectiveclub.com/blog/manduka-pilates-mat",
       "datePublished": "2026-05-14",
@@ -123,7 +123,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best for Serious Home Practice", "Best Natural Rubber Mat", "Best Travel/Studio Bag Mat", "Best Travel Mat", "Best Mat Care"];
 
-const ITEM_LIST = productItemList("Manduka PRO Mat Review (2026): Worth $144 for Pilates?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Manduka PRO Mat Review (2027): Worth $144 for Pilates?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function MandukaMatPage() {
   return (
@@ -140,7 +140,7 @@ export default function MandukaMatPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Manduka</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Manduka Pilates Mat (2026):<br /><span style={{ color: "#a98a5f" }}>PRO, eKO, and PRO Lite Compared</span>
+              Manduka Pilates Mat (2027):<br /><span style={{ color: "#a98a5f" }}>PRO, eKO, and PRO Lite Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -261,11 +261,11 @@ export default function MandukaMatPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Mat (2026)" excerpt="Every major Pilates mat compared and ranked, from budget picks to the professional-grade options used in studios worldwide." href="/blog/best-pilates-mat" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Mat (2027)" excerpt="Every major Pilates mat compared and ranked, from budget picks to the professional-grade options used in studios worldwide." href="/blog/best-pilates-mat" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Equipment for Home Practice" excerpt="The complete home studio guide: everything you need to replicate the studio experience without reformer-sized budgets." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="12 min read" date="May 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Luxury Pilates Mats (2026)" excerpt="The finest Pilates mats for serious practitioners, Manduka PRO, Liforme, Hugger Mugger Para Rubber, Manduka…" href="/blog/best-luxury-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/stitch-mat-setup-beige.png" />
-                <ArticleCard title="Best Pilates Mat Cleaner (2026): Sprays & Wipes" excerpt="The best Pilates mat cleaners for rubber, PU, TPE, and natural rubber mats, Manduka All Purpose Cleaner, Gaiam…" href="/blog/best-pilates-mat-cleaner" category="Guide" readTime="6 min read" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
-                <ArticleCard title="Best Yoga Mat Towel for Pilates (2026): Compared & Ranked" excerpt="The best yoga mat towels for Pilates, Manduka eQua, Liforme, Gaiam, and more compared for grip, sweat absorption…" href="/blog/best-yoga-mat-towel-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Luxury Pilates Mats (2027)" excerpt="The finest Pilates mats for serious practitioners, Manduka PRO, Liforme, Hugger Mugger Para Rubber, Manduka…" href="/blog/best-luxury-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/stitch-mat-setup-beige.png" />
+                <ArticleCard title="Best Pilates Mat Cleaner (2027): Sprays & Wipes" excerpt="The best Pilates mat cleaners for rubber, PU, TPE, and natural rubber mats, Manduka All Purpose Cleaner, Gaiam…" href="/blog/best-pilates-mat-cleaner" category="Guide" readTime="6 min read" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
+                <ArticleCard title="Best Yoga Mat Towel for Pilates (2027): Compared & Ranked" excerpt="The best yoga mat towels for Pilates, Manduka eQua, Liforme, Gaiam, and more compared for grip, sweat absorption…" href="/blog/best-yoga-mat-towel-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>
           </div>

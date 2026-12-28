@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/reformer-pilates-essentials";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-reformer-sunlit-minimal.png";
-const TITLE = "Reformer Pilates Essentials (2026): What to Bring & Wear";
+const TITLE = "Reformer Pilates Essentials (2027): What to Bring & Wear";
 const DESCRIPTION =
   "Reformer Pilates essentials for every stage of class: what to wear, what to bring, what to skip, plus home reformers from $289.99. Every pick verified.";
 
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Reformer Pilates Essentials (2026)",
+    title: "Reformer Pilates Essentials (2027)",
     description: "What to wear, what to bring, what to skip, plus home reformers from $289.99.",
     images: [HERO_IMAGE],
   },
@@ -382,7 +382,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Reformer Pilates Essentials (2026)",
+      "name": "Reformer Pilates Essentials (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -476,7 +476,7 @@ export default function ReformerPilatesEssentialsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Reformer</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Reformer Pilates Essentials<br /><span style={{ color: "#a98a5f" }}>(2026): What to Bring &amp; Wear</span>
+              Reformer Pilates Essentials<br /><span style={{ color: "#a98a5f" }}>(2027): What to Bring &amp; Wear</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

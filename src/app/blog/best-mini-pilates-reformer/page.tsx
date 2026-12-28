@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Mini Pilates Reformer (2026)",
+    title: "Best Mini Pilates Reformer (2027)",
     description: "Compact Pilates reformers for small spaces: checked against real, verified Amazon listings.",
     images: ["https://pilatescollectiveclub.com/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg"],
   },
-  keywords: ["best mini pilates reformer", "mini pilates reformer review 2026", "compact pilates reformer", "small pilates reformer home", "mini reformer pilates workout", "best mini reformer pilates", "pilates mini reformer vs full size", "budget mini reformer"],
+  keywords: ["best mini pilates reformer", "mini pilates reformer review 2027", "compact pilates reformer", "small pilates reformer home", "mini reformer pilates workout", "best mini reformer pilates", "pilates mini reformer vs full size", "budget mini reformer"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-mini-pilates-reformer",
   },
@@ -178,7 +178,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Mini Pilates Reformers (2026)",
+      "name": "Best Mini Pilates Reformers (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => {
         const numericPrice = p.price.replace(/[^0-9.]/g, "");
@@ -217,7 +217,7 @@ export default function BestMiniPilatesReformerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Mini Reformers</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Mini Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>(2026): Compact & Effective</span>
+              Best Mini Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>(2027): Compact & Effective</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -317,7 +317,7 @@ export default function BestMiniPilatesReformerPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="Every budget from $299 to $3,500+: the full guide to home reformers." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027)" excerpt="Every budget from $299 to $3,500+: the full guide to home reformers." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Reformer Under $1,000" excerpt="The honest guide to every reformer under four figures: spring vs cord." href="/blog/best-pilates-reformer-under-1000" category="Equipment" readTime="8 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="The Beginner's Guide to Reformer Pilates" excerpt="What to expect in your first reformer class, how to choose a studio, and how to progress." href="/blog/beginners-guide-to-reformer-pilates" category="Beginners" readTime="8 min read" date="May 2026" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
               </div>

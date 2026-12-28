@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Equipment Storage (2026): Racks, Carts & Bins",
+  title: "Best Pilates Equipment Storage (2027): Racks, Carts & Bins",
   description: "Pilates equipment storage ranked: mat racks, rolling prop carts, wall rails, storage benches and bins that keep a home studio usable in a shared room.",
-  keywords: ["best pilates equipment storage", "pilates mat storage rack", "yoga mat wall rack", "home gym storage", "prop storage cart", "resistance band storage", "pilates props organizer", "storage for home studio", "foam roller storage", "pilates storage 2026"],
+  keywords: ["best pilates equipment storage", "pilates mat storage rack", "yoga mat wall rack", "home gym storage", "prop storage cart", "resistance band storage", "pilates props organizer", "storage for home studio", "foam roller storage", "pilates storage 2027"],
   openGraph: {
-    title: "Best Pilates Equipment Storage (2026): Racks, Carts & Bins",
+    title: "Best Pilates Equipment Storage (2027): Racks, Carts & Bins",
     description: "Mat racks, rolling prop carts, wall rails and storage benches: ranked for keeping a shared room usable.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-equipment-storage",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Equipment Storage (2026)",
+    title: "Best Pilates Equipment Storage (2027)",
     description: "Racks, carts, rails and bins that keep a home Pilates setup usable.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-bench-towels.png"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Equipment Storage (2026): Racks, Carts & Bins",
+      "headline": "Best Pilates Equipment Storage (2027): Racks, Carts & Bins",
       "description": "Mat racks, rolling prop carts, wall rails, storage benches, ball racks and fabric bins compared for home Pilates studios and shared rooms.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-equipment-storage",
       "datePublished": "2026-09-10",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Equipment Storage (2026)",
+      "name": "Best Pilates Equipment Storage (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -240,9 +240,9 @@ export default function BestPilatesEquipmentStoragePage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Home Pilates Studio Setup" excerpt="Space, flooring, equipment and lighting: how to plan a studio that actually gets used." href="/blog/home-pilates-studio-setup" category="Guide" readTime="11 min read" date="June 2026" imageUrl="/pictures/stitch-studio-open-window.png" />
                 <ArticleCard title="Best Flooring for a Home Pilates Studio" excerpt="Foam, cork, rubber and vinyl compared for reformers, noise and subfloor protection." href="/blog/best-flooring-for-home-pilates-studio" category="Equipment" readTime="9 min read" date="September 2026" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
-                <ArticleCard title="Best Pilates Equipment for Home Practice (2026)" excerpt="The best Pilates equipment for home, reformers, mats, rings, and resistance bands reviewed for durability, value…" href="/blog/best-pilates-equipment-for-home-practice" category="Guide" readTime="10 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Equipment for Men (2026): Reformers & Gear" excerpt="The best Pilates equipment for men, reformers, mats, resistance bands, and accessories reviewed for male…" href="/blog/best-pilates-equipment-for-men" category="Guide" readTime="10 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Pilates Studio Equipment Cost Breakdown (2026): 3 Budgets" excerpt="Itemized equipment budgets for a 3, 6 and 10 reformer Pilates studio, built from current list prices, with the…" href="/blog/pilates-studio-equipment-cost-breakdown" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
+                <ArticleCard title="Best Pilates Equipment for Home Practice (2027)" excerpt="The best Pilates equipment for home, reformers, mats, rings, and resistance bands reviewed for durability, value…" href="/blog/best-pilates-equipment-for-home-practice" category="Guide" readTime="10 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Equipment for Men (2027): Reformers & Gear" excerpt="The best Pilates equipment for men, reformers, mats, resistance bands, and accessories reviewed for male…" href="/blog/best-pilates-equipment-for-men" category="Guide" readTime="10 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Pilates Studio Equipment Cost Breakdown (2027): 3 Budgets" excerpt="Itemized equipment budgets for a 3, 6 and 10 reformer Pilates studio, built from current list prices, with the…" href="/blog/pilates-studio-equipment-cost-breakdown" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
               </div>
             </div>
           </div>

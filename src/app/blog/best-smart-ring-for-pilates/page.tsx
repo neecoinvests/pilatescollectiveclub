@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Smart Ring for Pilates (2026): Oura & Budget Picks",
+  title: "Best Smart Ring for Pilates (2027): Oura & Budget Picks",
   description: "The best smart rings for Pilates: the premium Oura Ring 5 compared against four budget-friendly rings for heart rate, sleep and SpO2 tracking.",
-  keywords: ["best smart ring for pilates", "oura ring 5 review", "smart ring for pilates practice", "budget smart ring fitness tracker", "smart ring heart rate sleep tracker", "no subscription smart ring", "pilates recovery tracker", "best fitness ring 2026"],
+  keywords: ["best smart ring for pilates", "oura ring 5 review", "smart ring for pilates practice", "budget smart ring fitness tracker", "smart ring heart rate sleep tracker", "no subscription smart ring", "pilates recovery tracker", "best fitness ring 2027"],
   openGraph: {
-    title: "Best Smart Ring for Pilates (2026)",
+    title: "Best Smart Ring for Pilates (2027)",
     description: "No wrist bulk, no reformer interference: the Oura Ring 5 and four budget alternatives compared for Pilates practitioners.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-smart-ring-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Smart Ring for Pilates (2026)",
+    title: "Best Smart Ring for Pilates (2027)",
     description: "The premium Oura Ring 5 and four budget alternatives: the best smart rings for Pilates practitioners.",
     images: ["https://pilatescollectiveclub.com/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Smart Ring for Pilates (2026): Oura Ring 5 & Budget Picks",
+      "headline": "Best Smart Ring for Pilates (2027): Oura Ring 5 & Budget Picks",
       "description": "The premium Oura Ring 5 compared against four budget smart rings for heart rate, sleep and SpO2 tracking, for Pilates practitioners.",
       "url": "https://pilatescollectiveclub.com/blog/best-smart-ring-for-pilates",
       "datePublished": "2026-06-28",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Smart Rings for Pilates (2026)",
+      "name": "Best Smart Rings for Pilates (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,7 +149,7 @@ export default function BestSmartRingForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Tech & Devices</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Smart Ring<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
+              Best Smart Ring<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -217,11 +217,11 @@ export default function BestSmartRingForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Smartwatch for Pilates (2026)" excerpt="Apple Watch Ultra 2, Garmin Forerunner 965, and Whoop: compared for HRV, profile, and reformer compatibility." href="/blog/best-smartwatch-for-pilates" category="Tech & Devices" readTime="8 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
+                <ArticleCard title="Best Smartwatch for Pilates (2027)" excerpt="Apple Watch Ultra 2, Garmin Forerunner 965, and Whoop: compared for HRV, profile, and reformer compatibility." href="/blog/best-smartwatch-for-pilates" category="Tech & Devices" readTime="8 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
                 <ArticleCard title="Does Pilates Build Muscle?" excerpt="What the evidence says about Pilates as a strength-building method, and the exercises that matter most." href="/blog/does-pilates-build-muscle" category="Health" readTime="9 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Heart Rate Monitor for Pilates & Spin (2026)" excerpt="The best heart rate monitor chest straps for Pilates, Lagree, and spin class, Polar, CooSpo, CYCPLUS and Powr Labs…" href="/blog/best-heart-rate-monitor-for-pilates-and-spin" category="Spin" readTime="8 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Heart Rate Monitor for Pilates & Spin (2027)" excerpt="The best heart rate monitor chest straps for Pilates, Lagree, and spin class, Polar, CooSpo, CYCPLUS and Powr Labs…" href="/blog/best-heart-rate-monitor-for-pilates-and-spin" category="Spin" readTime="8 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
                 <ArticleCard title="How Many Calories Does Pilates Burn? (2026 Data)" excerpt="How many calories does Pilates burn per session? Accurate data for mat vs reformer Pilates by body weight…" href="/blog/how-many-calories-does-pilates-burn" category="Activewear" readTime="7 min read" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ring (2026): 6 Real Options Compared" excerpt="Five real Pilates rings sold on Amazon, compared by price, Gaiam ($19.78), ProBody ($22.95), URBNFit ($14.99)…" href="/blog/best-pilates-ring" category="Guide" readTime="8 min read" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ring (2027): 6 Real Options Compared" excerpt="Five real Pilates rings sold on Amazon, compared by price, Gaiam ($19.78), ProBody ($22.95), URBNFit ($14.99)…" href="/blog/best-pilates-ring" category="Guide" readTime="8 min read" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
               </div>
             </div>
           </div>

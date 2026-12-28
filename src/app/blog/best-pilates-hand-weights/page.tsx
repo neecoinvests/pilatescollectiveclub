@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Hand Weights (2026): 5 Real Options Compared",
+  title: "Best Pilates Hand Weights (2027): 5 Real Options Compared",
   description: "Five Pilates hand weights compared: the ProsourceFit toning ball line (2, 3 and 5 lb), Yes4All and Philosophy Gym, with live prices and which one to buy.",
-  keywords: ["best pilates hand weights", "pilates toning balls", "prosourcefit weighted toning ball", "pilates wrist weights", "hand weights for pilates 2026"],
+  keywords: ["best pilates hand weights", "pilates toning balls", "prosourcefit weighted toning ball", "pilates wrist weights", "hand weights for pilates 2027"],
   openGraph: {
-    title: "Best Pilates Hand Weights (2026): 5 Real Options Compared",
+    title: "Best Pilates Hand Weights (2027): 5 Real Options Compared",
     description: "Five real, in-stock Amazon toning ball listings compared for Pilates arm work.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-hand-weights",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Hand Weights (2026)",
+    title: "Best Pilates Hand Weights (2027)",
     description: "Real, in-stock Amazon listings, compared.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-props-cork-ring.png"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Hand Weights (2026): 5 Real Options Compared",
+      "headline": "Best Pilates Hand Weights (2027): 5 Real Options Compared",
       "description": "The ProsourceFit Weighted Toning Exercise Ball line (2lb, 3lb, 5lb), the Yes4All Weighted Toning Ball, and the Philosophy Gym Toning Ball, all verified as live Amazon listings and compared for Pilates use.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-hand-weights",
       "datePublished": "2026-09-09",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Hand Weights (2026)",
+      "name": "Best Pilates Hand Weights (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -150,7 +150,7 @@ export default function BestPilatesHandWeightsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Hand Weights<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Real Options Compared</span>
+              Best Pilates Hand Weights<br /><span style={{ color: "#a98a5f" }}>(2027): 5 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -248,11 +248,11 @@ export default function BestPilatesHandWeightsPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Ankle Weights (2026)" excerpt="Two real, verified ankle weight options: compared for Pilates use." href="/blog/best-pilates-ankle-weights" category="Equipment" readTime="5 min read" date="September 2026" imageUrl="/pictures/stitch-pilates-ball-mat.png" />
-                <ArticleCard title="Best Pilates Ring (2026)" excerpt="Magic circles: the honest situation, and the closest real bundle option." href="/blog/best-pilates-ring" category="Equipment" readTime="8 min read" date="May 2026" imageUrl="/pictures/stitch-magic-circle-hand.png" />
-                <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ball (2026): 7 Picks, Mini to Stability" excerpt="Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ankle Weights (2027)" excerpt="Two real, verified ankle weight options: compared for Pilates use." href="/blog/best-pilates-ankle-weights" category="Equipment" readTime="5 min read" date="September 2026" imageUrl="/pictures/stitch-pilates-ball-mat.png" />
+                <ArticleCard title="Best Pilates Ring (2027)" excerpt="Magic circles: the honest situation, and the closest real bundle option." href="/blog/best-pilates-ring" category="Equipment" readTime="8 min read" date="May 2026" imageUrl="/pictures/stitch-magic-circle-hand.png" />
+                <ArticleCard title="Best Exercise Sliders for Pilates (2027): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Mini Resistance Loops for Pilates (2027): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ball (2027): 7 Picks, Mini to Stability" excerpt="Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
               </div>
             </div>
           </div>

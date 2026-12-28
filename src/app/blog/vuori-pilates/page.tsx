@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Vuori for Pilates (2026): Best Pieces for Men & Women",
+  title: "Vuori for Pilates (2027): Best Pieces for Men & Women",
   description: "Vuori for Pilates: Clementine leggings, Performance Jogger, and bra tops reviewed for reformer performance, feel, and how Vuori compares to Lululemon.",
-  keywords: ["vuori pilates", "vuori pilates review 2026", "best vuori for pilates", "vuori clementine legging pilates", "vuori vs lululemon pilates", "vuori men pilates", "vuori pilates activewear"],
+  keywords: ["vuori pilates", "vuori pilates review 2027", "best vuori for pilates", "vuori clementine legging pilates", "vuori vs lululemon pilates", "vuori men pilates", "vuori pilates activewear"],
   openGraph: {
-    title: "Vuori for Pilates (2026): Best Pieces for Men & Women",
+    title: "Vuori for Pilates (2027): Best Pieces for Men & Women",
     description: "The complete guide to Vuori activewear for Pilates: the best pieces for studio and reformer classes, including the only dedicated men's Pilates activewear guide on this site.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/vuori-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vuori for Pilates (2026): Best Pieces for Men & Women",
+    title: "Vuori for Pilates (2027): Best Pieces for Men & Women",
     description: "The complete guide to Vuori activewear for Pilates: the best pieces for studio and reformer classes.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg"],
   },
@@ -91,7 +91,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Vuori for Pilates (2026): Best Pieces for Men & Women",
+      "headline": "Vuori for Pilates (2027): Best Pieces for Men & Women",
       "description": "The complete guide to Vuori activewear for Pilates: the best pieces for studio and reformer classes.",
       "url": "https://pilatescollectiveclub.com/blog/vuori-pilates",
       "datePublished": "2026-05-14",
@@ -137,7 +137,7 @@ export default function VuoriPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Vuori</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Vuori for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>Best Pieces for Men &amp; Women</span>
+              Vuori for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>Best Pieces for Men &amp; Women</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated May 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -234,10 +234,10 @@ export default function VuoriPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Leggings (2026)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
                 <ArticleCard title="What to Wear to Pilates" excerpt="The definitive guide to dressing for reformer and mat Pilates: what works, what to avoid, and why it matters." href="/blog/what-to-wear-to-pilates" category="Style Guide" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Athleta for Pilates (2026): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Warm-Up Jacket for Pilates (2026): Studio Layers Ranked" excerpt="The best warm-up jackets for Pilates, Alo Accolade, Lululemon Define, Beyond Yoga, and more compared for studio…" href="/blog/best-warm-up-jacket-for-pilates" category="Activewear" readTime="7 min read" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Athleta for Pilates (2027): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Warm-Up Jacket for Pilates (2027): Studio Layers Ranked" excerpt="The best warm-up jackets for Pilates, Alo Accolade, Lululemon Define, Beyond Yoga, and more compared for studio…" href="/blog/best-warm-up-jacket-for-pilates" category="Activewear" readTime="7 min read" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>

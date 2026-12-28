@@ -11,10 +11,10 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Premium Pilates Reformer (2026): On Amazon Now",
+  title: "Best Premium Pilates Reformer (2027): On Amazon Now",
   description: "The best premium Pilates reformers you can buy today: Balanced Body, Merrithew, Align-Pilates and PersonalHour compared for springs, glide and longevity.",
   openGraph: {
-    title: "Best Premium Pilates Reformers (2026): $2,350–$4,700",
+    title: "Best Premium Pilates Reformers (2027): $2,350–$4,700",
     description: "Balanced Body Studio Reformer, Allegro Stretch, Merrithew At Home SPX, Align-Pilates C8-PRO and PersonalHour: the definitive premium reformer guide for serious home practitioners.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-premium-pilates-reformer",
@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Premium Pilates Reformers (2026)",
+    title: "Best Premium Pilates Reformers (2027)",
     description: "The definitive guide to premium home Pilates reformers, $2,350 to $4,700, all verified in stock.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg"],
   },
-  keywords: ["best premium pilates reformer", "luxury pilates reformer 2026", "professional pilates reformer buy", "balanced body studio reformer review", "align pilates c8 pro review", "merrithew at home spx review", "best high-end pilates reformer", "top pilates reformer brand"],
+  keywords: ["best premium pilates reformer", "luxury pilates reformer 2027", "professional pilates reformer buy", "balanced body studio reformer review", "align pilates c8 pro review", "merrithew at home spx review", "best high-end pilates reformer", "top pilates reformer brand"],
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/best-premium-pilates-reformer" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -160,7 +160,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-premium-pilates-reformer/#article",
-      "headline": "Best Premium Pilates Reformers (2026): $2,000–$5,000+ Honestly Reviewed",
+      "headline": "Best Premium Pilates Reformers (2027): $2,000–$5,000+ Honestly Reviewed",
       "description": "The best premium Pilates reformers for serious home practitioners: Balanced Body Studio Reformer, Allegro Stretch, Merrithew At Home SPX, Align-Pilates C8-PRO and PersonalHour. Verified prices, honest assessments.",
       "image": { "@type": "ImageObject", "url": "https://pilatescollectiveclub.com/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg", "width": 1200, "height": 630 },
       "author": { "@type": "Organization", "@id": "https://pilatescollectiveclub.com/#organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" },
@@ -190,7 +190,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Premium Pilates Reformers (2026)",
+      "name": "Best Premium Pilates Reformers (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -224,7 +224,7 @@ export default function BestPremiumReformerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Premium Reformers</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Premium Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>(2026): $2,000–$5,000+</span>
+              Best Premium Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>(2027): $2,000–$5,000+</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 14 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

@@ -12,10 +12,10 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Ball (2026): 7 Picks, Mini to Stability",
+  title: "Best Pilates Ball (2027): 7 Picks, Mini to Stability",
   description: "Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit prop kit and the BOSU balance trainer.",
   openGraph: {
-    title: "Best Pilates Ball (2026): 7 Picks, Mini to Stability",
+    title: "Best Pilates Ball (2027): 7 Picks, Mini to Stability",
     description: "Mini balls, a full-size stability ball, a starter prop bundle and a premium balance trainer: seven Pilates balls ranked, with who each one suits.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-ball",
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Ball (2026)",
+    title: "Best Pilates Ball (2027)",
     description: "Seven Pilates balls ranked: mini balls, stability ball, starter bundle and a premium balance upgrade.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"],
   },
-  keywords: ["best pilates ball", "pilates mini ball 2026", "pilates stability ball", "balanced body pilates ball", "bala pilates ball", "pilates prop kit", "bosu balance trainer", "pilates ball exercises", "small ball for pilates"],
+  keywords: ["best pilates ball", "pilates mini ball 2027", "pilates stability ball", "balanced body pilates ball", "bala pilates ball", "pilates prop kit", "bosu balance trainer", "pilates ball exercises", "small ball for pilates"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-pilates-ball",
   },
@@ -127,7 +127,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-pilates-ball/#article",
-      "headline": "Best Pilates Ball (2026): 7 Picks, Mini to Stability",
+      "headline": "Best Pilates Ball (2027): 7 Picks, Mini to Stability",
       "description": "Seven Pilates balls ranked: two premium mini balls, a budget mini ball, a 65cm stability ball, a starter prop bundle and the BOSU balance trainer as a premium upgrade.",
       "image": {
         "@type": "ImageObject",
@@ -178,7 +178,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Overall", "Most Stylish", "Best Budget Mini Ball", "Best Stability Ball", "Best Starter Bundle", "Premium Balance Upgrade", "Low-cost 8-inch mini ball from a known brand"];
 
-const ITEM_LIST = productItemList("Best Pilates Ball (2026): 7 Picks, Mini to Stability", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Pilates Ball (2027): 7 Picks, Mini to Stability", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestPilatesBallPage() {
   return (
@@ -195,7 +195,7 @@ export default function BestPilatesBallPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Ball<br /><span style={{ color: "#a98a5f" }}>(2026): 7 Picks, Mini to Stability</span>
+              Best Pilates Ball<br /><span style={{ color: "#a98a5f" }}>(2027): 7 Picks, Mini to Stability</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

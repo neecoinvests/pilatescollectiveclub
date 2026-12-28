@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Padded Cycling Shorts for Spin Class (2026)",
+  title: "Best Padded Cycling Shorts for Spin Class (2027)",
   description: "The best padded cycling shorts for spin class: chamois quality, compression fit and breathability compared across women's and men's options.",
-  keywords: ["best padded cycling shorts", "spin class shorts 2026", "chamois padded shorts indoor cycling", "womens cycling shorts spin", "mens padded bike shorts", "best chamois for spin class", "compression cycling shorts review"],
+  keywords: ["best padded cycling shorts", "spin class shorts 2027", "chamois padded shorts indoor cycling", "womens cycling shorts spin", "mens padded bike shorts", "best chamois for spin class", "compression cycling shorts review"],
   openGraph: {
-    title: "Best Padded Cycling Shorts for Spin Class (2026)",
+    title: "Best Padded Cycling Shorts for Spin Class (2027)",
     description: "Padded cycling shorts compared for chamois quality, compression fit, and breathability.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-padded-cycling-shorts-for-spin",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg", width: 1200, height: 630, alt: "Best Padded Cycling Shorts for Spin Class 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg", width: 1200, height: 630, alt: "Best Padded Cycling Shorts for Spin Class 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Padded Cycling Shorts for Spin Class (2026)",
+    title: "Best Padded Cycling Shorts for Spin Class (2027)",
     description: "Padded cycling shorts compared for indoor spin class comfort and fit.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Padded Cycling Shorts for Spin Class (2026)",
+      "headline": "Best Padded Cycling Shorts for Spin Class (2027)",
       "description": "Padded cycling shorts compared for chamois quality, compression fit, and breathability.",
       "url": "https://pilatescollectiveclub.com/blog/best-padded-cycling-shorts-for-spin",
       "datePublished": "2026-06-30",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Padded Cycling Shorts for Spin Class (2026)",
+      "name": "Best Padded Cycling Shorts for Spin Class (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,13 +159,13 @@ export default function BestPaddedCyclingShortsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Indoor Cycling</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Padded Cycling<br /><span style={{ color: "#a98a5f" }}>Shorts for Spin (2026)</span>
+              Best Padded Cycling<br /><span style={{ color: "#a98a5f" }}>Shorts for Spin (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              A narrow spin saddle and 45 minutes of seated and standing intervals will find every pressure point a generic athletic short can't address. Padded cycling shorts, built around a chamois insert and compression fit, are the single most impactful comfort upgrade for regular spin riders. This guide compares the six best women's and men's options for 2026.
+              A narrow spin saddle and 45 minutes of seated and standing intervals will find every pressure point a generic athletic short can't address. Padded cycling shorts, built around a chamois insert and compression fit, are the single most impactful comfort upgrade for regular spin riders. This guide compares the six best women's and men's options for 2027.
             </p>
           </div>
         </section>
@@ -173,7 +173,7 @@ export default function BestPaddedCyclingShortsPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" alt="Best padded cycling shorts for spin class 2026" fill className="object-cover" />
+              <Image src="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" alt="Best padded cycling shorts for spin class 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -218,11 +218,11 @@ export default function BestPaddedCyclingShortsPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Cycling Shoes for Spin Class (2026)" excerpt="Clip-in vs cage pedals, compatibility, and the best shoes for indoor cycling comfort and power transfer." href="/blog/best-cycling-shoes-for-spin-class" category="Equipment" readTime="9 min read" date="June 2026" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2026)" excerpt="Peloton, Schwinn, NordicTrack, and budget bikes compared for building a home cycling studio." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Cycling Gloves for Spin Class (2026): Padded & Grip" excerpt="The best padded cycling gloves for indoor spin class, compared for palm cushioning, grip, breathability, and…" href="/blog/best-cycling-gloves-for-spin-class" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
-                <ArticleCard title="Best Moisture-Wicking Tops for Pilates & Spin (2026)" excerpt="Stay dry and comfortable through the hardest Lagree and spin sessions. We compared the best moisture-wicking tops…" href="/blog/best-moisture-wicking-top-for-pilates-and-spin" category="Spin" readTime="9 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Bike Computer for Indoor Cycling & Spin (2026)" excerpt="The best GPS bike computers for indoor spin training, touchscreen, ANT+/Bluetooth, and budget units compared for…" href="/blog/best-bike-computer-for-indoor-cycling" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Shoes for Spin Class (2027)" excerpt="Clip-in vs cage pedals, compatibility, and the best shoes for indoor cycling comfort and power transfer." href="/blog/best-cycling-shoes-for-spin-class" category="Equipment" readTime="9 min read" date="June 2026" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2027)" excerpt="Peloton, Schwinn, NordicTrack, and budget bikes compared for building a home cycling studio." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Gloves for Spin Class (2027): Padded & Grip" excerpt="The best padded cycling gloves for indoor spin class, compared for palm cushioning, grip, breathability, and…" href="/blog/best-cycling-gloves-for-spin-class" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
+                <ArticleCard title="Best Moisture-Wicking Tops for Pilates & Spin (2027)" excerpt="Stay dry and comfortable through the hardest Lagree and spin sessions. We compared the best moisture-wicking tops…" href="/blog/best-moisture-wicking-top-for-pilates-and-spin" category="Spin" readTime="9 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Bike Computer for Indoor Cycling & Spin (2027)" excerpt="The best GPS bike computers for indoor spin training, touchscreen, ANT+/Bluetooth, and budget units compared for…" href="/blog/best-bike-computer-for-indoor-cycling" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
               </div>
             </div>
           </div>

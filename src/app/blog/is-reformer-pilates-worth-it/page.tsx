@@ -11,7 +11,7 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Is Reformer Pilates Worth It? (2026) Honest Guide",
+  title: "Is Reformer Pilates Worth It? (2027) Honest Guide",
   description: "Is reformer Pilates worth the cost? An honest look at what you get from reformer classes vs mat Pilates, and exactly who should (and shouldn't) invest.",
   openGraph: {
     title: "Is Reformer Pilates Worth It? An Honest Assessment",
@@ -112,7 +112,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["A home reformer that can pay for itself vs classes", "The lower-cost way to start with mat Pilates", "Test resistance-based Pilates at home", "The cheapest way to add resistance to mat work", "The entry cost of reformer class"];
 
-const ITEM_LIST = productItemList("Is Reformer Pilates Worth It? (2026) Honest Guide", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Is Reformer Pilates Worth It? (2027) Honest Guide", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function IsReformerPilatesWorthItPage() {
   return (
@@ -249,8 +249,8 @@ export default function IsReformerPilatesWorthItPage() {
 
                 <h2 className="mb-8 r-d r-h2">Further reading</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="Every budget from $299 to $3,500+: the complete guide to home reformers." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                  <ArticleCard title="Best Pilates Equipment for Home Practice (2026)" excerpt="The complete home Pilates equipment list: mat, ring, bands, roller, and reformer options ranked." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
+                  <ArticleCard title="Best Home Pilates Reformer (2027)" excerpt="Every budget from $299 to $3,500+: the complete guide to home reformers." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                  <ArticleCard title="Best Pilates Equipment for Home Practice (2027)" excerpt="The complete home Pilates equipment list: mat, ring, bands, roller, and reformer options ranked." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
                   <ArticleCard title="Pilates Reformer vs Mat" excerpt="What's actually different, which is harder, and what you get from each." href="/blog/pilates-reformer-vs-mat" category="Method" readTime="10 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
                   <ArticleCard title="Home Reformer vs Studio Membership: The Break-Even" excerpt="Real studio prices, real machine prices and the months to break even." href="/blog/home-reformer-vs-studio-membership-cost" category="Reformers" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-reception.png" />
                 </div>
@@ -259,7 +259,7 @@ export default function IsReformerPilatesWorthItPage() {
           </div>
 
           <BlogSidebar related={[
-            { title: "Best Home Pilates Reformer (2026)", href: "/blog/best-home-pilates-reformer", readTime: "11 min read", imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
+            { title: "Best Home Pilates Reformer (2027)", href: "/blog/best-home-pilates-reformer", readTime: "11 min read", imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
             { title: "Pilates Reformer vs Mat", href: "/blog/pilates-reformer-vs-mat", readTime: "10 min read", imageUrl: "/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" },
             { title: "Best Pilates Reformer Under $1,000", href: "/blog/best-pilates-reformer-under-1000", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
           ]} />

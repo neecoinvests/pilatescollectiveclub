@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Lululemon Align Review (2026): Is It Opaque Enough?",
+  title: "Lululemon Align Review (2027): Is It Opaque Enough?",
   description: "Lululemon Align reviewed for Pilates: is Nulu opaque enough on a reformer? Waistband hold, sizing, and an honest comparison with Alo Airbrush.",
-  keywords: ["lululemon align review", "lululemon align pilates review 2026", "lululemon align legging pilates", "lululemon align opacity", "lululemon align vs alo airbrush", "best lululemon legging for pilates", "lululemon align 25 inch review", "lululemon pilates legging"],
+  keywords: ["lululemon align review", "lululemon align pilates review 2027", "lululemon align legging pilates", "lululemon align opacity", "lululemon align vs alo airbrush", "best lululemon legging for pilates", "lululemon align 25 inch review", "lululemon pilates legging"],
   openGraph: {
-    title: "Lululemon Align Review (2026): Is It Worth It for Pilates?",
+    title: "Lululemon Align Review (2027): Is It Worth It for Pilates?",
     description: "Honest Lululemon Align review for Pilates: compared for reformer, mat, and tower sessions.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/lululemon-align-review",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lululemon Align Review (2026): Is It Worth It for Pilates?",
+    title: "Lululemon Align Review (2027): Is It Worth It for Pilates?",
     description: "Honest Lululemon Align review for Pilates.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Lululemon Align Review (2026): Is It Worth It for Pilates?",
+      "headline": "Lululemon Align Review (2027): Is It Worth It for Pilates?",
       "description": "An honest Lululemon Align review for Pilates practitioners: the legging, short, bodysuit, and bra compared for reformer and mat sessions.",
       "url": "https://pilatescollectiveclub.com/blog/lululemon-align-review",
       "datePublished": "2026-05-21",
@@ -121,7 +121,7 @@ const jsonLd = {
 
 const QP_NOTES = ["The flagship, and the right choice for most", "Best for petite frames", "The best biker short for Pilates", "The cleanest silhouette for reformer", "Best bra to complete the set"];
 
-const ITEM_LIST = productItemList("Lululemon Align Review (2026): Is It Opaque Enough?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Lululemon Align Review (2027): Is It Opaque Enough?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function LululemonAlignReviewPage() {
   return (
@@ -138,7 +138,7 @@ export default function LululemonAlignReviewPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Apparel</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lululemon Align Review<br /><span style={{ color: "#a98a5f" }}>(2026): Worth It for Pilates?</span>
+              Lululemon Align Review<br /><span style={{ color: "#a98a5f" }}>(2027): Worth It for Pilates?</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

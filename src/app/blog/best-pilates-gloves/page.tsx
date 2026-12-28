@@ -103,7 +103,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Pilates Gloves (2026): Grip Gloves for Reformer & Lagree",
+      headline: "Best Pilates Gloves (2027): Grip Gloves for Reformer & Lagree",
       description: "Five verified Pilates grip gloves for reformer, barre and mat, led by TAVI's half-finger glove, plus one wrist-support glove for Lagree and weighted work.",
       url: "https://pilatescollectiveclub.com/blog/best-pilates-gloves",
       datePublished: "2026-06-28",
@@ -115,7 +115,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      name: "Best Pilates Gloves 2026",
+      name: "Best Pilates Gloves 2027",
       numberOfItems: PRODUCTS.length,
       itemListElement: PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -186,7 +186,7 @@ export default function BestPilatesGlovesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Gloves (2026):<br /><span style={{ color: "#a98a5f" }}>Grip Gloves for Reformer &amp; Lagree</span>
+              Best Pilates Gloves (2027):<br /><span style={{ color: "#a98a5f" }}>Grip Gloves for Reformer &amp; Lagree</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Half-finger grip glove from a dedicated Pilates and barre brand" url={PRODUCTS[0].affiliateUrl} />
@@ -290,7 +290,7 @@ export default function BestPilatesGlovesPage() {
                 <ArticleCard title="Pilates Essentials: The Complete List" excerpt="The best, budget and splurge pick in every category: clothing, props, recovery and a home reformer, all on one page." href="/blog/pilates-essentials" category="Equipment" readTime="14 min read" date="September 2026" />
                 <ArticleCard title="Reformer Pilates Essentials" excerpt="What to wear, bring and buy for reformer class, and when a home reformer starts paying for itself." href="/blog/reformer-pilates-essentials" category="Equipment" readTime="12 min read" date="September 2026" />
                 <ArticleCard
-                  title="Best Pilates Grip Socks (2026): Non-Slip Picks for Every Studio"
+                  title="Best Pilates Grip Socks (2027): Non-Slip Picks for Every Studio"
                   excerpt="toesox, TAVI, Tucketts and the budget grip socks worth buying for reformer and mat classes."
                   href="/blog/best-pilates-grip-socks"
                   category="Equipment"
@@ -299,7 +299,7 @@ export default function BestPilatesGlovesPage() {
                   imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="Best Mini Resistance Loops for Pilates (2026)"
+                  title="Best Mini Resistance Loops for Pilates (2027)"
                   excerpt="Peach Bands, Lululemon Emerge, TheraBand CLX: the loops that add targeted glute and hip resistance to reformer and mat work."
                   href="/blog/best-mini-resistance-loops-for-pilates"
                   category="Equipment"

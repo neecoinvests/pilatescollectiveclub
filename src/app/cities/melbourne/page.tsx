@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Melbourne (2026)",
+  title: "Best Pilates Studios in Melbourne (2027)",
   description: "The best Pilates studios in Melbourne, from Chapel Street reformer boutiques to the inner north and a Southbank bathhouse studio. Six curated picks, verified 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates melbourne", "reformer pilates melbourne", "best pilates studios melbourne", "pilates studio melbourne", "pilates classes melbourne", "south yarra pilates", "fitzroy pilates", "st kilda pilates", "pilates victoria australia", "best reformer pilates melbourne"],
   openGraph: {
-    title: "Best Pilates Studios in Melbourne (2026)",
+    title: "Best Pilates Studios in Melbourne (2027)",
     description: "Six curated Pilates studios in Melbourne: CBD, South Yarra, Fitzroy, Collingwood and Southbank picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/melbourne",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Melbourne (2026)",
+    title: "Best Pilates Studios in Melbourne (2027)",
     description: "Our curated guide to Melbourne's six best Pilates studios: verified for 2026.",
     images: ["https://images.unsplash.com/photo-1514395462185-c2de918e8ab9?w=1200&q=80"],
   },
@@ -192,7 +192,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Melbourne (2026)",
+      "headline": "Best Pilates Studios in Melbourne (2027)",
       "description": "The best Pilates studios in Melbourne, from Chapel Street reformer boutiques to the inner north and a Southbank bathhouse studio. Six curated picks, verified 2026.",
       "url": "https://pilatescollectiveclub.com/cities/melbourne",
       "datePublished": "2026-06-28",

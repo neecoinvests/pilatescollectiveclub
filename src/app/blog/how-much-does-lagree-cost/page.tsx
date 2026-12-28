@@ -6,8 +6,8 @@ const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-reception.png";
 const CHECKED = "December 23, 2026";
 const CHECKED_ISO = "2026-12-23";
-const TITLE = "How Much Does Lagree Cost? Classes, Memberships and Home (2026)";
-const DESCRIPTION = "What Lagree costs in 2026: drop-in, class pack and membership prices from two studio menus, the yearly bill by classes per week, and the cost of a home machine.";
+const TITLE = "How Much Does Lagree Cost? Classes, Memberships and Home (2027)";
+const DESCRIPTION = "What Lagree costs in 2027: drop-in, class pack and membership prices from two studio menus, the yearly bill by classes per week, and the cost of a home machine.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
 
@@ -60,7 +60,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Lagree",
   eyebrowAccent: "Cost",
   h1: "How Much Does Lagree Cost?",
-  h1Accent: "Classes, Memberships and Home (2026)",
+  h1Accent: "Classes, Memberships and Home (2027)",
   readTime: "9 min read",
   updatedLabel: `Updated ${CHECKED}`,
   datePublished: CHECKED_ISO,

@@ -11,17 +11,17 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "How Much Does a Pilates Reformer Cost? (2026 Price Guide)",
-  description: "How much does a Pilates reformer cost in 2026? Price tiers from $290 budget spring machines to $8,000+ professional and clinical reformers, compared.",
-  keywords: ["how much does a pilates reformer cost", "pilates reformer price", "pilates reformer cost 2026", "how much is a pilates reformer", "pilates reformer price range", "cheap pilates reformer cost", "studio pilates reformer price", "pilates reformer budget", "pilates reformer investment", "cost of pilates reformer"],
+  title: "How Much Does a Pilates Reformer Cost? (2027 Price Guide)",
+  description: "How much does a Pilates reformer cost in 2027? Price tiers from $290 budget spring machines to $8,000+ professional and clinical reformers, compared.",
+  keywords: ["how much does a pilates reformer cost", "pilates reformer price", "pilates reformer cost 2027", "how much is a pilates reformer", "pilates reformer price range", "cheap pilates reformer cost", "studio pilates reformer price", "pilates reformer budget", "pilates reformer investment", "cost of pilates reformer"],
   openGraph: {
-    title: "How Much Does a Pilates Reformer Cost? (2026 Price Guide)",
+    title: "How Much Does a Pilates Reformer Cost? (2027 Price Guide)",
     description: "Every price tier from $290 to $8,200+: what you actually get at each level and the real total cost of ownership.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/how-much-does-a-pilates-reformer-cost",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg", width: 1200, height: 630, alt: "Pilates reformer cost guide: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "How Much Does a Pilates Reformer Cost? (2026)", description: "Every price tier from $290 to $8,200+: what you get at each level.", images: ["https://pilatescollectiveclub.com/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "How Much Does a Pilates Reformer Cost? (2027)", description: "Every price tier from $290 to $8,200+: what you get at each level.", images: ["https://pilatescollectiveclub.com/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/how-much-does-a-pilates-reformer-cost" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -132,8 +132,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "How Much Does a Pilates Reformer Cost? (2026 Complete Price Guide)",
-      "description": "The complete 2026 Pilates reformer price guide, from $290 budget machines to $8,200+ clinical/studio machines.",
+      "headline": "How Much Does a Pilates Reformer Cost? (2027 Complete Price Guide)",
+      "description": "The complete 2027 Pilates reformer price guide, from $290 budget machines to $8,200+ clinical/studio machines.",
       "url": "https://pilatescollectiveclub.com/blog/how-much-does-a-pilates-reformer-cost",
       "datePublished": "2026-05-16",
       "dateModified": "2026-10-20",
@@ -183,7 +183,7 @@ const QUICK_PICKS = [
   { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", price: "$28.99", url: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20", note: "Ring, ball, bands and strap in one kit" },
 ];
 
-const ITEM_LIST = productItemList("Quick picks: How Much Does a Pilates Reformer Cost? (2026 Price Guide)", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: How Much Does a Pilates Reformer Cost? (2027 Price Guide)", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function HowMuchDoesAPilatesReformerCostPage() {
   return (
@@ -216,7 +216,7 @@ export default function HowMuchDoesAPilatesReformerCostPage() {
               className="mb-6 r-d r-h1"
             >
               How Much Does a Pilates Reformer Cost?{" "}
-              <span style={{ color: "#a98a5f" }}>(2026 Complete Price Guide)</span>
+              <span style={{ color: "#a98a5f" }}>(2027 Complete Price Guide)</span>
             </h1>
 
             <p
@@ -680,7 +680,7 @@ export default function HowMuchDoesAPilatesReformerCostPage() {
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Best Home Pilates Reformer (2026)"
+                  title="Best Home Pilates Reformer (2027)"
                   excerpt="The best home reformers at every price point, from entry-level to studio-grade."
                   href="/blog/best-home-pilates-reformer"
                   category="Equipment Guide"
@@ -689,7 +689,7 @@ export default function HowMuchDoesAPilatesReformerCostPage() {
                   imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="Best Pilates Reformer for Beginners (2026)"
+                  title="Best Pilates Reformer for Beginners (2027)"
                   excerpt="Which reformer to start on, and when NOT to buy before you're ready."
                   href="/blog/best-pilates-reformer-for-beginners"
                   category="Beginners"
@@ -697,9 +697,9 @@ export default function HowMuchDoesAPilatesReformerCostPage() {
                   date="May 2026"
                   imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg"
                 />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Under $1,000 (2026): 6 Real Picks" excerpt="Six genuine, currently-sold reformers under $1,000: four real spring-based budget reformers (WINDFOOT, DWKWE, two…" href="/blog/best-pilates-reformer-under-1000" category="Reformers" readTime="9 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Under $1,000 (2027): 6 Real Picks" excerpt="Six genuine, currently-sold reformers under $1,000: four real spring-based budget reformers (WINDFOOT, DWKWE, two…" href="/blog/best-pilates-reformer-under-1000" category="Reformers" readTime="9 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
 

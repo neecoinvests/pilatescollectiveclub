@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Indianapolis, IN (2026)",
+  title: "Best Pilates Studios in Indianapolis, IN (2027)",
   description: "The best Pilates studios in Indianapolis: small-group reformer in Nora, Downtown Indy and the northern suburbs. Verified 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates indianapolis", "reformer pilates indianapolis", "best pilates studios indianapolis", "pilates studio indy", "pilates classes indianapolis", "broad ripple pilates", "pilates carmel in", "pilates indiana", "best reformer pilates indianapolis"],
   openGraph: {
-    title: "Best Pilates Studios in Indianapolis, IN (2026)",
+    title: "Best Pilates Studios in Indianapolis, IN (2027)",
     description:
       "Curated Pilates studios in Indianapolis: Nora, Downtown and north-suburban reformer picks. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Indianapolis (2026)",
+    title: "Best Pilates Studios in Indianapolis (2027)",
     description:
       "The 6 best Pilates studios in Indianapolis: curated, verified, and reviewed for 2026.",
     images: [
@@ -282,7 +282,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Indianapolis, IN (2026)",
+      headline: "Best Pilates Studios in Indianapolis, IN (2027)",
       url: "https://pilatescollectiveclub.com/cities/indianapolis",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -313,7 +313,7 @@ export default function IndianapolisPage() {
               markets. The city's sports culture (Colts, Pacers, the Indy 500), large healthcare sector,
               and rapidly expanding young professional population have created genuine demand for
               high-quality movement practices. From the arts corridor of Massachusetts Avenue to the
-              polished north suburbs of Carmel, Indianapolis's Pilates scene in 2026 offers a range of
+              polished north suburbs of Carmel, Indianapolis's Pilates scene in 2027 offers a range of
               options that would surprise anyone who hasn't visited recently. These six studios represent
               the best the city has to offer.
             </p>

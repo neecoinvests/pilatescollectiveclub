@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Edinburgh (2026)",
+  title: "Best Pilates Studios in Edinburgh (2027)",
   description: "The best Pilates studios in Edinburgh: reformer and classical studios in the New Town and Leith, plus Lagree. Six picks with addresses, checked for 2026.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates edinburgh", "reformer pilates edinburgh", "best pilates studios edinburgh", "pilates new town edinburgh", "pilates leith", "classical pilates edinburgh", "lagree edinburgh", "pilates classes edinburgh", "barre edinburgh"],
   openGraph: {
-    title: "Best Pilates Studios in Edinburgh (2026)",
+    title: "Best Pilates Studios in Edinburgh (2027)",
     description: "Six curated Pilates studios in Edinburgh: New Town, Leith and the city center. Checked October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/edinburgh",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Edinburgh (2026)",
+    title: "Best Pilates Studios in Edinburgh (2027)",
     description: "Six curated Pilates studios in Edinburgh: New Town, Leith and the city center. Checked October 2026.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-entryway.png"],
   },
@@ -114,7 +114,7 @@ const GEAR = [{"name": "Pilates Grip Socks", "note": "Our pick: toesox Low Rise 
 
 const RELATED_CITIES = [{"city": "London", "country": "United Kingdom", "href": "/cities/london", "studioCount": 6}, {"city": "Dublin", "country": "Ireland", "href": "/cities/dublin", "studioCount": 6}, {"city": "Copenhagen", "country": "Denmark", "href": "/cities/copenhagen", "studioCount": 6}, {"city": "Amsterdam", "country": "Netherlands", "href": "/cities/amsterdam", "studioCount": 6}];
 
-const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Megaformer Machine (2026)", "excerpt": "The machines behind Lagree classes, and what a home Megaformer setup really costs.", "href": "/blog/best-megaformer-machine", "category": "Lagree", "readTime": "12 min read"}, {"title": "Best Pilates Grip Socks (2026)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}];
+const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Megaformer Machine (2027)", "excerpt": "The machines behind Lagree classes, and what a home Megaformer setup really costs.", "href": "/blog/best-megaformer-machine", "category": "Lagree", "readTime": "12 min read"}, {"title": "Best Pilates Grip Socks (2027)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}];
 
 const CITY_FAQS = [{"q": "What are the best Pilates studios in Edinburgh?", "a": "Our 6 picks are Mena Reformer Pilates + co (New Town (West End)), Luma Pilates (New Town), The Pilates Hub (Leith (The Shore)), Hone Pilates (New Town (Stockbridge edge)), Tribe Leith Walk (Leith Walk) and Tallie Lagree Fitness Studio (Top of Leith Walk (Picardy Place)). Each listing above covers what the studio is best for, its signature class and a booking tip."}, {"q": "Which Edinburgh neighborhoods are best for Pilates?", "a": "This guide covers New Town, Leith & The Shore, Leith Walk & Picardy Place and City center. Georgian studios around Charlotte Square, Northumberland Street and Howe Street, home to some of the UK's best-rated reformer classes."}, {"q": "What should I know about booking Pilates classes in Edinburgh?", "a": "Book ahead, especially in August. Start with a foundation class. Try classical if you want depth."}, {"q": "What should I bring to a Pilates class in Edinburgh?", "a": "Grip socks are required at most reformer studios. Our gear list for Edinburgh covers grip socks, a Pilates mat, a magic circle, resistance bands, a foam roller and a home reformer."}, {"q": "Is there classical Pilates in Edinburgh?", "a": "Yes. The Pilates Hub in Leith teaches the original Pilates system on traditional apparatus, including the reformer, tower and chair, and Luma Pilates' teaching is rooted in classical Pilates."}];
 
@@ -125,7 +125,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Edinburgh (2026)",
+      "headline": "Best Pilates Studios in Edinburgh (2027)",
       "description": "The best Pilates studios in Edinburgh: reformer and classical studios in the New Town and Leith, plus Lagree. Six picks with addresses, checked for 2026.",
       "url": "https://pilatescollectiveclub.com/cities/edinburgh",
       "datePublished": "2026-10-29",

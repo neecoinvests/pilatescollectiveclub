@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Luxury Pilates Accessories (2026)",
+  title: "Best Luxury Pilates Accessories (2027)",
   description: "The best luxury Pilates accessories: STOTT PILATES Fitness Circle Pro, TriggerPoint GRID, Balanced Body Pilates Arc, Manduka cork block and more, ranked.",
   keywords: [
     "best luxury pilates accessories",
@@ -24,15 +24,15 @@ export const metadata: Metadata = {
     "luxury pilates gift set",
   ],
   openGraph: {
-    title: "Best Luxury Pilates Accessories (2026)",
+    title: "Best Luxury Pilates Accessories (2027)",
     description: "The finest small equipment for serious Pilates practitioners: magic circle, foam roller, blocks, and resistance bands at the premium tier.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-luxury-pilates-accessories",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-props-cork-ring.png", width: 1200, height: 630, alt: "Best Luxury Pilates Accessories 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-props-cork-ring.png", width: 1200, height: 630, alt: "Best Luxury Pilates Accessories 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Luxury Pilates Accessories (2026)",
+    title: "Best Luxury Pilates Accessories (2027)",
     description: "The finest small equipment for serious Pilates practitioners: premium magic circle, foam roller, blocks, and bands.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-props-cork-ring.png"],
   },
@@ -102,7 +102,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Luxury Pilates Accessories (2026)",
+      headline: "Best Luxury Pilates Accessories (2027)",
       description: "The finest small equipment for serious practitioners: magic circle, foam roller, resistance bands, cork blocks, and more at the premium tier.",
       url: "https://pilatescollectiveclub.com/blog/best-luxury-pilates-accessories",
       datePublished: "2026-07-06",
@@ -139,7 +139,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Luxury Magic Circle", "Best Premium Foam Roller", "Best Professional Resistance Bands", "Best Luxury Prop", "Best Spine Corrector", "Best Pilates Ball"];
 
-const ITEM_LIST = productItemList("Best Luxury Pilates Accessories (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Luxury Pilates Accessories (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestLuxuryPilatesAccessoriesPage() {
   return (
@@ -154,7 +154,7 @@ export default function BestLuxuryPilatesAccessoriesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#0a0a0a" }}>Equipment</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Luxury Pilates Accessories<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
+              Best Luxury Pilates Accessories<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -171,7 +171,7 @@ export default function BestLuxuryPilatesAccessoriesPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/stitch-props-cork-ring.png" alt="Best Luxury Pilates Accessories 2026" fill className="object-cover" priority />
+              <Image src="/pictures/stitch-props-cork-ring.png" alt="Best Luxury Pilates Accessories 2027" fill className="object-cover" priority />
             </div>
           </div>
         </section>
@@ -210,10 +210,10 @@ export default function BestLuxuryPilatesAccessoriesPage() {
             <div style={{ marginTop: "64px" }}>
               <h2 style={{ fontSize: "12.5px", fontWeight: 700, color: "#9a9490", marginBottom: "28px" }}>Further Reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Luxury Pilates Mat (2026)" excerpt="Manduka PRO, Liforme, Alo Warrior, and more: the premium mats serious practitioners buy once and keep for years." href="/blog/best-luxury-pilates-mat" category="Equipment" readTime="9 min" imageUrl="/pictures/stitch-mat-setup-beige.png" />
-                <ArticleCard title="Best Luxury Pilates Reformer (2026)" excerpt="Gratz, Balanced Body Studio, Peak Pilates MVe: investment-grade reformers for the serious home studio." href="/blog/best-luxury-pilates-reformer" category="Equipment" readTime="10 min" imageUrl="/pictures/stitch-reformer-morning-light.png" />
-                <ArticleCard title="Best Pilates Reformer Accessories (2026): Must-Have Add-Ons" excerpt="The best Pilates reformer accessories, box sets, jump boards, sticky pads, and headrests reviewed for…" href="/blog/best-pilates-reformer-accessories" category="Reformers" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Best Luxury Pilates Mat (2027)" excerpt="Manduka PRO, Liforme, Alo Warrior, and more: the premium mats serious practitioners buy once and keep for years." href="/blog/best-luxury-pilates-mat" category="Equipment" readTime="9 min" imageUrl="/pictures/stitch-mat-setup-beige.png" />
+                <ArticleCard title="Best Luxury Pilates Reformer (2027)" excerpt="Gratz, Balanced Body Studio, Peak Pilates MVe: investment-grade reformers for the serious home studio." href="/blog/best-luxury-pilates-reformer" category="Equipment" readTime="10 min" imageUrl="/pictures/stitch-reformer-morning-light.png" />
+                <ArticleCard title="Best Pilates Reformer Accessories (2027): Must-Have Add-Ons" excerpt="The best Pilates reformer accessories, box sets, jump boards, sticky pads, and headrests reviewed for…" href="/blog/best-pilates-reformer-accessories" category="Reformers" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
                 <ArticleCard title="Best Pilates Mat (2026): 7 Verified Picks" excerpt="5 verified, in-stock Pilates mats on Amazon, from thickness tiers to alignment lines and eco-friendlier TPE, led…" href="/blog/best-pilates-mat" category="Guide" readTime="8 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
               </div>
             </div>

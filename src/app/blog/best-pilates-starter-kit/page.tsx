@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Starter Kit (2026): Everything a Beginner Needs",
-  description: "The best Pilates starter kits of 2026: mat, ring, grip socks, and resistance bands bundled and reviewed for beginners starting home or studio practice.",
-  keywords: ["best pilates starter kit", "pilates beginner kit 2026", "pilates starter set", "pilates equipment kit beginner", "what equipment for beginner pilates", "pilates mat ring socks kit", "pilates starter bundle review"],
+  title: "Best Pilates Starter Kit (2027): Everything a Beginner Needs",
+  description: "The best Pilates starter kits of 2027: mat, ring, grip socks, and resistance bands bundled and reviewed for beginners starting home or studio practice.",
+  keywords: ["best pilates starter kit", "pilates beginner kit 2027", "pilates starter set", "pilates equipment kit beginner", "what equipment for beginner pilates", "pilates mat ring socks kit", "pilates starter bundle review"],
   openGraph: {
-    title: "Best Pilates Starter Kit (2026): Everything You Need to Begin",
+    title: "Best Pilates Starter Kit (2027): Everything You Need to Begin",
     description: "The best Pilates starter kits for beginners: what to buy, what to skip, and in what order.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-starter-kit",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Starter Kit (2026)",
+    title: "Best Pilates Starter Kit (2027)",
     description: "What to buy when beginning your Pilates practice: the complete beginner equipment guide.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg"],
   },
@@ -111,7 +111,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Starter Kit (2026): Everything You Need to Begin",
+      "headline": "Best Pilates Starter Kit (2027): Everything You Need to Begin",
       "description": "The best Pilates starter kits and individual pieces to buy when beginning your practice.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-starter-kit",
       "datePublished": "2026-05-12",
@@ -143,7 +143,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best mat for serious beginners", "Essential for studio attendance", "Best band set for home practice", "Best Pilates ring for beginners", "Best all-in-one beginner bundle", "Best all-in-one prop kit", "Budget board with mat"];
 
-const ITEM_LIST = productItemList("Best Pilates Starter Kit (2026): Everything a Beginner Needs", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Pilates Starter Kit (2027): Everything a Beginner Needs", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestStarterKitPage() {
   return (
@@ -160,7 +160,7 @@ export default function BestStarterKitPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Beginners</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Starter Kit<br /><span style={{ color: "#a98a5f" }}>(2026): What to Buy First</span>
+              Best Pilates Starter Kit<br /><span style={{ color: "#a98a5f" }}>(2027): What to Buy First</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -266,9 +266,9 @@ export default function BestStarterKitPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Beginner's Guide to Reformer Pilates" excerpt="What to expect from your first reformer class and how to prepare." href="/blog/beginners-guide-to-reformer-pilates" category="Beginners" readTime="8 min read" date="May 2026" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
                 <ArticleCard title="What to Wear to Pilates" excerpt="The complete guide to choosing the right clothes for studio and reformer classes." href="/blog/what-to-wear-to-pilates" category="Guide" readTime="6 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ankle Weights (2026): 5 Real Options Compared" excerpt="Five real, live Amazon ankle weight listings for Pilates, Sportneer, BECOJADDE, nooncrazy, BAGAIL, and GALLIA…" href="/blog/best-pilates-ankle-weights" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Exercise Sliders for Pilates (2027): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Mini Resistance Loops for Pilates (2027): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ankle Weights (2027): 5 Real Options Compared" excerpt="Five real, live Amazon ankle weight listings for Pilates, Sportneer, BECOJADDE, nooncrazy, BAGAIL, and GALLIA…" href="/blog/best-pilates-ankle-weights" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>
           </div>

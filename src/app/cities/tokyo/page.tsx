@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Tokyo (2026)",
+  title: "Best Pilates Studios in Tokyo (2027)",
   description: "The best Pilates studios in Tokyo: reformer boutiques in Omotesando, Ebisu, and Daikanyama. Six curated picks, verified June 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates tokyo", "reformer pilates tokyo", "best pilates studios tokyo", "pilates studio tokyo", "pilates omotesando", "pilates ebisu", "pilates daikanyama", "pilates japan", "best reformer pilates tokyo", "pilates classes tokyo"],
   openGraph: {
-    title: "Best Pilates Studios in Tokyo (2026)",
+    title: "Best Pilates Studios in Tokyo (2027)",
     description: "Six curated Pilates studios in Tokyo: Omotesando, Ebisu, and Daikanyama reformer picks. Verified June 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/tokyo",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Tokyo (2026)",
+    title: "Best Pilates Studios in Tokyo (2027)",
     description: "Our curated guide to Tokyo's six best Pilates studios: verified for 2026.",
     images: ["https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200&q=80"],
   },
@@ -186,7 +186,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Tokyo (2026)",
+      "headline": "Best Pilates Studios in Tokyo (2027)",
       "description": "The best Pilates studios in Tokyo: reformer boutiques in Omotesando, Ebisu, and Daikanyama. Six curated picks, verified June 2026.",
       "url": "https://pilatescollectiveclub.com/cities/tokyo",
       "datePublished": "2026-06-28",

@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Personal Fan for Home Gym, Spin & Lagree (2026)",
+  title: "Best Personal Fan for Home Gym, Spin & Lagree (2027)",
   description: "The best personal fans for home gyms, spin bikes, and Lagree studios: Dyson, Vornado, Dreo, and budget picks compared for airflow, noise, and placement flexibility.",
-  keywords: ["best personal fan home gym", "fan for spin bike 2026", "lagree studio fan", "dyson fan home gym", "vornado fan workout", "dreo fan review", "best fan for indoor cycling", "quiet fan for exercise room"],
+  keywords: ["best personal fan home gym", "fan for spin bike 2027", "lagree studio fan", "dyson fan home gym", "vornado fan workout", "dreo fan review", "best fan for indoor cycling", "quiet fan for exercise room"],
   openGraph: {
-    title: "Best Personal Fan for Home Gym, Spin & Lagree (2026)",
+    title: "Best Personal Fan for Home Gym, Spin & Lagree (2027)",
     description: "Personal fans compared for airflow, noise level, and placement flexibility in home gyms and studios.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-personal-fan-for-home-gym",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg", width: 1200, height: 630, alt: "Best Personal Fan for Home Gym 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg", width: 1200, height: 630, alt: "Best Personal Fan for Home Gym 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Personal Fan for Home Gym (2026)",
+    title: "Best Personal Fan for Home Gym (2027)",
     description: "Personal fans compared for airflow, noise, and placement in home gyms.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Personal Fan for Home Gym, Spin & Lagree (2026)",
+      "headline": "Best Personal Fan for Home Gym, Spin & Lagree (2027)",
       "description": "Personal fans compared for airflow, noise level, and placement flexibility in home gyms and studios.",
       "url": "https://pilatescollectiveclub.com/blog/best-personal-fan-for-home-gym",
       "datePublished": "2026-07-02",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Personal Fans for Home Gym, Spin & Lagree (2026)",
+      "name": "Best Personal Fans for Home Gym, Spin & Lagree (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,13 +159,13 @@ export default function BestPersonalFanPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Spin & Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Personal Fan<br /><span style={{ color: "#a98a5f" }}>for Home Gym (2026)</span>
+              Best Personal Fan<br /><span style={{ color: "#a98a5f" }}>for Home Gym (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              Cooling airflow during high-intensity spin and Lagree sessions meaningfully extends performance by delaying heat-induced fatigue: the research is consistent. The right fan for a home gym isn't the same as an office fan: you need real airflow, smart placement options, and manageable noise. This guide compares the six best for 2026.
+              Cooling airflow during high-intensity spin and Lagree sessions meaningfully extends performance by delaying heat-induced fatigue: the research is consistent. The right fan for a home gym isn't the same as an office fan: you need real airflow, smart placement options, and manageable noise. This guide compares the six best for 2027.
             </p>
           </div>
         </section>
@@ -173,7 +173,7 @@ export default function BestPersonalFanPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg" alt="Best personal fan for home gym spin and Lagree 2026" fill className="object-cover" />
+              <Image src="/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg" alt="Best personal fan for home gym spin and Lagree 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -217,11 +217,11 @@ export default function BestPersonalFanPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2026)" excerpt="Peloton, Schwinn IC4, NordicTrack, and budget bikes compared for resistance and connected apps." href="/blog/best-indoor-spin-bike-for-home-studio" category="Spinning" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Floor Mat for Spin Bike (2026)" excerpt="Floor mats compared for sweat absorption, bike stability, and floor protection." href="/blog/best-floor-mat-for-spin-bike" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="How to Set Up a Home Pilates Studio (2026): Complete Guide" excerpt="How to set up a home Pilates studio, space planning, reformer selection, flooring, lighting, and essential…" href="/blog/home-pilates-studio-setup" category="Guide" readTime="10 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Flooring for a Home Pilates Studio (2026)" excerpt="Home Pilates studio flooring compared, interlocking EVA foam tiles ranked by price, coverage and durability…" href="/blog/best-flooring-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2027)" excerpt="Peloton, Schwinn IC4, NordicTrack, and budget bikes compared for resistance and connected apps." href="/blog/best-indoor-spin-bike-for-home-studio" category="Spinning" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Best Floor Mat for Spin Bike (2027)" excerpt="Floor mats compared for sweat absorption, bike stability, and floor protection." href="/blog/best-floor-mat-for-spin-bike" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="How to Set Up a Home Pilates Studio (2027): Complete Guide" excerpt="How to set up a home Pilates studio, space planning, reformer selection, flooring, lighting, and essential…" href="/blog/home-pilates-studio-setup" category="Guide" readTime="10 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Flooring for a Home Pilates Studio (2027)" excerpt="Home Pilates studio flooring compared, interlocking EVA foam tiles ranked by price, coverage and durability…" href="/blog/best-flooring-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
               </div>
             </div>
           </div>

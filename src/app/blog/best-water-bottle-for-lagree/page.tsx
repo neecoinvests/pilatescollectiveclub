@@ -6,7 +6,7 @@ const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-water-towel-bench.png";
 const CHECKED = "December 14, 2026";
 const CHECKED_ISO = "2026-12-14";
-const TITLE = "Best Water Bottle for Lagree (2026): 5 Bottles Ranked";
+const TITLE = "Best Water Bottle for Lagree (2027): 5 Bottles Ranked";
 const DESCRIPTION = "The best water bottles for sweaty Lagree classes: LARQ, YETI, Owala and Stanley, compared on one-handed drinking and cold, plus LMNT electrolytes.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
@@ -60,7 +60,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Lagree",
   eyebrowAccent: "Accessories",
   h1: "The Best Water Bottle for Lagree",
-  h1Accent: "5 Bottles + Electrolytes (2026)",
+  h1Accent: "5 Bottles + Electrolytes (2027)",
   readTime: "7 min read",
   updatedLabel: `Prices checked ${CHECKED}`,
   datePublished: "2026-12-04",
@@ -148,9 +148,9 @@ const GUIDE: EquipmentGuideProps = {
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  keywords: ["best water bottle for lagree", "lagree water bottle", "water bottle for workout class", "owala freesip lagree", "larq purevis gym", "electrolytes for lagree", "best gym water bottle 2026", "what to bring to lagree"],
+  keywords: ["best water bottle for lagree", "lagree water bottle", "water bottle for workout class", "owala freesip lagree", "larq purevis gym", "electrolytes for lagree", "best gym water bottle 2027", "what to bring to lagree"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "A water bottle and towel on a bench" }] },
-  twitter: { card: "summary_large_image", title: "Best Water Bottle for Lagree (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "Best Water Bottle for Lagree (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };

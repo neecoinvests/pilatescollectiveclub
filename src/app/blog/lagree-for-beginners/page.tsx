@@ -13,7 +13,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/lagree-for-beginners";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-hands-on-carriage.png";
-const TITLE = "Lagree for Beginners (2026): Your First-Class Guide";
+const TITLE = "Lagree for Beginners (2027): Your First-Class Guide";
 const DESCRIPTION =
   "Lagree for beginners: what your first class feels like, what to expect at the studio, common mistakes, how often to go and the short kit worth buying first.";
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree for Beginners (2026): First-Class Guide",
+    title: "Lagree for Beginners (2027): First-Class Guide",
     description: "What a first Lagree class feels like, the mistakes to avoid, how often to go and what to bring.",
     images: [HERO_IMAGE],
   },
@@ -376,7 +376,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Lagree for Beginners: Starter Kit (2026)",
+      "name": "Lagree for Beginners: Starter Kit (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -486,7 +486,7 @@ export default function LagreeForBeginnersPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree for Beginners<br /><span style={{ color: "#a98a5f" }}>(2026): Your First-Class Guide</span>
+              Lagree for Beginners<br /><span style={{ color: "#a98a5f" }}>(2027): Your First-Class Guide</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

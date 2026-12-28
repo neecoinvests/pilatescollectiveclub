@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Lisbon (2026)",
+  title: "Best Pilates Studios in Lisbon (2027)",
   description: "The best Pilates studios in Lisbon: reformer studios in Príncipe Real, Amoreiras, Saldanha and Campolide. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates lisbon", "pilates lisboa", "reformer pilates lisbon", "best pilates studios lisbon", "pilates studio lisboa", "pilates principe real", "pilates chiado", "pilates portugal", "best reformer pilates lisbon", "pilates classes lisbon"],
   openGraph: {
-    title: "Best Pilates Studios in Lisbon (2026)",
+    title: "Best Pilates Studios in Lisbon (2027)",
     description: "Six curated Pilates studios in Lisbon: Príncipe Real, Amoreiras and Saldanha reformer picks. Verified October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/lisbon",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Lisbon (2026)",
+    title: "Best Pilates Studios in Lisbon (2027)",
     description: "Our curated guide to Lisbon's six best Pilates studios: verified for 2026.",
     images: ["https://images.unsplash.com/photo-1548707309-dcebeab9ea9b?w=1200&q=80"],
   },
@@ -192,7 +192,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Lisbon (2026)",
+      "headline": "Best Pilates Studios in Lisbon (2027)",
       "description": "The best Pilates studios in Lisbon: reformer studios in Príncipe Real, Amoreiras, Saldanha and Campolide. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/lisbon",
       "datePublished": "2026-06-28",

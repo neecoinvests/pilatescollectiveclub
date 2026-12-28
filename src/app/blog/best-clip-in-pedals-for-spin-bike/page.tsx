@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Clip-In Pedals for Spin Bikes (2026): SPD vs Delta",
+  title: "Best Clip-In Pedals for Spin Bikes (2027): SPD vs Delta",
   description: "Clip-in pedals and cleats for indoor bikes ranked: why SPD beats Delta for studio cycling, which pedals fit Peloton, and the cleats to pair with them.",
-  keywords: ["best clip in pedals for spin bike", "spd pedals indoor cycling", "peloton spd pedal conversion", "delta vs spd pedals", "dual sided spd pedals", "spin bike cleats", "shimano spd pedals spin", "toe cage pedals spin bike", "indoor cycling pedals", "spin bike pedals 2026"],
+  keywords: ["best clip in pedals for spin bike", "spd pedals indoor cycling", "peloton spd pedal conversion", "delta vs spd pedals", "dual sided spd pedals", "spin bike cleats", "shimano spd pedals spin", "toe cage pedals spin bike", "indoor cycling pedals", "spin bike pedals 2027"],
   openGraph: {
-    title: "Best Clip-In Pedals for Spin Bikes (2026): SPD vs Delta",
+    title: "Best Clip-In Pedals for Spin Bikes (2027): SPD vs Delta",
     description: "Why SPD beats Delta for studio cycling, which pedals fit Peloton, and the cleats to pair with them.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-clip-in-pedals-for-spin-bike",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Clip-In Pedals for Spin Bikes (2026)",
+    title: "Best Clip-In Pedals for Spin Bikes (2027)",
     description: "SPD versus Delta, Peloton conversions, and the cleats that pair with each.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Clip-In Pedals for Spin Bikes (2026): SPD vs Delta",
+      "headline": "Best Clip-In Pedals for Spin Bikes (2027): SPD vs Delta",
       "description": "Clip-in pedals, cleats and cages for indoor cycling compared: SPD versus Delta standards, Peloton conversions, thread sizes and release tension.",
       "url": "https://pilatescollectiveclub.com/blog/best-clip-in-pedals-for-spin-bike",
       "datePublished": "2026-09-14",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Clip-In Pedals for Spin Bikes (2026)",
+      "name": "Best Clip-In Pedals for Spin Bikes (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -150,7 +150,7 @@ export default function BestClipInPedalsForSpinBikePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Spinning</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Clip-In Pedals<br /><span style={{ color: "#a98a5f" }}>for Spin Bikes (2026)</span>
+              Best Clip-In Pedals<br /><span style={{ color: "#a98a5f" }}>for Spin Bikes (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -230,9 +230,9 @@ export default function BestClipInPedalsForSpinBikePage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Cycling Shoes for Spin Class" excerpt="SPD-compatible shoes ranked for fit, stiffness and walkability." href="/blog/best-cycling-shoes-for-spin-class" category="Spinning" readTime="9 min read" date="June 2026" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
                 <ArticleCard title="Best Cycling Gloves for Spin Class" excerpt="Padded, grip and ventilated gloves for long sessions on the bars." href="/blog/best-cycling-gloves-for-spin-class" category="Spinning" readTime="7 min read" date="June 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                <ArticleCard title="Best Floor Mat for Spin Bike (2026): Top Picks Compared" excerpt="The best floor mats for spin bikes and indoor cycling, compared for thickness, sweat absorption, bike stability…" href="/blog/best-floor-mat-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2026)" excerpt="The best indoor spin bikes for building a home cycling studio, Peloton, Schwinn IC4, NordicTrack, and budget picks…" href="/blog/best-indoor-spin-bike-for-home-studio" category="Spin" readTime="11 min read" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Spin Bike Seat Cushions (2026): Compared & Ranked" excerpt="Spin bike seat cushions and replacement saddles ranked, plus the honest fix order, because a thick gel cover often…" href="/blog/best-spin-bike-seat-cushion" category="Spin" readTime="8 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Floor Mat for Spin Bike (2027): Top Picks Compared" excerpt="The best floor mats for spin bikes and indoor cycling, compared for thickness, sweat absorption, bike stability…" href="/blog/best-floor-mat-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2027)" excerpt="The best indoor spin bikes for building a home cycling studio, Peloton, Schwinn IC4, NordicTrack, and budget picks…" href="/blog/best-indoor-spin-bike-for-home-studio" category="Spin" readTime="11 min read" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Best Spin Bike Seat Cushions (2027): Compared & Ranked" excerpt="Spin bike seat cushions and replacement saddles ranked, plus the honest fix order, because a thick gel cover often…" href="/blog/best-spin-bike-seat-cushion" category="Spin" readTime="8 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
               </div>
             </div>
           </div>

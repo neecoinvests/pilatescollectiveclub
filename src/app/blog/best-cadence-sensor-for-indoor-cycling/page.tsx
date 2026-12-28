@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Cadence Sensor for Indoor Cycling & Spin (2026)",
+  title: "Best Cadence Sensor for Indoor Cycling & Spin (2027)",
   description: "The best cadence sensors for indoor cycling: CooSpo, CYCPLUS, Magene and more compared for accuracy, connectivity and Zwift and Peloton app compatibility.",
-  keywords: ["best cadence sensor indoor cycling", "bike cadence sensor 2026", "coospo cadence sensor review", "cycplus cadence sensor", "rpm sensor spin bike", "cadence sensor for zwift", "best rpm meter spin class", "cadence meter indoor bike"],
+  keywords: ["best cadence sensor indoor cycling", "bike cadence sensor 2027", "coospo cadence sensor review", "cycplus cadence sensor", "rpm sensor spin bike", "cadence sensor for zwift", "best rpm meter spin class", "cadence meter indoor bike"],
   openGraph: {
-    title: "Best Cadence Sensor for Indoor Cycling & Spin (2026)",
+    title: "Best Cadence Sensor for Indoor Cycling & Spin (2027)",
     description: "Cadence sensors compared for accuracy, Bluetooth connectivity, and compatibility with Zwift and Peloton.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-cadence-sensor-for-indoor-cycling",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg", width: 1200, height: 630, alt: "Best Cadence Sensor for Indoor Cycling 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg", width: 1200, height: 630, alt: "Best Cadence Sensor for Indoor Cycling 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Cadence Sensor for Indoor Cycling (2026)",
+    title: "Best Cadence Sensor for Indoor Cycling (2027)",
     description: "Cadence sensors compared for accuracy and app compatibility.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Cadence Sensor for Indoor Cycling & Spin (2026)",
+      "headline": "Best Cadence Sensor for Indoor Cycling & Spin (2027)",
       "description": "Cadence sensors compared for accuracy, Bluetooth connectivity, and compatibility with Zwift and Peloton.",
       "url": "https://pilatescollectiveclub.com/blog/best-cadence-sensor-for-indoor-cycling",
       "datePublished": "2026-06-30",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Cadence Sensors for Indoor Cycling (2026)",
+      "name": "Best Cadence Sensors for Indoor Cycling (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,13 +149,13 @@ export default function BestCadenceSensorPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Indoor Cycling</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Cadence Sensor<br /><span style={{ color: "#a98a5f" }}>for Indoor Cycling (2026)</span>
+              Best Cadence Sensor<br /><span style={{ color: "#a98a5f" }}>for Indoor Cycling (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              A cadence sensor turns a non-connected spin bike into a data-capable training tool: streaming live RPM to Zwift, your Peloton app, or any compatible training platform. This guide compares the five best options for 2026, from proven all-rounders like CooSpo and CYCPLUS to budget picks and wide-compatibility sets.
+              A cadence sensor turns a non-connected spin bike into a data-capable training tool: streaming live RPM to Zwift, your Peloton app, or any compatible training platform. This guide compares the five best options for 2027, from proven all-rounders like CooSpo and CYCPLUS to budget picks and wide-compatibility sets.
             </p>
           </div>
         </section>
@@ -163,7 +163,7 @@ export default function BestCadenceSensorPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" alt="Best cadence sensor for indoor cycling 2026" fill className="object-cover" />
+              <Image src="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" alt="Best cadence sensor for indoor cycling 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -208,11 +208,11 @@ export default function BestCadenceSensorPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2026)" excerpt="Peloton, Schwinn IC4, NordicTrack, and budget bikes compared for resistance, ride feel, and connected apps." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Heart Rate Monitor for Pilates & Spin (2026)" excerpt="Chest straps and arm bands compared for accuracy and app compatibility." href="/blog/best-heart-rate-monitor-for-pilates-and-spin" category="Tech & Devices" readTime="9 min read" date="June 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Bike Computer for Indoor Cycling & Spin (2026)" excerpt="The best GPS bike computers for indoor spin training, touchscreen, ANT+/Bluetooth, and budget units compared for…" href="/blog/best-bike-computer-for-indoor-cycling" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                <ArticleCard title="Best Cycling Gloves for Spin Class (2026): Padded & Grip" excerpt="The best padded cycling gloves for indoor spin class, compared for palm cushioning, grip, breathability, and…" href="/blog/best-cycling-gloves-for-spin-class" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
-                <ArticleCard title="Best Cycling Shoes for Spin Class (2026)" excerpt="The best clip-in cycling shoes for indoor spin class, TIEM, Shimano, and budget-friendly Peloton and SPD…" href="/blog/best-cycling-shoes-for-spin-class" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2027)" excerpt="Peloton, Schwinn IC4, NordicTrack, and budget bikes compared for resistance, ride feel, and connected apps." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Best Heart Rate Monitor for Pilates & Spin (2027)" excerpt="Chest straps and arm bands compared for accuracy and app compatibility." href="/blog/best-heart-rate-monitor-for-pilates-and-spin" category="Tech & Devices" readTime="9 min read" date="June 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Bike Computer for Indoor Cycling & Spin (2027)" excerpt="The best GPS bike computers for indoor spin training, touchscreen, ANT+/Bluetooth, and budget units compared for…" href="/blog/best-bike-computer-for-indoor-cycling" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Gloves for Spin Class (2027): Padded & Grip" excerpt="The best padded cycling gloves for indoor spin class, compared for palm cushioning, grip, breathability, and…" href="/blog/best-cycling-gloves-for-spin-class" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Shoes for Spin Class (2027)" excerpt="The best clip-in cycling shoes for indoor spin class, TIEM, Shimano, and budget-friendly Peloton and SPD…" href="/blog/best-cycling-shoes-for-spin-class" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
               </div>
             </div>
           </div>

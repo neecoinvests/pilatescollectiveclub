@@ -7,7 +7,7 @@ import { useRouter } from "next/navigation";
 type Entry = { url: string; title: string; description: string; keywords: string[]; type: string; image: string };
 type Doc = Entry & { fields: { tokens: string[]; weight: number }[]; titleStem: string; pilates: boolean };
 
-const STOP = new Set("a an the and or of for to in on at with my your is are best top what which how do does i me find show page article guide 2025 2026".split(" "));
+const STOP = new Set("a an the and or of for to in on at with my your is are best top what which how do does i me find show page article guide 2025 2026 2027".split(" "));
 
 // Words people type, mapped to words our pages use.
 const SYNONYMS: Record<string, string[]> = {

@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Merrithew Pilates (2026): At Home SPX vs V2 Max Reviewed",
+  title: "Merrithew Pilates (2027): At Home SPX vs V2 Max Reviewed",
   description: "Merrithew (STOTT PILATES) reviewed: the Amazon-sold At Home SPX and Rehab V2 Max Plus reformers, judged on springs, build and home vs studio use.",
-  keywords: ["merrithew pilates review", "stott pilates equipment review 2026", "merrithew spx reformer review", "merrithew v2 max review", "merrithew vs balanced body", "best merrithew reformer", "merrithew halo training system", "merrithew pilates buy"],
+  keywords: ["merrithew pilates review", "stott pilates equipment review 2027", "merrithew spx reformer review", "merrithew v2 max review", "merrithew vs balanced body", "best merrithew reformer", "merrithew halo training system", "merrithew pilates buy"],
   openGraph: {
-    title: "Merrithew for Pilates (2026): STOTT Equipment & Honest Review",
+    title: "Merrithew for Pilates (2027): STOTT Equipment & Honest Review",
     description: "Everything Merrithew makes, At Home SPX, V2 Max, STOTT certification, and who their equipment suits.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/merrithew-pilates",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg", width: 1200, height: 630, alt: "Merrithew Pilates equipment: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Merrithew for Pilates (2026)", description: "Everything Merrithew makes for Pilates: STOTT reformers, certification, and honest review.", images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Merrithew for Pilates (2027)", description: "Everything Merrithew makes for Pilates: STOTT reformers, certification, and honest review.", images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/merrithew-pilates" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -84,7 +84,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Merrithew for Pilates (2026): STOTT Equipment, Certification & Review",
+      "headline": "Merrithew for Pilates (2027): STOTT Equipment, Certification & Review",
       "description": "The complete guide to Merrithew and STOTT Pilates, At Home SPX, V2 Max reformers, accessories, instructor certification, and who their equipment suits.",
       "url": "https://pilatescollectiveclub.com/blog/merrithew-pilates",
       "datePublished": "2026-05-16",
@@ -116,7 +116,7 @@ const jsonLd = {
 
 const QP_NOTES = ["The real SPX-family machine Merrithew sells on Amazon", "Merrithew's real clinical/professional machine, sold on Amazon", "The genuine Merrithew jumpboard, sold on Amazon", "A real, live sitting box, not Merrithew-branded", "Keep a spare set on hand"];
 
-const ITEM_LIST = productItemList("Merrithew Pilates (2026): At Home SPX vs V2 Max Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Merrithew Pilates (2027): At Home SPX vs V2 Max Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function MerrithewPilatesPage() {
   return (
@@ -134,7 +134,7 @@ export default function MerrithewPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Merrithew</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Merrithew for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>STOTT Equipment, Certification &amp; Guide</span>
+              Merrithew for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>STOTT Equipment, Certification &amp; Guide</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -273,7 +273,7 @@ export default function MerrithewPilatesPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Balanced Body vs Merrithew (2026)"
+                  title="Balanced Body vs Merrithew (2027)"
                   excerpt="Head-to-head of the two dominant professional reformer brands: spring feel, build quality, and honest verdict."
                   href="/blog/balanced-body-vs-merrithew"
                   category="Comparison"
@@ -282,7 +282,7 @@ export default function MerrithewPilatesPage() {
                   imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="Best Home Pilates Reformer (2026)"
+                  title="Best Home Pilates Reformer (2027)"
                   excerpt="Every price point honestly reviewed, from AeroPilates to Merrithew and Balanced Body."
                   href="/blog/best-home-pilates-reformer"
                   category="Equipment Guide"
@@ -290,9 +290,9 @@ export default function MerrithewPilatesPage() {
                   date="May 2026"
                   imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg"
                 />
-                <ArticleCard title="Balanced Body vs Merrithew (2026): Studio vs At Home SPX" excerpt="Balanced Body's Studio Reformer against Merrithew's At Home SPX Reformer Package, the two commercial-brand…" href="/blog/balanced-body-allegro-2-vs-merrithew-spx-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
-                <ArticleCard title="Merrithew At Home SPX Review (2026): Worth $3,349?" excerpt="Merrithew's At Home SPX Reformer Package reviewed at $3,349, the real Amazon-sold SPX machine, since a standalone…" href="/blog/merrithew-spx-max-review" category="Guide" readTime="11 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Merrithew SPX Max vs V2 Max (2026): Which STOTT Reformer?" excerpt="Merrithew SPX Max vs V2 Max: carriage width (22\\" href="/blog/merrithew-spx-max-vs-v2-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
+                <ArticleCard title="Balanced Body vs Merrithew (2027): Studio vs At Home SPX" excerpt="Balanced Body's Studio Reformer against Merrithew's At Home SPX Reformer Package, the two commercial-brand…" href="/blog/balanced-body-allegro-2-vs-merrithew-spx-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
+                <ArticleCard title="Merrithew At Home SPX Review (2027): Worth $3,349?" excerpt="Merrithew's At Home SPX Reformer Package reviewed at $3,349, the real Amazon-sold SPX machine, since a standalone…" href="/blog/merrithew-spx-max-review" category="Guide" readTime="11 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Merrithew SPX Max vs V2 Max (2027): Which STOTT Reformer?" excerpt="Merrithew SPX Max vs V2 Max: carriage width (22\\" href="/blog/merrithew-spx-max-vs-v2-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
               </div>
             </div>
 

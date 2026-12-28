@@ -11,10 +11,10 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "What to Pack in Your Pilates Bag (2026): Studio Checklist",
+  title: "What to Pack in Your Pilates Bag (2027): Studio Checklist",
   description: "What to pack in a Pilates studio bag, from non-negotiable grip socks to an insulated water bottle. The checklist instructors carry five days a week.",
   openGraph: {
-    title: "What to Pack in Your Pilates Studio Bag (2026)",
+    title: "What to Pack in Your Pilates Studio Bag (2027)",
     description: "The instructor-approved list of what actually belongs in your Pilates bag, and what you can leave at home.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-studio-bag-essentials",
@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "What to Pack in Your Pilates Studio Bag (2026)",
+    title: "What to Pack in Your Pilates Studio Bag (2027)",
     description: "The instructor-approved packing list for your Pilates studio bag.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-pilates-essentials-logbook.png"],
   },
-  keywords: ["pilates studio bag", "what to bring to pilates", "pilates bag essentials", "what to pack for pilates class", "pilates class bag", "reformer pilates what to bring", "pilates class essentials", "what do you need for pilates", "pilates studio bag 2026", "pilates beginner bag"],
+  keywords: ["pilates studio bag", "what to bring to pilates", "pilates bag essentials", "what to pack for pilates class", "pilates class bag", "reformer pilates what to bring", "pilates class essentials", "what do you need for pilates", "pilates studio bag 2027", "pilates beginner bag"],
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/pilates-studio-bag-essentials" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -90,7 +90,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/pilates-studio-bag-essentials/#article",
-      "headline": "What to Pack in Your Pilates Studio Bag (2026)",
+      "headline": "What to Pack in Your Pilates Studio Bag (2027)",
       "description": "Everything that goes in a well-packed Pilates studio bag, from the non-negotiable grip socks to the insulated water bottle.",
       "image": { "@type": "ImageObject", "url": "https://pilatescollectiveclub.com/pictures/stitch-pilates-essentials-logbook.png", "width": 1200, "height": 630 },
       "author": { "@type": "Organization", "@id": "https://pilatescollectiveclub.com/#organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" },
@@ -140,7 +140,7 @@ export default function PilatesStudioBagEssentialsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Essentials</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              What to Pack in Your<br /><span style={{ color: "#a98a5f" }}>Pilates Studio Bag (2026)</span>
+              What to Pack in Your<br /><span style={{ color: "#a98a5f" }}>Pilates Studio Bag (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
@@ -245,11 +245,11 @@ export default function PilatesStudioBagEssentialsPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Grip Socks (2026)" excerpt="The grip socks compared for reformer, mat, and barre, from ToeSox to Tavi Noir." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
+                <ArticleCard title="Best Pilates Grip Socks (2027)" excerpt="The grip socks compared for reformer, mat, and barre, from ToeSox to Tavi Noir." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
                 <ArticleCard title="What to Wear to Pilates" excerpt="The complete guide to choosing the right clothes for studio and reformer classes." href="/blog/what-to-wear-to-pilates" category="Guide" readTime="6 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Bag (2026): Studio & Mat Totes Reviewed" excerpt="The best bags for Pilates, mat totes, studio bags, and gym-to-work options reviewed for size, mat fit, material…" href="/blog/best-pilates-bag" category="Guide" readTime="7 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Reformer Pilates Essentials (2026): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
-                <ArticleCard title="Pilates Exercises for Beginners (2026): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Bag (2027): Studio & Mat Totes Reviewed" excerpt="The best bags for Pilates, mat totes, studio bags, and gym-to-work options reviewed for size, mat fit, material…" href="/blog/best-pilates-bag" category="Guide" readTime="7 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Reformer Pilates Essentials (2027): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
+                <ArticleCard title="Pilates Exercises for Beginners (2027): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>
 

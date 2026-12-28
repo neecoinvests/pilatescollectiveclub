@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "AeroPilates Reformer Review (2026): Honest Verdict",
+  title: "AeroPilates Reformer Review (2027): Honest Verdict",
   description: "AeroPilates reformer reviewed honestly: build quality, cord resistance, price vs value, and how it compares to Merrithew and Balanced Body entry-level machines.",
-  keywords: ["aeropilates review", "aeropilates reformer review 2026", "aeropilates vs merrithew", "best aeropilates reformer", "aeropilates 651 review", "is aeropilates worth it", "aeropilates home reformer", "aeropilates cord resistance"],
+  keywords: ["aeropilates review", "aeropilates reformer review 2027", "aeropilates vs merrithew", "best aeropilates reformer", "aeropilates 651 review", "is aeropilates worth it", "aeropilates home reformer", "aeropilates cord resistance"],
   openGraph: {
-    title: "AeroPilates Review (2026): Honest Assessment of the Budget Reformer",
+    title: "AeroPilates Review (2027): Honest Assessment of the Budget Reformer",
     description: "Cord vs spring resistance, the rebounder, which model to choose: an honest AeroPilates review.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/aeropilates-review",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg", width: 1200, height: 630, alt: "AeroPilates reformer review: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "AeroPilates Review (2026)", description: "The honest review of AeroPilates: cord resistance, rebounder, and who it actually suits.", images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "AeroPilates Review (2027)", description: "The honest review of AeroPilates: cord resistance, rebounder, and who it actually suits.", images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/aeropilates-review" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -79,7 +79,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "AeroPilates Review (2026): The Budget Home Reformer, Honestly Assessed",
+      "headline": "AeroPilates Review (2027): The Budget Home Reformer, Honestly Assessed",
       "description": "The honest AeroPilates review: cord vs spring resistance, the rebounder, which model to buy (287 vs 557), and who this budget reformer actually suits.",
       "url": "https://pilatescollectiveclub.com/blog/aeropilates-review",
       "datePublished": "2026-05-16",
@@ -111,7 +111,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best AeroPilates model overall", "Best entry-level home reformer", "Best mid-tier AeroPilates model", "A standalone rebounder, unverified as its own live Amazon listing", "Genuine wear-item replacements, confirm the specific listing"];
 
-const ITEM_LIST = productItemList("AeroPilates Reformer Review (2026): Honest Verdict", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("AeroPilates Reformer Review (2027): Honest Verdict", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function AeroPilatesReviewPage() {
   return (
@@ -129,7 +129,7 @@ export default function AeroPilatesReviewPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>AeroPilates</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              AeroPilates Review (2026):<br /><span style={{ color: "#a98a5f" }}>The Budget Home Reformer, Honestly Assessed</span>
+              AeroPilates Review (2027):<br /><span style={{ color: "#a98a5f" }}>The Budget Home Reformer, Honestly Assessed</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -268,7 +268,7 @@ export default function AeroPilatesReviewPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Best Home Pilates Reformer (2026)"
+                  title="Best Home Pilates Reformer (2027)"
                   excerpt="Every price point honestly reviewed, from AeroPilates to Merrithew and Balanced Body."
                   href="/blog/best-home-pilates-reformer"
                   category="Equipment Guide"
@@ -285,9 +285,9 @@ export default function AeroPilatesReviewPage() {
                   date="May 2026"
                   imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"
                 />
-                <ArticleCard title="Best Pilates Reformer Under $1,000 (2026): 6 Real Picks" excerpt="Six genuine, currently-sold reformers under $1,000: four real spring-based budget reformers (WINDFOOT, DWKWE, two…" href="/blog/best-pilates-reformer-under-1000" category="Reformers" readTime="9 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Beginners (2026): 6 Starter Picks" excerpt="The best Pilates reformers for beginners, six real, verified Amazon listings from a $295.99 genuine-spring budget…" href="/blog/best-pilates-reformer-for-beginners" category="Reformers" readTime="9 min read" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Best Pilates Reformer Under $1,000 (2027): 6 Real Picks" excerpt="Six genuine, currently-sold reformers under $1,000: four real spring-based budget reformers (WINDFOOT, DWKWE, two…" href="/blog/best-pilates-reformer-under-1000" category="Reformers" readTime="9 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Beginners (2027): 6 Starter Picks" excerpt="The best Pilates reformers for beginners, six real, verified Amazon listings from a $295.99 genuine-spring budget…" href="/blog/best-pilates-reformer-for-beginners" category="Reformers" readTime="9 min read" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>
 

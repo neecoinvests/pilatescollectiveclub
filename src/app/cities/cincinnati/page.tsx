@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Cincinnati, OH (2026)",
+  title: "Best Pilates Studios in Cincinnati, OH (2027)",
   description: "The best Pilates studios in Cincinnati: reformer boutiques and classical method practices across Hyde Park, Mount Lookout, and Downtown. Verified 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates cincinnati", "reformer pilates cincinnati", "best pilates studios cincinnati", "pilates studio cincinnati oh", "pilates classes cincinnati", "hyde park pilates", "pilates ohio", "best reformer pilates cincinnati"],
   openGraph: {
-    title: "Best Pilates Studios in Cincinnati, OH (2026)",
+    title: "Best Pilates Studios in Cincinnati, OH (2027)",
     description:
       "Curated Pilates studios in Cincinnati: reformer and classical picks across Hyde Park and Downtown. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Cincinnati (2026)",
+    title: "Best Pilates Studios in Cincinnati (2027)",
     description:
       "The 6 best Pilates studios in Cincinnati: curated, verified, and reviewed for 2026.",
     images: [
@@ -282,7 +282,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Cincinnati, OH (2026)",
+      headline: "Best Pilates Studios in Cincinnati, OH (2027)",
       url: "https://pilatescollectiveclub.com/cities/cincinnati",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -315,7 +315,7 @@ export default function CincinnatiPage() {
               a market with serious options at every level, from the city's official BASI host studio
               in OTR to a clinical physical therapy and Pilates practice in College Hill, to owner-operated
               boutiques in Oakley capping classes at seven students. These six studios represent the best
-              Cincinnati has to offer in 2026.
+              Cincinnati has to offer in 2027.
             </p>
           </div>
         </section>

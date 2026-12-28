@@ -10,8 +10,8 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Tank Tops (2026)",
-  description: "The best tank tops for Pilates: racerbacks, strappy styles, and seamless options compared on breathability, support, and reformer-ready fit. Our top picks for 2026.",
+  title: "Best Pilates Tank Tops (2027)",
+  description: "The best tank tops for Pilates: racerbacks, strappy styles, and seamless options compared on breathability, support, and reformer-ready fit. Our top picks for 2027.",
   keywords: [
     "best pilates tank top",
     "best tank top for pilates",
@@ -19,19 +19,19 @@ export const metadata: Metadata = {
     "best tank top reformer pilates",
     "strappy tank pilates",
     "pilates studio tank top women",
-    "best workout tank top pilates 2026",
+    "best workout tank top pilates 2027",
     "pilates tank top lagree",
   ],
   openGraph: {
-    title: "Best Pilates Tank Tops (2026)",
+    title: "Best Pilates Tank Tops (2027)",
     description: "Racerbacks, strappy tanks, and studio styles compared for breathability, fit, and reformer-ready performance.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-tank-tops",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg", width: 1200, height: 630, alt: "Best Pilates Tank Tops 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg", width: 1200, height: 630, alt: "Best Pilates Tank Tops 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Tank Tops (2026)",
+    title: "Best Pilates Tank Tops (2027)",
     description: "Racerbacks, strappy tanks, and studio styles compared for breathability, fit, and reformer-ready performance.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
@@ -101,7 +101,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Pilates Tank Tops (2026)",
+      headline: "Best Pilates Tank Tops (2027)",
       description: "The best tank tops for Pilates: racerbacks, strappy styles, and seamless options compared on breathability, support, and reformer-ready fit.",
       url: "https://pilatescollectiveclub.com/blog/best-pilates-tank-tops",
       datePublished: "2026-07-06",
@@ -150,7 +150,7 @@ export default function BestPilatesTankTopsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#0a0a0a" }}>Clothing</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Tank Tops<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
+              Best Pilates Tank Tops<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated October 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[3].name} price={PRODUCTS[3].price} note={QP_NOTES[3]} url={PRODUCTS[3].affiliateUrl} />
@@ -164,7 +164,7 @@ export default function BestPilatesTankTopsPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" alt="Best Pilates Tank Tops 2026" fill className="object-cover" priority />
+              <Image src="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" alt="Best Pilates Tank Tops 2027" fill className="object-cover" priority />
             </div>
           </div>
         </section>
@@ -210,10 +210,10 @@ export default function BestPilatesTankTopsPage() {
             <div style={{ marginTop: "64px" }}>
               <h2 style={{ fontSize: "12.5px", fontWeight: 700, color: "#9a9490", marginBottom: "28px" }}>Further Reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates T-Shirts (2026)" excerpt="Technical tees from Lululemon, Vuori, Alo Yoga, Nike, and more: compared on breathability and studio-ready style." href="/blog/best-pilates-tshirts" category="Clothing" readTime="8 min" imageUrl="/pictures/stitch-retail-activewear.png" />
+                <ArticleCard title="Best Pilates T-Shirts (2027)" excerpt="Technical tees from Lululemon, Vuori, Alo Yoga, Nike, and more: compared on breathability and studio-ready style." href="/blog/best-pilates-tshirts" category="Clothing" readTime="8 min" imageUrl="/pictures/stitch-retail-activewear.png" />
                 <ArticleCard title="Best Moisture-Wicking Tops for Pilates & Spin" excerpt="The best sweat-wicking tops for high-intensity Lagree and spin sessions, ranked by breathability and fit." href="/blog/best-moisture-wicking-top-for-pilates-and-spin" category="Clothing" readTime="9 min" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Lagree Tops (2026): Fitted Tanks That Stay Put" excerpt="The best Lagree tops: fitted, sweat-wicking tanks that stay put in planks and never catch on springs or handles…" href="/blog/best-lagree-tops" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Pilates Tops (2026): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Lagree Tops (2027): Fitted Tanks That Stay Put" excerpt="The best Lagree tops: fitted, sweat-wicking tanks that stay put in planks and never catch on springs or handles…" href="/blog/best-lagree-tops" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
+                <ArticleCard title="Best Pilates Tops (2027): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>

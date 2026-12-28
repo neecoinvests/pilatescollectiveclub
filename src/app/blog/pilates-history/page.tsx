@@ -11,9 +11,9 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "The History of Pilates: From Joseph Pilates to Today (2026)",
+  title: "The History of Pilates: From Joseph Pilates to Today (2027)",
   description: "The history of Pilates: Joseph Pilates, the evolution from Contrology to modern reformer, and how the method spread from New York to the world.",
-  keywords: ["history of pilates", "joseph pilates history", "contrology history", "pilates method history", "who invented pilates", "pilates origin story", "pilates elders lineage", "romana pilates history", "pilates new york history", "history of reformer pilates 2026"],
+  keywords: ["history of pilates", "joseph pilates history", "contrology history", "pilates method history", "who invented pilates", "pilates origin story", "pilates elders lineage", "romana pilates history", "pilates new york history", "history of reformer pilates 2027"],
   openGraph: {
     title: "The History of Pilates: From Joseph Pilates to Today",
     description: "The complete history of Pilates, from Joseph Pilates' origins to the global boutique studios of today.",
@@ -69,7 +69,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Joseph Pilates' 1945 mat program", "His first published book (1934)", "The modern anatomy reference for Pilates", "A mat for the original 34 exercises", "The prop Joseph Pilates himself invented"];
 
-const ITEM_LIST = productItemList("The History of Pilates: From Joseph Pilates to Today (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("The History of Pilates: From Joseph Pilates to Today (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesHistoryPage() {
   return (
@@ -192,8 +192,8 @@ export default function PilatesHistoryPage() {
                 <ArticleCard title="Classical vs Contemporary Pilates" excerpt="The split between the original Contrology method and modern functional interpretations." href="/blog/classical-vs-contemporary-pilates" category="Method" readTime="8 min read" date="May 2026" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Books" excerpt="From Joseph Pilates' 1945 manifesto to modern biomechanics texts." href="/blog/best-pilates-books" category="Reading" readTime="8 min read" date="May 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
                 <ArticleCard title="The 6 Core Principles of Pilates Explained" excerpt="Centring, concentration, control, precision, breath, flow, the six principles that define the Pilates method…" href="/blog/6-core-principles-of-pilates-explained" category="Guide" readTime="7 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Pilates Exercises for Beginners (2026): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Beginner's Guide to Reformer Pilates (2026): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
+                <ArticleCard title="Pilates Exercises for Beginners (2027): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Beginner's Guide to Reformer Pilates (2027): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
               </div>
             </div>
           </div>

@@ -12,19 +12,19 @@ import { jsonLdHtml } from "@/lib/schema";
 import PartnerBrandEntry from "@/components/PartnerBrandEntry";
 
 export const metadata: Metadata = {
-  title: "Best Megaformer Machine (2026): Lagree Equipment Reviewed",
+  title: "Best Megaformer Machine (2027): Lagree Equipment Reviewed",
   description: "The best Megaformer machines for home and studio: Lagree M3S, M3X and The Micro ($990 on Amazon from Lagree Fitness) compared for Lagree training and build.",
-  keywords: ["best megaformer machine", "lagree megaformer 2026", "lagree m3s review", "lagree micro review", "lagree m3x", "home megaformer machine", "lagree equipment for home", "best lagree machine buy", "megaformer vs reformer"],
+  keywords: ["best megaformer machine", "lagree megaformer 2027", "lagree m3s review", "lagree micro review", "lagree m3x", "home megaformer machine", "lagree equipment for home", "best lagree machine buy", "megaformer vs reformer"],
   openGraph: {
-    title: "Best Megaformer Machine (2026): Lagree Equipment Reviewed",
+    title: "Best Megaformer Machine (2027): Lagree Equipment Reviewed",
     description: "The Lagree Megaformer and its competitors, compared for home and studio use, spring quality, and build.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-megaformer-machine",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg", width: 1200, height: 630, alt: "Best Megaformer Machine 2026 | Pilates Collective Club" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg", width: 1200, height: 630, alt: "Best Megaformer Machine 2027 | Pilates Collective Club" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Megaformer Machine (2026)",
+    title: "Best Megaformer Machine (2027)",
     description: "Lagree Megaformer and alternatives, compared for home and studio training.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg"],
   },
@@ -80,7 +80,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Megaformer Machine (2026): Lagree Equipment, Honestly Assessed",
+      "headline": "Best Megaformer Machine (2027): Lagree Equipment, Honestly Assessed",
       "description": "The genuine Lagree Fitness machines and the one real Pilates reformer alternative we could verify as a real, live Amazon listing.",
       "url": "https://pilatescollectiveclub.com/blog/best-megaformer-machine",
       "datePublished": "2026-06-28",
@@ -92,7 +92,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Megaformer Machines (2026)",
+      "name": "Best Megaformer Machines (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -168,7 +168,7 @@ export default function BestMegaformerMachinePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree Method</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Megaformer<br /><span style={{ color: "#a98a5f" }}>Machine (2026)</span>
+              Best Megaformer<br /><span style={{ color: "#a98a5f" }}>Machine (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -182,7 +182,7 @@ export default function BestMegaformerMachinePage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" alt="Best Megaformer machine 2026: Lagree equipment guide" fill className="object-cover" />
+              <Image src="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" alt="Best Megaformer machine 2027: Lagree equipment guide" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -273,7 +273,7 @@ export default function BestMegaformerMachinePage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Lagree vs Pilates: What's the Difference?" excerpt="A complete breakdown of method, equipment, tempo, and goals: what separates Lagree from classical Pilates." href="/blog/lagree-vs-pilates" category="Method Guide" readTime="10 min read" date="March 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="The complete guide to buying a reformer for home use: spring vs cord, footprint, and budget across every price point." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="12 min read" date="April 2026" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027)" excerpt="The complete guide to buying a reformer for home use: spring vs cord, footprint, and budget across every price point." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="12 min read" date="April 2026" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
               </div>
             </div>
           </div>

@@ -12,10 +12,10 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Merrithew Rehab V2 Max Plus Review (2026): Worth $8,199?",
+  title: "Merrithew Rehab V2 Max Plus Review (2027): Worth $8,199?",
   description: "Merrithew Rehab V2 Max Plus review at $8,199: the V2 Max model sold on Amazon, its Vertical Frame and springs, and whether it beats the At Home SPX.",
   openGraph: {
-    title: "Merrithew Rehab V2 Max Plus Reformer Review (2026): Is It Worth the Upgrade?",
+    title: "Merrithew Rehab V2 Max Plus Reformer Review (2027): Is It Worth the Upgrade?",
     description: "The Merrithew Rehab V2 Max Plus reviewed in detail: patented retractable rope system, built-in Vertical Frame, high-precision springs, and the honest answer on whether it justifies the price over the At Home SPX.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/merrithew-v2-max-review",
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Merrithew Rehab V2 Max Plus Reformer Review (2026)",
+    title: "Merrithew Rehab V2 Max Plus Reformer Review (2027)",
     description: "In-depth review of the Merrithew Rehab V2 Max Plus: specs, spring feel, and whether it justifies the upgrade over the At Home SPX.",
     images: ["https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg"],
   },
-  keywords: ["merrithew rehab v2 max plus review", "merrithew v2 max reformer 2026", "stott pilates v2 max review", "v2 max plus merrithew review", "merrithew v2 max price", "is merrithew v2 max worth it", "merrithew v2 max vs at home spx", "best clinical grade home reformer"],
+  keywords: ["merrithew rehab v2 max plus review", "merrithew v2 max reformer 2027", "stott pilates v2 max review", "v2 max plus merrithew review", "merrithew v2 max price", "is merrithew v2 max worth it", "merrithew v2 max vs at home spx", "best clinical grade home reformer"],
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/merrithew-v2-max-review" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/merrithew-v2-max-review/#article",
-      "headline": "Merrithew Rehab V2 Max Plus Reformer Review (2026): Is It Worth the Upgrade?",
+      "headline": "Merrithew Rehab V2 Max Plus Reformer Review (2027): Is It Worth the Upgrade?",
       "description": "An in-depth review of the Merrithew Rehab V2 Max Plus Reformer: specs, spring feel, retractable rope system, and honest comparison with the At Home SPX.",
       "image": { "@type": "ImageObject", "url": "https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg", "width": 1200, "height": 630 },
       "author": { "@type": "Organization", "@id": "https://pilatescollectiveclub.com/#organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" },
@@ -103,7 +103,7 @@ export default function MerrithewV2MaxReviewPage() {
           imageAlt="Merrithew Rehab V2 Max Plus Reformer"
           category="Equipment Review"
           subcategory="Merrithew"
-          title={<>Merrithew Rehab V2 Max Plus Review<br /><span style={{ color: "#0a0a0a" }}>(2026): Worth the Upgrade?</span></>}
+          title={<>Merrithew Rehab V2 Max Plus Review<br /><span style={{ color: "#0a0a0a" }}>(2027): Worth the Upgrade?</span></>}
           date="Updated September 2026"
           readTime="11 min read"
           dateLabel="Prices checked December 14, 2026"
@@ -289,7 +289,7 @@ export default function MerrithewV2MaxReviewPage() {
               <div>
                 <h2 className="mb-8 r-d r-h2">Further reading</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <ArticleCard title="Best Premium Pilates Reformers (2026)" excerpt="Balanced Body Studio Reformer, Allegro Stretch, Merrithew At Home SPX, Align-Pilates C8-PRO and PersonalHour compared." href="/blog/best-premium-pilates-reformer" category="Equipment" readTime="14 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                  <ArticleCard title="Best Premium Pilates Reformers (2027)" excerpt="Balanced Body Studio Reformer, Allegro Stretch, Merrithew At Home SPX, Align-Pilates C8-PRO and PersonalHour compared." href="/blog/best-premium-pilates-reformer" category="Equipment" readTime="14 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                   <ArticleCard title="Balanced Body vs Merrithew" excerpt="The definitive head-to-head of the two dominant professional reformer brands." href="/blog/balanced-body-vs-merrithew" category="Comparison" readTime="13 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
                 </div>
               </div>
@@ -300,9 +300,9 @@ export default function MerrithewV2MaxReviewPage() {
             { title: "Best Premium Pilates Reformers", href: "/blog/best-premium-pilates-reformer", readTime: "14 min read", imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
             { title: "Balanced Body vs Merrithew", href: "/blog/balanced-body-vs-merrithew", readTime: "13 min read", imageUrl: "/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" },
             { title: "Best Home Pilates Reformer", href: "/blog/best-home-pilates-reformer", readTime: "11 min read", imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
-            { title: "Merrithew SPX Max vs V2 Max (2026): Which STOTT Reformer?", href: "/blog/merrithew-spx-max-vs-v2-max", readTime: "11 min read", imageUrl: "/pictures/stitch-reformer-spring-detail.png" },
-            { title: "Merrithew At Home SPX Review (2026): Worth $3,349?", href: "/blog/merrithew-spx-max-review", readTime: "11 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
-            { title: "Balanced Body vs Merrithew (2026): Studio vs At Home SPX", href: "/blog/balanced-body-allegro-2-vs-merrithew-spx-max", readTime: "11 min read", imageUrl: "/pictures/stitch-reformer-morning-light.png" },
+            { title: "Merrithew SPX Max vs V2 Max (2027): Which STOTT Reformer?", href: "/blog/merrithew-spx-max-vs-v2-max", readTime: "11 min read", imageUrl: "/pictures/stitch-reformer-spring-detail.png" },
+            { title: "Merrithew At Home SPX Review (2027): Worth $3,349?", href: "/blog/merrithew-spx-max-review", readTime: "11 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
+            { title: "Balanced Body vs Merrithew (2027): Studio vs At Home SPX", href: "/blog/balanced-body-allegro-2-vs-merrithew-spx-max", readTime: "11 min read", imageUrl: "/pictures/stitch-reformer-morning-light.png" },
           ]} />
         </div>
       </main>

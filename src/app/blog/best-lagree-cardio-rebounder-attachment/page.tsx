@@ -11,19 +11,19 @@ import ArticleCard from "@/components/ArticleCard";
 import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
-const TITLE = "Best Rebounder for Lagree-Style Cardio at Home (2026)";
+const TITLE = "Best Rebounder for Lagree-Style Cardio at Home (2027)";
 const DESCRIPTION = "The best rebounders for Lagree-style cardio at home, from bellicon and JumpSport to a $70 budget pick. No Megaformer rebounder attachment exists on Amazon.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  keywords: ["lagree rebounder", "rebounder for lagree cardio", "mini trampoline lagree", "megaformer cardio attachment", "best rebounder home workout", "best rebounder 2026", "bungee rebounder", "jumpsport fitness trampoline", "bellicon mini trampoline", "lagree at home cardio"],
+  keywords: ["lagree rebounder", "rebounder for lagree cardio", "mini trampoline lagree", "megaformer cardio attachment", "best rebounder home workout", "best rebounder 2027", "bungee rebounder", "jumpsport fitness trampoline", "bellicon mini trampoline", "lagree at home cardio"],
   openGraph: {
     title: TITLE,
     description: "Standalone rebounders for cardio intervals between Lagree sessions or on rest days, compared honestly. There is no Megaformer rebounder attachment on Amazon.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-lagree-cardio-rebounder-attachment",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg", width: 1200, height: 630, alt: "Best rebounder for Lagree-style cardio at home 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg", width: 1200, height: 630, alt: "Best rebounder for Lagree-style cardio at home 2027" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -115,7 +115,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Rebounders for Lagree-Style Cardio at Home (2026)",
+      "name": "Best Rebounders for Lagree-Style Cardio at Home (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -163,7 +163,7 @@ export default function BestCardioRebounderPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree at Home</span>
             </div>
             <h1 className="mb-6 r-d r-h1" style={h2Style}>
-              Best Rebounder for<br /><span style={{ color: "#a98a5f" }}>Lagree-Style Cardio (2026)</span>
+              Best Rebounder for<br /><span style={{ color: "#a98a5f" }}>Lagree-Style Cardio (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

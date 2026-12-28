@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Columbus, OH (2026)",
+  title: "Best Pilates Studios in Columbus, OH (2027)",
   description: "The best Pilates studios in Columbus: reformer boutiques in Short North, German Village, and Clintonville. Verified 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates columbus", "reformer pilates columbus", "best pilates studios columbus ohio", "pilates studio columbus oh", "pilates classes columbus", "short north pilates", "german village pilates", "pilates ohio", "best reformer pilates columbus"],
   openGraph: {
-    title: "Best Pilates Studios in Columbus, OH (2026)",
+    title: "Best Pilates Studios in Columbus, OH (2027)",
     description:
       "Curated Pilates studios in Columbus: Short North and German Village reformer boutiques. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Columbus (2026)",
+    title: "Best Pilates Studios in Columbus (2027)",
     description:
       "The 6 best Pilates studios in Columbus: curated, verified, and reviewed for 2026.",
     images: [
@@ -282,7 +282,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Columbus, OH (2026)",
+      headline: "Best Pilates Studios in Columbus, OH (2027)",
       url: "https://pilatescollectiveclub.com/cities/columbus",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -315,7 +315,7 @@ export default function ColumbusPage() {
               Power Pilates-certified classical teaching in the northeast to accessible
               boutiques in the Short North and Clintonville. Whether you're a first-timer looking for a
               welcoming reformer introduction or an experienced practitioner seeking Power Pilates or
-              Gyrotonic training, Columbus in 2026 has genuine options at every level.
+              Gyrotonic training, Columbus in 2027 has genuine options at every level.
             </p>
           </div>
         </section>

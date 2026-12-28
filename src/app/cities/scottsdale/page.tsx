@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Scottsdale, AZ (2026)",
-  description: "The best Pilates studios in Scottsdale: precision reformer in McCormick Ranch, Old Town boutiques, HIIT Pilates and North Scottsdale. Six picks for 2026.",
+  title: "Best Pilates Studios in Scottsdale, AZ (2027)",
+  description: "The best Pilates studios in Scottsdale: precision reformer in McCormick Ranch, Old Town boutiques, HIIT Pilates and North Scottsdale. Six picks for 2027.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates scottsdale", "reformer pilates scottsdale", "best pilates studios scottsdale", "pilates old town scottsdale", "hot pilates scottsdale", "pilates north scottsdale", "hiit pilates scottsdale", "pilates classes scottsdale az"],
   openGraph: {
-    title: "Best Pilates Studios in Scottsdale, AZ (2026)",
+    title: "Best Pilates Studios in Scottsdale, AZ (2027)",
     description: "Six curated Pilates studios in Scottsdale: Old Town, McCormick Ranch, Scottsdale Ranch, the Airpark and North Scottsdale. Checked November 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/scottsdale",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Scottsdale, AZ (2026)",
+    title: "Best Pilates Studios in Scottsdale, AZ (2027)",
     description: "Six curated Pilates studios in Scottsdale: Old Town, McCormick Ranch, Scottsdale Ranch, the Airpark and North Scottsdale. Checked November 2026.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-changing-area.png"],
   },
@@ -114,7 +114,7 @@ const GEAR = [{"name": "Pilates Grip Socks", "note": "Our pick: toesox Low Rise 
 
 const RELATED_CITIES = [{"city": "Phoenix", "country": "United States", "href": "/cities/phoenix", "studioCount": 6}, {"city": "Las Vegas", "country": "United States", "href": "/cities/las-vegas", "studioCount": 6}, {"city": "San Diego", "country": "United States", "href": "/cities/san-diego", "studioCount": 6}, {"city": "Los Angeles", "country": "United States", "href": "/cities/los-angeles", "studioCount": 6}];
 
-const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2026)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Equipment for Home Practice", "excerpt": "Everything you need between studio sessions, from a quality mat to resistance bands.", "href": "/blog/best-pilates-equipment-for-home-practice", "category": "Equipment", "readTime": "10 min read"}];
+const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2027)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Equipment for Home Practice", "excerpt": "Everything you need between studio sessions, from a quality mat to resistance bands.", "href": "/blog/best-pilates-equipment-for-home-practice", "category": "Equipment", "readTime": "10 min read"}];
 
 const CITY_FAQS = [{"q": "What are the best Pilates studios in Scottsdale?", "a": "Our 6 picks are Workshop Pilates McCormick Ranch (McCormick Ranch), Concrete Pilates (Old Town), Get It Movement HIIT Pilates (Scottsdale Airpark), BODYBAR Pilates Scottsdale Ranch (Scottsdale Ranch), The Pilates Room (North Scottsdale (Pima Road)) and Pilates North (Far North Scottsdale). Each listing above covers what the studio is best for, its signature class and a booking tip."}, {"q": "Which Scottsdale neighborhoods are best for Pilates?", "a": "This guide covers Old Town, McCormick Ranch & Scottsdale Ranch, Scottsdale Airpark and North Scottsdale. Boutique reformer within walking distance of Old Town's restaurants and hotels."}, {"q": "What should I know about booking Pilates classes in Scottsdale?", "a": "Pick your format. Book early mornings. Hydrate."}, {"q": "What should I bring to a Pilates class in Scottsdale?", "a": "Grip socks are required at most reformer studios. Our gear list for Scottsdale covers grip socks, a Pilates mat, a magic circle, resistance bands, a foam roller and a home reformer."}, {"q": "Is there hot Pilates in Scottsdale?", "a": "Yes. Workshop Pilates runs 105°F heated mat classes alongside reformer at its McCormick Ranch studio."}];
 
@@ -125,8 +125,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Scottsdale, AZ (2026)",
-      "description": "The best Pilates studios in Scottsdale: precision reformer in McCormick Ranch, Old Town boutiques, HIIT Pilates and North Scottsdale. Six picks for 2026.",
+      "headline": "Best Pilates Studios in Scottsdale, AZ (2027)",
+      "description": "The best Pilates studios in Scottsdale: precision reformer in McCormick Ranch, Old Town boutiques, HIIT Pilates and North Scottsdale. Six picks for 2027.",
       "url": "https://pilatescollectiveclub.com/cities/scottsdale",
       "datePublished": "2026-11-01",
       "dateModified": "2026-11-01",

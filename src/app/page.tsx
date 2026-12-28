@@ -118,7 +118,7 @@ const FEATURED_ITEMS: FeaturedItem[] = [
     imageUrl: "/pictures/stitch-studio-reception.png",
   },
   {
-    title: "Best Pilates Reformer Brands (2026)",
+    title: "Best Pilates Reformer Brands (2027)",
     excerpt: "Balanced Body, Merrithew, Align-Pilates, Gratz and more: who makes what, and which brand suits a home studio.",
     href: "/blog/best-pilates-reformer-brands",
     category: "Start in January",
@@ -176,7 +176,7 @@ const FEATURED_ITEMS: FeaturedItem[] = [
   },
   // 1, Product
   {
-    title: "Best Pilates Reformer Under $1,000 (2026): Honest Reviews",
+    title: "Best Pilates Reformer Under $1,000 (2027): Honest Reviews",
     excerpt: "The best mid-range reformers compared honestly: AeroPilates, Stamina, and Merrithew entry-level machines ranked by resistance quality, build, and long-term value.",
     href: "/blog/best-pilates-reformer-under-1000",
     category: "Best For · Equipment",
@@ -205,7 +205,7 @@ const FEATURED_ITEMS: FeaturedItem[] = [
   },
   // 4, Product
   {
-    title: "Best Home Pilates Reformer (2026): Every Budget",
+    title: "Best Home Pilates Reformer (2027): Every Budget",
     excerpt: "A quality home reformer changes your practice permanently. We compared every price tier, from the AeroPilates 435 to the Gratz, so you know exactly what you get at each level.",
     href: "/blog/best-home-pilates-reformer",
     category: "Best For · Equipment",
@@ -232,7 +232,7 @@ const FEATURED_ITEMS: FeaturedItem[] = [
   },
   // 7, Product
   {
-    title: "Best Pilates Leggings (2026): Compared & Ranked",
+    title: "Best Pilates Leggings (2027): Compared & Ranked",
     excerpt: "From Lululemon Align to Splits59 Raquel: the leggings that genuinely serve the method, compared on opacity, waistband stability, and reformer performance across fifteen sessions.",
     href: "/blog/best-pilates-leggings",
     category: "Best For · Equipment",
@@ -261,7 +261,7 @@ const FEATURED_ITEMS: FeaturedItem[] = [
   },
   // 10, Product
   {
-    title: "Best Pilates Grip Socks (2026): Compared & Ranked",
+    title: "Best Pilates Grip Socks (2027): Compared & Ranked",
     excerpt: "Required at virtually every reformer studio worldwide. We compared five options across grip, durability, and comfort, from ToeSox to Tavi Noir, so you don't have to.",
     href: "/blog/best-pilates-grip-socks",
     category: "Best For · Equipment",
@@ -290,7 +290,7 @@ const FEATURED_ITEMS: FeaturedItem[] = [
   },
   // 13, Product
   {
-    title: "Best Pilates Mat (2026): Firmness, Grip & Durability",
+    title: "Best Pilates Mat (2027): Firmness, Grip & Durability",
     excerpt: "The mat is your most important equipment purchase. We compared five across firmness, grip, and spinal feedback, from the Manduka PRO to travel-friendly options under $40.",
     href: "/blog/best-pilates-mat",
     category: "Best For · Equipment",
@@ -310,7 +310,7 @@ const FEATURED_ITEMS: FeaturedItem[] = [
   },
   // 15, Product
   {
-    title: "Best Premium Pilates Reformers (2026): $2K–$5K+",
+    title: "Best Premium Pilates Reformers (2027): $2K–$5K+",
     excerpt: "Merrithew V2 Max, Balanced Body Studio Reformer, and Gratz Maple Classic compared side by side. Which professional-grade machine is worth the investment?",
     href: "/blog/best-premium-pilates-reformer",
     category: "Best For · Home Studio",
@@ -321,7 +321,7 @@ const FEATURED_ITEMS: FeaturedItem[] = [
   },
   // 16, Product
   {
-    title: "Best Pilates Magic Circle (2026): Ranked",
+    title: "Best Pilates Magic Circle (2027): Ranked",
     excerpt: "Joseph Pilates invented it. We compared five versions, from STOTT to Balanced Body, for resistance feel, pad quality, and durability across 30 sessions of inner thigh and arm work.",
     href: "/blog/best-pilates-ring",
     category: "Best For · Equipment",
@@ -341,15 +341,15 @@ const GUIDES = [
   { title: "Best Pilates Christmas Gifts (2026)", excerpt: "Gifts for Pilates lovers at every budget, plus every other Christmas gift guide in one place.", href: "/blog/best-pilates-christmas-gifts", category: "Christmas", readTime: "9 min read" },
   { title: "Best Self-Care Christmas Gifts (2026)", excerpt: "Sleep, massage and bath gifts for a slower December, from $10 to $549.", href: "/blog/best-self-care-christmas-gifts", category: "Christmas", readTime: "10 min read" },
   { title: "Pilates Secret Santa Christmas Gifts", excerpt: "Crowd-pleasing Pilates gifts under $30 for office and studio swaps.", href: "/blog/pilates-secret-santa-christmas-gifts", category: "Christmas", readTime: "7 min read" },
-  { title: "Pilates Essentials (2026): The Complete List", excerpt: "Every Pilates essential on one page: the best, budget and splurge pick for leggings, grip socks, mat, props, recovery and a home reformer.", href: "/blog/pilates-essentials", category: "Equipment", readTime: "14 min read" },
+  { title: "Pilates Essentials (2027): The Complete List", excerpt: "Every Pilates essential on one page: the best, budget and splurge pick for leggings, grip socks, mat, props, recovery and a home reformer.", href: "/blog/pilates-essentials", category: "Equipment", readTime: "14 min read" },
   { title: "The Beginner's Guide to Reformer Pilates", excerpt: "What to expect in your first reformer class, how to choose a studio, and how to progress with confidence.", href: "/blog/beginners-guide-to-reformer-pilates", category: "Beginner Guide", readTime: "8 min read" },
-  { title: "Best Home Pilates Reformer (2026): Every Budget", excerpt: "A quality home reformer changes your practice permanently. We compared every price tier so you know exactly what you get.", href: "/blog/best-home-pilates-reformer", category: "Equipment", readTime: "11 min read" },
+  { title: "Best Home Pilates Reformer (2027): Every Budget", excerpt: "A quality home reformer changes your practice permanently. We compared every price tier so you know exactly what you get.", href: "/blog/best-home-pilates-reformer", category: "Equipment", readTime: "11 min read" },
   { title: "Classical vs Contemporary Pilates", excerpt: "Understanding the key differences between the original method and modern interpretations, and which is right for you.", href: "/blog/classical-vs-contemporary-pilates", category: "Method", readTime: "7 min read" },
-  { title: "What to Wear to Pilates (2026)", excerpt: "Instructors need to see your alignment. Here's exactly what works, and what to avoid, for reformer, mat, and barre.", href: "/blog/what-to-wear-to-pilates", category: "Beginners", readTime: "6 min read" },
+  { title: "What to Wear to Pilates (2027)", excerpt: "Instructors need to see your alignment. Here's exactly what works, and what to avoid, for reformer, mat, and barre.", href: "/blog/what-to-wear-to-pilates", category: "Beginners", readTime: "6 min read" },
   { title: "Pilates for Back Pain: What the Research Shows", excerpt: "A clear-eyed look at the evidence: what Pilates can and can't do for chronic back pain, and how to start safely.", href: "/blog/pilates-for-back-pain", category: "Wellness", readTime: "9 min read" },
-  { title: "Lagree for Beginners (2026): Your First Class", excerpt: "What a first Lagree class really feels like, the mistakes everyone makes, and the short kit worth buying.", href: "/blog/lagree-for-beginners", category: "Lagree", readTime: "11 min read" },
-  { title: "How Much Does a Pilates Reformer Cost? (2026): Every Price Tier Explained", excerpt: "Every price tier from $299 to $12,000+: what you actually get at each level and the real total cost of ownership.", href: "/blog/how-much-does-a-pilates-reformer-cost", category: "Guide", readTime: "10 min read" },
-  { title: "Best Pilates Reformer Brands (2026): Compared Honestly", excerpt: "Gratz vs Balanced Body vs Merrithew vs Align-Pilates: an honest brand comparison for home users, studio owners, and serious practitioners.", href: "/blog/best-pilates-reformer-brands", category: "Brand Guide", readTime: "12 min read" },
+  { title: "Lagree for Beginners (2027): Your First Class", excerpt: "What a first Lagree class really feels like, the mistakes everyone makes, and the short kit worth buying.", href: "/blog/lagree-for-beginners", category: "Lagree", readTime: "11 min read" },
+  { title: "How Much Does a Pilates Reformer Cost? (2027): Every Price Tier Explained", excerpt: "Every price tier from $299 to $12,000+: what you actually get at each level and the real total cost of ownership.", href: "/blog/how-much-does-a-pilates-reformer-cost", category: "Guide", readTime: "10 min read" },
+  { title: "Best Pilates Reformer Brands (2027): Compared Honestly", excerpt: "Gratz vs Balanced Body vs Merrithew vs Align-Pilates: an honest brand comparison for home users, studio owners, and serious practitioners.", href: "/blog/best-pilates-reformer-brands", category: "Brand Guide", readTime: "12 min read" },
 ];
 
 // Homepage equipment picks: eight in one grid, ordered from everyday
@@ -360,17 +360,17 @@ const PRODUCT_CATEGORIES = [
     label: "",
     items: [
       {
-        name: "toesox Low Rise Full-Toe Grip Socks (2-Pack)",
-        description: "Full-toe coverage, seamless construction. Non-negotiable for reformer work: keeps you connected to the foot bar.",
-        price: "$30.00",
-        affiliateUrl: "https://www.amazon.com/dp/B07QHNDHW3?tag=pilatescollective-20",
+        name: "toesox Low Rise Half-Toe Grip Socks",
+        description: "Open-toe grip socks with a non-slip sole and an organic cotton blend. Toes stay free to spread while the grips keep your feet planted on the footbar.",
+        price: "$22.00",
+        affiliateUrl: "https://www.amazon.com/dp/B0BL3XW9D5?tag=pilatescollective-20",
         imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
       },
       {
-        name: "Manduka PRO Yoga & Pilates Mat (6mm)",
-        description: "A dense 6mm mat built for lifetime durability, per Manduka. The reliable foundation of any home practice.",
-        price: "$144.00",
-        affiliateUrl: "https://www.amazon.com/dp/B0000DZFXZ?tag=pilatescollective-20",
+        name: "Manduka PROlite Yoga & Pilates Mat (4.7mm)",
+        description: "The lighter version of the Manduka PRO: dense 4.7mm cushioning, built to last a lifetime, per Manduka. The reliable foundation of any home practice.",
+        price: "$112.00",
+        affiliateUrl: "https://www.amazon.com/dp/B0030VB9Z6?tag=pilatescollective-20",
         imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg",
       },
       {
@@ -388,10 +388,10 @@ const PRODUCT_CATEGORIES = [
         imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
       },
       {
-        name: "OPTP PRO-Roller Foam Roller (36-inch)",
-        description: "A full 36 x 6 inch roller for spinal work along the whole back. Doubles as a myofascial release tool and balance prop.",
-        price: "$62.99",
-        affiliateUrl: "https://www.amazon.com/dp/B002C9EX14?tag=pilatescollective-20",
+        name: "TriggerPoint GRID Foam Roller",
+        description: "A multi-density foam surface over a rigid hollow core, made to keep its shape with repeated use. For rolling out after class.",
+        price: "$33.90",
+        affiliateUrl: "https://www.amazon.com/dp/B00BIBMB70?tag=pilatescollective-20",
         imageUrl: "/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg",
       },
       {
@@ -402,10 +402,10 @@ const PRODUCT_CATEGORIES = [
         imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg",
       },
       {
-        name: "Stamina AeroPilates 287 Reformer",
-        description: "AeroPilates' compact home reformer with cord resistance, a padded footbar and an adjustable headrest. An accessible entry point to home reformer work.",
-        price: "$356.99",
-        affiliateUrl: "https://www.amazon.com/dp/B01FMODVAE?tag=pilatescollective-20",
+        name: "AeroPilates Reformer 4420 with Floor Mat",
+        description: "A foldable home reformer with four elastic cords, a padded footbar and a cardio rebounder, per the listing. An accessible entry point to home reformer work.",
+        price: "$439.00",
+        affiliateUrl: "https://www.amazon.com/dp/B077YX95R4?tag=pilatescollective-20",
         imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",
       },
       {

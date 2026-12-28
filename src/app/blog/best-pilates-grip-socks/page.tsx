@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Grip Socks (2026)",
+    title: "Best Pilates Grip Socks (2027)",
     description: "9 verified, in-stock picks, from toesox and TAVI to budget multi-packs.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
-  keywords: ["best pilates grip socks", "pilates grip socks 2026", "toesox grip socks", "tavi pilates socks", "gaiam grippy studio socks", "tucketts grip socks pilates", "muezna grip socks pilates", "full toe grip socks pilates", "best non-slip socks pilates", "reformer pilates socks", "grip socks studio pilates"],
+  keywords: ["best pilates grip socks", "pilates grip socks 2027", "toesox grip socks", "tavi pilates socks", "gaiam grippy studio socks", "tucketts grip socks pilates", "muezna grip socks pilates", "full toe grip socks pilates", "best non-slip socks pilates", "reformer pilates socks", "grip socks studio pilates"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-pilates-grip-socks",
   },
@@ -174,7 +174,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Grip Socks (2026)",
+      "name": "Best Pilates Grip Socks (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",

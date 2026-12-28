@@ -11,9 +11,9 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates Reformer vs Mat (2026): Key Differences Explained",
+  title: "Pilates Reformer vs Mat (2027): Key Differences Explained",
   description: "Pilates reformer vs. mat: resistance, muscle activation, cost, and accessibility compared. Which format is better for beginners vs. advanced students?",
-  keywords: ["pilates reformer vs mat", "reformer vs mat pilates differences", "is reformer pilates better than mat", "reformer pilates benefits", "mat pilates benefits", "reformer pilates at home vs studio", "reformer pilates cost", "should I do reformer or mat pilates", "pilates reformer vs mat 2026", "which pilates is best"],
+  keywords: ["pilates reformer vs mat", "reformer vs mat pilates differences", "is reformer pilates better than mat", "reformer pilates benefits", "mat pilates benefits", "reformer pilates at home vs studio", "reformer pilates cost", "should I do reformer or mat pilates", "pilates reformer vs mat 2027", "which pilates is best"],
   openGraph: {
     title: "Pilates Reformer vs Mat: Key Differences Explained",
     description: "What's actually different between reformer and mat Pilates, and how to choose the right format for your goals.",
@@ -78,7 +78,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["A quality mat for Joseph Pilates' 34 exercises", "A foldable home reformer if space allows", "Brings reformer-style resistance to mat work", "Spring-like resistance for mat practice", "Spinal articulation and thoracic mobility work"];
 
-const ITEM_LIST = productItemList("Pilates Reformer vs Mat (2026): Key Differences Explained", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates Reformer vs Mat (2027): Key Differences Explained", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function ReformerVsMatPage() {
   return (
@@ -210,7 +210,7 @@ export default function ReformerVsMatPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Beginner's Guide to Reformer Pilates" excerpt="What to expect from your first reformer class and how to prepare." href="/blog/beginners-guide-to-reformer-pilates" category="Beginners" readTime="8 min read" date="May 2026" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
                 <ArticleCard title="Best Home Pilates Reformer" excerpt="A quality home reformer changes your practice permanently. Every price tier reviewed." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Equipment for Home Practice (2026)" excerpt="Mat, ring, bands, roller, and reformers: the complete home Pilates equipment list ranked by value." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Equipment for Home Practice (2027)" excerpt="Mat, ring, bands, roller, and reformers: the complete home Pilates equipment list ranked by value." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" />
               </div>
             </div>
           </div>

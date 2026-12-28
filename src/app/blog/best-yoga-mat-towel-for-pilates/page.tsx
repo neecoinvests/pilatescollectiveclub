@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Yoga Mat Towel for Pilates (2026): Compared & Ranked",
+  title: "Best Yoga Mat Towel for Pilates (2027): Compared & Ranked",
   description: "The best yoga mat towels for Pilates: Manduka eQua, Liforme, Gaiam and more compared for grip, sweat absorption and coverage in hot Pilates and Lagree.",
-  keywords: ["best yoga mat towel pilates", "pilates mat towel 2026", "manduka equa towel pilates", "hot pilates mat towel", "lagree sweat towel mat", "non slip mat towel pilates", "yoga towel pilates review", "best mat towel for sweaty practice"],
+  keywords: ["best yoga mat towel pilates", "pilates mat towel 2027", "manduka equa towel pilates", "hot pilates mat towel", "lagree sweat towel mat", "non slip mat towel pilates", "yoga towel pilates review", "best mat towel for sweaty practice"],
   openGraph: {
-    title: "Best Yoga Mat Towel for Pilates (2026)",
+    title: "Best Yoga Mat Towel for Pilates (2027)",
     description: "Mat towels for grip, sweat absorption, and hygiene during hot Pilates and Lagree sessions: compared and ranked.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-yoga-mat-towel-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Yoga Mat Towel for Pilates (2026)",
+    title: "Best Yoga Mat Towel for Pilates (2027)",
     description: "Mat towels for Pilates and Lagree: grip, sweat absorption, and hygiene compared.",
     images: ["https://pilatescollectiveclub.com/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg"],
   },
@@ -109,7 +109,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Yoga Mat Towel for Pilates (2026): Compared & Ranked",
+      "headline": "Best Yoga Mat Towel for Pilates (2027): Compared & Ranked",
       "description": "Mat towels for grip, sweat absorption, and hygiene during Pilates and Lagree sessions: compared and ranked.",
       "url": "https://pilatescollectiveclub.com/blog/best-yoga-mat-towel-for-pilates",
       "datePublished": "2026-06-28",
@@ -121,7 +121,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Yoga Mat Towels for Pilates (2026)",
+      "name": "Best Yoga Mat Towels for Pilates (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -169,7 +169,7 @@ export default function BestYogaMatTowelForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Yoga Mat Towel<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
+              Best Yoga Mat Towel<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -227,11 +227,11 @@ export default function BestYogaMatTowelForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Mat (2026)" excerpt="The mat under the towel: thickness, grip, and portability compared across every price point." href="/blog/best-pilates-mat" category="Equipment" readTime="7 min read" date="March 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Mat (2027)" excerpt="The mat under the towel: thickness, grip, and portability compared across every price point." href="/blog/best-pilates-mat" category="Equipment" readTime="7 min read" date="March 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
                 <ArticleCard title="Lagree vs Pilates: What's the Difference?" excerpt="Method, equipment, tempo, and goals: everything that separates Lagree from classical Pilates." href="/blog/lagree-vs-pilates" category="Method Guide" readTime="10 min read" date="March 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Sweat Towel for Lagree (2026): Grip & Hand Towels" excerpt="Two towels, two jobs: a grip towel for a sweaty carriage and a quick-dry hand towel for face and handles. Five…" href="/blog/best-sweat-towel-for-lagree" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-water-towel-bench.png" />
-                <ArticleCard title="Best Yoga Blocks for Pilates (2026): 5 Real Options Compared" excerpt="Five real, in-stock Amazon yoga blocks for Pilates, Gaiam, Septo, Fitvids, KEEP, and POUYRBA, compared by price…" href="/blog/best-yoga-blocks-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Best Bolsters for Pilates (2026): Compared & Ranked" excerpt="The best bolsters for Pilates compared, rectangular, round, pranayama and prenatal bolsters ranked for firmness…" href="/blog/best-yoga-bolster-for-pilates" category="Guide" readTime="8 min read" imageUrl="/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" />
+                <ArticleCard title="Best Sweat Towel for Lagree (2027): Grip & Hand Towels" excerpt="Two towels, two jobs: a grip towel for a sweaty carriage and a quick-dry hand towel for face and handles. Five…" href="/blog/best-sweat-towel-for-lagree" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-water-towel-bench.png" />
+                <ArticleCard title="Best Yoga Blocks for Pilates (2027): 5 Real Options Compared" excerpt="Five real, in-stock Amazon yoga blocks for Pilates, Gaiam, Septo, Fitvids, KEEP, and POUYRBA, compared by price…" href="/blog/best-yoga-blocks-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Best Bolsters for Pilates (2027): Compared & Ranked" excerpt="The best bolsters for Pilates compared, rectangular, round, pranayama and prenatal bolsters ranked for firmness…" href="/blog/best-yoga-bolster-for-pilates" category="Guide" readTime="8 min read" imageUrl="/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" />
               </div>
             </div>
           </div>

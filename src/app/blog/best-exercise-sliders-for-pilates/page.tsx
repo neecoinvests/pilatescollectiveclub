@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Exercise Sliders for Pilates (2026): 5 Picks Compared",
+  title: "Best Exercise Sliders for Pilates (2027): 5 Picks Compared",
   description: "Five purpose-built core sliders for Pilates mat work from Gaiam, A AZURELIFE, Elite Sportz and more, compared on surface, size and price from $6.99.",
-  keywords: ["best exercise sliders pilates", "pilates sliders 2026", "exercise gliders pilates mat", "best gliding discs pilates", "core sliders pilates", "gaiam core sliding discs", "azurelife exercise sliders"],
+  keywords: ["best exercise sliders pilates", "pilates sliders 2027", "exercise gliders pilates mat", "best gliding discs pilates", "core sliders pilates", "gaiam core sliding discs", "azurelife exercise sliders"],
   openGraph: {
-    title: "Best Exercise Sliders for Pilates (2026): 5 Real Options Compared",
+    title: "Best Exercise Sliders for Pilates (2027): 5 Real Options Compared",
     description: "Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN: five real, purpose-built core gliding discs compared for Pilates mat work.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-exercise-sliders-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Exercise Sliders for Pilates (2026)",
+    title: "Best Exercise Sliders for Pilates (2027)",
     description: "Five real, purpose-built core sliders compared, from $6.99 to $19.99.",
     images: ["https://pilatescollectiveclub.com/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Exercise Sliders for Pilates (2026): 5 Real Options Compared",
+      "headline": "Best Exercise Sliders for Pilates (2027): 5 Real Options Compared",
       "description": "Five real, purpose-built core gliding discs for Pilates (Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN) compared for carpet and hard-floor use.",
       "url": "https://pilatescollectiveclub.com/blog/best-exercise-sliders-for-pilates",
       "datePublished": "2026-06-28",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Exercise Sliders for Pilates (2026)",
+      "name": "Best Exercise Sliders for Pilates (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,7 +149,7 @@ export default function BestExerciseSlidersForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Exercise Sliders<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 5 Real Options Compared</span>
+              Best Exercise Sliders<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): 5 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -218,11 +218,11 @@ export default function BestExerciseSlidersForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Resistance Bands (2026)" excerpt="Loop bands, long bands, and tube bands for Pilates: the accessories that extend your mat training most effectively." href="/blog/best-pilates-resistance-bands" category="Equipment" readTime="7 min read" date="April 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Equipment for Home Practice (2026)" excerpt="The complete home studio: what to buy first, what to buy later, and what to skip entirely." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="March 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ankle Weights (2026): 5 Real Options Compared" excerpt="Five real, live Amazon ankle weight listings for Pilates, Sportneer, BECOJADDE, nooncrazy, BAGAIL, and GALLIA…" href="/blog/best-pilates-ankle-weights" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ball (2026): 7 Picks, Mini to Stability" excerpt="Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Resistance Bands (2027)" excerpt="Loop bands, long bands, and tube bands for Pilates: the accessories that extend your mat training most effectively." href="/blog/best-pilates-resistance-bands" category="Equipment" readTime="7 min read" date="April 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Equipment for Home Practice (2027)" excerpt="The complete home studio: what to buy first, what to buy later, and what to skip entirely." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="March 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Mini Resistance Loops for Pilates (2027): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ankle Weights (2027): 5 Real Options Compared" excerpt="Five real, live Amazon ankle weight listings for Pilates, Sportneer, BECOJADDE, nooncrazy, BAGAIL, and GALLIA…" href="/blog/best-pilates-ankle-weights" category="Guide" readTime="5 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ball (2027): 7 Picks, Mini to Stability" excerpt="Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
               </div>
             </div>
           </div>

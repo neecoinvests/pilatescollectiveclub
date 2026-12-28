@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Align-Pilates C8-PRO Review (2026): The Real Amazon Listing",
+  title: "Align-Pilates C8-PRO Review (2027): The Real Amazon Listing",
   description: "Align-Pilates' C8-PRO reformer reviewed at its real Amazon price, $2,750, sold through Merrithew. A second model couldn't be verified as live.",
-  keywords: ["align pilates reformer review", "align pilates c8 pro review", "align pilates vs merrithew", "align pilates vs balanced body", "best align pilates reformer", "align pilates home reformer", "align pilates 2026", "align pilates amazon"],
+  keywords: ["align pilates reformer review", "align pilates c8 pro review", "align pilates vs merrithew", "align pilates vs balanced body", "best align pilates reformer", "align pilates home reformer", "align pilates 2027", "align pilates amazon"],
   openGraph: {
-    title: "Align-Pilates C8-PRO Review (2026): Honestly Assessed",
+    title: "Align-Pilates C8-PRO Review (2027): Honestly Assessed",
     description: "Align-Pilates makes a genuinely Amazon-sold reformer at a mid-tier price. Here's an honest review of the C8-PRO: the model we could actually verify.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/align-pilates-reformer-review",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg", width: 1200, height: 630, alt: "Align-Pilates reformer review: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Align-Pilates C8-PRO Review (2026)", description: "An honest review of the real Align-Pilates reformer sold on Amazon.", images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Align-Pilates C8-PRO Review (2027)", description: "An honest review of the real Align-Pilates reformer sold on Amazon.", images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/align-pilates-reformer-review" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -61,7 +61,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Align-Pilates C8-PRO Review (2026): The Real Amazon-Sold Reformer, Honestly Assessed",
+      "headline": "Align-Pilates C8-PRO Review (2027): The Real Amazon-Sold Reformer, Honestly Assessed",
       "description": "Align-Pilates' C8-PRO reformer reviewed against its real Amazon listing: the specs we could verify, what we couldn't, and an honest note on a second model name we could not confirm as a live listing.",
       "url": "https://pilatescollectiveclub.com/blog/align-pilates-reformer-review",
       "datePublished": "2026-05-16",
@@ -93,7 +93,7 @@ const jsonLd = {
 
 const QP_NOTES = ["The real Align-Pilates reformer sold on Amazon", "A real, currently-sold box, not Align-branded", "A real, currently-sold jumpboard, not Align-branded"];
 
-const ITEM_LIST = productItemList("Align-Pilates C8-PRO Review (2026): The Real Amazon Listing", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Align-Pilates C8-PRO Review (2027): The Real Amazon Listing", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function AlignPilatesReformerReviewPage() {
   return (
@@ -111,7 +111,7 @@ export default function AlignPilatesReformerReviewPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Equipment Guide</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Align-Pilates C8-PRO Review (2026):<br /><span style={{ color: "#a98a5f" }}>The Real Amazon-Sold Reformer, Honestly Assessed</span>
+              Align-Pilates C8-PRO Review (2027):<br /><span style={{ color: "#a98a5f" }}>The Real Amazon-Sold Reformer, Honestly Assessed</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -281,11 +281,11 @@ export default function AlignPilatesReformerReviewPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Balanced Body vs Merrithew (2026)" excerpt="The two dominant Pilates equipment brands compared honestly: spring feel, build quality, price, and resale." href="/blog/balanced-body-vs-merrithew" category="Equipment Guide" readTime="10 min read" date="September 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
-                <ArticleCard title="Align Pilates vs Balanced Body (2026)" excerpt="Frame, springs, accessories and real dealer pricing compared, with a clear recommendation for each buyer." href="/blog/align-pilates-vs-balanced-body" category="Comparison" readTime="12 min read" date="September 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
-                <ArticleCard title="Lululemon Align Review (2026): Is It Opaque Enough?" excerpt="Lululemon Align reviewed for Pilates, is Nulu opaque enough on a reformer? Waistband hold, sizing, and an honest…" href="/blog/lululemon-align-review" category="Activewear" readTime="10 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Balanced Body Studio Reformer Review (2026): Worth $4,700?" excerpt="Balanced Body Studio Reformer reviewed in full, the real flagship Balanced Body reformer sold on Amazon, since the…" href="/blog/balanced-body-allegro-2-review" category="Guide" readTime="11 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Merrithew At Home SPX Review (2026): Worth $3,349?" excerpt="Merrithew's At Home SPX Reformer Package reviewed at $3,349, the real Amazon-sold SPX machine, since a standalone…" href="/blog/merrithew-spx-max-review" category="Guide" readTime="11 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Balanced Body vs Merrithew (2027)" excerpt="The two dominant Pilates equipment brands compared honestly: spring feel, build quality, price, and resale." href="/blog/balanced-body-vs-merrithew" category="Equipment Guide" readTime="10 min read" date="September 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
+                <ArticleCard title="Align Pilates vs Balanced Body (2027)" excerpt="Frame, springs, accessories and real dealer pricing compared, with a clear recommendation for each buyer." href="/blog/align-pilates-vs-balanced-body" category="Comparison" readTime="12 min read" date="September 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
+                <ArticleCard title="Lululemon Align Review (2027): Is It Opaque Enough?" excerpt="Lululemon Align reviewed for Pilates, is Nulu opaque enough on a reformer? Waistband hold, sizing, and an honest…" href="/blog/lululemon-align-review" category="Activewear" readTime="10 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Balanced Body Studio Reformer Review (2027): Worth $4,700?" excerpt="Balanced Body Studio Reformer reviewed in full, the real flagship Balanced Body reformer sold on Amazon, since the…" href="/blog/balanced-body-allegro-2-review" category="Guide" readTime="11 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Merrithew At Home SPX Review (2027): Worth $3,349?" excerpt="Merrithew's At Home SPX Reformer Package reviewed at $3,349, the real Amazon-sold SPX machine, since a standalone…" href="/blog/merrithew-spx-max-review" category="Guide" readTime="11 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
 

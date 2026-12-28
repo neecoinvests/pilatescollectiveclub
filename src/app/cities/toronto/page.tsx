@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Toronto (2026)",
+  title: "Best Pilates Studios in Toronto (2027)",
   description: "The best Pilates studios in Toronto, from Yorkville reformer boutiques to classical practices in Leslieville and Rosedale. Six curated picks, verified 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates toronto", "reformer pilates toronto", "best pilates studios toronto", "pilates studio toronto", "pilates classes toronto", "yorkville pilates", "leslieville pilates", "pilates canada", "best reformer pilates toronto", "pilates rosedale toronto"],
   openGraph: {
-    title: "Best Pilates Studios in Toronto (2026)",
+    title: "Best Pilates Studios in Toronto (2027)",
     description: "Six curated Pilates studios in Toronto: Yorkville, Leslieville, and Rosedale reformer picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/toronto",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Toronto (2026)",
+    title: "Best Pilates Studios in Toronto (2027)",
     description: "Our curated guide to Toronto's six best Pilates studios: verified for 2026.",
     images: ["https://images.unsplash.com/photo-1517090186835-e348b621c9ca?w=1200&q=80"],
   },
@@ -186,7 +186,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Toronto (2026)",
+      "headline": "Best Pilates Studios in Toronto (2027)",
       "description": "The best Pilates studios in Toronto, from Yorkville reformer boutiques to classical practices in Leslieville and Rosedale. Six curated picks, verified 2026.",
       "url": "https://pilatescollectiveclub.com/cities/toronto",
       "datePublished": "2026-06-28",

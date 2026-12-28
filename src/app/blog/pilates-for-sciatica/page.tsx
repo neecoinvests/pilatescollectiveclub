@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Sciatica (2026): Safe Exercises & What to Avoid",
+  title: "Pilates for Sciatica (2027): Safe Exercises & What to Avoid",
   description: "Pilates for sciatica: which exercises calm nerve pain, which aggravate a disc, and how the approach changes for piriformis syndrome versus stenosis.",
-  keywords: ["pilates for sciatica", "sciatica pilates exercises", "pilates sciatic nerve pain", "pilates piriformis syndrome", "pilates herniated disc sciatica", "pilates spinal stenosis", "sciatica exercises to avoid", "pilates nerve glides", "pilates for leg pain", "sciatica relief pilates 2026"],
+  keywords: ["pilates for sciatica", "sciatica pilates exercises", "pilates sciatic nerve pain", "pilates piriformis syndrome", "pilates herniated disc sciatica", "pilates spinal stenosis", "sciatica exercises to avoid", "pilates nerve glides", "pilates for leg pain", "sciatica relief pilates 2027"],
   openGraph: {
-    title: "Pilates for Sciatica (2026): What Calms the Nerve and What Inflames It",
+    title: "Pilates for Sciatica (2027): What Calms the Nerve and What Inflames It",
     description: "The Pilates approach to sciatica: exercises that relieve nerve pain, and the ones that make a disc-related flare worse.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-for-sciatica",
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates for Sciatica (2026): Exercises That Help & What to Avoid",
+      "headline": "Pilates for Sciatica (2027): Exercises That Help & What to Avoid",
       "description": "Guide to Pilates for sciatica: the underlying causes, which exercises calm nerve irritation, which to avoid, and how programming differs by diagnosis.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-for-sciatica",
       "datePublished": "2026-09-09",
@@ -76,7 +76,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["6mm cushioning for supine and side-lying work", "Piriformis and deep glute release", "Hamstring and nerve-glide work with a stable pelvis", "Light loops for the clam and side-lying series", "Gentle thoracic extension to spare the lower back"];
 
-const ITEM_LIST = productItemList("Pilates for Sciatica (2026): Safe Exercises & What to Avoid", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Sciatica (2027): Safe Exercises & What to Avoid", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesForSciaticaPage() {
   return (
@@ -249,9 +249,9 @@ export default function PilatesForSciaticaPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates for Back Pain" excerpt="What the evidence supports, which exercises to prioritize, and the mat work to skip during a flare." href="/blog/pilates-for-back-pain" category="Health" readTime="12 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
                 <ArticleCard title="Pilates for Hip Pain" excerpt="Which Pilates exercises relieve hip flexor tightness, bursitis, and labral irritation." href="/blog/pilates-for-hip-pain" category="Health" readTime="11 min read" date="June 2026" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Pilates for Scoliosis (2026): What Actually Works" excerpt="Pilates for scoliosis: curvature-specific exercises, contraindications, and instructor qualifications to look for.…" href="/blog/pilates-for-scoliosis" category="Health" readTime="12 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Pilates for Osteoporosis (2026): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Pilates for Knee Pain (2026): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Pilates for Scoliosis (2027): What Actually Works" excerpt="Pilates for scoliosis: curvature-specific exercises, contraindications, and instructor qualifications to look for.…" href="/blog/pilates-for-scoliosis" category="Health" readTime="12 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Pilates for Osteoporosis (2027): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Pilates for Knee Pain (2027): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
               </div>
             </div>
           </div>

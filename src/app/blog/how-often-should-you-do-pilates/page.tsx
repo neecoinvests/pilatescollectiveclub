@@ -10,7 +10,7 @@ import BlogSidebar from "@/components/BlogSidebar";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "How Often Should You Do Pilates? (2026 Expert Guide)",
+  title: "How Often Should You Do Pilates? (2027 Expert Guide)",
   description: "How often to do Pilates for results: frequency recommendations for beginners, intermediates, and advanced practitioners, with recovery and consistency guidance.",
   openGraph: {
     title: "How Often Should You Do Pilates? The Evidence-Based Answer",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: "The evidence-based answer: beginners, intermediate, and goal-specific frequency guidance.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg"],
   },
-  keywords: ["how often should you do pilates", "pilates frequency 2026", "how many times a week pilates", "pilates 3 times a week results", "pilates daily is it ok", "best pilates schedule", "how often reformer pilates", "pilates frequency beginners"],
+  keywords: ["how often should you do pilates", "pilates frequency 2027", "how many times a week pilates", "pilates 3 times a week results", "pilates daily is it ok", "best pilates schedule", "how often reformer pilates", "pilates frequency beginners"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/how-often-should-you-do-pilates",
   },
@@ -109,7 +109,7 @@ const QUICK_PICKS = [
   { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.19", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Enough grip socks for several classes a week" },
 ];
 
-const ITEM_LIST = productItemList("Quick picks: How Often Should You Do Pilates? (2026 Expert Guide)", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: How Often Should You Do Pilates? (2027 Expert Guide)", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function HowOftenShouldYouDoPilatesPage() {
   return (
@@ -226,7 +226,7 @@ export default function HowOftenShouldYouDoPilatesPage() {
                 <h2 className="mb-8 r-d r-h2">Further reading</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   <ArticleCard title="10 Pilates Exercises for Beginners" excerpt="The foundational exercises to master before progressing." href="/blog/pilates-exercises-for-beginners" category="Beginners" readTime="11 min read" date="May 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                  <ArticleCard title="Best Online Pilates Classes (2026)" excerpt="The streaming platforms worth a subscription for home practice." href="/blog/best-online-pilates-classes" category="Brand Guide" readTime="9 min read" date="May 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                  <ArticleCard title="Best Online Pilates Classes (2027)" excerpt="The streaming platforms worth a subscription for home practice." href="/blog/best-online-pilates-classes" category="Brand Guide" readTime="9 min read" date="May 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
                   <ArticleCard title="How Often Should You Do Lagree?" excerpt="How many classes a week by level, sample weekly schedules, and the signs you need another rest day." href="/blog/how-often-should-you-do-lagree" category="Lagree" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-bench-towels.png" />
                 </div>
               </div>

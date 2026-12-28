@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Red Light Therapy Device for Pilates Recovery (2026)",
+  title: "Best Red Light Therapy Device for Pilates Recovery (2027)",
   description: "The best handheld red light therapy devices for Pilates recovery, compared for post-reformer use, from budget wands to clinical-grade options.",
-  keywords: ["best red light therapy device pilates", "red light therapy pilates recovery", "handheld red light therapy wand", "infrared light therapy device pilates", "photobiomodulation pilates recovery", "red light therapy muscle recovery 2026", "best rlt device home use", "near infrared light therapy pilates"],
+  keywords: ["best red light therapy device pilates", "red light therapy pilates recovery", "handheld red light therapy wand", "infrared light therapy device pilates", "photobiomodulation pilates recovery", "red light therapy muscle recovery 2027", "best rlt device home use", "near infrared light therapy pilates"],
   openGraph: {
-    title: "Best Red Light Therapy Device for Pilates Recovery (2026)",
+    title: "Best Red Light Therapy Device for Pilates Recovery (2027)",
     description: "Handheld red and near-infrared light therapy devices that support Pilates recovery: the devices that deliver and those that don't.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-red-light-therapy-device-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Red Light Therapy Device for Pilates Recovery (2026)",
+    title: "Best Red Light Therapy Device for Pilates Recovery (2027)",
     description: "Handheld red light therapy devices for post-reformer recovery: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg"],
   },
@@ -90,7 +90,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Red Light Therapy Device for Pilates Recovery (2026)",
+      "headline": "Best Red Light Therapy Device for Pilates Recovery (2027)",
       "description": "Red light and near-infrared panels for Pilates recovery: the devices that deliver therapeutic irradiance and those that don't.",
       "url": "https://pilatescollectiveclub.com/blog/best-red-light-therapy-device-for-pilates",
       "datePublished": "2026-06-28",
@@ -102,7 +102,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Red Light Therapy Devices for Pilates Recovery (2026)",
+      "name": "Best Red Light Therapy Devices for Pilates Recovery (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -150,7 +150,7 @@ export default function BestRedLightTherapyDeviceForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Tech & Devices</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Red Light Therapy<br /><span style={{ color: "#a98a5f" }}>Device for Pilates (2026)</span>
+              Best Red Light Therapy<br /><span style={{ color: "#a98a5f" }}>Device for Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -218,11 +218,11 @@ export default function BestRedLightTherapyDeviceForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Massage Gun for Pilates Recovery (2026)" excerpt="Theragun PRO Plus, Hypervolt 2 Pro, and percussion devices worth using after reformer work." href="/blog/best-massage-gun-for-pilates" category="Tech & Devices" readTime="7 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Massage Gun for Pilates Recovery (2027)" excerpt="Theragun PRO Plus, Hypervolt 2 Pro, and percussion devices worth using after reformer work." href="/blog/best-massage-gun-for-pilates" category="Tech & Devices" readTime="7 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
                 <ArticleCard title="Pilates Before or After Cardio?" excerpt="Evidence-based sequencing guide, whether to do your reformer session first or after your run." href="/blog/pilates-before-or-after-cardio" category="Guide" readTime="9 min read" date="June 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
                 <ArticleCard title="Best Foam Roller for Pilates (2026): 10 Verified Picks" excerpt="Ten verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24…" href="/blog/best-pilates-foam-roller" category="Guide" readTime="7 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Best Compression Sleeves for Pilates (2026): Calf Picks" excerpt="The best calf compression sleeves for Pilates, BLITZU, Rymora, PhysFlex, Cambivo, and TheraCopper compared for…" href="/blog/best-compression-sleeves-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
-                <ArticleCard title="Best Massage Balls for Pilates (2026): 6 Picks Compared" excerpt="The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage…" href="/blog/best-massage-balls-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Compression Sleeves for Pilates (2027): Calf Picks" excerpt="The best calf compression sleeves for Pilates, BLITZU, Rymora, PhysFlex, Cambivo, and TheraCopper compared for…" href="/blog/best-compression-sleeves-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Massage Balls for Pilates (2027): 6 Picks Compared" excerpt="The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage…" href="/blog/best-massage-balls-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
               </div>
             </div>
           </div>

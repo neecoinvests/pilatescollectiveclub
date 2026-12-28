@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Barefoot Shoes for Pilates Practitioners (2026)",
+  title: "Best Barefoot Shoes for Pilates Practitioners (2027)",
   description: "Barefoot shoes ranked for Pilates practitioners: wide toe boxes and zero drop that support what reformer footwork trains, plus how to transition safely.",
-  keywords: ["best barefoot shoes for pilates", "barefoot shoes wide toe box", "zero drop shoes pilates", "minimalist shoes for pilates", "cross training barefoot shoes", "budget barefoot shoes", "foot strength pilates", "studio to street shoes", "barefoot training shoes", "barefoot shoes 2026"],
+  keywords: ["best barefoot shoes for pilates", "barefoot shoes wide toe box", "zero drop shoes pilates", "minimalist shoes for pilates", "cross training barefoot shoes", "budget barefoot shoes", "foot strength pilates", "studio to street shoes", "barefoot training shoes", "barefoot shoes 2027"],
   openGraph: {
-    title: "Best Barefoot Shoes for Pilates Practitioners (2026)",
+    title: "Best Barefoot Shoes for Pilates Practitioners (2027)",
     description: "Wide toe boxes and zero drop that support what Pilates footwork trains: ranked for studio-to-street wear.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-barefoot-shoes-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Barefoot Shoes for Pilates Practitioners (2026)",
+    title: "Best Barefoot Shoes for Pilates Practitioners (2027)",
     description: "The barefoot shoes that support the foot mechanics Pilates footwork builds.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-grip-socks-footbar.png"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Barefoot Shoes for Pilates Practitioners (2026)",
+      "headline": "Best Barefoot Shoes for Pilates Practitioners (2027)",
       "description": "Barefoot and minimalist shoes compared for Pilates practitioners: toe box width, sole thickness, zero drop and studio-to-street practicality.",
       "url": "https://pilatescollectiveclub.com/blog/best-barefoot-shoes-for-pilates",
       "datePublished": "2026-09-10",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Barefoot Shoes for Pilates Practitioners (2026)",
+      "name": "Best Barefoot Shoes for Pilates Practitioners (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -228,11 +228,11 @@ export default function BestBarefootShoesForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Grip Socks (2026)" excerpt="The socks studios actually require: grip patterns, toe styles and fit compared." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
+                <ArticleCard title="Best Pilates Grip Socks (2027)" excerpt="The socks studios actually require: grip patterns, toe styles and fit compared." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
                 <ArticleCard title="What to Wear to Pilates" excerpt="What works on a reformer, what rides up, and what studios ask you to bring." href="/blog/what-to-wear-to-pilates" category="Guide" readTime="8 min read" date="June 2026" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Tops (2026): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Seamless Sports Bras for Pilates (2026)" excerpt="The best seamless sports bras for Pilates, no pressure points, no chafing, full movement. Picks from Lululemon…" href="/blog/best-pilates-seamless-sports-bra" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Tops (2027): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Seamless Sports Bras for Pilates (2027)" excerpt="The best seamless sports bras for Pilates, no pressure points, no chafing, full movement. Picks from Lululemon…" href="/blog/best-pilates-seamless-sports-bra" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
               </div>
             </div>
           </div>

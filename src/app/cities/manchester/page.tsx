@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Manchester (2026)",
-  description: "The best Pilates studios in Manchester: reformer at Goods Yard, King Street West, Dale Street and Ancoats, plus Restart and Whitefield. Six picks for 2026.",
+  title: "Best Pilates Studios in Manchester (2027)",
+  description: "The best Pilates studios in Manchester: reformer at Goods Yard, King Street West, Dale Street and Ancoats, plus Restart and Whitefield. Six picks for 2027.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates manchester", "reformer pilates manchester", "best pilates studios manchester", "reformer pilates manchester city center", "pilates ancoats", "pilates northern quarter", "pilates whitefield", "pilates classes manchester"],
   openGraph: {
-    title: "Best Pilates Studios in Manchester (2026)",
+    title: "Best Pilates Studios in Manchester (2027)",
     description: "Six curated Pilates studios in Manchester: city center, Ancoats, Cheetham Hill and Whitefield. Checked November 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/manchester",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Manchester (2026)",
+    title: "Best Pilates Studios in Manchester (2027)",
     description: "Six curated Pilates studios in Manchester: city center, Ancoats, Cheetham Hill and Whitefield. Checked November 2026.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-mats-corner-sunlit.png"],
   },
@@ -114,7 +114,7 @@ const GEAR = [{"name": "Pilates Grip Socks", "note": "Our pick: toesox Low Rise 
 
 const RELATED_CITIES = [{"city": "London", "country": "United Kingdom", "href": "/cities/london", "studioCount": 6}, {"city": "Edinburgh", "country": "United Kingdom", "href": "/cities/edinburgh", "studioCount": 6}, {"city": "Dublin", "country": "Ireland", "href": "/cities/dublin", "studioCount": 6}, {"city": "Amsterdam", "country": "Netherlands", "href": "/cities/amsterdam", "studioCount": 6}];
 
-const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2026)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Equipment for Home Practice", "excerpt": "Everything you need between studio sessions, from a quality mat to resistance bands.", "href": "/blog/best-pilates-equipment-for-home-practice", "category": "Equipment", "readTime": "10 min read"}];
+const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2027)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Equipment for Home Practice", "excerpt": "Everything you need between studio sessions, from a quality mat to resistance bands.", "href": "/blog/best-pilates-equipment-for-home-practice", "category": "Equipment", "readTime": "10 min read"}];
 
 const CITY_FAQS = [{"q": "What are the best Pilates studios in Manchester?", "a": "Our 6 picks are The Formula Studio (Formula MCR) (Goods Yard (St John's)), Kore Studios (King Street West (Spinningfields)), Runway Pilates (Dale Street (Northern Quarter)), Restart Reformer Pilates (Cheetham Hill · Circle Square · Deansgate · Bankside), The Reformer Studio Ancoats (Ancoats) and Whitefield Reformer Pilates (Whitefield (North Manchester)). Each listing above covers what the studio is best for, its signature class and a booking tip."}, {"q": "Which Manchester neighborhoods are best for Pilates?", "a": "This guide covers City center & Spinningfields, Northern Quarter & Ancoats, Cheetham Hill and Whitefield. Polished reformer studios at Goods Yard and on King Street West."}, {"q": "What should I know about booking Pilates classes in Manchester?", "a": "Book ahead. Start with fundamentals. Use the Metrolink."}, {"q": "What should I bring to a Pilates class in Manchester?", "a": "Grip socks are required at most reformer studios. Our gear list for Manchester covers grip socks, a Pilates mat, a magic circle, resistance bands, a foam roller and a home reformer."}, {"q": "Where should a beginner start with reformer Pilates in Manchester?", "a": "Restart Reformer Pilates runs a Foundation class for beginners, and Runway Pilates and The Formula also suit newcomers who tell the instructor they are new."}];
 
@@ -125,8 +125,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Manchester (2026)",
-      "description": "The best Pilates studios in Manchester: reformer at Goods Yard, King Street West, Dale Street and Ancoats, plus Restart and Whitefield. Six picks for 2026.",
+      "headline": "Best Pilates Studios in Manchester (2027)",
+      "description": "The best Pilates studios in Manchester: reformer at Goods Yard, King Street West, Dale Street and Ancoats, plus Restart and Whitefield. Six picks for 2027.",
       "url": "https://pilatescollectiveclub.com/cities/manchester",
       "datePublished": "2026-11-01",
       "dateModified": "2026-11-01",

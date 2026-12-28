@@ -12,11 +12,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates Studio Equipment Cost Breakdown (2026): 3 Budgets",
+  title: "Pilates Studio Equipment Cost Breakdown (2027): 3 Budgets",
   description: "Itemized equipment budgets for a 3, 6 and 10 reformer Pilates studio, built from current list prices, with the costs most first-time owners leave out.",
   keywords: ["pilates studio equipment cost", "pilates studio startup cost", "cost to equip a pilates studio", "pilates reformer bulk pricing", "commercial pilates equipment price", "pilates studio budget", "how much does pilates equipment cost", "pilates studio equipment list"],
   openGraph: {
-    title: "Pilates Studio Equipment Cost Breakdown (2026)",
+    title: "Pilates Studio Equipment Cost Breakdown (2027)",
     description: "Itemized budgets for a 3, 6 and 10 reformer studio, built from current list prices.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-studio-equipment-cost-breakdown",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Studio Equipment Cost Breakdown (2026)",
+    title: "Pilates Studio Equipment Cost Breakdown (2027)",
     description: "Three itemized studio budgets, and the costs owners forget.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformers-aerial-row.png"],
   },
@@ -37,7 +37,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates Studio Equipment Cost Breakdown (2026): 3 Real Budgets",
+      "headline": "Pilates Studio Equipment Cost Breakdown (2027): 3 Real Budgets",
       "description": "Itemized equipment budgets for a 3, 6 and 10 reformer Pilates studio, built from current list prices, plus the costs first-time owners typically omit.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-studio-equipment-cost-breakdown",
       "datePublished": "2026-09-16",
@@ -149,7 +149,7 @@ function BudgetTable({ rows, total, note }: { rows: { item: string; qty: string;
 
 const QP_NOTES = ["Rings, bands and balls in one studio kit", "Low-cost apparatus that carries a lot of teaching", "Adds cardio classes to existing reformers", "Wear items every studio budget should include", "A level, protective floor under apparatus", "Vinyl-safe cleaner that protects upholstery"];
 
-const ITEM_LIST = productItemList("Quick picks: Pilates Studio Equipment Cost Breakdown (2026): 3 Budgets", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Pilates Studio Equipment Cost Breakdown (2027): 3 Budgets", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function PilatesStudioEquipmentCostBreakdownPage() {
   return (

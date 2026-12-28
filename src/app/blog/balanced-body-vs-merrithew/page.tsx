@@ -11,9 +11,9 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Balanced Body vs Merrithew (2026): Real Prices, Verdict",
+  title: "Balanced Body vs Merrithew (2027): Real Prices, Verdict",
   description: "Balanced Body vs Merrithew: spring systems, frame quality, and accessory ecosystem compared, using real Amazon pricing on machines actually sold there.",
-  keywords: ["balanced body vs merrithew", "balanced body reformer", "merrithew reformer", "stott pilates reformer", "best professional pilates reformer", "balanced body studio reformer", "merrithew at home spx", "pilates reformer brands compared", "balanced body vs stott", "professional reformer comparison 2026"],
+  keywords: ["balanced body vs merrithew", "balanced body reformer", "merrithew reformer", "stott pilates reformer", "best professional pilates reformer", "balanced body studio reformer", "merrithew at home spx", "pilates reformer brands compared", "balanced body vs stott", "professional reformer comparison 2027"],
   openGraph: {
     title: "Balanced Body vs Merrithew: Which Reformer Is Right for You?",
     description: "A detailed head-to-head: Balanced Body vs Merrithew reformers, spring feel, accessories, real Amazon prices, and which to choose.",
@@ -259,12 +259,12 @@ export default function BalancedBodyVsMerrithewPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Merrithew At Home SPX Review (2026)" excerpt="The real Amazon-sold SPX-family machine, reviewed honestly." href="/blog/merrithew-spx-max-review" category="Equipment Review" readTime="11 min read" date="September 2026" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Balanced Body Studio Reformer Review (2026)" excerpt="The real Balanced Body flagship sold on Amazon, reviewed honestly." href="/blog/balanced-body-allegro-2-review" category="Equipment Review" readTime="11 min read" date="September 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026)" excerpt="All 10 major reformer brands ranked, from Balanced Body and Merrithew to Align and AeroPilates." href="/blog/best-pilates-reformer-brands" category="Brand Guide" readTime="18 min read" date="October 2026" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Align Pilates vs Balanced Body (2026)" excerpt="How Align's home reformers compare with Balanced Body on springs, build and price." href="/blog/align-pilates-vs-balanced-body" category="Brand Guide" readTime="13 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
-                <ArticleCard title="Merrithew SPX Max vs V2 Max (2026)" excerpt="Merrithew's two main reformers side by side, for home and studio buyers." href="/blog/merrithew-spx-max-vs-v2-max" category="Equipment Review" readTime="11 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
-                <ArticleCard title="Balanced Body Pilates (2026)" excerpt="The full Balanced Body range, from props to the Studio Reformer." href="/blog/balanced-body-pilates" category="Brand Guide" readTime="11 min read" date="October 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
+                <ArticleCard title="Merrithew At Home SPX Review (2027)" excerpt="The real Amazon-sold SPX-family machine, reviewed honestly." href="/blog/merrithew-spx-max-review" category="Equipment Review" readTime="11 min read" date="September 2026" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Balanced Body Studio Reformer Review (2027)" excerpt="The real Balanced Body flagship sold on Amazon, reviewed honestly." href="/blog/balanced-body-allegro-2-review" category="Equipment Review" readTime="11 min read" date="September 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027)" excerpt="All 10 major reformer brands ranked, from Balanced Body and Merrithew to Align and AeroPilates." href="/blog/best-pilates-reformer-brands" category="Brand Guide" readTime="18 min read" date="October 2026" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Align Pilates vs Balanced Body (2027)" excerpt="How Align's home reformers compare with Balanced Body on springs, build and price." href="/blog/align-pilates-vs-balanced-body" category="Brand Guide" readTime="13 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
+                <ArticleCard title="Merrithew SPX Max vs V2 Max (2027)" excerpt="Merrithew's two main reformers side by side, for home and studio buyers." href="/blog/merrithew-spx-max-vs-v2-max" category="Equipment Review" readTime="11 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
+                <ArticleCard title="Balanced Body Pilates (2027)" excerpt="The full Balanced Body range, from props to the Studio Reformer." href="/blog/balanced-body-pilates" category="Brand Guide" readTime="11 min read" date="October 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
               </div>
             </div>
           </div>

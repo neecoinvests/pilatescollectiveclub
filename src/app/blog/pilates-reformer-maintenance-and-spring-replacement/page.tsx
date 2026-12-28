@@ -12,11 +12,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates Reformer Maintenance & Spring Replacement (2026)",
+  title: "Pilates Reformer Maintenance & Spring Replacement (2027)",
   description: "What wears out on a reformer and when: spring lifespan, rope replacement, rail cleaning and a maintenance schedule for home and studio machines.",
   keywords: ["pilates reformer maintenance", "pilates reformer spring replacement", "how often replace reformer springs", "reformer rope replacement", "pilates reformer cleaning", "reformer carriage noisy", "pilates equipment maintenance schedule", "reformer upholstery care"],
   openGraph: {
-    title: "Pilates Reformer Maintenance & Spring Replacement (2026)",
+    title: "Pilates Reformer Maintenance & Spring Replacement (2027)",
     description: "What wears out, how often, and how to keep a machine feeling like it did new.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-reformer-maintenance-and-spring-replacement",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Reformer Maintenance & Spring Replacement (2026)",
+    title: "Reformer Maintenance & Spring Replacement (2027)",
     description: "Spring lifespan, rope replacement, rail cleaning and a real schedule.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-spring-detail.png"],
   },
@@ -37,7 +37,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates Reformer Maintenance & Spring Replacement (2026)",
+      "headline": "Pilates Reformer Maintenance & Spring Replacement (2027)",
       "description": "A maintenance guide for Pilates reformers: spring lifespan and replacement, ropes and straps, rail and wheel cleaning, footbar and upholstery care, with schedules for home and studio use.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-reformer-maintenance-and-spring-replacement",
       "datePublished": "2026-09-16",
@@ -86,7 +86,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["The core of any maintenance plan", "Replace ropes as they stretch under load", "Track and wheel cleaning, the best-value task", "For wiping down between sessions", "Restores upholstery that has dried out", "Grip for sound but slick upholstery"];
 
-const ITEM_LIST = productItemList("Pilates Reformer Maintenance & Spring Replacement (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates Reformer Maintenance & Spring Replacement (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function ReformerMaintenancePage() {
   return (

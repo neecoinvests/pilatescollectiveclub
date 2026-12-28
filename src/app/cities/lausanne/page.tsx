@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Lausanne (2026)",
+  title: "Best Pilates Studios in Lausanne (2027)",
   description: "The best Pilates studios in Lausanne: reformer studios from the city center to Montchoisi and Avenue de France. Four curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates lausanne", "reformer pilates lausanne", "best pilates studios lausanne", "pilates studio lausanne", "pilates ouchy", "pilates suisse romande", "pilates switzerland", "best pilates lausanne", "pilates classes lausanne", "pilates vaud"],
   openGraph: {
-    title: "Best Pilates Studios in Lausanne (2026)",
+    title: "Best Pilates Studios in Lausanne (2027)",
     description: "Four curated Pilates studios in Lausanne: reformer and classical method picks from Ouchy to the city center. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/lausanne",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Lausanne (2026)",
+    title: "Best Pilates Studios in Lausanne (2027)",
     description: "Our curated guide to Lausanne's best Pilates studios: four verified studios with booking tips.",
     images: ["https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=1200&q=80"],
   },
@@ -215,7 +215,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Lausanne (2026)",
+      "headline": "Best Pilates Studios in Lausanne (2027)",
       "description": "The best Pilates studios in Lausanne: reformer studios from the city center to Montchoisi and Avenue de France. Four curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/lausanne",
       "datePublished": "2026-06-28",

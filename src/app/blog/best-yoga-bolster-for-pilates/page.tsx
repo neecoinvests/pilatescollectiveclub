@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Bolsters for Pilates (2026): Compared & Ranked",
+  title: "Best Bolsters for Pilates (2027): Compared & Ranked",
   description: "The best bolsters for Pilates compared: rectangular, round, pranayama and prenatal bolsters ranked for firmness, fill, spinal support and side-lying work.",
-  keywords: ["best yoga bolster for pilates", "pilates bolster", "restorative bolster", "rectangular yoga bolster", "round yoga bolster", "pranayama bolster", "buckwheat bolster", "prenatal pilates bolster", "bolster for spinal support", "pilates bolster 2026"],
+  keywords: ["best yoga bolster for pilates", "pilates bolster", "restorative bolster", "rectangular yoga bolster", "round yoga bolster", "pranayama bolster", "buckwheat bolster", "prenatal pilates bolster", "bolster for spinal support", "pilates bolster 2027"],
   openGraph: {
-    title: "Best Bolsters for Pilates (2026): Compared & Ranked",
+    title: "Best Bolsters for Pilates (2027): Compared & Ranked",
     description: "Rectangular, round, pranayama and prenatal bolsters compared for firmness, fill and spinal support.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-yoga-bolster-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Bolsters for Pilates (2026)",
+    title: "Best Bolsters for Pilates (2027)",
     description: "The bolsters worth buying for restorative, prenatal and supported Pilates work.",
     images: ["https://pilatescollectiveclub.com/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Bolsters for Pilates (2026): Compared & Ranked",
+      "headline": "Best Bolsters for Pilates (2027): Compared & Ranked",
       "description": "Rectangular, round, pranayama, buckwheat and prenatal bolsters compared for firmness, fill, spinal support and side-lying Pilates work.",
       "url": "https://pilatescollectiveclub.com/blog/best-yoga-bolster-for-pilates",
       "datePublished": "2026-09-10",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Bolsters for Pilates (2026)",
+      "name": "Best Bolsters for Pilates (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -150,7 +150,7 @@ export default function BestYogaBolsterForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Props</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Bolsters<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
+              Best Bolsters<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -229,10 +229,10 @@ export default function BestYogaBolsterForPilatesPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates and Pregnancy" excerpt="What changes each trimester, which positions to set aside, and how to keep practicing safely." href="/blog/pilates-and-pregnancy" category="Health" readTime="11 min read" date="June 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Best Yoga Blocks for Pilates (2026)" excerpt="Cork, foam and wood blocks compared for support, height and stability." href="/blog/best-yoga-blocks-for-pilates" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-props-cork-ring.png" />
-                <ArticleCard title="Best Yoga Mat Towel for Pilates (2026): Compared & Ranked" excerpt="The best yoga mat towels for Pilates, Manduka eQua, Liforme, Gaiam, and more compared for grip, sweat absorption…" href="/blog/best-yoga-mat-towel-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Yoga Blocks for Pilates (2027)" excerpt="Cork, foam and wood blocks compared for support, height and stability." href="/blog/best-yoga-blocks-for-pilates" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-props-cork-ring.png" />
+                <ArticleCard title="Best Yoga Mat Towel for Pilates (2027): Compared & Ranked" excerpt="The best yoga mat towels for Pilates, Manduka eQua, Liforme, Gaiam, and more compared for grip, sweat absorption…" href="/blog/best-yoga-mat-towel-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Exercise Sliders for Pilates (2027): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Mini Resistance Loops for Pilates (2027): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>
           </div>

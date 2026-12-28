@@ -10,7 +10,7 @@ import ArticleCard from "@/components/ArticleCard";
 import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
-const TITLE = "Best Sweat Towel for Lagree (2026): Grip & Hand Towels";
+const TITLE = "Best Sweat Towel for Lagree (2027): Grip & Hand Towels";
 const DESCRIPTION =
   "The best sweat towel for Lagree: grip towels that cover a sweaty carriage plus quick-dry hand towels for face and handles. 5 verified Amazon picks.";
 
@@ -123,7 +123,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      name: "Best Sweat Towel for Lagree (2026)",
+      name: "Best Sweat Towel for Lagree (2027)",
       numberOfItems: PRODUCTS.length,
       itemListElement: PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -192,7 +192,7 @@ export default function BestSweatTowelForLagreePage() {
               <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold tracking-wide" style={{ backgroundColor: "#f0ebe8", color: "#5c4a3d" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
-              Best Sweat Towel for Lagree (2026): Grip Towels &amp; Hand Towels
+              Best Sweat Towel for Lagree (2027): Grip Towels &amp; Hand Towels
             </h1>
             <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -276,7 +276,7 @@ export default function BestSweatTowelForLagreePage() {
               <h2 className="mb-6 r-d r-h2" style={{ color: "#2d1f17" }}>Further Reading</h2>
               <div className="grid md:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Lagree Essentials (2026): What to Wear, Bring & Buy"
+                  title="Lagree Essentials (2027): What to Wear, Bring & Buy"
                   excerpt="The complete kit list for Lagree: clothing, grip socks, towels and what to pack for your first class."
                   href="/blog/lagree-essentials"
                   category="Lagree"
@@ -285,7 +285,7 @@ export default function BestSweatTowelForLagreePage() {
                   imageUrl="/pictures/stitch-reformer-row-studio.png"
                 />
                 <ArticleCard
-                  title="Best Grip Socks for Lagree (2026)"
+                  title="Best Grip Socks for Lagree (2027)"
                   excerpt="Full-toe, toeless and multi-pack grip socks for a sweaty Megaformer carriage and platforms."
                   href="/blog/best-lagree-grip-socks"
                   category="Lagree"
@@ -294,7 +294,7 @@ export default function BestSweatTowelForLagreePage() {
                   imageUrl="/pictures/stitch-grip-socks-footbar.png"
                 />
                 <ArticleCard
-                  title="Best Bag for Lagree (2026)"
+                  title="Best Bag for Lagree (2027)"
                   excerpt="Gym bags with wet and shoe compartments: room for a towel, bottle and a change of clothes."
                   href="/blog/best-lagree-bag"
                   category="Lagree"
@@ -303,7 +303,7 @@ export default function BestSweatTowelForLagreePage() {
                   imageUrl="/pictures/stitch-studio-bench-towels.png"
                 />
                 <ArticleCard
-                  title="Best Yoga Mat Towel for Pilates (2026)"
+                  title="Best Yoga Mat Towel for Pilates (2027)"
                   excerpt="Non-slip mat towels that turn a sweaty mat or carriage into a stable surface."
                   href="/blog/best-yoga-mat-towel-for-pilates"
                   category="Equipment"

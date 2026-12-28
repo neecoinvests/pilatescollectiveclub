@@ -11,28 +11,28 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best High-Waist Pilates Leggings (2026)",
+  title: "Best High-Waist Pilates Leggings (2027)",
   description: "The best high-waist leggings for Pilates, compared on waistband hold, squat-proof fabric and reformer performance: Lululemon Align, CRZ YOGA and more.",
   keywords: [
     "best high waist pilates leggings",
     "high waist leggings pilates",
     "best high waisted leggings reformer",
     "high rise pilates leggings women",
-    "best high waist workout leggings 2026",
+    "best high waist workout leggings 2027",
     "squat proof high waist leggings pilates",
     "high waist leggings lagree",
     "best pilates leggings high rise",
   ],
   openGraph: {
-    title: "Best High-Waist Pilates Leggings (2026)",
+    title: "Best High-Waist Pilates Leggings (2027)",
     description: "Compared on waistband hold, squat-proof opacity, and reformer performance. Our top high-rise legging picks for Pilates.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-high-waist-pilates-leggings",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg", width: 1200, height: 630, alt: "Best High-Waist Pilates Leggings 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg", width: 1200, height: 630, alt: "Best High-Waist Pilates Leggings 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best High-Waist Pilates Leggings (2026)",
+    title: "Best High-Waist Pilates Leggings (2027)",
     description: "Compared on waistband hold, squat-proof opacity, and reformer performance. Our top high-rise legging picks.",
     images: ["https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg"],
   },
@@ -102,7 +102,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best High-Waist Pilates Leggings (2026)",
+      headline: "Best High-Waist Pilates Leggings (2027)",
       description: "The best high-waist leggings for Pilates: compared on waistband hold, squat-proof fabric, and reformer performance.",
       url: "https://pilatescollectiveclub.com/blog/best-high-waist-pilates-leggings",
       datePublished: "2026-07-06",
@@ -139,7 +139,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Overall", "Best for Tall Practitioners", "Best Budget", "Best Sculpting", "Best Mid-Range", "Best Versatile"];
 
-const ITEM_LIST = productItemList("Best High-Waist Pilates Leggings (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best High-Waist Pilates Leggings (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestHighWaistPilatesLeggingsPage() {
   return (
@@ -154,7 +154,7 @@ export default function BestHighWaistPilatesLeggingsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#0a0a0a" }}>Clothing</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best High-Waist Pilates Leggings<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
+              Best High-Waist Pilates Leggings<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -168,7 +168,7 @@ export default function BestHighWaistPilatesLeggingsPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" alt="Best High-Waist Pilates Leggings 2026" fill className="object-cover" priority />
+              <Image src="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" alt="Best High-Waist Pilates Leggings 2027" fill className="object-cover" priority />
             </div>
           </div>
         </section>
@@ -209,9 +209,9 @@ export default function BestHighWaistPilatesLeggingsPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Leggings" excerpt="The full roundup: all lengths, rises, and fabrics compared for reformer and mat Pilates performance." href="/blog/best-pilates-leggings" category="Clothing" readTime="9 min" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
                 <ArticleCard title="Lululemon Align vs Alo Airbrush" excerpt="The two most-compared Pilates leggings head to head: fabric feel, waistband hold, and value." href="/blog/lululemon-align-vs-alo-airbrush" category="Comparison" readTime="7 min" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Leggings for Lagree (2026): 5 Pairs by Use" excerpt="The best leggings for Lagree: what matters on a moving Megaformer carriage, plus five verified pairs from budget…" href="/blog/best-leggings-for-lagree" category="Lagree" readTime="9 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Leggings for Reformer Pilates (2026): Compared & Ranked" excerpt="The best leggings for reformer Pilates in 2026: Lululemon Align, Alo Airbrush, Varley, Vuori, and Gymshark…" href="/blog/best-leggings-for-reformer-pilates" category="Activewear" readTime="8 min read" imageUrl="/pictures/stitch-teaser-pose-back.png" />
-                <ArticleCard title="Best Luxury Pilates Leggings (2026)" excerpt="The finest pilates leggings money can buy on Amazon, Wolford, Splits59, Varley, Sweaty Betty, Year of Ours and…" href="/blog/best-luxury-pilates-leggings" category="Activewear" readTime="10 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
+                <ArticleCard title="Best Leggings for Lagree (2027): 5 Pairs by Use" excerpt="The best leggings for Lagree: what matters on a moving Megaformer carriage, plus five verified pairs from budget…" href="/blog/best-leggings-for-lagree" category="Lagree" readTime="9 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
+                <ArticleCard title="Best Leggings for Reformer Pilates (2027): Compared & Ranked" excerpt="The best leggings for reformer Pilates in 2027: Lululemon Align, Alo Airbrush, Varley, Vuori, and Gymshark…" href="/blog/best-leggings-for-reformer-pilates" category="Activewear" readTime="8 min read" imageUrl="/pictures/stitch-teaser-pose-back.png" />
+                <ArticleCard title="Best Luxury Pilates Leggings (2027)" excerpt="The finest pilates leggings money can buy on Amazon, Wolford, Splits59, Varley, Sweaty Betty, Year of Ours and…" href="/blog/best-luxury-pilates-leggings" category="Activewear" readTime="10 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
               </div>
             </div>
           </div>

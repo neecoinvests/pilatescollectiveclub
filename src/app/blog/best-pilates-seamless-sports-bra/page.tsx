@@ -10,28 +10,28 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Seamless Sports Bras for Pilates (2026)",
+  title: "Best Seamless Sports Bras for Pilates (2027)",
   description: "The best seamless sports bras for Pilates: no pressure points, no chafing, full movement. Picks from Lululemon, Alo, Gymshark, Girlfriend Collective, and more.",
   keywords: [
     "best seamless sports bra pilates",
     "seamless sports bra reformer pilates",
     "best wireless sports bra pilates",
-    "pilates sports bra seamless 2026",
+    "pilates sports bra seamless 2027",
     "no wire sports bra pilates",
     "best seamless bra yoga pilates",
     "pilates bra no seams",
     "best low impact seamless bra pilates",
   ],
   openGraph: {
-    title: "Best Seamless Sports Bras for Pilates (2026)",
+    title: "Best Seamless Sports Bras for Pilates (2027)",
     description: "No pressure points, no chafing, full movement: the best seamless sports bras for Pilates compared and ranked.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-seamless-sports-bra",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg", width: 1200, height: 630, alt: "Best Seamless Sports Bras for Pilates 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg", width: 1200, height: 630, alt: "Best Seamless Sports Bras for Pilates 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Seamless Sports Bras for Pilates (2026)",
+    title: "Best Seamless Sports Bras for Pilates (2027)",
     description: "No pressure points, no chafing, full movement: the best seamless sports bras for Pilates compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg"],
   },
@@ -101,7 +101,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Seamless Sports Bras for Pilates (2026)",
+      headline: "Best Seamless Sports Bras for Pilates (2027)",
       description: "The best seamless sports bras for Pilates: no pressure points, no chafing, full movement. Compared and ranked.",
       url: "https://pilatescollectiveclub.com/blog/best-pilates-seamless-sports-bra",
       datePublished: "2026-07-06",
@@ -138,7 +138,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best for Reformer & Spin", "Best Budget", "Best Sustainable", "Best Overall", "Best Support + Style", "Best Seamless Construction"];
 
-const ITEM_LIST = productItemList("Best Seamless Sports Bras for Pilates (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Seamless Sports Bras for Pilates (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestPilatesSeamlessSportsBraPage() {
   return (
@@ -153,7 +153,7 @@ export default function BestPilatesSeamlessSportsBraPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#0a0a0a" }}>Clothing</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Seamless Sports Bras for Pilates<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
+              Best Seamless Sports Bras for Pilates<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -167,7 +167,7 @@ export default function BestPilatesSeamlessSportsBraPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" alt="Best Seamless Sports Bras for Pilates 2026" fill className="object-cover" priority />
+              <Image src="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" alt="Best Seamless Sports Bras for Pilates 2027" fill className="object-cover" priority />
             </div>
           </div>
         </section>
@@ -215,9 +215,9 @@ export default function BestPilatesSeamlessSportsBraPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Sports Bras" excerpt="The full roundup of top-rated sports bras for Pilates: padded, wired, and wireless options compared." href="/blog/best-pilates-sports-bra" category="Clothing" readTime="8 min" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Bodysuits" excerpt="One-piece options that eliminate bra-top coordination entirely: the best bodysuits for reformer Pilates." href="/blog/best-pilates-bodysuits" category="Clothing" readTime="7 min" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Sports Bra for Lagree (2026): 6 Picks by Support" excerpt="The best sports bra for Lagree, matched to support level: high-impact picks for jumps and lunges, smooth backs for…" href="/blog/best-sports-bra-for-lagree" category="Lagree" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Sports Bra for Lagree (2027): 6 Picks by Support" excerpt="The best sports bra for Lagree, matched to support level: high-impact picks for jumps and lunges, smooth backs for…" href="/blog/best-sports-bra-for-lagree" category="Lagree" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
               </div>
             </div>
           </div>

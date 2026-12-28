@@ -12,11 +12,11 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Osteoporosis (2026): Safe Exercise Guide",
+  title: "Pilates for Osteoporosis (2027): Safe Exercise Guide",
   description: "Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to modify for fracture risk.",
-  keywords: ["pilates for osteoporosis", "pilates osteopenia", "pilates bone density", "pilates fracture prevention", "pilates for older adults bones", "safe pilates osteoporosis", "pilates spinal compression", "pilates vertebral fracture prevention", "bone building pilates", "pilates for low bone density 2026"],
+  keywords: ["pilates for osteoporosis", "pilates osteopenia", "pilates bone density", "pilates fracture prevention", "pilates for older adults bones", "safe pilates osteoporosis", "pilates spinal compression", "pilates vertebral fracture prevention", "bone building pilates", "pilates for low bone density 2027"],
   openGraph: {
-    title: "Pilates for Osteoporosis (2026): Safe Exercises and Critical Modifications",
+    title: "Pilates for Osteoporosis (2027): Safe Exercises and Critical Modifications",
     description: "Which Pilates exercises safely support bone density, and which movements pose fracture risk for people with osteoporosis.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-for-osteoporosis",
@@ -37,7 +37,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates for Osteoporosis (2026): Safe Exercises & What to Avoid",
+      "headline": "Pilates for Osteoporosis (2027): Safe Exercises & What to Avoid",
       "description": "Evidence-based guide to Pilates for osteoporosis and osteopenia, which exercises help, which to avoid, and the critical modifications for fracture risk reduction.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-for-osteoporosis",
       "datePublished": "2026-06-01",

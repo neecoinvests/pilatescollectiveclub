@@ -9,19 +9,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Megaformer Platform Extender (2026): Boxes & Risers",
+  title: "Best Megaformer Platform Extender (2027): Boxes & Risers",
   description: "The best platform extenders, risers and jump boards for Megaformer and Pilates reformers, compared for taller riders, advanced positions and fit.",
-  keywords: ["megaformer platform extender", "reformer platform extender 2026", "lagree platform riser", "pilates reformer jump board", "reformer box extender", "megaformer accessories for tall practitioners", "reformer platform extension"],
+  keywords: ["megaformer platform extender", "reformer platform extender 2027", "lagree platform riser", "pilates reformer jump board", "reformer box extender", "megaformer accessories for tall practitioners", "reformer platform extension"],
   openGraph: {
-    title: "Best Megaformer Platform Extender (2026)",
+    title: "Best Megaformer Platform Extender (2027)",
     description: "Platform extenders and risers compared for taller practitioners, advanced positions, and machine compatibility.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-megaformer-platform-extender",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg", width: 1200, height: 630, alt: "Best Megaformer Platform Extender 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg", width: 1200, height: 630, alt: "Best Megaformer Platform Extender 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Megaformer Platform Extender (2026)",
+    title: "Best Megaformer Platform Extender (2027)",
     description: "Platform extenders compared for Megaformer and reformer machines.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg"],
   },
@@ -97,7 +97,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Megaformer Platform Extender (2026)",
+      "headline": "Best Megaformer Platform Extender (2027)",
       "description": "Platform extenders and risers compared for taller practitioners, advanced positions, and machine compatibility.",
       "url": "https://pilatescollectiveclub.com/blog/best-megaformer-platform-extender",
       "datePublished": "2026-06-30",
@@ -109,7 +109,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Megaformer Platform Extenders (2026)",
+      "name": "Best Megaformer Platform Extenders (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -157,13 +157,13 @@ export default function BestPlatformExtenderPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree Method</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Megaformer<br /><span style={{ color: "#a98a5f" }}>Platform Extender (2026)</span>
+              Best Megaformer<br /><span style={{ color: "#a98a5f" }}>Platform Extender (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated June 2026 · 8 min read</p>
             <TopPick label="Top reformer add-on" name="Balanced Body Padded Jumpboard" price="$280.00" note="The closest reformer add-on sold on Amazon" url="https://www.amazon.com/dp/B08CS4LJZ7?tag=pilatescollective-20" />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              Standard Megaformer platform dimensions don&apos;t always accommodate taller practitioners or the wide-base standing positions central to Lagree programming. This guide compares the six best platform extenders, jump boards, and risers for Megaformer and Pilates reformer machines in 2026: covering authentic Lagree accessories, cross-brand options, and budget alternatives.
+              Standard Megaformer platform dimensions don&apos;t always accommodate taller practitioners or the wide-base standing positions central to Lagree programming. This guide compares the six best platform extenders, jump boards, and risers for Megaformer and Pilates reformer machines in 2027: covering authentic Lagree accessories, cross-brand options, and budget alternatives.
             </p>
           </div>
         </section>
@@ -171,7 +171,7 @@ export default function BestPlatformExtenderPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" alt="Best Megaformer platform extender 2026" fill className="object-cover" />
+              <Image src="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" alt="Best Megaformer platform extender 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -253,11 +253,11 @@ export default function BestPlatformExtenderPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Megaformer Machine (2026)" excerpt="Lagree M3S, The Micro, M3X, and more compared for home and studio Lagree training." href="/blog/best-megaformer-machine" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Lagree Reformer Springs & Resistance Cables (2026)" excerpt="The best replacement springs and resistance cables for Megaformer and Lagree-style machines." href="/blog/best-lagree-resistance-springs-cables" category="Equipment" readTime="9 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
-                <ArticleCard title="Lagree Micro vs Megaformer (2026): Home Machine or Studio?" excerpt="Lagree Fitness's own home machine, sold by Lagree Fitness on Amazon. Per the listing: 72\\" href="/blog/lagree-micro-vs-megaformer" category="Lagree" readTime="11 min read" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
-                <ArticleCard title="Lagree Essentials (2026): What to Wear, Bring & Buy" excerpt="Everything to wear, bring and buy for Lagree on one page, best, budget and splurge picks, verified prices, and…" href="/blog/lagree-essentials" category="Lagree" readTime="11 min read" imageUrl="/pictures/stitch-reformer-row-studio.png" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Best Megaformer Machine (2027)" excerpt="Lagree M3S, The Micro, M3X, and more compared for home and studio Lagree training." href="/blog/best-megaformer-machine" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Lagree Reformer Springs & Resistance Cables (2027)" excerpt="The best replacement springs and resistance cables for Megaformer and Lagree-style machines." href="/blog/best-lagree-resistance-springs-cables" category="Equipment" readTime="9 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
+                <ArticleCard title="Lagree Micro vs Megaformer (2027): Home Machine or Studio?" excerpt="Lagree Fitness's own home machine, sold by Lagree Fitness on Amazon. Per the listing: 72\\" href="/blog/lagree-micro-vs-megaformer" category="Lagree" readTime="11 min read" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
+                <ArticleCard title="Lagree Essentials (2027): What to Wear, Bring & Buy" excerpt="Everything to wear, bring and buy for Lagree on one page, best, budget and splurge picks, verified prices, and…" href="/blog/lagree-essentials" category="Lagree" readTime="11 min read" imageUrl="/pictures/stitch-reformer-row-studio.png" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>
           </div>

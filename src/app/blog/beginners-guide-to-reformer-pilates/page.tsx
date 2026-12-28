@@ -12,7 +12,7 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Beginner's Guide to Reformer Pilates (2026): What to Expect",
+  title: "Beginner's Guide to Reformer Pilates (2027): What to Expect",
   description: "Everything before your first reformer class: what to wear, what to expect, how to choose a studio, and how to progress. The guide we wish we had on day one.",
   openGraph: {
     title: "The Beginner's Guide to Reformer Pilates",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: "Everything you need to know before your first reformer Pilates class.",
     images: ["https://pilatescollectiveclub.com/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg"],
   },
-  keywords: ["reformer pilates for beginners", "beginner reformer pilates guide", "first reformer pilates class", "what to expect reformer pilates", "how to start reformer pilates", "reformer pilates tips beginners", "pilates reformer beginner workout", "is reformer pilates hard for beginners", "reformer pilates studio what to know", "beginner pilates 2026"],
+  keywords: ["reformer pilates for beginners", "beginner reformer pilates guide", "first reformer pilates class", "what to expect reformer pilates", "how to start reformer pilates", "reformer pilates tips beginners", "pilates reformer beginner workout", "is reformer pilates hard for beginners", "reformer pilates studio what to know", "beginner pilates 2027"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/beginners-guide-to-reformer-pilates",
   },
@@ -135,7 +135,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["A quality mat for home practice between classes", "Required at reformer class to stop sliding", "Practice reformer-style moves at home", "Usually introduced by your third or fourth class", "Keeps socks, water and a change of clothes together"];
 
-const ITEM_LIST = productItemList("Beginner's Guide to Reformer Pilates (2026): What to Expect", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Beginner's Guide to Reformer Pilates (2027): What to Expect", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
@@ -172,6 +172,22 @@ export default function BeginnerGuideReformerPage() {
                 <p>Unlike free weights or bodyweight training, the reformer loads the body through the full range of motion in a way that challenges muscles eccentrically (as they lengthen) rather than just concentrically (as they shorten). This is why Pilates builds a different kind of strength: longer, more integrated, and less prone to the imbalances that develop through conventional gym training.</p>
                 <p>Joseph Pilates designed the reformer as the central apparatus of his method, calling it the &quot;Universal Reformer.&quot; Nearly a century later, the fundamental design is largely unchanged, which tells you something about how well he thought it through.</p>
               </Section>
+
+            </article>
+
+            {/* Equipment */}
+            <div className="my-12 py-10" style={{ borderTop: "1px solid #ddd6cc", borderBottom: "1px solid #ddd6cc" }}>
+              <p className="text-[12.5px] font-bold mb-2" style={{ color: "#0a0a0a" }}>Equipment</p>
+              <h2 className="mb-8 r-d r-h2">Recommended kit</h2>
+              <div className="space-y-8">
+                {PRODUCTS.map((p) => (
+                  <ProductCard key={p.name} name={p.name} description={p.description} price={p.price} affiliateUrl={p.affiliateUrl} />
+                ))}
+              </div>
+            </div>
+
+
+            <article className="prose-custom">
 
               <Section title="What should I expect in my first class?">
                 <p>Your first reformer class will feel unfamiliar. The spring system, the footbar height, the straps, the terminology: there&apos;s a lot to absorb. Good instructors know this, and first-level classes are designed to introduce each element progressively rather than overwhelm you.</p>
@@ -215,17 +231,6 @@ export default function BeginnerGuideReformerPage() {
 
 
             {FAQS.length > 0 && <FaqSection faqs={FAQS} />}
-            {/* Equipment */}
-            <div className="mt-16 pt-12" style={{ borderTop: "1px solid #ddd6cc" }}>
-              <p className="text-[12.5px] font-bold mb-2" style={{ color: "#0a0a0a" }}>Equipment</p>
-              <h2 className="mb-8 r-d r-h2">Recommended kit</h2>
-              <div className="space-y-8">
-                {PRODUCTS.map((p) => (
-                  <ProductCard key={p.name} name={p.name} description={p.description} price={p.price} affiliateUrl={p.affiliateUrl} />
-                ))}
-              </div>
-            </div>
-
             {/* Continue reading */}
             <div className="mt-16 pt-12" style={{ borderTop: "1px solid #ddd6cc" }}>
               <h2 className="mb-8 r-d r-h2">Continue reading</h2>

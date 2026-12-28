@@ -13,7 +13,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/lagree-for-weight-loss";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-studio-modern-row.png";
-const TITLE = "Lagree for Weight Loss (2026): What to Really Expect";
+const TITLE = "Lagree for Weight Loss (2027): What to Really Expect";
 const DESCRIPTION =
   "Can Lagree help you lose weight? An honest guide to what it does for fat loss and body shape, how often to go, how to track results, and the tools that help.";
 
@@ -229,7 +229,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Tools for Tracking Lagree Weight Loss (2026)",
+      "name": "Tools for Tracking Lagree Weight Loss (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -311,7 +311,7 @@ export default function LagreeForWeightLossPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree for Weight Loss<br /><span style={{ color: "#a98a5f" }}>(2026): What to Really Expect</span>
+              Lagree for Weight Loss<br /><span style={{ color: "#a98a5f" }}>(2027): What to Really Expect</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

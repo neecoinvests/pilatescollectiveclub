@@ -13,7 +13,7 @@ import { jsonLdHtml } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Best Pilates Mat (2026): 7 Verified Picks",
   description: "7 verified, in-stock Pilates mats on Amazon, from thickness tiers to alignment lines and eco-friendlier TPE: led by the Gaiam Premium Yoga Mat, 6mm ($16.79).",
-  keywords: ["best pilates mat", "pilates mat 2026", "best mat for pilates", "gaiam premium yoga mat pilates", "6mm pilates mat", "10mm yoga mat", "TPE yoga mat", "yoga mat alignment lines", "non-slip pilates mat", "pilates mat vs yoga mat", "best pilates mat buy"],
+  keywords: ["best pilates mat", "pilates mat 2027", "best mat for pilates", "gaiam premium yoga mat pilates", "6mm pilates mat", "10mm yoga mat", "TPE yoga mat", "yoga mat alignment lines", "non-slip pilates mat", "pilates mat vs yoga mat", "best pilates mat buy"],
   openGraph: {
     title: "Best Pilates Mat (2026): 7 Verified Picks",
     description: "Seven Pilates mats we verified as real, in-stock Amazon listings: ranked and compared across thickness, material, and features.",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Mat (2026)",
+    title: "Best Pilates Mat (2027)",
     description: "7 verified, in-stock picks: compared on thickness, material, and features.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg"],
   },
@@ -123,7 +123,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Mat (2026)",
+      "name": "Best Pilates Mat (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",

@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Houston, TX (2026)",
+  title: "Best Pilates Studios in Houston, TX (2027)",
   description: "The best Pilates studios in Houston, from River Oaks reformer boutiques to classical method in the Heights and Midtown. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates houston", "reformer pilates houston", "best pilates studios houston tx", "pilates studio houston", "pilates classes houston", "river oaks pilates", "heights pilates houston", "pilates texas", "best reformer pilates houston", "pilates midtown houston"],
   openGraph: {
-    title: "Best Pilates Studios in Houston, TX (2026)",
+    title: "Best Pilates Studios in Houston, TX (2027)",
     description: "Six curated Pilates studios in Houston: River Oaks reformer boutiques to the Heights. Verified October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/houston",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Houston (2026)",
+    title: "Best Pilates Studios in Houston (2027)",
     description: "Six curated Pilates studios in Houston: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1530089711124-9ca31fb9e863?w=1200&q=80"],
   },
@@ -215,7 +215,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      "headline": "The Best Pilates Studios in Houston, TX (2026)",
+      "headline": "The Best Pilates Studios in Houston, TX (2027)",
       "description": "A curated guide to the six best Pilates studios in Houston, Texas: verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/houston",
       "dateModified": "2026-10-03",

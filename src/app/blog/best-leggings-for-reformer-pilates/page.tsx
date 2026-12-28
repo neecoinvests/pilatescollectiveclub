@@ -11,10 +11,10 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Leggings for Reformer Pilates (2026): Compared & Ranked",
-  description: "The best leggings for reformer Pilates in 2026: Lululemon Align, Alo Airbrush, Varley, Vuori and Gymshark compared on opacity, waistband and fit.",
+  title: "Best Leggings for Reformer Pilates (2027): Compared & Ranked",
+  description: "The best leggings for reformer Pilates in 2027: Lululemon Align, Alo Airbrush, Varley, Vuori and Gymshark compared on opacity, waistband and fit.",
   openGraph: {
-    title: "Best Leggings for Reformer Pilates (2026): Compared & Ranked",
+    title: "Best Leggings for Reformer Pilates (2027): Compared & Ranked",
     description: "The best leggings for reformer Pilates: compared on opacity, seam placement, and performance on the carriage.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-leggings-for-reformer-pilates",
@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Leggings for Reformer Pilates (2026)",
+    title: "Best Leggings for Reformer Pilates (2027)",
     description: "The best leggings for reformer Pilates: studio-compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-teaser-pose-back.png"],
   },
-  keywords: ["best leggings for reformer pilates", "reformer pilates leggings", "best pilates leggings", "lululemon align reformer pilates", "alo airbrush pilates leggings", "varley leggings pilates", "opaque pilates leggings", "no inner seam pilates leggings", "pilates leggings 2026", "gymshark pilates leggings"],
+  keywords: ["best leggings for reformer pilates", "reformer pilates leggings", "best pilates leggings", "lululemon align reformer pilates", "alo airbrush pilates leggings", "varley leggings pilates", "opaque pilates leggings", "no inner seam pilates leggings", "pilates leggings 2027", "gymshark pilates leggings"],
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/best-leggings-for-reformer-pilates" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -90,7 +90,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-leggings-for-reformer-pilates/#article",
-      "headline": "Best Leggings for Reformer Pilates (2026): Compared & Ranked",
+      "headline": "Best Leggings for Reformer Pilates (2027): Compared & Ranked",
       "description": "The best leggings for reformer Pilates: compared on opacity, seam placement, waistband security, and performance on the carriage.",
       "image": { "@type": "ImageObject", "url": "https://pilatescollectiveclub.com/pictures/stitch-teaser-pose-back.png", "width": 1200, "height": 630 },
       "author": { "@type": "Organization", "@id": "https://pilatescollectiveclub.com/#organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" },
@@ -124,7 +124,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best overall legging for reformer", "Best premium legging", "Best compressive legging", "Best for breathability", "Best budget legging"];
 
-const ITEM_LIST = productItemList("Best Leggings for Reformer Pilates (2026): Compared & Ranked", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Leggings for Reformer Pilates (2027): Compared & Ranked", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestLeggingsForReformerPilatesPage() {
   return (
@@ -142,7 +142,7 @@ export default function BestLeggingsForReformerPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Reformer Pilates</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Leggings for<br /><span style={{ color: "#a98a5f" }}>Reformer Pilates (2026)</span>
+              Best Leggings for<br /><span style={{ color: "#a98a5f" }}>Reformer Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

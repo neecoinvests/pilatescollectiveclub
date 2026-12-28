@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Office Workers (2026): Fix Desk Posture & Pain",
+  title: "Pilates for Office Workers (2027): Fix Desk Posture & Pain",
   description: "Pilates for desk workers: the exercises that counteract sitting, tech neck, and hip flexor tightness. A practical guide for office workers with limited time.",
-  keywords: ["pilates for office workers", "pilates desk job", "pilates for sitting all day", "pilates tech neck fix", "pilates sedentary lifestyle", "pilates work from home", "pilates for desk posture", "pilates lower back desk", "pilates hip flexors sitting", "office worker pilates 2026"],
+  keywords: ["pilates for office workers", "pilates desk job", "pilates for sitting all day", "pilates tech neck fix", "pilates sedentary lifestyle", "pilates work from home", "pilates for desk posture", "pilates lower back desk", "pilates hip flexors sitting", "office worker pilates 2027"],
   openGraph: {
-    title: "Pilates for Office Workers (2026): The Antidote to Desk Posture",
+    title: "Pilates for Office Workers (2027): The Antidote to Desk Posture",
     description: "How Pilates specifically counters the damage of sitting all day, and the most time-efficient way to get it done.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-for-office-workers",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates for Office Workers: Fix Desk Posture in 2026",
+    title: "Pilates for Office Workers: Fix Desk Posture in 2027",
     description: "The Pilates approach to counteracting sitting all day: what works and the most efficient way to do it.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-bench-towels.png"],
   },
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates for Office Workers & Desk Jobs (2026): Fix Posture, Reduce Pain",
+      "headline": "Pilates for Office Workers & Desk Jobs (2027): Fix Posture, Reduce Pain",
       "description": "A practical guide to Pilates for desk workers: the exercises that undo the damage of sitting, and how to fit them into a working week.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-for-office-workers",
       "datePublished": "2026-06-01",
@@ -83,7 +83,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["A mat for home practice between studio sessions", "Undoes long hours of sitting at a desk", "Desk-break band work for the upper back", "Quick hip flexor and adductor work at home", "Reinforces good shoulder position at your desk"];
 
-const ITEM_LIST = productItemList("Pilates for Office Workers (2026): Fix Desk Posture & Pain", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Office Workers (2027): Fix Desk Posture & Pain", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesForOfficeWorkersPage() {
   return (
@@ -254,9 +254,9 @@ export default function PilatesForOfficeWorkersPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates for Back Pain" excerpt="Clinical research meets practical guidance on using Pilates to address chronic lower back pain." href="/blog/pilates-for-back-pain" category="Health" readTime="10 min read" date="June 2026" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
                 <ArticleCard title="Pilates for Neck & Shoulder Pain" excerpt="Which Pilates exercises relieve neck tension and what causes the upper body stiffness desk workers feel." href="/blog/pilates-for-neck-pain" category="Health" readTime="11 min read" date="June 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
-                <ArticleCard title="Pilates for Posture (2026): Best Exercises for Alignment" excerpt="Pilates for posture improvement, the best reformer and mat exercises to correct forward head posture, rounded…" href="/blog/pilates-for-posture" category="Guide" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Pilates for Osteoporosis (2026): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Pilates for Knee Pain (2026): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Pilates for Posture (2027): Best Exercises for Alignment" excerpt="Pilates for posture improvement, the best reformer and mat exercises to correct forward head posture, rounded…" href="/blog/pilates-for-posture" category="Guide" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Pilates for Osteoporosis (2027): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Pilates for Knee Pain (2027): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
               </div>
             </div>
           </div>

@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Pittsburgh, PA (2026)",
+  title: "Best Pilates Studios in Pittsburgh, PA (2027)",
   description: "The best Pilates studios in Pittsburgh: reformer boutiques in Shadyside, Squirrel Hill, and the Strip District. Six verified picks for every level, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates pittsburgh", "reformer pilates pittsburgh", "best pilates studios pittsburgh", "pilates studio pittsburgh pa", "pilates classes pittsburgh", "shadyside pilates", "squirrel hill pilates", "pilates pennsylvania", "best reformer pilates pittsburgh"],
   openGraph: {
-    title: "Best Pilates Studios in Pittsburgh, PA (2026)",
+    title: "Best Pilates Studios in Pittsburgh, PA (2027)",
     description:
       "Six curated Pilates studios in Pittsburgh: Shadyside and Squirrel Hill reformer boutiques. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Pittsburgh (2026)",
+    title: "Best Pilates Studios in Pittsburgh (2027)",
     description:
       "The 6 best Pilates studios in Pittsburgh: curated, verified, and reviewed for 2026.",
     images: [
@@ -282,7 +282,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Pittsburgh, PA (2026)",
+      headline: "Best Pilates Studios in Pittsburgh, PA (2027)",
       url: "https://pilatescollectiveclub.com/cities/pittsburgh",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -315,7 +315,7 @@ export default function PittsburghPage() {
               classical studio in Mt. Lebanon operating on full Gratz equipment, to boutique reformer
               spaces in Shadyside and Point Breeze that punch well above their size. Whether you're
               looking for Romana's lineage, aerial Pilates fusion, or accessible group reformer classes,
-              Pittsburgh in 2026 delivers more than most outsiders expect.
+              Pittsburgh in 2027 delivers more than most outsiders expect.
             </p>
           </div>
         </section>

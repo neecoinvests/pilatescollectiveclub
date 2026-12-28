@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Spin Bikes Under $500 (2026): Compared & Ranked",
+  title: "Best Spin Bikes Under $500 (2027): Compared & Ranked",
   description: "Indoor cycling bikes under $500 ranked on flywheel weight, drive type and resistance, plus why magnetic beats friction at this price and what you give up.",
-  keywords: ["best spin bike under 500", "cheap spin bike", "budget indoor cycling bike", "yosuda indoor cycling bike", "sunny health spin bike", "magnetic spin bike under 500", "belt drive spin bike", "affordable exercise bike", "spin bike for home under 500", "budget spin bike 2026"],
+  keywords: ["best spin bike under 500", "cheap spin bike", "budget indoor cycling bike", "yosuda indoor cycling bike", "sunny health spin bike", "magnetic spin bike under 500", "belt drive spin bike", "affordable exercise bike", "spin bike for home under 500", "budget spin bike 2027"],
   openGraph: {
-    title: "Best Spin Bikes Under $500 (2026): Compared & Ranked",
+    title: "Best Spin Bikes Under $500 (2027): Compared & Ranked",
     description: "Flywheel weight, drive type and resistance compared, and why magnetic beats friction at this price.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-spin-bike-under-500",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Spin Bikes Under $500 (2026)",
+    title: "Best Spin Bikes Under $500 (2027)",
     description: "The budget indoor bikes worth buying, and the specs that actually matter.",
     images: ["https://pilatescollectiveclub.com/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Spin Bikes Under $500 (2026): Compared & Ranked",
+      "headline": "Best Spin Bikes Under $500 (2027): Compared & Ranked",
       "description": "Budget indoor cycling bikes compared on flywheel weight, magnetic versus friction resistance, drive type, frame stability and adjustment range.",
       "url": "https://pilatescollectiveclub.com/blog/best-spin-bike-under-500",
       "datePublished": "2026-09-14",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Spin Bikes Under $500 (2026)",
+      "name": "Best Spin Bikes Under $500 (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -160,7 +160,7 @@ export default function BestSpinBikeUnder500Page() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Spinning</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Spin Bikes<br /><span style={{ color: "#a98a5f" }}>Under $500 (2026)</span>
+              Best Spin Bikes<br /><span style={{ color: "#a98a5f" }}>Under $500 (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -240,9 +240,9 @@ export default function BestSpinBikeUnder500Page() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Indoor Spin Bike for Home Studios" excerpt="The full range including Peloton, Schwinn, NordicTrack and Bowflex." href="/blog/best-indoor-spin-bike-for-home-studio" category="Spinning" readTime="12 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
                 <ArticleCard title="Best Spin Bike Seat Cushions" excerpt="Why the stock saddle hurts, and the fix order that solves it properly." href="/blog/best-spin-bike-seat-cushion" category="Spinning" readTime="8 min read" date="September 2026" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2026): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Floor Mat for Spin Bike (2026): Top Picks Compared" excerpt="The best floor mats for spin bikes and indoor cycling, compared for thickness, sweat absorption, bike stability…" href="/blog/best-floor-mat-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Best Tablet Holders for Spin Bikes (2026): Compared & Ranked" excerpt="Tablet and phone holders for indoor bikes ranked, clamp mounts, trays and gooseneck arms compared on sweat…" href="/blog/best-tablet-holder-for-spin-bike" category="Spin" readTime="8 min read" imageUrl="/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg" />
+                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2027): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Floor Mat for Spin Bike (2027): Top Picks Compared" excerpt="The best floor mats for spin bikes and indoor cycling, compared for thickness, sweat absorption, bike stability…" href="/blog/best-floor-mat-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Tablet Holders for Spin Bikes (2027): Compared & Ranked" excerpt="Tablet and phone holders for indoor bikes ranked, clamp mounts, trays and gooseneck arms compared on sweat…" href="/blog/best-tablet-holder-for-spin-bike" category="Spin" readTime="8 min read" imageUrl="/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg" />
               </div>
             </div>
           </div>

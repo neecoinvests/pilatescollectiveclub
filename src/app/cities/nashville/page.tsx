@@ -11,8 +11,8 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Nashville, TN (2026)",
-  description: "The best Pilates studios in Nashville: Green Hills reformer and Lagree studios plus classical practices in The Nations and East Nashville. Six picks, 2026.",
+  title: "Best Pilates Studios in Nashville, TN (2027)",
+  description: "The best Pilates studios in Nashville: Green Hills reformer and Lagree studios plus classical practices in The Nations and East Nashville. Six picks, 2027.",
   robots: {
     index: true,
     follow: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates nashville", "reformer pilates nashville", "best pilates studios nashville tn", "pilates studio nashville", "pilates classes nashville", "green hills pilates", "12 south pilates", "pilates tennessee", "best reformer pilates nashville", "east nashville pilates"],
   openGraph: {
-    title: "Best Pilates Studios in Nashville, TN (2026)",
+    title: "Best Pilates Studios in Nashville, TN (2027)",
     description: "Six curated Pilates studios in Nashville: Green Hills, the Gulch and East Nashville picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/nashville",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Nashville (2026)",
+    title: "Best Pilates Studios in Nashville (2027)",
     description: "Six curated Pilates studios in Nashville: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1545579133-99bb5ab189bd?w=1200&q=80"],
   },
@@ -115,7 +115,7 @@ const STUDIOS = [
 
 const BOOKING_TIPS = [
   { heading: "Expect to pay $25–50 per class", body: "Nashville's Pilates market is slightly more accessible than major coastal cities. Drop-in rates run from around $25 at community studios to $50 at premium boutiques. Monthly memberships bring the per-class cost to $18–28 for regular practitioners, making Nashville one of the more financially accessible US cities for building a serious practice." },
-  { heading: "Nashville's growth is reshaping the studio landscape", body: "Nashville's rapid population growth has brought a large wave of coastal transplants who expect the Pilates quality they found in New York, LA, or Chicago. This has raised standards city-wide and produced new studio openings in previously underserved neighborhoods: the landscape in 2026 is meaningfully stronger than it was three years ago." },
+  { heading: "Nashville's growth is reshaping the studio landscape", body: "Nashville's rapid population growth has brought a large wave of coastal transplants who expect the Pilates quality they found in New York, LA, or Chicago. This has raised standards city-wide and produced new studio openings in previously underserved neighborhoods: the landscape in 2027 is meaningfully stronger than it was three years ago." },
   { heading: "The music industry connection matters", body: "Nashville's performing arts population (singers, musicians, dancers, stage performers) creates unusually strong demand for movement practices that serve the performing body. Studios with performance-aware programming, particularly in Green Hills and East Nashville, tend to have instructors with the background to serve this community particularly well." },
   { heading: "Traffic on I-65 and I-24 is significant", body: "Nashville's infrastructure has not kept pace with its population growth. The major interstates are congested during morning and evening commute windows. Choosing a studio on your commute route or within your neighborhood is a practical consideration that significantly affects long-term attendance." },
   { heading: "Grip socks are required everywhere", body: "Universal across Nashville's reformer studios. Buying quality grip socks in advance from Amazon is a simple and consistent saving over front-desk pricing at every studio in the city." },
@@ -215,7 +215,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      "headline": "The Best Pilates Studios in Nashville, TN (2026)",
+      "headline": "The Best Pilates Studios in Nashville, TN (2027)",
       "description": "A curated guide to the six best Pilates studios in Nashville, Tennessee: verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/nashville",
       "dateModified": "2026-10-03",

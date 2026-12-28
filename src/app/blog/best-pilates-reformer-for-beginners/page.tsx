@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer for Beginners (2026): 6 Starter Picks",
+  title: "Best Pilates Reformer for Beginners (2027): 6 Starter Picks",
   description: "The best Pilates reformers for beginners: six live Amazon listings, from a $289.99 spring-based starter machine to established-brand studio-grade models.",
-  keywords: ["best pilates reformer for beginners", "pilates reformer beginner 2026", "easiest pilates reformer to use", "starter pilates reformer", "beginner home pilates reformer", "best first pilates reformer", "pilates reformer beginner guide", "budget spring reformer"],
+  keywords: ["best pilates reformer for beginners", "pilates reformer beginner 2027", "easiest pilates reformer to use", "starter pilates reformer", "beginner home pilates reformer", "best first pilates reformer", "pilates reformer beginner guide", "budget spring reformer"],
   openGraph: {
-    title: "Best Pilates Reformer for Beginners (2026): 6 Starter Picks",
+    title: "Best Pilates Reformer for Beginners (2027): 6 Starter Picks",
     description: "Which reformer to buy as a beginner, and when you should wait before buying at all. An honest guide with real Amazon listings.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-for-beginners",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg", width: 1200, height: 630, alt: "Best Pilates reformer for beginners: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Best Pilates Reformer for Beginners (2026)", description: "Which reformer to start on, and when to wait before buying.", images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Best Pilates Reformer for Beginners (2027)", description: "Which reformer to start on, and when to wait before buying.", images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-for-beginners" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -88,7 +88,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Reformer for Beginners (2026): What to Buy (and When to Buy It)",
+      "headline": "Best Pilates Reformer for Beginners (2027): What to Buy (and When to Buy It)",
       "description": "The best Pilates reformer for beginners: six real, verified Amazon listings, honest advice on which machine to start on, and when NOT to buy before you're ready.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-reformer-for-beginners",
       "datePublished": "2026-05-16",
@@ -108,7 +108,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Reformers for Beginners (2026)",
+      "name": "Best Pilates Reformers for Beginners (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -151,7 +151,7 @@ export default function BestPilatesReformerForBeginnersPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Equipment Guide</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Reformer for Beginners (2026):<br /><span style={{ color: "#a98a5f" }}>What to Buy (and When to Buy It)</span>
+              Best Pilates Reformer for Beginners (2027):<br /><span style={{ color: "#a98a5f" }}>What to Buy (and When to Buy It)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -297,11 +297,11 @@ export default function BestPilatesReformerForBeginnersPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="The best home reformers at every price point, from entry-level to studio-grade." href="/blog/best-home-pilates-reformer" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027)" excerpt="The best home reformers at every price point, from entry-level to studio-grade." href="/blog/best-home-pilates-reformer" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Beginner's Guide to Reformer Pilates" excerpt="Everything you need to know before your first reformer session." href="/blog/beginners-guide-to-reformer-pilates" category="Beginners" readTime="8 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Under $1,000 (2026): 6 Real Picks" excerpt="Six genuine, currently-sold reformers under $1,000: four real spring-based budget reformers (WINDFOOT, DWKWE, two…" href="/blog/best-pilates-reformer-under-1000" category="Reformers" readTime="9 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Under $1,000 (2027): 6 Real Picks" excerpt="Six genuine, currently-sold reformers under $1,000: four real spring-based budget reformers (WINDFOOT, DWKWE, two…" href="/blog/best-pilates-reformer-under-1000" category="Reformers" readTime="9 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
 

@@ -10,7 +10,7 @@ import BlogSidebar from "@/components/BlogSidebar";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Pelvic Floor (2026): Exercises & Guidance",
+  title: "Pilates for Pelvic Floor (2027): Exercises & Guidance",
   description: "Pilates for pelvic floor health: the best reformer and mat exercises for pelvic floor strength, the link to the deep core and postpartum guidance.",
   openGraph: {
     title: "Pilates and the Pelvic Floor: What Actually Works",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: "Which Pilates exercises help pelvic floor health, which to avoid, and postpartum guidance.",
     images: ["https://pilatescollectiveclub.com/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg"],
   },
-  keywords: ["pilates for pelvic floor", "pilates pelvic floor exercises 2026", "reformer pilates pelvic floor", "pilates pelvic floor strengthening", "pilates postpartum pelvic floor", "pilates kegel alternative", "pilates deep core pelvic floor", "pelvic floor pilates guide"],
+  keywords: ["pilates for pelvic floor", "pilates pelvic floor exercises 2027", "reformer pilates pelvic floor", "pilates pelvic floor strengthening", "pilates postpartum pelvic floor", "pilates kegel alternative", "pilates deep core pelvic floor", "pelvic floor pilates guide"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/pilates-for-pelvic-floor",
   },
@@ -108,7 +108,7 @@ const QUICK_PICKS = [
   { name: "THERABAND Resistance Bands Set (Beginner Kit)", price: "$11.99", url: "https://www.amazon.com/dp/B01A58FHQ8?tag=pilatescollective-20", note: "Light bands for hip and glute work" },
 ];
 
-const ITEM_LIST = productItemList("Quick picks: Pilates for Pelvic Floor (2026): Exercises & Guidance", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Pilates for Pelvic Floor (2027): Exercises & Guidance", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function PilatesForPelvicFloorPage() {
   return (
@@ -226,10 +226,10 @@ export default function PilatesForPelvicFloorPage() {
           <BlogSidebar related={[
             { title: "Pilates and Pregnancy", href: "/blog/pilates-and-pregnancy", readTime: "11 min read", imageUrl: "/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" },
             { title: "Pilates for Back Pain", href: "/blog/pilates-for-back-pain", readTime: "10 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
-            { title: "Best Pilates Mat (2026)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
-            { title: "Postnatal Pilates (2026): When to Start & How to Progress", href: "/blog/postnatal-pilates", readTime: "10 min read", imageUrl: "/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" },
-            { title: "Pilates for Diastasis Recti (2026): Safe Exercises", href: "/blog/pilates-for-diastasis-recti", readTime: "9 min read", imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" },
-            { title: "Pilates for Menopause (2026): Bone Density & Hormones", href: "/blog/pilates-for-menopause", readTime: "13 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
+            { title: "Best Pilates Mat (2027)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
+            { title: "Postnatal Pilates (2027): When to Start & How to Progress", href: "/blog/postnatal-pilates", readTime: "10 min read", imageUrl: "/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" },
+            { title: "Pilates for Diastasis Recti (2027): Safe Exercises", href: "/blog/pilates-for-diastasis-recti", readTime: "9 min read", imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" },
+            { title: "Pilates for Menopause (2027): Bone Density & Hormones", href: "/blog/pilates-for-menopause", readTime: "13 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
           ]} />
         </div>
       </main>

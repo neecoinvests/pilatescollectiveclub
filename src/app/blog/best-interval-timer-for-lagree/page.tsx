@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Interval Timer for Lagree & Pilates (2026): Top Picks",
+  title: "Best Interval Timer for Lagree & Pilates (2027): Top Picks",
   description: "The best interval timers and gym clocks for Lagree and Pilates: GymNext Flex, Rogue Echo and more, compared for loud buzzers, big displays and easy setup.",
   keywords: [
     "best interval timer for lagree",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "fitness interval timer",
   ],
   openGraph: {
-    title: "Best Interval Timer for Lagree & Pilates (2026): Studio Clocks Ranked",
+    title: "Best Interval Timer for Lagree & Pilates (2027): Studio Clocks Ranked",
     description: "The best interval timers for Lagree Fitness and Pilates studios: large displays, loud buzzers, and app-free setup compared.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-interval-timer-for-lagree",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Interval Timer for Lagree & Pilates (2026): Studio Clocks Ranked",
+    title: "Best Interval Timer for Lagree & Pilates (2027): Studio Clocks Ranked",
     description: "The best interval timers for Lagree Fitness and Pilates studios: large displays, loud buzzers, and app-free setup compared.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-modern-row.png"],
   },
@@ -95,7 +95,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Interval Timer for Lagree & Pilates (2026): Studio Clocks Ranked",
+      headline: "Best Interval Timer for Lagree & Pilates (2027): Studio Clocks Ranked",
       description: "The best interval timers for Lagree Fitness and Pilates studios: large displays, loud buzzers, and app-free setup compared.",
       url: "https://pilatescollectiveclub.com/blog/best-interval-timer-for-lagree",
       datePublished: "2026-06-28",
@@ -107,7 +107,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      name: "Best Interval Timer for Lagree 2026",
+      name: "Best Interval Timer for Lagree 2027",
       numberOfItems: PRODUCTS.length,
       itemListElement: PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -166,7 +166,7 @@ export default function BestIntervalTimerForLagreePage() {
               <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold tracking-wide" style={{ backgroundColor: "#f0ebe8", color: "#5c4a3d" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
-              Best Interval Timer for Lagree &amp; Pilates (2026): Studio Clocks Ranked
+              Best Interval Timer for Lagree &amp; Pilates (2027): Studio Clocks Ranked
             </h1>
             <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -249,7 +249,7 @@ export default function BestIntervalTimerForLagreePage() {
                   imageUrl="/pictures/stitch-reformer-row-studio.png"
                 />
                 <ArticleCard
-                  title="Best Megaformer Machine (2026): Lagree Equipment Reviewed"
+                  title="Best Megaformer Machine (2027): Lagree Equipment Reviewed"
                   excerpt="The Lagree M3S, The Micro, M3X, and the best alternatives: a complete buyer's guide to Megaformer machines."
                   href="/blog/best-megaformer-machine"
                   category="Equipment"

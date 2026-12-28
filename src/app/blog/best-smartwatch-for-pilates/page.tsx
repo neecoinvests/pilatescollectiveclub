@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Smartwatch for Pilates (2026): Compared & Ranked",
+  title: "Best Smartwatch for Pilates (2027): Compared & Ranked",
   description: "The best budget smartwatches and fitness trackers for Pilates: heart rate accuracy, thin profile for reformer work, and sleep tracking, all under $45.",
-  keywords: ["best smartwatch for pilates", "pilates fitness tracker 2026", "budget fitness tracker pilates", "affordable smartwatch pilates", "best wearable for pilates", "fitness tracker reformer pilates", "pilates heart rate monitor watch"],
+  keywords: ["best smartwatch for pilates", "pilates fitness tracker 2027", "budget fitness tracker pilates", "affordable smartwatch pilates", "best wearable for pilates", "fitness tracker reformer pilates", "pilates heart rate monitor watch"],
   openGraph: {
-    title: "Best Smartwatch for Pilates (2026)",
+    title: "Best Smartwatch for Pilates (2027)",
     description: "Heart rate accuracy, slim profiles that work on a reformer, and sleep tracking: the best budget wearables for Pilates.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-smartwatch-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Smartwatch for Pilates (2026)",
+    title: "Best Smartwatch for Pilates (2027)",
     description: "The best budget wearables for Pilates: accuracy, profile, and battery life compared.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Smartwatch for Pilates (2026): Compared & Ranked",
+      "headline": "Best Smartwatch for Pilates (2027): Compared & Ranked",
       "description": "Heart rate accuracy, HRV, and recovery metrics: the best wearables for Pilates practitioners.",
       "url": "https://pilatescollectiveclub.com/blog/best-smartwatch-for-pilates",
       "datePublished": "2026-06-28",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Smartwatches for Pilates (2026)",
+      "name": "Best Smartwatches for Pilates (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,7 +149,7 @@ export default function BestSmartwatchForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Tech & Devices</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Smartwatch<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
+              Best Smartwatch<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -217,10 +217,10 @@ export default function BestSmartwatchForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Massage Gun for Pilates Recovery (2026)" excerpt="Theragun PRO Plus, Hypervolt 2 Pro, and the percussion devices worth using after reformer work." href="/blog/best-massage-gun-for-pilates" category="Tech & Devices" readTime="7 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Massage Gun for Pilates Recovery (2027)" excerpt="Theragun PRO Plus, Hypervolt 2 Pro, and the percussion devices worth using after reformer work." href="/blog/best-massage-gun-for-pilates" category="Tech & Devices" readTime="7 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
                 <ArticleCard title="How Many Calories Does Pilates Burn?" excerpt="Evidence-based calorie estimates by body weight, session intensity, and class format." href="/blog/how-many-calories-does-pilates-burn" category="Health" readTime="8 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Smart Ring for Pilates (2026): Oura & Budget Picks" excerpt="The best smart rings for Pilates, the premium Oura Ring 5 compared against four budget-friendly rings for heart…" href="/blog/best-smart-ring-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Heart Rate Monitor for Pilates & Spin (2026)" excerpt="The best heart rate monitor chest straps for Pilates, Lagree, and spin class, Polar, CooSpo, CYCPLUS and Powr Labs…" href="/blog/best-heart-rate-monitor-for-pilates-and-spin" category="Spin" readTime="8 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Smart Ring for Pilates (2027): Oura & Budget Picks" excerpt="The best smart rings for Pilates, the premium Oura Ring 5 compared against four budget-friendly rings for heart…" href="/blog/best-smart-ring-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Heart Rate Monitor for Pilates & Spin (2027)" excerpt="The best heart rate monitor chest straps for Pilates, Lagree, and spin class, Polar, CooSpo, CYCPLUS and Powr Labs…" href="/blog/best-heart-rate-monitor-for-pilates-and-spin" category="Spin" readTime="8 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
                 <ArticleCard title="How Many Calories Does Lagree Burn? (2026 Honest Numbers)" excerpt="How many calories a 50-minute Lagree class burns: studio claims vs the research, a table by body weight and…" href="/blog/how-many-calories-does-lagree-burn" category="Lagree" readTime="9 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>

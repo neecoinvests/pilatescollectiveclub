@@ -12,11 +12,11 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Lagree Socks (2026): Best Grip Socks for Lagree",
+  title: "Lagree Socks (2027): Best Grip Socks for Lagree",
   description: "The best Lagree socks for a moving Megaformer carriage: full-toe, closed-toe, toeless and men's grip socks, with Amazon prices verified November 2026.",
   keywords: ["lagree socks", "lagree grip socks", "socks for lagree", "megaformer socks", "grip socks for lagree", "lagree socks men", "best socks for lagree class", "toesox lagree", "tavi grip socks lagree", "toeless grip socks lagree"],
   openGraph: {
-    title: "Lagree Socks (2026): Best Grip Socks for Lagree",
+    title: "Lagree Socks (2027): Best Grip Socks for Lagree",
     description: "Grip socks for Lagree and the Megaformer: full-toe, closed-toe, toeless and men's pairs, with verified Amazon prices and honest reasoning.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-lagree-grip-socks",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Socks (2026): Best Grip Socks for Lagree",
+    title: "Lagree Socks (2027): Best Grip Socks for Lagree",
     description: "The grip socks worth wearing on a moving Megaformer carriage: verified listings and prices.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-grip-socks-footbar.png"],
   },
@@ -189,7 +189,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Lagree Socks (2026): Best Grip Socks for Lagree",
+      "headline": "Lagree Socks (2027): Best Grip Socks for Lagree",
       "description": "The best Lagree socks for a moving Megaformer carriage: full-toe, closed-toe, toeless and men's grip socks, with Amazon prices verified November 2026.",
       "url": "https://pilatescollectiveclub.com/blog/best-lagree-grip-socks",
       "datePublished": "2026-09-12",
@@ -201,7 +201,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Lagree Socks (2026)",
+      "name": "Best Lagree Socks (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -248,7 +248,7 @@ export default function BestLagreeGripSocksPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree Socks<br /><span style={{ color: "#a98a5f" }}>The Best Grip Socks for Lagree (2026)</span>
+              Lagree Socks<br /><span style={{ color: "#a98a5f" }}>The Best Grip Socks for Lagree (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -384,7 +384,7 @@ export default function BestLagreeGripSocksPage() {
                 <ArticleCard title="Lagree Essentials" excerpt="Everything to wear, bring and buy for Lagree, on one page." href="/blog/lagree-essentials" category="Lagree" readTime="12 min read" date="October 2026" />
                 <ArticleCard title="Lagree for Beginners" excerpt="What to expect from your first Lagree class, and how to prepare for it." href="/blog/lagree-for-beginners" category="Lagree" readTime="10 min read" date="October 2026" />
                 <ArticleCard title="Best Knee Pads for Lagree" excerpt="Wearable sleeves versus cushions for kneeling work on the carriage." href="/blog/best-lagree-knee-pads" category="Lagree" readTime="7 min read" date="October 2026" />
-                <ArticleCard title="Best Pilates Grip Socks" excerpt="Verified grip sock picks for reformer and mat Pilates." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="8 min read" date="2026" />
+                <ArticleCard title="Best Pilates Grip Socks" excerpt="Verified grip sock picks for reformer and mat Pilates." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="8 min read" date="2027" />
               </div>
             </div>
           </div>

@@ -12,7 +12,7 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Classical vs Contemporary Pilates (2026): Key Differences",
+  title: "Classical vs Contemporary Pilates (2027): Key Differences",
   description: "Classical vs. contemporary Pilates: repertoire, equipment, and teaching philosophy compared. Which method is right for your body and goals?",
   openGraph: {
     title: "Classical vs Contemporary Pilates: Which Style Is Right for You?",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: "The original method vs modern interpretations: how to choose the right Pilates style for your goals.",
     images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg"],
   },
-  keywords: ["classical vs contemporary pilates", "classical pilates method", "contemporary pilates", "stott pilates vs classical", "contrology pilates", "romana pilates vs stott", "pilates method differences", "what is classical pilates", "what is contemporary pilates", "pilates lineage explained 2026"],
+  keywords: ["classical vs contemporary pilates", "classical pilates method", "contemporary pilates", "stott pilates vs classical", "contrology pilates", "romana pilates vs stott", "pilates method differences", "what is classical pilates", "what is contemporary pilates", "pilates lineage explained 2027"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/classical-vs-contemporary-pilates",
   },
@@ -135,7 +135,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["The classical canon of 34 exercises", "The contemporary view from BASI's founder", "The mat both schools start on", "A prop used in both traditions", "Bands for contemporary, rehab-style progressions"];
 
-const ITEM_LIST = productItemList("Classical vs Contemporary Pilates (2026): Key Differences", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Classical vs Contemporary Pilates (2027): Key Differences", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
@@ -256,9 +256,9 @@ export default function ClassicalVsContemporaryPage() {
             { title: "The Beginner's Guide to Reformer Pilates", href: "/blog/beginners-guide-to-reformer-pilates", readTime: "8 min read", imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
             { title: "The 6 Core Principles of Pilates, Explained", href: "/blog/6-core-principles-of-pilates-explained", readTime: "6 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
             { title: "How to Choose a Pilates Instructor", href: "/blog/how-to-choose-a-pilates-instructor", readTime: "6 min read", imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" },
-            { title: "The History of Pilates: From Joseph Pilates to Today (2026)", href: "/blog/pilates-history", readTime: "14 min read", imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" },
-            { title: "Best Pilates Reformer Brands (2026): Complete Brand Guide", href: "/blog/best-pilates-reformer-brands", readTime: "18 min read", imageUrl: "/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" },
-            { title: "Pilates Exercises for Beginners (2026): 15 Moves to Start", href: "/blog/pilates-exercises-for-beginners", readTime: "11 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
+            { title: "The History of Pilates: From Joseph Pilates to Today (2027)", href: "/blog/pilates-history", readTime: "14 min read", imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" },
+            { title: "Best Pilates Reformer Brands (2027): Complete Brand Guide", href: "/blog/best-pilates-reformer-brands", readTime: "18 min read", imageUrl: "/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" },
+            { title: "Pilates Exercises for Beginners (2027): 15 Moves to Start", href: "/blog/pilates-exercises-for-beginners", readTime: "11 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
           ]} />
         </div>
       </main>

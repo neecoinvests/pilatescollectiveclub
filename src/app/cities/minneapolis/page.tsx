@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Minneapolis, MN (2026)",
+  title: "Best Pilates Studios in Minneapolis, MN (2027)",
   description: "The best Pilates studios in Minneapolis: Lagree and reformer studios in Uptown, the lakes, the southwest suburbs and St Paul. Six verified picks for 2026.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates minneapolis", "reformer pilates minneapolis", "best pilates studios minneapolis", "pilates studio minneapolis mn", "pilates classes minneapolis", "uptown pilates minneapolis", "edina pilates mn", "pilates minnesota", "best reformer pilates minneapolis"],
   openGraph: {
-    title: "Best Pilates Studios in Minneapolis, MN (2026)",
+    title: "Best Pilates Studios in Minneapolis, MN (2027)",
     description: "Six curated Pilates studios in Minneapolis: Uptown and Edina reformer boutiques. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/minneapolis",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Minneapolis (2026)",
+    title: "Best Pilates Studios in Minneapolis (2027)",
     description: "Six curated Pilates studios in Minneapolis: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=1200&q=80"],
   },
@@ -188,7 +188,7 @@ const jsonLd = {
     ]},
     { "@type": "ItemList", "name": "Best Pilates Studios in Minneapolis, MN", "url": "https://pilatescollectiveclub.com/cities/minneapolis", "numberOfItems": 6,
       "itemListElement": STUDIOS.map((s, i) => ({ "@type": "ListItem", "position": i + 1, "item": { "@type": "ExerciseGym", "name": s.name, "description": s.review.slice(0, 200), "address": { "@type": "PostalAddress", "addressLocality": "Minneapolis", "addressRegion": "MN", "addressCountry": "US" } } })) },
-    { "@type": "Article", "headline": "The Best Pilates Studios in Minneapolis, MN (2026)", "url": "https://pilatescollectiveclub.com/cities/minneapolis", "dateModified": "2026-10-03", "author": { "@type": "Organization", "name": "Pilates Collective Club" }, "publisher": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" } },
+    { "@type": "Article", "headline": "The Best Pilates Studios in Minneapolis, MN (2027)", "url": "https://pilatescollectiveclub.com/cities/minneapolis", "dateModified": "2026-10-03", "author": { "@type": "Organization", "name": "Pilates Collective Club" }, "publisher": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" } },
   ],
 };
 

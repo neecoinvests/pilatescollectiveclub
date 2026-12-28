@@ -8,7 +8,7 @@ import { xmas } from "@/lib/xmasCatalog";
 const SLUG = "lagree-studio-equipment-list";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-modern-row.png";
-const TITLE = "Lagree Studio Equipment List (2026): Everything You Need to Open";
+const TITLE = "Lagree Studio Equipment List (2027): Everything You Need to Open";
 const DESCRIPTION = "A complete Lagree studio equipment list: machines, how licensing works, props, sound, lighting, timers, front desk, lockers and cleaning supplies.";
 
 export const metadata: Metadata = {
@@ -29,7 +29,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Studio owners",
   eyebrowAccent: "Lagree studio",
   h1: "Lagree Studio Equipment List",
-  h1Accent: "(2026): Everything You Need to Open",
+  h1Accent: "(2027): Everything You Need to Open",
   readTime: "14 min read",
   updatedLabel: `Prices checked ${GIFTS_CHECKED}`,
   datePublished: GIFTS_CHECKED_ISO,

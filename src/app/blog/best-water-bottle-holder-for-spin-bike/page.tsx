@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Water Bottle Holders for Spin Bikes (2026)",
+  title: "Best Water Bottle Holders for Spin Bikes (2027)",
   description: "The best water bottle holders and cages for Peloton, Schwinn, NordicTrack and other spin bikes, ranked by grip, fit and stability mid-ride.",
   keywords: [
     "best water bottle holder spin bike",
@@ -21,10 +21,10 @@ export const metadata: Metadata = {
     "indoor cycling hydration",
     "best bottle cage indoor bike",
     "schwinn ic4 water bottle holder",
-    "spin bike accessories 2026",
+    "spin bike accessories 2027",
   ],
   openGraph: {
-    title: "Best Water Bottle Holders for Spin Bikes (2026)",
+    title: "Best Water Bottle Holders for Spin Bikes (2027)",
     description: "Never lose your water mid-ride. Best water bottle holders and cages for Peloton, Schwinn, NordicTrack, and other spin bikes.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-water-bottle-holder-for-spin-bike",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Water Bottle Holders for Spin Bikes (2026)",
+    title: "Best Water Bottle Holders for Spin Bikes (2027)",
     description: "Never lose your water mid-ride. Best water bottle holders for Peloton, Schwinn, and other spin bikes.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"],
   },
@@ -128,7 +128,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Water Bottle Holders for Spin Bikes (2026)",
+      headline: "Best Water Bottle Holders for Spin Bikes (2027)",
       description:
         "We ranked the best water bottle holders and cages for Peloton, Schwinn, NordicTrack, and other spin bikes by grip, fit, and stability.",
       url: "https://pilatescollectiveclub.com/blog/best-water-bottle-holder-for-spin-bike",
@@ -240,7 +240,7 @@ export default function BestWaterBottleHolderPage() {
             <h1 className="r-d r-h1"
               style={{ color: "#1a1714", marginBottom: "24px" }}
             >
-              Best Water Bottle Holders for Spin Bikes (2026)
+              Best Water Bottle Holders for Spin Bikes (2027)
             </h1>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
 
@@ -362,9 +362,9 @@ export default function BestWaterBottleHolderPage() {
                   readTime="6 min"
                   imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"
                 />
-                <ArticleCard title="Best Tablet Holders for Spin Bikes (2026): Compared & Ranked" excerpt="Tablet and phone holders for indoor bikes ranked, clamp mounts, trays and gooseneck arms compared on sweat…" href="/blog/best-tablet-holder-for-spin-bike" category="Spin" readTime="8 min read" imageUrl="/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg" />
-                <ArticleCard title="Best Water Bottles for Pilates (2026): Compared & Ranked" excerpt="The best water bottles for Pilates, insulated, leak-proof, and sized right for studio use. Stanley, Hydro Flask…" href="/blog/best-pilates-water-bottle" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
-                <ArticleCard title="Best Water Bottle for Lagree (2026): 5 Bottles Ranked" excerpt="The best water bottles for sweaty Lagree classes: LARQ, YETI, Owala and Stanley, compared on one-handed drinking…" href="/blog/best-water-bottle-for-lagree" category="Lagree" readTime="7 min read" imageUrl="/pictures/stitch-water-towel-bench.png" />
+                <ArticleCard title="Best Tablet Holders for Spin Bikes (2027): Compared & Ranked" excerpt="Tablet and phone holders for indoor bikes ranked, clamp mounts, trays and gooseneck arms compared on sweat…" href="/blog/best-tablet-holder-for-spin-bike" category="Spin" readTime="8 min read" imageUrl="/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg" />
+                <ArticleCard title="Best Water Bottles for Pilates (2027): Compared & Ranked" excerpt="The best water bottles for Pilates, insulated, leak-proof, and sized right for studio use. Stanley, Hydro Flask…" href="/blog/best-pilates-water-bottle" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
+                <ArticleCard title="Best Water Bottle for Lagree (2027): 5 Bottles Ranked" excerpt="The best water bottles for sweaty Lagree classes: LARQ, YETI, Owala and Stanley, compared on one-handed drinking…" href="/blog/best-water-bottle-for-lagree" category="Lagree" readTime="7 min read" imageUrl="/pictures/stitch-water-towel-bench.png" />
               </div>
             </div>
           </div>

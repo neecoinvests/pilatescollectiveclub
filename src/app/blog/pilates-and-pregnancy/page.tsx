@@ -11,7 +11,7 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates During Pregnancy (2026): Trimester Guide",
+  title: "Pilates During Pregnancy (2027): Trimester Guide",
   description: "Pilates and pregnancy: safe exercises by trimester, modifications to avoid, and prenatal reformer guidelines from certified instructors. Full guide.",
   openGraph: {
     title: "Pilates and Pregnancy: A Complete Guide",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description: "How to safely practice Pilates during pregnancy and postpartum: what to do, what to avoid.",
     images: ["https://pilatescollectiveclub.com/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg"],
   },
-  keywords: ["pilates during pregnancy", "prenatal pilates", "pregnancy pilates guide", "pilates when pregnant", "safe pilates exercises pregnancy", "pilates second trimester", "pilates third trimester", "pelvic floor pilates pregnancy", "antenatal pilates", "prenatal pilates 2026"],
+  keywords: ["pilates during pregnancy", "prenatal pilates", "pregnancy pilates guide", "pilates when pregnant", "safe pilates exercises pregnancy", "pilates second trimester", "pilates third trimester", "pelvic floor pilates pregnancy", "antenatal pilates", "prenatal pilates 2027"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/pilates-and-pregnancy",
   },
@@ -115,7 +115,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["65cm ball for seated pelvic circles and support", "Natural rubber mat with a 5mm cushion", "Light and medium bands for upper-body strength", "Gentle inner-thigh and pelvic floor work", "Side-lying support in the second and third trimester"];
 
-const ITEM_LIST = productItemList("Pilates During Pregnancy (2026): Trimester Guide", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates During Pregnancy (2027): Trimester Guide", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
@@ -233,9 +233,9 @@ export default function PilatesAndPregnancyPage() {
             { title: "How to Choose a Pilates Instructor", href: "/blog/how-to-choose-a-pilates-instructor", readTime: "6 min read", imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" },
             { title: "Pilates for Back Pain", href: "/blog/pilates-for-back-pain", readTime: "9 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
             { title: "The Beginner's Guide to Reformer Pilates", href: "/blog/beginners-guide-to-reformer-pilates", readTime: "8 min read", imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
-            { title: "Postnatal Pilates (2026): When to Start & How to Progress", href: "/blog/postnatal-pilates", readTime: "10 min read", imageUrl: "/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" },
-            { title: "Pilates for Pelvic Floor (2026): Exercises & Guidance", href: "/blog/pilates-for-pelvic-floor", readTime: "10 min read", imageUrl: "/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" },
-            { title: "Pilates for Diastasis Recti (2026): Safe Exercises", href: "/blog/pilates-for-diastasis-recti", readTime: "9 min read", imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" },
+            { title: "Postnatal Pilates (2027): When to Start & How to Progress", href: "/blog/postnatal-pilates", readTime: "10 min read", imageUrl: "/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" },
+            { title: "Pilates for Pelvic Floor (2027): Exercises & Guidance", href: "/blog/pilates-for-pelvic-floor", readTime: "10 min read", imageUrl: "/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" },
+            { title: "Pilates for Diastasis Recti (2027): Safe Exercises", href: "/blog/pilates-for-diastasis-recti", readTime: "9 min read", imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" },
           ]} />
         </div>
       </main>

@@ -13,13 +13,13 @@ import { jsonLdHtml } from "@/lib/schema";
 const URL = "https://pilatescollectiveclub.com/blog/best-pilates-leggings";
 const HERO = "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg";
 const CHECKED = "December 14, 2026";
-const TITLE = "Best Pilates Leggings (2026): 5 Picks for Reformer & Mat";
+const TITLE = "Best Pilates Leggings (2027): 5 Picks for Reformer & Mat";
 const DESCRIPTION = "The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and CRZ YOGA, compared on waistband, length and fabric.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  keywords: ["best pilates leggings", "pilates leggings 2026", "best leggings for reformer pilates", "lululemon align pilates", "beyond yoga spacedye pilates", "high waist pilates leggings", "best leggings pilates class", "crz yoga pilates leggings", "sweaty betty power leggings pilates", "pilates activewear leggings"],
+  keywords: ["best pilates leggings", "pilates leggings 2027", "best leggings for reformer pilates", "lululemon align pilates", "beyond yoga spacedye pilates", "high waist pilates leggings", "best leggings pilates class", "crz yoga pilates leggings", "sweaty betty power leggings pilates", "pilates activewear leggings"],
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Leggings (2026)",
+    title: "Best Pilates Leggings (2027)",
     description: DESCRIPTION,
     images: [`https://pilatescollectiveclub.com${HERO}`],
   },
@@ -124,7 +124,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Leggings (2026)",
+      "name": "Best Pilates Leggings (2027)",
       "description": "The five best leggings for Pilates on Amazon, ranked.",
       "url": URL,
       "numberOfItems": PRODUCTS.length,
@@ -176,7 +176,7 @@ export default function BestPilatesLeggingsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Apparel</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Leggings<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Picks, Ranked</span>
+              Best Pilates Leggings<br /><span style={{ color: "#a98a5f" }}>(2027): 5 Picks, Ranked</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked {CHECKED} · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={'High rise, flat waistband, 25" inseam'} url={PRODUCTS[0].affiliateUrl} />

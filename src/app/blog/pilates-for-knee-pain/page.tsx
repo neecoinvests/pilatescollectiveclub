@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Knee Pain (2026): Exercises & What to Avoid",
+  title: "Pilates for Knee Pain (2027): Exercises & What to Avoid",
   description: "Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different conditions, and what the evidence shows.",
-  keywords: ["pilates for knee pain", "pilates knee pain relief", "pilates knee strengthening", "pilates patellofemoral pain", "pilates knee osteoarthritis", "pilates IT band knee", "pilates knee surgery recovery", "pilates chondromalacia", "pilates knee exercises 2026", "knee pain pilates safe exercises"],
+  keywords: ["pilates for knee pain", "pilates knee pain relief", "pilates knee strengthening", "pilates patellofemoral pain", "pilates knee osteoarthritis", "pilates IT band knee", "pilates knee surgery recovery", "pilates chondromalacia", "pilates knee exercises 2027", "knee pain pilates safe exercises"],
   openGraph: {
-    title: "Pilates for Knee Pain (2026): The Exercises That Strengthen and Protect",
+    title: "Pilates for Knee Pain (2027): The Exercises That Strengthen and Protect",
     description: "Which Pilates exercises relieve and prevent knee pain, and which to avoid for different knee conditions.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-for-knee-pain",
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates for Knee Pain (2026): Exercises That Help & What to Avoid",
+      "headline": "Pilates for Knee Pain (2027): Exercises That Help & What to Avoid",
       "description": "Evidence-based guide to Pilates for knee pain: conditions, exercises, modifications, and what the research shows about Pilates for knee osteoarthritis and patellofemoral pain.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-for-knee-pain",
       "datePublished": "2026-06-14",
@@ -251,8 +251,8 @@ export default function PilatesForKneePainPage() {
                 <ArticleCard title="Pilates for Runners" excerpt="Hip stability, IT band relief, and cadence work: the specific Pilates work that helps runners." href="/blog/pilates-for-runners" category="Performance" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
                 <ArticleCard title="Pilates for Osteoporosis" excerpt="Which Pilates exercises safely support bone density, and which to avoid." href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" date="October 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
                 <ArticleCard title="Pilates for Seniors" excerpt="How to adapt Pilates for older adults: safety, modifications and benefits." href="/blog/pilates-for-seniors" category="Health" readTime="10 min read" date="October 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Foam Rollers (2026)" excerpt="Verified foam rollers for pre-class release and recovery, from budget to premium." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="7 min read" date="October 2026" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Mats (2026)" excerpt="The best mats for home Pilates, ranked on thickness, grip and price." href="/blog/best-pilates-mat" category="Equipment" readTime="8 min read" date="October 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Foam Rollers (2027)" excerpt="Verified foam rollers for pre-class release and recovery, from budget to premium." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="7 min read" date="October 2026" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Mats (2027)" excerpt="The best mats for home Pilates, ranked on thickness, grip and price." href="/blog/best-pilates-mat" category="Equipment" readTime="8 min read" date="October 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
               </div>
             </div>
           </div>

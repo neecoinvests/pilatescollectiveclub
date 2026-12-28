@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Luxury Pilates Mats (2026)",
+  title: "Best Luxury Pilates Mats (2027)",
   description: "The best luxury Pilates mats on Amazon: Manduka PRO and eKO, Liforme, Hugger Mugger, JadeYoga and Yoga Design Lab compared for grip, cushioning and longevity.",
   keywords: [
     "best luxury pilates mat",
-    "premium pilates mat 2026",
+    "premium pilates mat 2027",
     "best high end pilates mat",
     "manduka pro pilates mat",
     "liforme pilates mat",
@@ -24,15 +24,15 @@ export const metadata: Metadata = {
     "studio grade pilates mat",
   ],
   openGraph: {
-    title: "Best Luxury Pilates Mats (2026)",
+    title: "Best Luxury Pilates Mats (2027)",
     description: "Manduka PRO, Liforme, Hugger Mugger and Manduka PROlite: the premium mats that serious practitioners actually buy once and keep for years.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-luxury-pilates-mat",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-mat-setup-beige.png", width: 1200, height: 630, alt: "Best Luxury Pilates Mats 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-mat-setup-beige.png", width: 1200, height: 630, alt: "Best Luxury Pilates Mats 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Luxury Pilates Mats (2026)",
+    title: "Best Luxury Pilates Mats (2027)",
     description: "Manduka PRO, Liforme, JadeYoga, and more: the premium mats serious practitioners buy once and keep for years.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-mat-setup-beige.png"],
   },
@@ -111,7 +111,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Luxury Pilates Mats (2026)",
+      headline: "Best Luxury Pilates Mats (2027)",
       description: "The best luxury Pilates mats on Amazon: Manduka PRO and eKO, Liforme, Hugger Mugger, JadeYoga and Yoga Design Lab compared for grip, cushioning and longevity.",
       url: "https://pilatescollectiveclub.com/blog/best-luxury-pilates-mat",
       datePublished: "2026-07-06",
@@ -148,7 +148,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Overall Luxury", "Best Alignment Lines", "Best Heavyweight Mat", "Best Everyday Luxury", "Best Eco Natural Rubber", "Best Natural Rubber", "Best Mat-and-Towel in One"];
 
-const ITEM_LIST = productItemList("Best Luxury Pilates Mats (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Luxury Pilates Mats (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestLuxuryPilatesMatPage() {
   return (
@@ -163,7 +163,7 @@ export default function BestLuxuryPilatesMatPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#0a0a0a" }}>Equipment</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Luxury Pilates Mats<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
+              Best Luxury Pilates Mats<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -172,7 +172,7 @@ export default function BestLuxuryPilatesMatPage() {
               A premium mat is not an indulgence: it is the single surface between your spine and the floor for every mat Pilates class you will ever take. The quality of that surface affects grip security, spinal cushioning, hygiene, and ultimately your ability to focus on movement rather than your equipment.
             </p>
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              These seven mats represent the finest available in 2026, each compared on grip stability, cushioning precision, ease of care, and the intangible quality of a mat that makes every session feel more considered.
+              These seven mats represent the finest available in 2027, each compared on grip stability, cushioning precision, ease of care, and the intangible quality of a mat that makes every session feel more considered.
             </p>
           </div>
         </section>
@@ -180,7 +180,7 @@ export default function BestLuxuryPilatesMatPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/stitch-mat-setup-beige.png" alt="Best Luxury Pilates Mats 2026" fill className="object-cover" priority />
+              <Image src="/pictures/stitch-mat-setup-beige.png" alt="Best Luxury Pilates Mats 2027" fill className="object-cover" priority />
             </div>
           </div>
         </section>
@@ -221,9 +221,9 @@ export default function BestLuxuryPilatesMatPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Mat" excerpt="The full mat roundup across all price ranges, from budget picks to professional studio mats." href="/blog/best-pilates-mat" category="Equipment" readTime="8 min" imageUrl="/pictures/stitch-mat-setup-beige.png" />
                 <ArticleCard title="Best Luxury Pilates Accessories" excerpt="Premium magic circles, foam rollers, resistance bands, and props: curated for the serious practitioner." href="/blog/best-luxury-pilates-accessories" category="Equipment" readTime="9 min" imageUrl="/pictures/stitch-props-cork-ring.png" />
-                <ArticleCard title="Manduka PRO Mat Review (2026): Worth $144 for Pilates?" excerpt="Manduka PRO and eKO mats reviewed for Pilates at $144, thickness, grip, weight, and whether a cheaper mat does the…" href="/blog/manduka-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                <ArticleCard title="Best Yoga Mat Towel for Pilates (2026): Compared & Ranked" excerpt="The best yoga mat towels for Pilates, Manduka eQua, Liforme, Gaiam, and more compared for grip, sweat absorption…" href="/blog/best-yoga-mat-towel-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Manduka PRO Mat Review (2027): Worth $144 for Pilates?" excerpt="Manduka PRO and eKO mats reviewed for Pilates at $144, thickness, grip, weight, and whether a cheaper mat does the…" href="/blog/manduka-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Yoga Mat Towel for Pilates (2027): Compared & Ranked" excerpt="The best yoga mat towels for Pilates, Manduka eQua, Liforme, Gaiam, and more compared for grip, sweat absorption…" href="/blog/best-yoga-mat-towel-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>
           </div>

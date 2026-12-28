@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Your Reformer Review (2026): Honestly Assessed",
+  title: "Your Reformer Review (2027): Honestly Assessed",
   description: "Your Reformer review: the Australian wood reformer with a built-in app, sold direct rather than on Amazon, plus two budget Amazon alternatives to buy today.",
-  keywords: ["your reformer review", "your reformer pilates", "your reformer app", "connected pilates reformer", "your reformer original", "yr studio pilates", "best home pilates reformer app", "your reformer australia", "premium wood pilates reformer", "your reformer 2026", "budget pilates reformer amazon"],
+  keywords: ["your reformer review", "your reformer pilates", "your reformer app", "connected pilates reformer", "your reformer original", "yr studio pilates", "best home pilates reformer app", "your reformer australia", "premium wood pilates reformer", "your reformer 2027", "budget pilates reformer amazon"],
   openGraph: {
-    title: "Your Reformer Review (2026): Honestly Assessed",
+    title: "Your Reformer Review (2027): Honestly Assessed",
     description: "Your Reformer: the premium wood reformer with an integrated app, reviewed honestly, plus two real budget Amazon alternatives.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/your-reformer-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Your Reformer Review (2026)",
+    title: "Your Reformer Review (2027)",
     description: "Your Reformer: the connected wood reformer, sold direct, reviewed honestly, plus two budget Amazon alternatives.",
     images: ["https://pilatescollectiveclub.com/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Your Reformer Review (2026): Honestly Assessed",
+      "headline": "Your Reformer Review (2027): Honestly Assessed",
       "description": "Your Reformer reviewed: The Original and The Studio machines, plus the YR app, sold direct rather than on Amazon, assessed for what could be independently verified, plus two real budget-tier Amazon reformer alternatives.",
       "url": "https://pilatescollectiveclub.com/blog/your-reformer-pilates",
       "datePublished": "2026-05-21",
@@ -165,7 +165,7 @@ export default function YourReformerPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Equipment</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Your Reformer<br /><span style={{ color: "#a98a5f" }}>(2026): The Connected Home Studio</span>
+              Your Reformer<br /><span style={{ color: "#a98a5f" }}>(2027): The Connected Home Studio</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

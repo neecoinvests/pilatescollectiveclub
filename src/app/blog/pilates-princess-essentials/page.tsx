@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/pilates-princess-essentials";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png";
-const TITLE = "Pilates Princess Essentials (2026): The Aesthetic Edit";
+const TITLE = "Pilates Princess Essentials (2027): The Aesthetic Edit";
 const DESCRIPTION =
   "Pilates princess essentials that perform first and look pretty second: a Varley matching set, TAVI socks, Bala Bangles, a Liforme mat and honest budget dupes.";
 
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Princess Essentials (2026)",
+    title: "Pilates Princess Essentials (2027)",
     description: "The aesthetic edit: pieces that look beautiful and actually perform, with honest budget dupes.",
     images: [HERO_IMAGE],
   },
@@ -523,7 +523,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Pilates Princess Essentials (2026)",
+      "name": "Pilates Princess Essentials (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -617,7 +617,7 @@ export default function PilatesPrincessEssentialsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Essentials</span>
             </div>
             <h1 className="mb-6 r-d r-h1" style={h2Style}>
-              Pilates Princess Essentials<br /><span style={{ color: "#a98a5f" }}>(2026): The Aesthetic Edit</span>
+              Pilates Princess Essentials<br /><span style={{ color: "#a98a5f" }}>(2027): The Aesthetic Edit</span>
             </h1>
             <p className="text-base mb-6" style={mutedStyle}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

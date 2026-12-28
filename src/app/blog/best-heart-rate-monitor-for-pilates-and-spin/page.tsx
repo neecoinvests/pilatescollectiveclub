@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Heart Rate Monitor for Pilates & Spin (2026)",
+  title: "Best Heart Rate Monitor for Pilates & Spin (2027)",
   description: "The best heart rate monitor chest straps for Pilates, Lagree and spin: Polar, CooSpo and more compared for accuracy, price and Peloton and Zwift support.",
-  keywords: ["best heart rate monitor 2026", "heart rate monitor for pilates", "heart rate monitor for spin class", "polar h10 review", "polar h9 review", "chest strap heart rate monitor", "best chest strap heart rate", "heart rate monitor peloton compatible"],
+  keywords: ["best heart rate monitor 2027", "heart rate monitor for pilates", "heart rate monitor for spin class", "polar h10 review", "polar h9 review", "chest strap heart rate monitor", "best chest strap heart rate", "heart rate monitor peloton compatible"],
   openGraph: {
-    title: "Best Heart Rate Monitor for Pilates & Spin (2026)",
+    title: "Best Heart Rate Monitor for Pilates & Spin (2027)",
     description: "Chest strap heart rate monitors compared for accuracy, price, and app compatibility.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-heart-rate-monitor-for-pilates-and-spin",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg", width: 1200, height: 630, alt: "Best Heart Rate Monitor for Pilates and Spin 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg", width: 1200, height: 630, alt: "Best Heart Rate Monitor for Pilates and Spin 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Heart Rate Monitor for Pilates & Spin (2026)",
+    title: "Best Heart Rate Monitor for Pilates & Spin (2027)",
     description: "Chest strap heart rate monitors compared for Pilates, Lagree, and spin class training.",
     images: ["https://pilatescollectiveclub.com/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Heart Rate Monitor for Pilates & Spin (2026)",
+      "headline": "Best Heart Rate Monitor for Pilates & Spin (2027)",
       "description": "Chest strap heart rate monitors compared for accuracy, price, and app compatibility.",
       "url": "https://pilatescollectiveclub.com/blog/best-heart-rate-monitor-for-pilates-and-spin",
       "datePublished": "2026-06-30",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Heart Rate Monitors for Pilates & Spin (2026)",
+      "name": "Best Heart Rate Monitors for Pilates & Spin (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,7 +149,7 @@ export default function BestHeartRateMonitorPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree & Spin</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Heart Rate Monitor<br /><span style={{ color: "#a98a5f" }}>for Pilates & Spin (2026)</span>
+              Best Heart Rate Monitor<br /><span style={{ color: "#a98a5f" }}>for Pilates & Spin (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -163,7 +163,7 @@ export default function BestHeartRateMonitorPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" alt="Best heart rate monitor for Pilates and spin 2026" fill className="object-cover" />
+              <Image src="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" alt="Best heart rate monitor for Pilates and spin 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -208,10 +208,10 @@ export default function BestHeartRateMonitorPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2026)" excerpt="Peloton, Schwinn, NordicTrack, and budget bikes compared for building a home cycling studio." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Megaformer Machine (2026)" excerpt="Lagree M3S, The Micro, M3X, and more compared for home and studio Lagree training." href="/blog/best-megaformer-machine" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Smartwatch for Pilates (2026): Compared & Ranked" excerpt="The best budget smartwatches and fitness trackers for Pilates, heart rate accuracy, thin profile for reformer…" href="/blog/best-smartwatch-for-pilates" category="Guide" readTime="8 min read" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
-                <ArticleCard title="Best Smart Ring for Pilates (2026): Oura & Budget Picks" excerpt="The best smart rings for Pilates, the premium Oura Ring 5 compared against four budget-friendly rings for heart…" href="/blog/best-smart-ring-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2027)" excerpt="Peloton, Schwinn, NordicTrack, and budget bikes compared for building a home cycling studio." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Best Megaformer Machine (2027)" excerpt="Lagree M3S, The Micro, M3X, and more compared for home and studio Lagree training." href="/blog/best-megaformer-machine" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Smartwatch for Pilates (2027): Compared & Ranked" excerpt="The best budget smartwatches and fitness trackers for Pilates, heart rate accuracy, thin profile for reformer…" href="/blog/best-smartwatch-for-pilates" category="Guide" readTime="8 min read" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
+                <ArticleCard title="Best Smart Ring for Pilates (2027): Oura & Budget Picks" excerpt="The best smart rings for Pilates, the premium Oura Ring 5 compared against four budget-friendly rings for heart…" href="/blog/best-smart-ring-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
                 <ArticleCard title="How Many Calories Does Pilates Burn? (2026 Data)" excerpt="How many calories does Pilates burn per session? Accurate data for mat vs reformer Pilates by body weight…" href="/blog/how-many-calories-does-pilates-burn" category="Activewear" readTime="7 min read" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
               </div>
             </div>

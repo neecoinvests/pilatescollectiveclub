@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Portland, OR (2026)",
+  title: "Best Pilates Studios in Portland, OR (2027)",
   description: "The best Pilates studios in Portland: independent studios in NE Portland, the Pearl and Division, plus Lake Oswego and the west side. Six verified picks, 2026.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates portland", "reformer pilates portland", "best pilates studios portland or", "pilates studio portland", "pilates classes portland", "pearl district pilates", "nw portland pilates", "pilates oregon", "best reformer pilates portland", "pilates lake oswego"],
   openGraph: {
-    title: "Best Pilates Studios in Portland, OR (2026)",
+    title: "Best Pilates Studios in Portland, OR (2027)",
     description: "Six curated Pilates studios in Portland: NE, Pearl, Division and west-side picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/portland",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Portland (2026)",
+    title: "Best Pilates Studios in Portland (2027)",
     description: "Six curated Pilates studios in Portland: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1200&q=80"],
   },
@@ -194,7 +194,7 @@ const jsonLd = {
     ]},
     { "@type": "ItemList", "name": "Best Pilates Studios in Portland, OR", "url": "https://pilatescollectiveclub.com/cities/portland", "numberOfItems": 6,
       "itemListElement": STUDIOS.map((s, i) => ({ "@type": "ListItem", "position": i + 1, "item": { "@type": "ExerciseGym", "name": s.name, "description": s.review.slice(0, 200), "address": { "@type": "PostalAddress", "addressLocality": "Portland", "addressRegion": "OR", "addressCountry": "US" } } })) },
-    { "@type": "Article", "headline": "The Best Pilates Studios in Portland, OR (2026)", "url": "https://pilatescollectiveclub.com/cities/portland", "dateModified": "2026-10-03", "author": { "@type": "Organization", "name": "Pilates Collective Club" }, "publisher": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" } },
+    { "@type": "Article", "headline": "The Best Pilates Studios in Portland, OR (2027)", "url": "https://pilatescollectiveclub.com/cities/portland", "dateModified": "2026-10-03", "author": { "@type": "Organization", "name": "Pilates Collective Club" }, "publisher": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" } },
   ],
 };
 

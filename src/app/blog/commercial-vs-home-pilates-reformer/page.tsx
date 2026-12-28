@@ -12,11 +12,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Commercial vs Home Pilates Reformer (2026): What Differs",
+  title: "Commercial vs Home Pilates Reformer (2027): What Differs",
   description: "Frame construction, weight rating, warranty terms and duty cycle compared. What the commercial tier buys you, and when a home reformer is the right machine.",
   keywords: ["commercial vs home pilates reformer", "commercial pilates reformer", "studio grade reformer", "pilates reformer weight capacity", "pilates reformer warranty commercial use", "home reformer vs studio reformer", "pilates reformer frame construction", "is a commercial reformer worth it"],
   openGraph: {
-    title: "Commercial vs Home Pilates Reformer (2026)",
+    title: "Commercial vs Home Pilates Reformer (2027)",
     description: "Frame, weight rating, warranty and duty cycle: what separates the two tiers, and which one you need.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/commercial-vs-home-pilates-reformer",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Commercial vs Home Pilates Reformer (2026)",
+    title: "Commercial vs Home Pilates Reformer (2027)",
     description: "What the commercial tier actually buys you, and when it is wasted money.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-spring-detail.png"],
   },
@@ -37,7 +37,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Commercial vs Home Pilates Reformer (2026): What Actually Differs",
+      "headline": "Commercial vs Home Pilates Reformer (2027): What Actually Differs",
       "description": "A technical comparison of commercial and home-grade Pilates reformers: frame construction, weight rating, warranty terms, duty cycle, serviceability and price.",
       "url": "https://pilatescollectiveclub.com/blog/commercial-vs-home-pilates-reformer",
       "datePublished": "2026-09-16",
@@ -130,7 +130,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Replacement springs, the wear part on every reformer", "Replacement ropes, which stretch and fray over time", "Clean the wheel track to fix noise and a gritty glide", "Vinyl-safe cleaner for tired upholstery", "The cheapest way to add cardio to a reformer", "Grip pads for a carriage that has gone slick"];
 
-const ITEM_LIST = productItemList("Commercial vs Home Pilates Reformer (2026): What Differs", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Commercial vs Home Pilates Reformer (2027): What Differs", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function CommercialVsHomePilatesReformerPage() {
   return (

@@ -12,11 +12,11 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Lagree Bag (2026): Best Gym Bags for Lagree Class",
+  title: "Lagree Bag (2027): Best Gym Bags for Lagree Class",
   description: "The best Lagree bag keeps a soaked towel and studio shoes away from clean clothes. Six picks, from a $15.69 tote with a wet pocket to a 37L gym bag.",
-  keywords: ["lagree bag", "best bag for lagree", "gym bag for lagree class", "lagree gym bag shoe compartment", "what to bring to lagree", "megaformer gym bag", "gym bag with wet compartment", "gym bag with shoe compartment", "lagree tote bag", "lagree bag 2026"],
+  keywords: ["lagree bag", "best bag for lagree", "gym bag for lagree class", "lagree gym bag shoe compartment", "what to bring to lagree", "megaformer gym bag", "gym bag with wet compartment", "gym bag with shoe compartment", "lagree tote bag", "lagree bag 2027"],
   openGraph: {
-    title: "Lagree Bag (2026): Best Gym Bags for Lagree Class",
+    title: "Lagree Bag (2027): Best Gym Bags for Lagree Class",
     description: "Lagree is sweaty. Why a wet compartment and a separate shoe compartment matter most, plus six bags worth carrying to class.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-lagree-bag",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Bag (2026): Best Gym Bags for Lagree",
+    title: "Lagree Bag (2027): Best Gym Bags for Lagree",
     description: "Wet compartment, shoe compartment, room for a towel and bottle: six bags for Megaformer classes.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-changing-area.png"],
   },
@@ -115,7 +115,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Lagree Bag (2026): Best Gym Bags for Lagree Class",
+      "headline": "Lagree Bag (2027): Best Gym Bags for Lagree Class",
       "description": "Gym bags compared for Lagree and Megaformer classes: wet compartments, shoe compartments, capacity for a towel, bottle and change of clothes, and studio-friendly shapes.",
       "url": "https://pilatescollectiveclub.com/blog/best-lagree-bag",
       "datePublished": "2026-10-02",
@@ -127,7 +127,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Bags for Lagree (2026)",
+      "name": "Best Bags for Lagree (2027)",
       "numberOfItems": AMAZON_PRODUCTS.length,
       "itemListElement": AMAZON_PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -171,7 +171,7 @@ export default function BestLagreeBagPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              The Best Lagree Bag<br /><span style={{ color: "#a98a5f" }}>for Class (2026)</span>
+              The Best Lagree Bag<br /><span style={{ color: "#a98a5f" }}>for Class (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

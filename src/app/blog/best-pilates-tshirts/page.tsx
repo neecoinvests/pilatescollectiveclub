@@ -10,7 +10,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates T-Shirts (2026)",
+  title: "Best Pilates T-Shirts (2027)",
   description: "The best t-shirts for Pilates: compared on breathability, stretch, and studio-ready style. Our top picks from Lululemon, Vuori, Alo Yoga, Nike, and more.",
   keywords: [
     "best pilates t shirt",
@@ -19,19 +19,19 @@ export const metadata: Metadata = {
     "best t shirt reformer pilates",
     "pilates studio t shirt women",
     "best athletic tee pilates",
-    "breathable t shirt pilates 2026",
+    "breathable t shirt pilates 2027",
     "pilates top women t shirt",
   ],
   openGraph: {
-    title: "Best Pilates T-Shirts (2026)",
+    title: "Best Pilates T-Shirts (2027)",
     description: "Top-rated t-shirts for Pilates: breathable, stretchy, and studio-ready from Lululemon, Vuori, Alo Yoga, Nike, and more.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-tshirts",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png", width: 1200, height: 630, alt: "Best Pilates T-Shirts 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png", width: 1200, height: 630, alt: "Best Pilates T-Shirts 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates T-Shirts (2026)",
+    title: "Best Pilates T-Shirts (2027)",
     description: "Top-rated t-shirts for Pilates: breathable, stretchy, and studio-ready.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png"],
   },
@@ -101,7 +101,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Pilates T-Shirts (2026)",
+      headline: "Best Pilates T-Shirts (2027)",
       description: "The best t-shirts for Pilates: compared on breathability, stretch, and studio-ready style.",
       url: "https://pilatescollectiveclub.com/blog/best-pilates-tshirts",
       datePublished: "2026-07-06",
@@ -138,7 +138,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Budget", "Best Sustainable", "Best Overall", "Best Breathable", "Best Studio Style", "Best Seamless"];
 
-const ITEM_LIST = productItemList("Best Pilates T-Shirts (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Pilates T-Shirts (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestPilatesTshirtsPage() {
   return (
@@ -153,7 +153,7 @@ export default function BestPilatesTshirtsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#0a0a0a" }}>Clothing</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates T-Shirts<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
+              Best Pilates T-Shirts<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -167,7 +167,7 @@ export default function BestPilatesTshirtsPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/stitch-retail-activewear.png" alt="Best Pilates T-Shirts 2026" fill className="object-cover" priority />
+              <Image src="/pictures/stitch-retail-activewear.png" alt="Best Pilates T-Shirts 2027" fill className="object-cover" priority />
             </div>
           </div>
         </section>
@@ -217,11 +217,11 @@ export default function BestPilatesTshirtsPage() {
             <div style={{ marginTop: "64px" }}>
               <h2 style={{ fontSize: "12.5px", fontWeight: 700, color: "#9a9490", marginBottom: "28px" }}>Further Reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Tank Tops (2026)" excerpt="Racerbacks, strappy tanks, and studio styles compared for breathability, fit, and reformer-ready performance." href="/blog/best-pilates-tank-tops" category="Clothing" readTime="8 min" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Tank Tops (2027)" excerpt="Racerbacks, strappy tanks, and studio styles compared for breathability, fit, and reformer-ready performance." href="/blog/best-pilates-tank-tops" category="Clothing" readTime="8 min" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Workout Tops" excerpt="Long-sleeve, short-sleeve, and layering tops compared for reformer and mat Pilates." href="/blog/best-pilates-workout-tops" category="Clothing" readTime="8 min" imageUrl="/pictures/stitch-retail-activewear.png" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Athleta for Pilates (2026): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Athleta for Pilates (2027): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>
           </div>

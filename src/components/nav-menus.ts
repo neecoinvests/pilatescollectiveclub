@@ -104,7 +104,7 @@ const ALL_SHOP_CATEGORIES: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Best Home Pilates Reformer (2026): $359 to $4,700 Compared", href: "/blog/best-home-pilates-reformer", image: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
+    featured: { title: "Best Home Pilates Reformer (2027): $359 to $4,700 Compared", href: "/blog/best-home-pilates-reformer", image: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
     all: { label: "All equipment", href: "/blog?category=Equipment" },
   },
   {
@@ -134,7 +134,7 @@ const ALL_SHOP_CATEGORIES: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Best Pilates Equipment for Home Practice (2026)", href: "/blog/best-pilates-equipment-for-home-practice", image: "/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" },
+    featured: { title: "Best Pilates Equipment for Home Practice (2027)", href: "/blog/best-pilates-equipment-for-home-practice", image: "/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" },
     all: { label: "All equipment", href: "/blog?category=Equipment" },
   },
   {
@@ -168,7 +168,7 @@ const ALL_SHOP_CATEGORIES: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Best Pilates Leggings (2026): 5 Picks for Reformer & Mat", href: "/blog/best-pilates-leggings", image: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" },
+    featured: { title: "Best Pilates Leggings (2027): 5 Picks for Reformer & Mat", href: "/blog/best-pilates-leggings", image: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" },
     all: { label: "All clothing", href: "/blog?category=Clothing" },
   },
   {
@@ -195,7 +195,7 @@ const ALL_SHOP_CATEGORIES: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Pilates Essentials (2026): Every Must-Have in One List", href: "/blog/pilates-essentials", image: "/pictures/stitch-pilates-essentials-logbook.png" },
+    featured: { title: "Pilates Essentials (2027): Every Must-Have in One List", href: "/blog/pilates-essentials", image: "/pictures/stitch-pilates-essentials-logbook.png" },
     all: { label: "Studio essentials", href: "/blog?category=Studio+Essentials" },
   },
   {
@@ -246,7 +246,7 @@ const ALL_SHOP_CATEGORIES: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Lagree Micro Review (2026): Specs, Springs & Real Cost", href: "/blog/lagree-micro-review", image: "/pictures/stitch-reformer-spring-detail.png" },
+    featured: { title: "Lagree Micro Review (2027): Specs, Springs & Real Cost", href: "/blog/lagree-micro-review", image: "/pictures/stitch-reformer-spring-detail.png" },
     all: { label: "All Lagree", href: "/blog?category=Lagree" },
   },
   {
@@ -270,7 +270,7 @@ const ALL_SHOP_CATEGORIES: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Best Indoor Spin Bike for Home Studios (2026)", href: "/blog/best-indoor-spin-bike-for-home-studio", image: "/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" },
+    featured: { title: "Best Indoor Spin Bike for Home Studios (2027)", href: "/blog/best-indoor-spin-bike-for-home-studio", image: "/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" },
     all: { label: "All spinning", href: "/blog?category=Spinning" },
   },
   {
@@ -294,7 +294,7 @@ const ALL_SHOP_CATEGORIES: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Best Smart Ring for Pilates (2026): Oura & Budget Picks", href: "/blog/best-smart-ring-for-pilates", image: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
+    featured: { title: "Best Smart Ring for Pilates (2027): Oura & Budget Picks", href: "/blog/best-smart-ring-for-pilates", image: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
     all: { label: "All tech & devices", href: "/blog?category=Tech+%26+Devices" },
   },
 ];
@@ -328,7 +328,7 @@ const JOURNAL_TABS: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Beginner's Guide to Reformer Pilates (2026): What to Expect", href: b("beginners-guide-to-reformer-pilates"), image: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
+    featured: { title: "Beginner's Guide to Reformer Pilates (2027): What to Expect", href: b("beginners-guide-to-reformer-pilates"), image: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
     all: { label: "All beginner guides", href: "/blog?category=Beginners" },
   },
   {
@@ -401,7 +401,7 @@ const JOURNAL_TABS: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Pilates for Back Pain (2026): What the Research Shows", href: b("pilates-for-back-pain"), image: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
+    featured: { title: "Pilates for Back Pain (2027): What the Research Shows", href: b("pilates-for-back-pain"), image: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
     all: { label: "All health articles", href: "/blog?category=Health" },
   },
   {
@@ -417,7 +417,7 @@ const JOURNAL_TABS: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Pilates for Athletes (2026): Cross-Training That Works", href: b("pilates-for-athletes"), image: "/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" },
+    featured: { title: "Pilates for Athletes (2027): Cross-Training That Works", href: b("pilates-for-athletes"), image: "/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" },
     all: { label: "All performance articles", href: "/blog?category=Performance" },
   },
   {
@@ -445,7 +445,7 @@ const JOURNAL_TABS: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "How to Find a Good Pilates Studio (2026): Green & Red Flags", href: b("how-to-find-a-good-pilates-studio"), image: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" },
+    featured: { title: "How to Find a Good Pilates Studio (2027): Green & Red Flags", href: b("how-to-find-a-good-pilates-studio"), image: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" },
     all: { label: "City studio guides", href: "/cities" },
   },
 ];
@@ -505,7 +505,7 @@ const BRANDS_TABS: MenuTab[] = [
         ],
       },
     ],
-    featured: { title: "Best Pilates Reformer Brands (2026): Complete Brand Guide", href: b("best-pilates-reformer-brands"), image: "/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" },
+    featured: { title: "Best Pilates Reformer Brands (2027): Complete Brand Guide", href: b("best-pilates-reformer-brands"), image: "/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" },
     all: { label: "All brand guides", href: "/brands" },
   },
 ];
@@ -519,7 +519,7 @@ const CITIES_TABS: MenuTab[] = [
       { label: "Southern Europe", links: [["Barcelona", "barcelona"], ["Madrid", "madrid"], ["Lisbon", "lisbon"], ["Milan", "milan"], ["Rome", "rome"]].map(([l, s]) => ({ label: l, href: c(s) })) },
       { label: "Nordics", links: [["Stockholm", "stockholm"], ["Copenhagen", "copenhagen"]].map(([l, s]) => ({ label: l, href: c(s) })) },
     ],
-    featured: { title: "Best Pilates Studios in London (2026)", href: c("london"), image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80" },
+    featured: { title: "Best Pilates Studios in London (2027)", href: c("london"), image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800&q=80" },
     all: { label: "All 65 cities", href: "/cities" },
   },
   {
@@ -530,7 +530,7 @@ const CITIES_TABS: MenuTab[] = [
       { label: "Central", links: [["Chicago", "chicago"], ["Minneapolis", "minneapolis"], ["Denver", "denver"], ["Boulder", "boulder"], ["Salt Lake City", "salt-lake-city"]].map(([l, s]) => ({ label: l, href: c(s) })) },
       { label: "West", links: [["Los Angeles", "los-angeles"], ["San Francisco", "san-francisco"], ["San Diego", "san-diego"], ["Seattle", "seattle"], ["Portland", "portland"], ["Phoenix", "phoenix"], ["Scottsdale", "scottsdale"], ["Las Vegas", "las-vegas"], ["Honolulu", "honolulu"]].map(([l, s]) => ({ label: l, href: c(s) })) },
     ],
-    featured: { title: "Best Pilates Studios in New York City (2026)", href: c("new-york"), image: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80" },
+    featured: { title: "Best Pilates Studios in New York City (2027)", href: c("new-york"), image: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80" },
     all: { label: "All 65 cities", href: "/cities" },
   },
   {
@@ -539,7 +539,7 @@ const CITIES_TABS: MenuTab[] = [
       { label: "Canada", links: [["Toronto", "toronto"], ["Vancouver", "vancouver"], ["Montreal", "montreal"], ["Calgary", "calgary"]].map(([l, s]) => ({ label: l, href: c(s) })) },
       { label: "Mexico", links: [{ label: "Mexico City", href: c("mexico-city") }] },
     ],
-    featured: { title: "Best Pilates Studios in Toronto (2026)", href: c("toronto"), image: "https://images.unsplash.com/photo-1517090186835-e348b621c9ca?w=800&q=80" },
+    featured: { title: "Best Pilates Studios in Toronto (2027)", href: c("toronto"), image: "https://images.unsplash.com/photo-1517090186835-e348b621c9ca?w=800&q=80" },
     all: { label: "All 65 cities", href: "/cities" },
   },
   {
@@ -547,7 +547,7 @@ const CITIES_TABS: MenuTab[] = [
     groups: [
       { label: "Cities", links: [["Tokyo", "tokyo"], ["Singapore", "singapore"], ["Hong Kong", "hong-kong"], ["Dubai", "dubai"]].map(([l, s]) => ({ label: l, href: c(s) })) },
     ],
-    featured: { title: "Best Pilates Studios in Tokyo (2026)", href: c("tokyo"), image: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80" },
+    featured: { title: "Best Pilates Studios in Tokyo (2027)", href: c("tokyo"), image: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80" },
     all: { label: "All 65 cities", href: "/cities" },
   },
   {
@@ -556,7 +556,7 @@ const CITIES_TABS: MenuTab[] = [
       { label: "Australia", links: [["Sydney", "sydney"], ["Melbourne", "melbourne"], ["Brisbane", "brisbane"], ["Perth", "perth"], ["Gold Coast", "gold-coast"]].map(([l, s]) => ({ label: l, href: c(s) })) },
       { label: "New Zealand", links: [{ label: "Auckland", href: c("auckland") }] },
     ],
-    featured: { title: "Best Pilates Studios in Sydney (2026)", href: c("sydney"), image: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=800&q=80" },
+    featured: { title: "Best Pilates Studios in Sydney (2027)", href: c("sydney"), image: "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=800&q=80" },
     all: { label: "All 65 cities", href: "/cities" },
   },
 ];

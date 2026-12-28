@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Boston, MA (2026)",
-  description: "The best Pilates studios in Boston: classical Pilates in the South End and Jamaica Plain, boutique reformer in Back Bay and the North End. Six picks for 2026.",
+  title: "Best Pilates Studios in Boston, MA (2027)",
+  description: "The best Pilates studios in Boston: classical Pilates in the South End and Jamaica Plain, boutique reformer in Back Bay and the North End. Six picks for 2027.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates boston", "reformer pilates boston", "best pilates studios boston", "classical pilates boston", "pilates back bay", "pilates south end", "pilates jamaica plain", "pilates classes boston"],
   openGraph: {
-    title: "Best Pilates Studios in Boston, MA (2026)",
+    title: "Best Pilates Studios in Boston, MA (2027)",
     description: "Six curated Pilates studios in Boston: South End, Jamaica Plain, Back Bay and the Waterfront. Checked October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/boston",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Boston, MA (2026)",
+    title: "Best Pilates Studios in Boston, MA (2027)",
     description: "Six curated Pilates studios in Boston: South End, Jamaica Plain, Back Bay and the Waterfront. Checked October 2026.",
     images: ["https://pilatescollectiveclub.com/pictures/boston.jpg"],
   },
@@ -114,7 +114,7 @@ const GEAR = [{"name": "Pilates Grip Socks", "note": "Our pick: toesox Low Rise 
 
 const RELATED_CITIES = [{"city": "New York", "country": "United States", "href": "/cities/new-york", "studioCount": 6}, {"city": "Washington DC", "country": "United States", "href": "/cities/washington-dc", "studioCount": 6}, {"city": "Chicago", "country": "United States", "href": "/cities/chicago", "studioCount": 6}, {"city": "London", "country": "United Kingdom", "href": "/cities/london", "studioCount": 6}];
 
-const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2026)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Reformer Brands (2026)", "excerpt": "Every major reformer brand ranked, for home practitioners and studio owners.", "href": "/blog/best-pilates-reformer-brands", "category": "Equipment", "readTime": "18 min read"}];
+const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2027)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Reformer Brands (2027)", "excerpt": "Every major reformer brand ranked, for home practitioners and studio owners.", "href": "/blog/best-pilates-reformer-brands", "category": "Equipment", "readTime": "18 min read"}];
 
 const CITY_FAQS = [{"q": "What are the best Pilates studios in Boston?", "a": "Our 6 picks are Endurance Pilates and Yoga (South End), Pilates Back Bay (Back Bay), Boston Pilates (Jamaica Plain), Boston Body Pilates (Back Bay) (Back Bay), Boston Body Pilates (Waterfront) (Waterfront / North End) and Club Pilates Back Bay (Back Bay). Each listing above covers what the studio is best for, its signature class and a booking tip."}, {"q": "Which Boston neighborhoods are best for Pilates?", "a": "This guide covers Back Bay, South End, Jamaica Plain and Waterfront & North End. Classical, boutique reformer and Club Pilates studios around Boylston Street and the Public Garden."}, {"q": "What should I know about booking Pilates classes in Boston?", "a": "Try classical Pilates. Use the T. Book early mornings ahead."}, {"q": "What should I bring to a Pilates class in Boston?", "a": "Grip socks are required at most reformer studios. Our gear list for Boston covers grip socks, a Pilates mat, a magic circle, resistance bands, a foam roller and a home reformer."}, {"q": "Is there classical Pilates in Boston?", "a": "Yes. Endurance Pilates and Yoga, Pilates Back Bay and Boston Pilates all teach the classical method."}];
 
@@ -125,8 +125,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Boston, MA (2026)",
-      "description": "The best Pilates studios in Boston: classical Pilates in the South End and Jamaica Plain, boutique reformer in Back Bay and the North End. Six picks for 2026.",
+      "headline": "Best Pilates Studios in Boston, MA (2027)",
+      "description": "The best Pilates studios in Boston: classical Pilates in the South End and Jamaica Plain, boutique reformer in Back Bay and the North End. Six picks for 2027.",
       "url": "https://pilatescollectiveclub.com/cities/boston",
       "datePublished": "2026-06-01",
       "dateModified": "2026-10-31",

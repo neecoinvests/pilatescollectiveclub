@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Beyond Yoga for Pilates (2026): Spacedye Sets Reviewed",
+  title: "Beyond Yoga for Pilates (2027): Spacedye Sets Reviewed",
   description: "Beyond Yoga Spacedye leggings and sets reviewed for Pilates: softness, opacity on the reformer, and how Beyond Yoga compares to Lululemon and Alo.",
-  keywords: ["beyond yoga pilates", "beyond yoga leggings pilates review", "beyond yoga spacedye pilates", "beyond yoga vs lululemon pilates", "best beyond yoga for reformer", "beyond yoga activewear pilates", "beyond yoga 2026 pilates"],
+  keywords: ["beyond yoga pilates", "beyond yoga leggings pilates review", "beyond yoga spacedye pilates", "beyond yoga vs lululemon pilates", "best beyond yoga for reformer", "beyond yoga activewear pilates", "beyond yoga 2027 pilates"],
   openGraph: {
-    title: "Beyond Yoga for Pilates (2026): Brand Review & Best Pieces",
+    title: "Beyond Yoga for Pilates (2027): Brand Review & Best Pieces",
     description: "Beyond Yoga reviewed for Pilates: Spacedye leggings, bras, and sets compared on studio performance.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/beyond-yoga-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Beyond Yoga for Pilates (2026)",
+    title: "Beyond Yoga for Pilates (2027)",
     description: "Beyond Yoga reviewed for Pilates: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Beyond Yoga for Pilates (2026): Brand Review & Best Pieces",
+      "headline": "Beyond Yoga for Pilates (2027): Brand Review & Best Pieces",
       "description": "Beyond Yoga reviewed for Pilates: the Spacedye leggings, bras, and sets compared on reformer and mat performance.",
       "url": "https://pilatescollectiveclub.com/blog/beyond-yoga-pilates",
       "datePublished": "2026-05-21",
@@ -120,7 +120,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Beyond Yoga piece for Pilates", "Best top for Pilates", "Best bra for Beyond Yoga sets", "Best Beyond Yoga short for Pilates", "Best for studio-to-street style"];
 
-const ITEM_LIST = productItemList("Beyond Yoga for Pilates (2026): Spacedye Sets Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Beyond Yoga for Pilates (2027): Spacedye Sets Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BeyondYogaPilatesPage() {
   return (

@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Copenhagen (2026)",
+  title: "Best Pilates Studios in Copenhagen (2027)",
   description: "The best Pilates studios in Copenhagen: reformer boutiques in Østerbro, Frederiksberg, and the city center. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates copenhagen", "reformer pilates copenhagen", "best pilates studios copenhagen", "pilates studio copenhagen", "pilates denmark", "pilates østerbro", "pilates frederiksberg", "pilates classes copenhagen", "best reformer pilates denmark"],
   openGraph: {
-    title: "Best Pilates Studios in Copenhagen (2026)",
+    title: "Best Pilates Studios in Copenhagen (2027)",
     description:
       "Six curated Pilates studios in Copenhagen: reformer picks from Østerbro to Frederiksberg. Verified 2026.",
     type: "article",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Copenhagen (2026)",
+    title: "Best Pilates Studios in Copenhagen (2027)",
     description:
-      "Find the best Pilates studios in Copenhagen: six curated picks with booking tips for 2026.",
+      "Find the best Pilates studios in Copenhagen: six curated picks with booking tips for 2027.",
     images: ["https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=1200&q=80"],
   },
   alternates: {
@@ -248,7 +248,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Copenhagen (2026)",
+      "headline": "Best Pilates Studios in Copenhagen (2027)",
       "description": "The best Pilates studios in Copenhagen: reformer boutiques in Østerbro, Frederiksberg, and the city center. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/copenhagen",
       "datePublished": "2026-06-28",

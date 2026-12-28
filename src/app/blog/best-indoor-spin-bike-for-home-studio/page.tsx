@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Indoor Spin Bike for Home Studios (2026)",
+  title: "Best Indoor Spin Bike for Home Studios (2027)",
   description: "The best indoor spin bikes for a home cycling studio: Peloton, Schwinn IC4, NordicTrack and budget picks compared for resistance, ride feel and apps.",
-  keywords: ["best indoor spin bike", "spin bike for home studio 2026", "peloton bike review", "schwinn ic4 review", "nordictrack spin bike", "best indoor cycling bike home", "spin bike vs peloton", "indoor cycling bike buying guide"],
+  keywords: ["best indoor spin bike", "spin bike for home studio 2027", "peloton bike review", "schwinn ic4 review", "nordictrack spin bike", "best indoor cycling bike home", "spin bike vs peloton", "indoor cycling bike buying guide"],
   openGraph: {
-    title: "Best Indoor Spin Bike for Home Studios (2026)",
+    title: "Best Indoor Spin Bike for Home Studios (2027)",
     description: "Indoor spin bikes compared for resistance feel, build quality, and connected training apps.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-indoor-spin-bike-for-home-studio",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg", width: 1200, height: 630, alt: "Best Indoor Spin Bike for Home Studios 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg", width: 1200, height: 630, alt: "Best Indoor Spin Bike for Home Studios 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Indoor Spin Bike for Home Studios (2026)",
+    title: "Best Indoor Spin Bike for Home Studios (2027)",
     description: "Spin bikes compared for ride feel, resistance, and connected apps.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Indoor Spin Bike for Home Studios (2026)",
+      "headline": "Best Indoor Spin Bike for Home Studios (2027)",
       "description": "Indoor spin bikes compared for resistance feel, build quality, and connected training apps.",
       "url": "https://pilatescollectiveclub.com/blog/best-indoor-spin-bike-for-home-studio",
       "datePublished": "2026-06-30",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Indoor Spin Bikes for Home Studios (2026)",
+      "name": "Best Indoor Spin Bikes for Home Studios (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,13 +159,13 @@ export default function BestIndoorSpinBikePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Indoor Cycling</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Indoor Spin Bike<br /><span style={{ color: "#a98a5f" }}>for Home Studios (2026)</span>
+              Best Indoor Spin Bike<br /><span style={{ color: "#a98a5f" }}>for Home Studios (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              Indoor cycling and Pilates have become a near-default cross-training pairing for boutique fitness studios, and many practitioners now want both disciplines available at home. Choosing the right spin bike means weighing connected-class convenience against subscription cost, resistance type against noise level, and footprint against ride quality. This guide compares the six bikes most worth considering for a home studio in 2026, from flagship connected systems to dependable budget options.
+              Indoor cycling and Pilates have become a near-default cross-training pairing for boutique fitness studios, and many practitioners now want both disciplines available at home. Choosing the right spin bike means weighing connected-class convenience against subscription cost, resistance type against noise level, and footprint against ride quality. This guide compares the six bikes most worth considering for a home studio in 2027, from flagship connected systems to dependable budget options.
             </p>
           </div>
         </section>
@@ -173,7 +173,7 @@ export default function BestIndoorSpinBikePage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" alt="Best indoor spin bike for home studios 2026" fill className="object-cover" />
+              <Image src="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" alt="Best indoor spin bike for home studios 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -218,11 +218,11 @@ export default function BestIndoorSpinBikePage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Cycling Shoes for Spin Class (2026)" excerpt="Clip-in vs cage pedals, compatibility, and the best shoes for indoor cycling comfort and power transfer." href="/blog/best-cycling-shoes-for-spin-class" category="Equipment" readTime="9 min read" date="June 2026" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Heart Rate Monitor for Pilates & Spin (2026)" excerpt="Chest straps vs arm bands compared for accuracy, comfort, and compatibility with training apps." href="/blog/best-heart-rate-monitor-for-pilates-and-spin" category="Tech & Devices" readTime="9 min read" date="June 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Bike Computer for Indoor Cycling & Spin (2026)" excerpt="The best GPS bike computers for indoor spin training, touchscreen, ANT+/Bluetooth, and budget units compared for…" href="/blog/best-bike-computer-for-indoor-cycling" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                <ArticleCard title="Best Cadence Sensor for Indoor Cycling & Spin (2026)" excerpt="The best cadence sensors for indoor cycling, CooSpo, CYCPLUS, Magene, GEOID, and iGPSPORT compared for accuracy…" href="/blog/best-cadence-sensor-for-indoor-cycling" category="Spin" readTime="8 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2026): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Shoes for Spin Class (2027)" excerpt="Clip-in vs cage pedals, compatibility, and the best shoes for indoor cycling comfort and power transfer." href="/blog/best-cycling-shoes-for-spin-class" category="Equipment" readTime="9 min read" date="June 2026" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Heart Rate Monitor for Pilates & Spin (2027)" excerpt="Chest straps vs arm bands compared for accuracy, comfort, and compatibility with training apps." href="/blog/best-heart-rate-monitor-for-pilates-and-spin" category="Tech & Devices" readTime="9 min read" date="June 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Bike Computer for Indoor Cycling & Spin (2027)" excerpt="The best GPS bike computers for indoor spin training, touchscreen, ANT+/Bluetooth, and budget units compared for…" href="/blog/best-bike-computer-for-indoor-cycling" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Cadence Sensor for Indoor Cycling & Spin (2027)" excerpt="The best cadence sensors for indoor cycling, CooSpo, CYCPLUS, Magene, GEOID, and iGPSPORT compared for accuracy…" href="/blog/best-cadence-sensor-for-indoor-cycling" category="Spin" readTime="8 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2027): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
               </div>
             </div>
           </div>

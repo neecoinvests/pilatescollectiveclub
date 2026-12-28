@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studio Bags for Women (2026): Duffels Ranked",
-  description: "The best studio bags for women who do Pilates: duffels and carry-alls reviewed for capacity, wet compartments, and studio-to-street style in 2026.",
-  keywords: ["best pilates studio bag women", "pilates gym bag women 2026", "best bag for pilates class", "pilates studio duffel women", "womens pilates bag 2026", "best gym bag for pilates", "pilates bag review women", "lululemon pilates bag"],
+  title: "Best Pilates Studio Bags for Women (2027): Duffels Ranked",
+  description: "The best studio bags for women who do Pilates: duffels and carry-alls reviewed for capacity, wet compartments, and studio-to-street style in 2027.",
+  keywords: ["best pilates studio bag women", "pilates gym bag women 2027", "best bag for pilates class", "pilates studio duffel women", "womens pilates bag 2027", "best gym bag for pilates", "pilates bag review women", "lululemon pilates bag"],
   openGraph: {
-    title: "Best Pilates Studio Bags for Women (2026)",
+    title: "Best Pilates Studio Bags for Women (2027)",
     description: "The best studio bags for Pilates: compared on capacity, organization, and wet-dry separation.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-studio-bag-women",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studio Bags for Women (2026)",
+    title: "Best Pilates Studio Bags for Women (2027)",
     description: "The best studio bags for Pilates: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studio Bags for Women (2026)",
+      "headline": "Best Pilates Studio Bags for Women (2027)",
       "description": "The best studio bags for Pilates women: duffels and carry-alls compared on capacity, wet compartments, and studio-to-street use.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-studio-bag-women",
       "datePublished": "2026-06-01",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Studio Bags for Women (2026)",
+      "name": "Best Pilates Studio Bags for Women (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,7 +159,7 @@ export default function BestPilatesStudioBagWomenPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Studio Bags<br /><span style={{ color: "#a98a5f" }}>for Women (2026)</span>
+              Best Pilates Studio Bags<br /><span style={{ color: "#a98a5f" }}>for Women (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -218,10 +218,10 @@ export default function BestPilatesStudioBagWomenPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Bags (2026)" excerpt="The complete guide: totes, duffels, and mat carriers for every type of practitioner." href="/blog/best-pilates-bag" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Bags (2027)" excerpt="The complete guide: totes, duffels, and mat carriers for every type of practitioner." href="/blog/best-pilates-bag" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Tote Bags for Women" excerpt="Six totes chosen for studio carry, organization, and studio-to-street style." href="/blog/best-pilates-tote-bag" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="What to Pack in Your Pilates Bag (2026): Studio Checklist" excerpt="Everything that goes in a well-packed Pilates studio bag, from the non-negotiable grip socks to the insulated…" href="/blog/pilates-studio-bag-essentials" category="Guide" readTime="6 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="What to Pack in Your Pilates Bag (2027): Studio Checklist" excerpt="Everything that goes in a well-packed Pilates studio bag, from the non-negotiable grip socks to the insulated…" href="/blog/pilates-studio-bag-essentials" category="Guide" readTime="6 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
                 <ArticleCard title="Best Pilates Mat (2026): 7 Verified Picks" excerpt="5 verified, in-stock Pilates mats on Amazon, from thickness tiers to alignment lines and eco-friendlier TPE, led…" href="/blog/best-pilates-mat" category="Guide" readTime="8 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
               </div>
             </div>

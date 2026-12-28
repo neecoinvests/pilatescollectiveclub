@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Mirrors for a Home Pilates Studio (2026)",
+  title: "Best Mirrors for a Home Pilates Studio (2027)",
   description: "Home Pilates studio mirrors compared: leaning, frameless wall panels, shatterproof acrylic and rolling gym mirrors, ranked for distortion and safety.",
-  keywords: ["best mirror for home pilates studio", "home gym mirror", "pilates studio mirror", "full length workout mirror", "frameless wall mirror gym", "shatterproof acrylic gym mirror", "large floor mirror pilates", "rolling gym mirror", "home studio mirror wall", "pilates mirror 2026"],
+  keywords: ["best mirror for home pilates studio", "home gym mirror", "pilates studio mirror", "full length workout mirror", "frameless wall mirror gym", "shatterproof acrylic gym mirror", "large floor mirror pilates", "rolling gym mirror", "home studio mirror wall", "pilates mirror 2027"],
   openGraph: {
-    title: "Best Mirrors for a Home Pilates Studio (2026)",
+    title: "Best Mirrors for a Home Pilates Studio (2027)",
     description: "Leaning, wall-mounted, acrylic and rolling mirrors compared for home Pilates, including what actually causes distortion.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-mirror-for-home-pilates-studio",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Mirrors for a Home Pilates Studio (2026)",
+    title: "Best Mirrors for a Home Pilates Studio (2027)",
     description: "The mirrors worth buying for a home Pilates room: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-luxury-studio-wide.png"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mirrors for a Home Pilates Studio (2026)",
+      "headline": "Best Mirrors for a Home Pilates Studio (2027)",
       "description": "Leaning floor mirrors, frameless wall panels, shatterproof acrylic, rolling gym mirrors and budget options compared for home Pilates studios.",
       "url": "https://pilatescollectiveclub.com/blog/best-mirror-for-home-pilates-studio",
       "datePublished": "2026-09-09",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Mirrors for a Home Pilates Studio (2026)",
+      "name": "Best Mirrors for a Home Pilates Studio (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -240,9 +240,9 @@ export default function BestMirrorForHomePilatesStudioPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Flooring for a Home Pilates Studio" excerpt="Foam, cork, rubber and vinyl compared for reformers, noise and subfloor protection." href="/blog/best-flooring-for-home-pilates-studio" category="Equipment" readTime="9 min read" date="September 2026" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
                 <ArticleCard title="Home Pilates Studio Setup" excerpt="Space, flooring, equipment and lighting: how to plan a studio that actually gets used." href="/blog/home-pilates-studio-setup" category="Guide" readTime="11 min read" date="June 2026" imageUrl="/pictures/stitch-studio-open-window.png" />
-                <ArticleCard title="Best Lighting for a Home Pilates Studio (2026)" excerpt="Home Pilates studio lighting ranked, dimmable ceiling fixtures, indirect floor lamps, LED strips and smart bulbs…" href="/blog/best-lighting-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-studio-arched-windows.png" />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Equipment Storage (2026): Racks, Carts & Bins" excerpt="Pilates equipment storage ranked, mat racks, rolling prop carts, wall rails, storage benches and bins that keep a…" href="/blog/best-pilates-equipment-storage" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-studio-bench-towels.png" />
+                <ArticleCard title="Best Lighting for a Home Pilates Studio (2027)" excerpt="Home Pilates studio lighting ranked, dimmable ceiling fixtures, indirect floor lamps, LED strips and smart bulbs…" href="/blog/best-lighting-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-studio-arched-windows.png" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Equipment Storage (2027): Racks, Carts & Bins" excerpt="Pilates equipment storage ranked, mat racks, rolling prop carts, wall rails, storage benches and bins that keep a…" href="/blog/best-pilates-equipment-storage" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-studio-bench-towels.png" />
               </div>
             </div>
           </div>

@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates Breathing Techniques (2026): Lateral Breathing",
+  title: "Pilates Breathing Techniques (2027): Lateral Breathing",
   description: "How to breathe in Pilates: lateral ribcage breathing, why it differs from belly breathing, the exhale-on-effort rule, and the mistakes that stall progress.",
-  keywords: ["pilates breathing", "pilates breathing techniques", "lateral breathing pilates", "how to breathe in pilates", "pilates breathing exercises", "intercostal breathing", "pilates breath pattern", "pilates breathing for beginners", "diaphragmatic vs lateral breathing", "pilates breathing 2026"],
+  keywords: ["pilates breathing", "pilates breathing techniques", "lateral breathing pilates", "how to breathe in pilates", "pilates breathing exercises", "intercostal breathing", "pilates breath pattern", "pilates breathing for beginners", "diaphragmatic vs lateral breathing", "pilates breathing 2027"],
   openGraph: {
-    title: "Pilates Breathing Techniques (2026): Lateral Breathing Explained",
+    title: "Pilates Breathing Techniques (2027): Lateral Breathing Explained",
     description: "Why Pilates breathes into the ribs rather than the belly, and how to learn the pattern properly.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-breathing-techniques",
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates Breathing Techniques (2026): Lateral Breathing Explained",
+      "headline": "Pilates Breathing Techniques (2027): Lateral Breathing Explained",
       "description": "A guide to breathing in Pilates: lateral ribcage breathing, how it differs from diaphragmatic belly breathing, breath patterns for key exercises, and common faults.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-breathing-techniques",
       "datePublished": "2026-09-09",
@@ -76,7 +76,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Tactile feedback that makes lateral breathing click", "Opens the ribcage for lateral breathing practice", "A reference point for where the breath should travel", "Classic drill linking arms, ribs and deep abdominals", "A 6mm mat for long stretches of floor breathing work"];
 
-const ITEM_LIST = productItemList("Pilates Breathing Techniques (2026): Lateral Breathing", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates Breathing Techniques (2027): Lateral Breathing", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesBreathingTechniquesPage() {
   return (
@@ -246,9 +246,9 @@ export default function PilatesBreathingTechniquesPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="The 6 Core Principles of Pilates" excerpt="Breath, concentration, centring, control, precision and flow: what each actually means in practice." href="/blog/6-core-principles-of-pilates-explained" category="Method" readTime="9 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Pilates for Pelvic Floor" excerpt="How breath-led Pilates supports pelvic floor function postnatally and beyond." href="/blog/pilates-for-pelvic-floor" category="Health" readTime="10 min read" date="June 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Pilates for Anxiety & Stress (2026): How It Helps" excerpt="How Pilates reduces anxiety and stress: the neuroscience, the breath mechanics, and the specific practice patterns…" href="/blog/pilates-for-anxiety" category="Health" readTime="10 min read" imageUrl="/pictures/stitch-studio-open-window.png" />
-                <ArticleCard title="Pilates Exercises for Beginners (2026): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Beginner's Guide to Reformer Pilates (2026): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
+                <ArticleCard title="Pilates for Anxiety & Stress (2027): How It Helps" excerpt="How Pilates reduces anxiety and stress: the neuroscience, the breath mechanics, and the specific practice patterns…" href="/blog/pilates-for-anxiety" category="Health" readTime="10 min read" imageUrl="/pictures/stitch-studio-open-window.png" />
+                <ArticleCard title="Pilates Exercises for Beginners (2027): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Beginner's Guide to Reformer Pilates (2027): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
               </div>
             </div>
           </div>

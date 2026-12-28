@@ -12,10 +12,10 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Books (2026): Classics & Modern Guides Reviewed",
+  title: "Best Pilates Books (2027): Classics & Modern Guides Reviewed",
   description: "The best Pilates books, from Joseph Pilates originals to modern reformer guides, reviewed for depth, clarity, and usefulness for beginners and instructors.",
   openGraph: {
-    title: "Best Pilates Books (2026): From Beginner to Advanced Practitioner",
+    title: "Best Pilates Books (2027): From Beginner to Advanced Practitioner",
     description: "The best Pilates books for every level, from Joseph Pilates' original texts to modern anatomy guides. Reviewed and ranked.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-books",
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Books (2026): From Beginner to Advanced Practitioner",
+    title: "Best Pilates Books (2027): From Beginner to Advanced Practitioner",
     description: "The best Pilates books for every level: reviewed and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg"],
   },
-  keywords: ["best pilates books", "pilates books 2026", "joseph pilates return to life book", "best pilates book for beginners", "pilates anatomy book", "pilates instructor books", "best reformer pilates book", "pilates textbook review"],
+  keywords: ["best pilates books", "pilates books 2027", "joseph pilates return to life book", "best pilates book for beginners", "pilates anatomy book", "pilates instructor books", "best reformer pilates book", "pilates textbook review"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-pilates-books",
   },
@@ -98,7 +98,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-pilates-books/#article",
-      "headline": "Best Pilates Books (2026): From Beginner to Advanced Practitioner",
+      "headline": "Best Pilates Books (2027): From Beginner to Advanced Practitioner",
       "description": "The best Pilates books for every level, from Joseph Pilates' original texts to modern anatomy guides. Reviewed and ranked.",
       "image": {
         "@type": "ImageObject",
@@ -173,7 +173,7 @@ const QUICK_PICKS = [
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
-const ITEM_LIST = productItemList("Quick picks: Best Pilates Books (2026): Classics & Modern Guides Reviewed", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Best Pilates Books (2027): Classics & Modern Guides Reviewed", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function BestPilatesBooksPage() {
   return (
@@ -187,7 +187,7 @@ export default function BestPilatesBooksPage() {
           imageAlt="Pilates books for study"
           category="Reading List"
           subcategory="Method & Practice"
-          title={<>Best Pilates Books<br /><span style={{ color: "#0a0a0a" }}>(2026): Every Level</span></>}
+          title={<>Best Pilates Books<br /><span style={{ color: "#0a0a0a" }}>(2027): Every Level</span></>}
           date="Updated May 2026"
           readTime="8 min read"
           dateLabel="Prices checked December 14, 2026"
@@ -268,9 +268,9 @@ export default function BestPilatesBooksPage() {
             { title: "Classical vs Contemporary Pilates", href: "/blog/classical-vs-contemporary-pilates", readTime: "7 min read", imageUrl: "/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" },
             { title: "The 6 Core Principles of Pilates, Explained", href: "/blog/6-core-principles-of-pilates-explained", readTime: "6 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
             { title: "Pilates for Back Pain", href: "/blog/pilates-for-back-pain", readTime: "9 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
-            { title: "The History of Pilates: From Joseph Pilates to Today (2026)", href: "/blog/pilates-history", readTime: "14 min read", imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" },
-            { title: "How to Become a Pilates Instructor (2026): Cost & Timeline", href: "/blog/how-to-become-a-pilates-instructor", readTime: "13 min read", imageUrl: "/pictures/stitch-studio-modern-row.png" },
-            { title: "Pilates Exercises for Beginners (2026): 15 Moves to Start", href: "/blog/pilates-exercises-for-beginners", readTime: "11 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
+            { title: "The History of Pilates: From Joseph Pilates to Today (2027)", href: "/blog/pilates-history", readTime: "14 min read", imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" },
+            { title: "How to Become a Pilates Instructor (2027): Cost & Timeline", href: "/blog/how-to-become-a-pilates-instructor", readTime: "13 min read", imageUrl: "/pictures/stitch-studio-modern-row.png" },
+            { title: "Pilates Exercises for Beginners (2027): 15 Moves to Start", href: "/blog/pilates-exercises-for-beginners", readTime: "11 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
           ]} />
         </div>
       </main>

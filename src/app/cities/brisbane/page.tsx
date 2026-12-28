@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Brisbane (2026)",
-  description: "The best Pilates studios in Brisbane: reformer studios in Teneriffe, Newstead, West End and Paddington, plus the home of Studio Pilates. Six picks for 2026.",
+  title: "Best Pilates Studios in Brisbane (2027)",
+  description: "The best Pilates studios in Brisbane: reformer studios in Teneriffe, Newstead, West End and Paddington, plus the home of Studio Pilates. Six picks for 2027.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates brisbane", "reformer pilates brisbane", "best pilates studios brisbane", "pilates teneriffe", "pilates west end", "pilates paddington brisbane", "pilates newstead", "hot pilates brisbane", "studio pilates brisbane"],
   openGraph: {
-    title: "Best Pilates Studios in Brisbane (2026)",
+    title: "Best Pilates Studios in Brisbane (2027)",
     description: "Six curated Pilates studios in Brisbane: Teneriffe, Newstead, West End and Paddington. Checked October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/brisbane",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Brisbane (2026)",
+    title: "Best Pilates Studios in Brisbane (2027)",
     description: "Six curated Pilates studios in Brisbane: Teneriffe, Newstead, West End and Paddington. Checked October 2026.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-windowsill.png"],
   },
@@ -114,7 +114,7 @@ const GEAR = [{"name": "Pilates Grip Socks", "note": "Our pick: toesox Low Rise 
 
 const RELATED_CITIES = [{"city": "Sydney", "country": "Australia", "href": "/cities/sydney", "studioCount": 6}, {"city": "Melbourne", "country": "Australia", "href": "/cities/melbourne", "studioCount": 6}, {"city": "Singapore", "country": "Singapore", "href": "/cities/singapore", "studioCount": 6}, {"city": "Honolulu", "country": "United States", "href": "/cities/honolulu", "studioCount": 6}];
 
-const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2026)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Equipment for Home Practice", "excerpt": "Everything you need between studio sessions, from a quality mat to resistance bands.", "href": "/blog/best-pilates-equipment-for-home-practice", "category": "Equipment", "readTime": "10 min read"}];
+const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2027)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Equipment for Home Practice", "excerpt": "Everything you need between studio sessions, from a quality mat to resistance bands.", "href": "/blog/best-pilates-equipment-for-home-practice", "category": "Equipment", "readTime": "10 min read"}];
 
 const CITY_FAQS = [{"q": "What are the best Pilates studios in Brisbane?", "a": "Our 6 picks are Vicalates (Teneriffe), Power Moves (Teneriffe · West End), CorePlus West End (West End), BodySmart Pilates (Paddington), KX Pilates Newstead (Newstead) and Studio Pilates International (Studios across Brisbane). Each listing above covers what the studio is best for, its signature class and a booking tip."}, {"q": "Which Brisbane neighborhoods are best for Pilates?", "a": "This guide covers Teneriffe & Newstead, West End, Paddington and Suburbs. The heart of Brisbane's boutique Pilates scene, with modern classical, heated and franchise reformer studios within a few blocks."}, {"q": "What should I know about booking Pilates classes in Brisbane?", "a": "Book early mornings ahead. Try a heated class carefully. Use ClassPass to sample."}, {"q": "What should I bring to a Pilates class in Brisbane?", "a": "Grip socks are required at most reformer studios. Our gear list for Brisbane covers grip socks, a Pilates mat, a magic circle, resistance bands, a foam roller and a home reformer."}, {"q": "Did Studio Pilates start in Brisbane?", "a": "Yes. Studio Pilates International was founded in Brisbane by Jade and Tanya Winter and opened its first franchise studio in Hamilton in 2013. It now has studios around the world."}];
 
@@ -125,8 +125,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Brisbane (2026)",
-      "description": "The best Pilates studios in Brisbane: reformer studios in Teneriffe, Newstead, West End and Paddington, plus the home of Studio Pilates. Six picks for 2026.",
+      "headline": "Best Pilates Studios in Brisbane (2027)",
+      "description": "The best Pilates studios in Brisbane: reformer studios in Teneriffe, Newstead, West End and Paddington, plus the home of Studio Pilates. Six picks for 2027.",
       "url": "https://pilatescollectiveclub.com/cities/brisbane",
       "datePublished": "2026-10-29",
       "dateModified": "2026-10-29",

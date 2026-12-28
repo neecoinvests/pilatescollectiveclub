@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Bag (2026): Studio & Mat Totes Reviewed",
+  title: "Best Pilates Bag (2027): Studio & Mat Totes Reviewed",
   description: "The best bags for Pilates: mat totes, studio bags, and gym-to-work options reviewed for size, mat fit, material quality, and style.",
-  keywords: ["best pilates bag", "pilates mat bag 2026", "best bag for pilates studio", "pilates tote bag review", "mat carrier pilates bag", "yoga mat bag pilates", "best pilates gym bag", "pilates bag with mat carrier"],
+  keywords: ["best pilates bag", "pilates mat bag 2027", "best bag for pilates studio", "pilates tote bag review", "mat carrier pilates bag", "yoga mat bag pilates", "best pilates gym bag", "pilates bag with mat carrier"],
   openGraph: {
-    title: "Best Pilates Bags (2026): Studio Totes & Carry-Alls Ranked",
+    title: "Best Pilates Bags (2027): Studio Totes & Carry-Alls Ranked",
     description: "The best bags for Pilates: compared for studio organization and everyday carry.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-bag",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Bags (2026)",
+    title: "Best Pilates Bags (2027)",
     description: "The best bags for Pilates, compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg"],
   },
@@ -119,7 +119,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Bags (2026): Studio Totes & Carry-Alls Ranked",
+      "headline": "Best Pilates Bags (2027): Studio Totes & Carry-Alls Ranked",
       "description": "The best bags for Pilates studio sessions: compared for capacity, organization, and studio-to-street carry.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-bag",
       "datePublished": "2026-05-21",
@@ -131,7 +131,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Bags (2026)",
+      "name": "Best Pilates Bags (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -177,7 +177,7 @@ export default function BestPilatesBagPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Bags<br /><span style={{ color: "#a98a5f" }}>(2026): Studio Totes Ranked</span>
+              Best Pilates Bags<br /><span style={{ color: "#a98a5f" }}>(2027): Studio Totes Ranked</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick label="Top value pick" name={PRODUCTS[1].name} price={PRODUCTS[1].price} note="24L gym tote with compartments, sold by BAGSMART on Amazon" url={PRODUCTS[1].affiliateUrl} />
@@ -238,8 +238,8 @@ export default function BestPilatesBagPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Grip Socks" excerpt="The essential studio accessory: five options across every price point." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
                 <ArticleCard title="What to Wear to Pilates" excerpt="The complete guide to choosing the right clothes for studio and reformer classes." href="/blog/what-to-wear-to-pilates" category="Guide" readTime="6 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Tote Bags (2026)" excerpt="Totes that carry a mat, socks and a change of clothes, ranked on size and price." href="/blog/best-pilates-tote-bag" category="Accessories" readTime="7 min read" date="October 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Mat Bags (2026)" excerpt="Mat carriers and slings that keep your mat clean between home and studio." href="/blog/best-pilates-mat-bag" category="Accessories" readTime="7 min read" date="October 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Tote Bags (2027)" excerpt="Totes that carry a mat, socks and a change of clothes, ranked on size and price." href="/blog/best-pilates-tote-bag" category="Accessories" readTime="7 min read" date="October 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Mat Bags (2027)" excerpt="Mat carriers and slings that keep your mat clean between home and studio." href="/blog/best-pilates-mat-bag" category="Accessories" readTime="7 min read" date="October 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
                 <ArticleCard title="What to Pack in Your Pilates Bag" excerpt="The studio checklist: grip socks, water, a towel and the small extras worth carrying." href="/blog/pilates-studio-bag-essentials" category="Guide" readTime="6 min read" date="October 2026" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>

@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Massage Gun for Pilates Recovery (2026): Ranked",
+  title: "Best Massage Gun for Pilates Recovery (2027): Ranked",
   description: "The best massage guns for Pilates recovery: TOLOCO, AERLANG, TheraGun Relief, RENPHO and Elefor compared for post-reformer muscle release and soreness.",
-  keywords: ["best massage gun for pilates", "percussion massager pilates recovery", "theragun pilates", "hypervolt pilates", "best percussive therapy device 2026", "massage gun reformer pilates", "pilates recovery tool", "theragun pro plus review"],
+  keywords: ["best massage gun for pilates", "percussion massager pilates recovery", "theragun pilates", "hypervolt pilates", "best percussive therapy device 2027", "massage gun reformer pilates", "pilates recovery tool", "theragun pro plus review"],
   openGraph: {
-    title: "Best Massage Gun for Pilates Recovery (2026)",
+    title: "Best Massage Gun for Pilates Recovery (2027)",
     description: "Percussion devices that actually work for post-reformer muscle release: compared and ranked.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-massage-gun-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Massage Gun for Pilates Recovery (2026)",
+    title: "Best Massage Gun for Pilates Recovery (2027)",
     description: "Percussion devices for post-reformer recovery: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Massage Gun for Pilates Recovery (2026): Ranked",
+      "headline": "Best Massage Gun for Pilates Recovery (2027): Ranked",
       "description": "Percussion devices for post-reformer muscle release: the best massage guns for Pilates practitioners.",
       "url": "https://pilatescollectiveclub.com/blog/best-massage-gun-for-pilates",
       "datePublished": "2026-06-28",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Massage Guns for Pilates Recovery (2026)",
+      "name": "Best Massage Guns for Pilates Recovery (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,7 +159,7 @@ export default function BestMassageGunForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Tech & Devices</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Massage Gun<br /><span style={{ color: "#a98a5f" }}>for Pilates Recovery (2026)</span>
+              Best Massage Gun<br /><span style={{ color: "#a98a5f" }}>for Pilates Recovery (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -217,11 +217,11 @@ export default function BestMassageGunForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Vibrating Foam Roller for Pilates (2026)" excerpt="FITINDEX, Therabody WaveRoller, and the vibration rollers worth using for thoracic mobility and hip release." href="/blog/best-vibrating-foam-roller-for-pilates" category="Tech & Devices" readTime="7 min read" date="June 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Best Vibrating Foam Roller for Pilates (2027)" excerpt="FITINDEX, Therabody WaveRoller, and the vibration rollers worth using for thoracic mobility and hip release." href="/blog/best-vibrating-foam-roller-for-pilates" category="Tech & Devices" readTime="7 min read" date="June 2026" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
                 <ArticleCard title="Pilates Before or After Cardio?" excerpt="Evidence-based sequencing guide, whether to do your reformer session first or after your run." href="/blog/pilates-before-or-after-cardio" category="Guide" readTime="9 min read" date="June 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Massage Balls for Pilates (2026): 6 Picks Compared" excerpt="The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage…" href="/blog/best-massage-balls-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Massage Balls for Pilates (2027): 6 Picks Compared" excerpt="The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage…" href="/blog/best-massage-balls-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
                 <ArticleCard title="Best Foam Roller for Pilates (2026): 10 Verified Picks" excerpt="Ten verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24…" href="/blog/best-pilates-foam-roller" category="Guide" readTime="7 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Best Compression Sleeves for Pilates (2026): Calf Picks" excerpt="The best calf compression sleeves for Pilates, BLITZU, Rymora, PhysFlex, Cambivo, and TheraCopper compared for…" href="/blog/best-compression-sleeves-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Compression Sleeves for Pilates (2027): Calf Picks" excerpt="The best calf compression sleeves for Pilates, BLITZU, Rymora, PhysFlex, Cambivo, and TheraCopper compared for…" href="/blog/best-compression-sleeves-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
               </div>
             </div>
           </div>

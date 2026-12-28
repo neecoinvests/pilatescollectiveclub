@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/lagree-essentials";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-reformer-row-studio.png";
-const TITLE = "Lagree Essentials (2026): What to Wear, Bring & Buy";
+const TITLE = "Lagree Essentials (2027): What to Wear, Bring & Buy";
 const DESCRIPTION =
   "Lagree essentials in one list: best, budget and splurge picks for grip socks, gloves, biker shorts, knee pads and more, plus The Micro and its real cost.";
 
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Essentials (2026): Wear, Bring & Buy",
+    title: "Lagree Essentials (2027): Wear, Bring & Buy",
     description: "Best, budget and splurge Lagree gear, plus The Micro home machine and what the full kit costs.",
     images: [HERO_IMAGE],
   },
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "lagree accessories",
     "lagree micro accessories",
     "lagree grip socks",
-    "lagree essentials 2026",
+    "lagree essentials 2027",
     "lagree at home equipment",
     "lagree class checklist",
   ],
@@ -560,7 +560,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Lagree Essentials (2026)",
+      "name": "Lagree Essentials (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -626,7 +626,7 @@ export default function LagreeEssentialsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree Essentials<br /><span style={{ color: "#a98a5f" }}>(2026): What to Wear, Bring &amp; Buy</span>
+              Lagree Essentials<br /><span style={{ color: "#a98a5f" }}>(2027): What to Wear, Bring &amp; Buy</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

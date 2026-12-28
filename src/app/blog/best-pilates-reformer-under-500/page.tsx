@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer Under $500 (2026): 7 Real Picks",
+  title: "Best Pilates Reformer Under $500 (2027): 7 Real Picks",
   description: "Seven reformers under $500, from PAETA, DWKWE, WINDFOOT, WNPANE and Buytime to the AeroPilates 287 cord machine, with honest trade-offs.",
-  keywords: ["best pilates reformer under 500", "cheap pilates reformer 2026", "budget reformer pilates buy", "pilates reformer under 500 dollars", "affordable home reformer pilates", "best budget pilates reformer", "entry level pilates reformer review", "windfoot reformer review", "dwkwe reformer review"],
+  keywords: ["best pilates reformer under 500", "cheap pilates reformer 2027", "budget reformer pilates buy", "pilates reformer under 500 dollars", "affordable home reformer pilates", "best budget pilates reformer", "entry level pilates reformer review", "windfoot reformer review", "dwkwe reformer review"],
   openGraph: {
-    title: "Best Pilates Reformer Under $500 (2026): 7 Real Picks",
+    title: "Best Pilates Reformer Under $500 (2027): 7 Real Picks",
     description: "Seven reformers verified live on Amazon under $500, spring machines and one cord machine. Here's the honest breakdown of what you actually get.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-under-500",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg", width: 1200, height: 630, alt: "Best budget Pilates reformer under $500: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Best Pilates Reformer Under $500 (2026)", description: "Two real spring reformers and one cord machine, verified under $500 on Amazon. Here's the honest picture.", images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Best Pilates Reformer Under $500 (2027)", description: "Two real spring reformers and one cord machine, verified under $500 on Amazon. Here's the honest picture.", images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-under-500" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -100,7 +100,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Reformer Under $500 (2026): 7 Real Picks",
+      "headline": "Best Pilates Reformer Under $500 (2027): 7 Real Picks",
       "description": "Three genuine, currently-sold reformers under $500: two real spring-based carriage reformers from generic budget brands and one established-brand cord machine, verified against live Amazon listings.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-reformer-under-500",
       "datePublished": "2026-05-16",
@@ -112,7 +112,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Reformers Under $500 (2026)",
+      "name": "Best Pilates Reformers Under $500 (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -163,7 +163,7 @@ export default function BestPilatesReformerUnder500Page() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Budget Reformers</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Reformer Under $500 (2026):<br /><span style={{ color: "#a98a5f" }}>7 Real Picks</span>
+              Best Pilates Reformer Under $500 (2027):<br /><span style={{ color: "#a98a5f" }}>7 Real Picks</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -280,11 +280,11 @@ export default function BestPilatesReformerUnder500Page() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="The best home reformers at every price point, from entry-level to studio-grade." href="/blog/best-home-pilates-reformer" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Beginners (2026)" excerpt="Which reformer to start on, and what features actually matter in your first machine." href="/blog/best-pilates-reformer-for-beginners" category="Beginners" readTime="9 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Under $1,000 (2026): 6 Real Picks" excerpt="Six genuine, currently-sold reformers under $1,000: four real spring-based budget reformers (WINDFOOT, DWKWE, two…" href="/blog/best-pilates-reformer-under-1000" category="Reformers" readTime="9 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027)" excerpt="The best home reformers at every price point, from entry-level to studio-grade." href="/blog/best-home-pilates-reformer" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Beginners (2027)" excerpt="Which reformer to start on, and what features actually matter in your first machine." href="/blog/best-pilates-reformer-for-beginners" category="Beginners" readTime="9 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Under $1,000 (2027): 6 Real Picks" excerpt="Six genuine, currently-sold reformers under $1,000: four real spring-based budget reformers (WINDFOOT, DWKWE, two…" href="/blog/best-pilates-reformer-under-1000" category="Reformers" readTime="9 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Best Foldable Pilates Reformer (2026): 9 Verified Picks" excerpt="Nine genuine carriage-and-rail reformers that actually fold for storage, from a $290 budget generic-brand model to…" href="/blog/best-foldable-pilates-reformer" category="Reformers" readTime="9 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
               </div>
             </div>
 

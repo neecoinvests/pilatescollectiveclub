@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Mat Tote Bags (2026): Carry Your Mat in Style",
-  description: "The best mat tote bags for Pilates: reviewed for mat fit, capacity, and durability. Top picks for women who carry their own mat to class in 2026.",
-  keywords: ["best pilates mat tote bag", "pilates mat bag 2026", "yoga mat tote bag", "best mat carrier pilates", "pilates mat carry bag women", "mat bag for pilates", "best mat tote 2026", "pilates mat carry tote"],
+  title: "Best Pilates Mat Tote Bags (2027): Carry Your Mat in Style",
+  description: "The best mat tote bags for Pilates: reviewed for mat fit, capacity, and durability. Top picks for women who carry their own mat to class in 2027.",
+  keywords: ["best pilates mat tote bag", "pilates mat bag 2027", "yoga mat tote bag", "best mat carrier pilates", "pilates mat carry bag women", "mat bag for pilates", "best mat tote 2027", "pilates mat carry tote"],
   openGraph: {
-    title: "Best Pilates Mat Tote Bags (2026)",
+    title: "Best Pilates Mat Tote Bags (2027)",
     description: "The best mat tote bags for Pilates: compared on mat fit, capacity, and everyday carry.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-mat-tote",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Mat Tote Bags (2026)",
+    title: "Best Pilates Mat Tote Bags (2027)",
     description: "The best mat tote bags for Pilates: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg"],
   },
@@ -109,7 +109,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Mat Tote Bags (2026)",
+      "headline": "Best Pilates Mat Tote Bags (2027)",
       "description": "The best mat tote bags for Pilates: reviewed for mat fit, capacity, and durability.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-mat-tote",
       "datePublished": "2026-06-01",
@@ -121,7 +121,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Mat Tote Bags (2026)",
+      "name": "Best Pilates Mat Tote Bags (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -169,7 +169,7 @@ export default function BestPilatesMatTotePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Mat Tote Bags<br /><span style={{ color: "#a98a5f" }}>(2026): Carry in Style</span>
+              Best Pilates Mat Tote Bags<br /><span style={{ color: "#a98a5f" }}>(2027): Carry in Style</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -228,10 +228,10 @@ export default function BestPilatesMatTotePage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Mat Bag (2026)" excerpt="The complete guide to mat bags and studio carry-alls for Pilates practitioners." href="/blog/best-pilates-mat-bag" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Mat (2026)" excerpt="Six mats chosen for grip, cushioning, and studio durability." href="/blog/best-pilates-mat" category="Equipment" readTime="8 min read" date="April 2026" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Tote Bags for Women (2026): Studio Totes Ranked" excerpt="The best Pilates tote bags for women, reviewed for capacity, structure, mat carry, and studio-to-street style in…" href="/blog/best-pilates-tote-bag" category="Guide" readTime="7 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Best Pilates Mat Bag (2027)" excerpt="The complete guide to mat bags and studio carry-alls for Pilates practitioners." href="/blog/best-pilates-mat-bag" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Mat (2027)" excerpt="Six mats chosen for grip, cushioning, and studio durability." href="/blog/best-pilates-mat" category="Equipment" readTime="8 min read" date="April 2026" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Tote Bags for Women (2027): Studio Totes Ranked" excerpt="The best Pilates tote bags for women, reviewed for capacity, structure, mat carry, and studio-to-street style in…" href="/blog/best-pilates-tote-bag" category="Guide" readTime="7 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
                 <ArticleCard title="Best Foam Roller for Pilates (2026): 10 Verified Picks" excerpt="Ten verified foam rollers for Pilates, from the vibrating Therabody WaveRoller and TriggerPoint GRID 2.0 to a $24…" href="/blog/best-pilates-foam-roller" category="Guide" readTime="7 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
               </div>
             </div>

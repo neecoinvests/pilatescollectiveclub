@@ -11,9 +11,9 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Runners (2026): Work That Prevents Injury",
+  title: "Pilates for Runners (2027): Work That Prevents Injury",
   description: "Pilates for runners: hip stability, IT band relief, and cadence work via reformer and mat exercises. Training plans for 5K to marathon runners.",
-  keywords: ["pilates for runners", "running pilates training", "pilates running injury prevention", "glute medius pilates runner", "pilates hip flexor runner", "pilates breathing running", "reformer pilates running", "pilates for marathon runners", "cross training pilates running", "pilates runner guide 2026"],
+  keywords: ["pilates for runners", "running pilates training", "pilates running injury prevention", "glute medius pilates runner", "pilates hip flexor runner", "pilates breathing running", "reformer pilates running", "pilates for marathon runners", "cross training pilates running", "pilates runner guide 2027"],
   openGraph: {
     title: "Pilates for Runners: The Specific Work That Actually Helps",
     description: "How Pilates addresses the actual movement deficits that cause running injuries, and what to prioritize in your practice.",
@@ -78,7 +78,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["The standard release tool for runners", "Glute and hip abductor strength between sessions", "Stable, high-density mat for hip and core work", "Lateral hip resistance runners usually lack", "Glute and adductor activation in bridging"];
 
-const ITEM_LIST = productItemList("Pilates for Runners (2026): Work That Prevents Injury", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Runners (2027): Work That Prevents Injury", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesForRunnersPage() {
   return (
@@ -231,9 +231,9 @@ export default function PilatesForRunnersPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates for Athletes" excerpt="How professional athletes use Pilates for injury prevention and performance enhancement." href="/blog/pilates-for-athletes" category="Performance" readTime="9 min read" date="May 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
                 <ArticleCard title="Pilates for Back Pain" excerpt="Clinical research meets practical guidance on using Pilates to address chronic lower back pain." href="/blog/pilates-for-back-pain" category="Health" readTime="10 min read" date="May 2026" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Pilates for Knee Pain (2026): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Pilates for Hip Pain (2026): Exercises That Actually Help" excerpt="Pilates for hip pain: which exercises relieve hip flexor tightness, bursitis, and labral irritation, and which…" href="/blog/pilates-for-hip-pain" category="Health" readTime="11 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Pilates for Osteoporosis (2026): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Pilates for Knee Pain (2027): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Pilates for Hip Pain (2027): Exercises That Actually Help" excerpt="Pilates for hip pain: which exercises relieve hip flexor tightness, bursitis, and labral irritation, and which…" href="/blog/pilates-for-hip-pain" category="Health" readTime="11 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Pilates for Osteoporosis (2027): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
               </div>
             </div>
           </div>

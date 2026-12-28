@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Lululemon for Pilates (2026): Align vs Wunder Train",
+  title: "Lululemon for Pilates (2027): Align vs Wunder Train",
   description: "Which Lululemon lines suit Pilates: Align, Wunder Train and Define compared on opacity, compression and how they perform on a reformer.",
-  keywords: ["lululemon pilates", "best lululemon for pilates 2026", "lululemon pilates outfit", "lululemon align pilates review", "lululemon energy bra pilates", "lululemon define jacket pilates", "lululemon pilates activewear review"],
+  keywords: ["lululemon pilates", "best lululemon for pilates 2027", "lululemon pilates outfit", "lululemon align pilates review", "lululemon energy bra pilates", "lululemon define jacket pilates", "lululemon pilates activewear review"],
   openGraph: {
-    title: "Lululemon for Pilates (2026): Best Pieces for Studio & Reformer",
+    title: "Lululemon for Pilates (2027): Best Pieces for Studio & Reformer",
     description: "The complete guide to the best Lululemon pieces for Pilates, for reformer, mat, and barre.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/lululemon-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lululemon for Pilates (2026): Best Pieces",
+    title: "Lululemon for Pilates (2027): Best Pieces",
     description: "The best Lululemon pieces for Pilates: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg"],
   },
@@ -91,7 +91,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Lululemon for Pilates (2026): Best Pieces for Studio & Reformer",
+      "headline": "Lululemon for Pilates (2027): Best Pieces for Studio & Reformer",
       "description": "The complete guide to the best Lululemon pieces for Pilates, for reformer, mat, and barre.",
       "url": "https://pilatescollectiveclub.com/blog/lululemon-pilates",
       "datePublished": "2026-05-14",
@@ -123,7 +123,7 @@ const jsonLd = {
 
 const QP_NOTES = ["The definitive Pilates legging", "Best Lululemon piece for between-class wear", "Best Lululemon bra for Pilates", "Best Lululemon tank for Pilates", "Best Lululemon bra for dynamic classes"];
 
-const ITEM_LIST = productItemList("Lululemon for Pilates (2026): Align vs Wunder Train", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Lululemon for Pilates (2027): Align vs Wunder Train", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function LululemonPilatesPage() {
   return (
@@ -140,7 +140,7 @@ export default function LululemonPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lululemon</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lululemon for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>Best Pieces for Studio &amp; Reformer</span>
+              Lululemon for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>Best Pieces for Studio &amp; Reformer</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -243,9 +243,9 @@ export default function LululemonPilatesPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Alo Yoga for Pilates" excerpt="Everything Alo Yoga makes that's worth buying for Pilates: best pieces and honest review." href="/blog/alo-yoga-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Lululemon Align Review (2026): Is It Opaque Enough?" excerpt="Lululemon Align reviewed for Pilates, is Nulu opaque enough on a reformer? Waistband hold, sizing, and an honest…" href="/blog/lululemon-align-review" category="Activewear" readTime="10 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Lululemon Align vs Alo Airbrush (2026): Best for Pilates?" excerpt="Lululemon Align vs Alo Airbrush legging compared for Pilates, fabric feel, compression, opacity on the reformer…" href="/blog/lululemon-align-vs-alo-airbrush" category="Activewear" readTime="10 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Lululemon Align Review (2027): Is It Opaque Enough?" excerpt="Lululemon Align reviewed for Pilates, is Nulu opaque enough on a reformer? Waistband hold, sizing, and an honest…" href="/blog/lululemon-align-review" category="Activewear" readTime="10 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Lululemon Align vs Alo Airbrush (2027): Best for Pilates?" excerpt="Lululemon Align vs Alo Airbrush legging compared for Pilates, fabric feel, compression, opacity on the reformer…" href="/blog/lululemon-align-vs-alo-airbrush" category="Activewear" readTime="10 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>

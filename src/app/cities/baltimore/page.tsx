@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Baltimore, MD (2026)",
+  title: "Best Pilates Studios in Baltimore, MD (2027)",
   description: "The best Pilates studios in Baltimore: reformer boutiques and classical method practices in Fells Point, Mount Vernon, and Harbor East. Verified 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates baltimore", "reformer pilates baltimore", "best pilates studios baltimore", "pilates studio baltimore md", "pilates classes baltimore", "fells point pilates", "harbor east pilates", "pilates maryland", "best reformer pilates baltimore"],
   openGraph: {
-    title: "Best Pilates Studios in Baltimore, MD (2026)",
+    title: "Best Pilates Studios in Baltimore, MD (2027)",
     description:
       "Curated Pilates studios in Baltimore: reformer and classical picks from Fells Point to Harbor East. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Baltimore (2026)",
+    title: "Best Pilates Studios in Baltimore (2027)",
     description:
       "The 6 best Pilates studios in Baltimore: curated, verified, and reviewed for 2026.",
     images: [
@@ -282,7 +282,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Baltimore, MD (2026)",
+      headline: "Best Pilates Studios in Baltimore, MD (2027)",
       url: "https://pilatescollectiveclub.com/cities/baltimore",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -314,7 +314,7 @@ export default function BaltimorePage() {
               complex produces an unusually health-literate professional class. That combination has
               created a Pilates market that is both community-rooted and instruction-serious. From the
               cobblestone studios of Fells Point to the wellness-integrated boutiques of Mount Washington,
-              Baltimore's Pilates scene in 2026 rewards practitioners who explore beyond the franchise
+              Baltimore's Pilates scene in 2027 rewards practitioners who explore beyond the franchise
               defaults. These six studios represent the best of what the city offers.
             </p>
           </div>

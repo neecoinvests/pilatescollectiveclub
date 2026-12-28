@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Chicago, IL (2026)",
+  title: "Best Pilates Studios in Chicago, IL (2027)",
   description: "The best Pilates studios in Chicago, from Lincoln Park reformer boutiques to River North classical practices. Six curated picks, verified June 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates chicago", "reformer pilates chicago", "best pilates studios chicago", "pilates studio chicago il", "pilates classes chicago", "lincoln park pilates", "river north pilates chicago", "pilates illinois", "best reformer pilates chicago", "pilates wicker park"],
   openGraph: {
-    title: "Best Pilates Studios in Chicago, IL (2026)",
+    title: "Best Pilates Studios in Chicago, IL (2027)",
     description: "Six curated Pilates studios in Chicago: Lincoln Park reformer boutiques to River North classical practices. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/chicago",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Chicago (2026)",
+    title: "Best Pilates Studios in Chicago (2027)",
     description: "Our curated guide to Chicago's finest Pilates studios: six verified picks with booking tips.",
     images: ["https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1200&q=80"],
   },
@@ -240,7 +240,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Chicago, IL (2026)",
+      "headline": "Best Pilates Studios in Chicago, IL (2027)",
       "description": "The best Pilates studios in Chicago, from Lincoln Park reformer boutiques to River North classical practices. Six curated picks, verified June 2026.",
       "url": "https://pilatescollectiveclub.com/cities/chicago",
       "datePublished": "2026-06-28",

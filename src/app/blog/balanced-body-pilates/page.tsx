@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Balanced Body Pilates (2026): Props to $4,700 Reformers",
+  title: "Balanced Body Pilates (2027): Props to $4,700 Reformers",
   description: "Balanced Body reviewed across its Amazon range, from the $189.99 Pilates Arc to the $4,700 Studio Reformer. Which pieces are worth it and which to skip.",
-  keywords: ["balanced body pilates review", "balanced body reformer", "balanced body pilates equipment", "balanced body vs gratz", "balanced body vs merrithew", "balanced body studio reformer", "balanced body pilates 2026"],
+  keywords: ["balanced body pilates review", "balanced body reformer", "balanced body pilates equipment", "balanced body vs gratz", "balanced body vs merrithew", "balanced body studio reformer", "balanced body pilates 2027"],
   openGraph: {
-    title: "Balanced Body for Pilates (2026): Equipment Review & Guide",
+    title: "Balanced Body for Pilates (2027): Equipment Review & Guide",
     description: "Everything Balanced Body genuinely sells on Amazon: the Studio Reformer, Allegro Stretch, accessories, and who their equipment is for. An honest practitioner review.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/balanced-body-pilates",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg", width: 1200, height: 630, alt: "Balanced Body Pilates equipment: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Balanced Body for Pilates (2026)", description: "Everything Balanced Body genuinely sells on Amazon, and who it's for.", images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Balanced Body for Pilates (2027)", description: "Everything Balanced Body genuinely sells on Amazon, and who it's for.", images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/balanced-body-pilates" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -134,7 +134,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Balanced Body for Pilates (2026): The Real Amazon-Sold Equipment, Honestly Reviewed",
+      "headline": "Balanced Body for Pilates (2027): The Real Amazon-Sold Equipment, Honestly Reviewed",
       "description": "The definitive guide to Balanced Body equipment genuinely sold on Amazon (the Studio Reformer, Allegro Stretch, Pilates Arc, and other accessories) since \"Allegro 2\" is not a live listing. Honest review from a practitioner perspective.",
       "url": "https://pilatescollectiveclub.com/blog/balanced-body-pilates",
       "datePublished": "2026-05-16",
@@ -166,7 +166,7 @@ const jsonLd = {
 
 const QP_NOTES = ["The real Balanced Body flagship sold on Amazon", "The real, lower-priced Balanced Body reformer on Amazon", "The real Balanced Body spine corrector, sold on Amazon", "The genuine cardio add-on, sold on Amazon", "Keep a spare set on hand", "The real Balanced Body core trainer, sold on Amazon", "The real Balanced Body foot apparatus, sold on Amazon", "The real wall-mounted spring unit, sold on Amazon", "The real Balanced Body ring, sold on Amazon", "The real Balanced Body soft roller, sold on Amazon"];
 
-const ITEM_LIST = productItemList("Balanced Body Pilates (2026): Props to $4,700 Reformers", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Balanced Body Pilates (2027): Props to $4,700 Reformers", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BalancedBodyPilatesPage() {
   return (
@@ -184,7 +184,7 @@ export default function BalancedBodyPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Balanced Body</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Balanced Body for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>Equipment, Quality &amp; Honest Guide</span>
+              Balanced Body for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>Equipment, Quality &amp; Honest Guide</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -301,7 +301,7 @@ export default function BalancedBodyPilatesPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Balanced Body vs Merrithew (2026)"
+                  title="Balanced Body vs Merrithew (2027)"
                   excerpt="The most detailed head-to-head of the two dominant professional reformer brands: spring feel, build quality, and honest verdict."
                   href="/blog/balanced-body-vs-merrithew"
                   category="Comparison"
@@ -310,7 +310,7 @@ export default function BalancedBodyPilatesPage() {
                   imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="Best Home Pilates Reformer (2026)"
+                  title="Best Home Pilates Reformer (2027)"
                   excerpt="Every price point honestly reviewed, from AeroPilates to Merrithew and Balanced Body."
                   href="/blog/best-home-pilates-reformer"
                   category="Equipment Guide"
@@ -318,9 +318,9 @@ export default function BalancedBodyPilatesPage() {
                   date="May 2026"
                   imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg"
                 />
-                <ArticleCard title="Align Pilates vs Balanced Body (2026): Price, Build, Verdict" excerpt="Align-Pilates C8-PRO vs Balanced Body Metro IQ, Allegro Stretch, Rialto and Studio Reformer: specs, storage…" href="/blog/align-pilates-vs-balanced-body" category="Guide" readTime="13 min read" imageUrl="/pictures/stitch-reformer-row-studio.png" />
-                <ArticleCard title="Balanced Body Studio Reformer Review (2026): Worth $4,700?" excerpt="Balanced Body Studio Reformer reviewed in full, the real flagship Balanced Body reformer sold on Amazon, since the…" href="/blog/balanced-body-allegro-2-review" category="Guide" readTime="11 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Balanced Body vs Merrithew (2026): Studio vs At Home SPX" excerpt="Balanced Body's Studio Reformer against Merrithew's At Home SPX Reformer Package, the two commercial-brand…" href="/blog/balanced-body-allegro-2-vs-merrithew-spx-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
+                <ArticleCard title="Align Pilates vs Balanced Body (2027): Price, Build, Verdict" excerpt="Align-Pilates C8-PRO vs Balanced Body Metro IQ, Allegro Stretch, Rialto and Studio Reformer: specs, storage…" href="/blog/align-pilates-vs-balanced-body" category="Guide" readTime="13 min read" imageUrl="/pictures/stitch-reformer-row-studio.png" />
+                <ArticleCard title="Balanced Body Studio Reformer Review (2027): Worth $4,700?" excerpt="Balanced Body Studio Reformer reviewed in full, the real flagship Balanced Body reformer sold on Amazon, since the…" href="/blog/balanced-body-allegro-2-review" category="Guide" readTime="11 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Balanced Body vs Merrithew (2027): Studio vs At Home SPX" excerpt="Balanced Body's Studio Reformer against Merrithew's At Home SPX Reformer Package, the two commercial-brand…" href="/blog/balanced-body-allegro-2-vs-merrithew-spx-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
               </div>
             </div>
 

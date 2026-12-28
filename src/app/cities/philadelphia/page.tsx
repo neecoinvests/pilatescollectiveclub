@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Philadelphia, PA (2026)",
+  title: "Best Pilates Studios in Philadelphia, PA (2027)",
   description: "The best Pilates studios in Philadelphia: classical studios and reformer boutiques in Rittenhouse, Fishtown and Spring Garden. Six verified picks for 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates philadelphia", "reformer pilates philadelphia", "best pilates studios philadelphia", "pilates studio philly", "pilates classes philadelphia", "rittenhouse square pilates", "fishtown pilates", "pilates main line pa", "pilates pennsylvania", "best reformer pilates philly"],
   openGraph: {
-    title: "Best Pilates Studios in Philadelphia, PA (2026)",
+    title: "Best Pilates Studios in Philadelphia, PA (2027)",
     description: "Six curated Pilates studios in Philadelphia: Rittenhouse Square and Fishtown reformer boutiques. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/philadelphia",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Philadelphia (2026)",
+    title: "Best Pilates Studios in Philadelphia (2027)",
     description: "Six curated Pilates studios in Philadelphia: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1569761316261-9a8696fa2ca3?w=1200&q=80"],
   },
@@ -221,7 +221,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      "headline": "The Best Pilates Studios in Philadelphia, PA (2026)",
+      "headline": "The Best Pilates Studios in Philadelphia, PA (2027)",
       "description": "A curated guide to the six best Pilates studios in Philadelphia, Pennsylvania: verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/philadelphia",
       "dateModified": "2026-10-03",

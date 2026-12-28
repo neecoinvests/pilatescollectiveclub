@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Barcelona (2026)",
+  title: "Best Pilates Studios in Barcelona (2027)",
   description: "The best Pilates studios in Barcelona: reformer boutiques in Eixample, Gràcia, and the Gothic Quarter. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates barcelona", "reformer pilates barcelona", "best pilates studios barcelona", "pilates studio barcelona", "pilates clases barcelona", "pilates eixample", "pilates gracia barcelona", "pilates spain", "best reformer pilates barcelona", "estudio pilates barcelona"],
   openGraph: {
-    title: "Best Pilates Studios in Barcelona (2026)",
+    title: "Best Pilates Studios in Barcelona (2027)",
     description: "Six curated Pilates studios in Barcelona: reformer and classical picks from Eixample to Gràcia. Verified October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/barcelona",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Barcelona (2026)",
+    title: "Best Pilates Studios in Barcelona (2027)",
     description: "Our curated guide to Barcelona's best Pilates studios: six verified picks.",
     images: ["https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=1200&q=80"],
   },
@@ -192,7 +192,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Barcelona (2026)",
+      "headline": "Best Pilates Studios in Barcelona (2027)",
       "description": "The best Pilates studios in Barcelona: reformer boutiques in Eixample, Gràcia, and the Gothic Quarter. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/barcelona",
       "datePublished": "2026-06-28",

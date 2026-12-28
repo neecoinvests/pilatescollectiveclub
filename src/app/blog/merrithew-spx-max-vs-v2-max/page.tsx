@@ -5,7 +5,7 @@ import { item, PRICES_CHECKED, PRICES_CHECKED_ISO } from "@/lib/reformerCatalog"
 const SLUG = "merrithew-spx-max-vs-v2-max";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-reformer-spring-detail.png";
-const TITLE = "Merrithew SPX Max vs V2 Max (2026): Which STOTT Reformer?";
+const TITLE = "Merrithew SPX Max vs V2 Max (2027): Which STOTT Reformer?";
 const DESCRIPTION = "Merrithew SPX Max vs V2 Max: carriage width (22\" vs 24\"), frame height, springs, Vertical Frame and price, plus the At Home SPX and Rehab V2 Max Plus.";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   keywords: ["merrithew spx max vs v2 max", "spx max vs v2 max", "stott pilates spx max", "merrithew v2 max plus", "spx max reformer review", "v2 max reformer review", "stott reformer comparison", "merrithew at home spx", "rehab v2 max plus"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "Reformer springs close-up" }] },
-  twitter: { card: "summary_large_image", title: "Merrithew SPX Max vs V2 Max (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "Merrithew SPX Max vs V2 Max (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -26,7 +26,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Comparison",
   eyebrowAccent: "Merrithew · STOTT PILATES",
   h1: "Merrithew SPX Max vs V2 Max",
-  h1Accent: "(2026): Which STOTT Reformer?",
+  h1Accent: "(2027): Which STOTT Reformer?",
   readTime: "11 min read",
   updatedLabel: `Prices checked ${PRICES_CHECKED}`,
   datePublished: "2026-10-12",

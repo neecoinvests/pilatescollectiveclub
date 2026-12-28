@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Men (2026): Benefits, First Class & How to Start",
+  title: "Pilates for Men (2027): Benefits, First Class & How to Start",
   description: "Pilates for men: what it delivers for lifters and runners, why the first class is harder than expected, and how to program it alongside strength training.",
-  keywords: ["pilates for men", "mens pilates", "is pilates good for men", "pilates for male athletes", "pilates for lifters", "pilates men beginners", "reformer pilates for men", "pilates vs weight training men", "pilates benefits men", "pilates for men 2026"],
+  keywords: ["pilates for men", "mens pilates", "is pilates good for men", "pilates for male athletes", "pilates for lifters", "pilates men beginners", "reformer pilates for men", "pilates vs weight training men", "pilates benefits men", "pilates for men 2027"],
   openGraph: {
-    title: "Pilates for Men (2026): What It Actually Delivers",
+    title: "Pilates for Men (2027): What It Actually Delivers",
     description: "Why Pilates is one of the highest-value additions to a male strength or endurance program, and what the first class is really like.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-for-men",
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates for Men (2026): Benefits, First Class & How to Start",
+      "headline": "Pilates for Men (2027): Benefits, First Class & How to Start",
       "description": "A practical guide to Pilates for men: the benefits for strength and endurance athletes, common limitations, what to expect in a first class, and how to program it.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-for-men",
       "datePublished": "2026-09-09",
@@ -76,7 +76,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["71-inch length for men over six foot", "Men's sizing so the grip sits under a larger foot", "Thoracic and hip flexor release before a session", "Heavier fabric loops for stronger athletes", "A fitted top so your instructor can see alignment"];
 
-const ITEM_LIST = productItemList("Pilates for Men (2026): Benefits, First Class & How to Start", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Men (2027): Benefits, First Class & How to Start", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesForMenPage() {
   return (
@@ -233,9 +233,9 @@ export default function PilatesForMenPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Equipment for Men" excerpt="Mats, props and reformers sized and specified for larger frames." href="/blog/best-pilates-equipment-for-men" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-mat-setup-beige.png" />
                 <ArticleCard title="Pilates vs Gym" excerpt="What each training mode develops, and why the honest answer is usually both." href="/blog/pilates-vs-gym" category="Comparison" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-morning-light.png" />
-                <ArticleCard title="Best Pilates Clothes for Men (2026): What to Wear" excerpt="The best Pilates clothes for men, fitted shorts, tops and compression tights from Rhone, Lululemon, Vuori, Under…" href="/blog/best-pilates-clothes-for-men" category="Guide" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
-                <ArticleCard title="Lagree for Men (2026): What to Wear & What to Expect" excerpt="A man's guide to Lagree: what the class is really like, the clothing that works on a Megaformer, and two complete…" href="/blog/lagree-for-men" category="Lagree" readTime="9 min read" imageUrl="/pictures/stitch-reformer-row-studio.png" />
-                <ArticleCard title="Pilates for Back Pain (2026): What the Research Shows" excerpt="Pilates for back pain: the best reformer and mat exercises for lumbar support, disc issues, and SI joint pain.…" href="/blog/pilates-for-back-pain" category="Health" readTime="8 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Clothes for Men (2027): What to Wear" excerpt="The best Pilates clothes for men, fitted shorts, tops and compression tights from Rhone, Lululemon, Vuori, Under…" href="/blog/best-pilates-clothes-for-men" category="Guide" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Lagree for Men (2027): What to Wear & What to Expect" excerpt="A man's guide to Lagree: what the class is really like, the clothing that works on a Megaformer, and two complete…" href="/blog/lagree-for-men" category="Lagree" readTime="9 min read" imageUrl="/pictures/stitch-reformer-row-studio.png" />
+                <ArticleCard title="Pilates for Back Pain (2027): What the Research Shows" excerpt="Pilates for back pain: the best reformer and mat exercises for lumbar support, disc issues, and SI joint pain.…" href="/blog/pilates-for-back-pain" category="Health" readTime="8 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
           </div>

@@ -5,7 +5,7 @@ import { item, PRICES_CHECKED, PRICES_CHECKED_ISO } from "@/lib/reformerCatalog"
 const SLUG = "how-to-open-a-pilates-studio";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-entryway.png";
-const TITLE = "How to Open a Pilates Studio (2026): Steps & Equipment Costs";
+const TITLE = "How to Open a Pilates Studio (2027): Steps & Equipment Costs";
 const DESCRIPTION = "How to open a Pilates studio in 9 steps: studio model, premises, insurance, teachers and pricing, plus equipment budgets built from live reformer prices.";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   keywords: ["how to open a pilates studio", "opening a pilates studio", "pilates studio business plan", "pilates studio startup costs", "pilates studio equipment cost", "pilates studio equipment list", "pilates studio requirements", "start a pilates business", "pilates studio insurance", "commercial pilates reformer"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "The entrance of a Pilates studio" }] },
-  twitter: { card: "summary_large_image", title: "How to Open a Pilates Studio (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "How to Open a Pilates Studio (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -26,7 +26,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Guide",
   eyebrowAccent: "Studio Business",
   h1: "How to Open a Pilates Studio",
-  h1Accent: "(2026): Step by Step, with Equipment Costs",
+  h1Accent: "(2027): Step by Step, with Equipment Costs",
   readTime: "17 min read",
   updatedLabel: `Equipment prices checked ${PRICES_CHECKED}`,
   datePublished: "2026-09-16",

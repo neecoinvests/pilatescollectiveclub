@@ -12,10 +12,10 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Home Pilates Reformer (2026): $359 to $4,700 Compared",
+  title: "Best Home Pilates Reformer (2027): $359 to $4,700 Compared",
   description: "Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier actually fits your space and practice.",
   openGraph: {
-    title: "Best Home Pilates Reformer (2026): Every Budget, Honestly Reviewed",
+    title: "Best Home Pilates Reformer (2027): Every Budget, Honestly Reviewed",
     description: "The best home Pilates reformers compared at every price point, from AeroPilates to Merrithew and Balanced Body.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-home-pilates-reformer",
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Home Pilates Reformer (2026)",
+    title: "Best Home Pilates Reformer (2027)",
     description: "The best home Pilates reformers compared at every price point.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg"],
   },
-  keywords: ["best home pilates reformer", "best home pilates reformer 2026", "pilates reformer for home use", "home reformer pilates review", "best pilates reformer to buy", "top rated home pilates reformer", "pilates reformer home workout", "best reformer for beginners at home"],
+  keywords: ["best home pilates reformer", "best home pilates reformer 2027", "pilates reformer for home use", "home reformer pilates review", "best pilates reformer to buy", "top rated home pilates reformer", "pilates reformer home workout", "best reformer for beginners at home"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-home-pilates-reformer",
   },
@@ -134,7 +134,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-home-pilates-reformer/#article",
-      "headline": "Best Home Pilates Reformer (2026): Every Budget, Honestly Reviewed",
+      "headline": "Best Home Pilates Reformer (2027): Every Budget, Honestly Reviewed",
       "description": "The best home Pilates reformers compared at every price point, from budget AeroPilates to professional Merrithew and Balanced Body machines.",
       "image": {
         "@type": "ImageObject",
@@ -182,7 +182,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Home Pilates Reformers (2026)",
+      "name": "Best Home Pilates Reformers (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -222,7 +222,7 @@ export default function BestHomeReformerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Reformers</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Home Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>(2026): Honestly Reviewed</span>
+              Best Home Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>(2027): Honestly Reviewed</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -408,7 +408,7 @@ export default function BestHomeReformerPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Reformer Brands (2026)" excerpt="Balanced Body, Merrithew, Align, Gratz, Elina and Peak, who builds what, and at what price." href="/blog/best-pilates-reformer-brands" category="Equipment" readTime="12 min read" date="June 2026" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027)" excerpt="Balanced Body, Merrithew, Align, Gratz, Elina and Peak, who builds what, and at what price." href="/blog/best-pilates-reformer-brands" category="Equipment" readTime="12 min read" date="June 2026" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
                 <ArticleCard title="How Much Does a Pilates Reformer Cost?" excerpt="What the money actually buys between $300 and $6,000, and where the jumps in quality fall." href="/blog/how-much-does-a-pilates-reformer-cost" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
                 <ArticleCard title="The Beginner's Guide to Reformer Pilates" excerpt="What to expect in your first reformer class, how to choose a studio, and how to progress." href="/blog/beginners-guide-to-reformer-pilates" category="Beginners" readTime="8 min read" date="May 2026" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
                 <ArticleCard title="Reformer Pilates at Home: Moving From Studio Classes" excerpt="What will feel different on a home machine, which classes to keep and a first month checklist." href="/blog/reformer-pilates-at-home-from-studio-classes" category="Reformers" readTime="11 min read" date="December 2026" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />

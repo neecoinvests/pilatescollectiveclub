@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Dubai (2026)",
+  title: "Best Pilates Studios in Dubai (2027)",
   description: "The best Pilates studios in Dubai: reformer boutiques in DIFC, Jumeirah, Dubai Marina, and Downtown. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates dubai", "reformer pilates dubai", "best pilates studios dubai", "pilates studio dubai", "pilates difc", "pilates jumeirah", "pilates marina dubai", "pilates uae", "best reformer pilates dubai", "pilates classes dubai"],
   openGraph: {
-    title: "Best Pilates Studios in Dubai (2026)",
+    title: "Best Pilates Studios in Dubai (2027)",
     description: "Six curated Pilates studios in Dubai: DIFC, Jumeirah, and Marina reformer picks. Verified October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/dubai",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Dubai (2026)",
+    title: "Best Pilates Studios in Dubai (2027)",
     description: "Our curated guide to Dubai's finest Pilates studios: six verified picks with booking tips.",
     images: ["https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200&q=80"],
   },
@@ -241,7 +241,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Dubai (2026)",
+      "headline": "Best Pilates Studios in Dubai (2027)",
       "description": "The best Pilates studios in Dubai: reformer boutiques in DIFC, Jumeirah, Dubai Marina, and Downtown. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/dubai",
       "datePublished": "2026-06-28",

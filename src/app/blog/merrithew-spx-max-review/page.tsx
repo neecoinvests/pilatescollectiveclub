@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Merrithew At Home SPX Review (2026): Worth $3,349?",
+  title: "Merrithew At Home SPX Review (2027): Worth $3,349?",
   description: "Merrithew At Home SPX Reformer Package review at $3,349, the SPX sold on Amazon (no standalone SPX Max is listed). Springs, what's included, vs Balanced Body.",
-  keywords: ["merrithew at home spx review", "merrithew spx reformer 2026", "stott pilates spx review", "merrithew spx price", "merrithew spx vs balanced body", "best home reformer merrithew spx", "is merrithew at home spx worth it", "stott spx reformer comparison"],
+  keywords: ["merrithew at home spx review", "merrithew spx reformer 2027", "stott pilates spx review", "merrithew spx price", "merrithew spx vs balanced body", "best home reformer merrithew spx", "is merrithew at home spx worth it", "stott spx reformer comparison"],
   openGraph: {
-    title: "Merrithew At Home SPX Review (2026): Honestly Assessed",
+    title: "Merrithew At Home SPX Review (2027): Honestly Assessed",
     description: "Deep review of Merrithew's real Amazon-sold SPX reformer: spring feel, what's actually included, and the honest comparison with Balanced Body.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/merrithew-spx-max-review",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg", width: 1200, height: 630, alt: "Merrithew At Home SPX review: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Merrithew At Home SPX Review (2026)", description: "Genuine Merrithew spring quality, STOTT PILATES methodology. An honest deep review of the real Amazon listing.", images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Merrithew At Home SPX Review (2027)", description: "Genuine Merrithew spring quality, STOTT PILATES methodology. An honest deep review of the real Amazon listing.", images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/merrithew-spx-max-review" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -112,7 +112,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Merrithew At Home SPX Review (2026): The Real Amazon-Sold SPX Reformer, Honestly Assessed",
+      "headline": "Merrithew At Home SPX Review (2027): The Real Amazon-Sold SPX Reformer, Honestly Assessed",
       "description": "An honest deep review of Merrithew's At Home SPX Reformer Package, the real SPX-family machine sold on Amazon, spring feel, what's included, and how it compares to Balanced Body.",
       "url": "https://pilatescollectiveclub.com/blog/merrithew-spx-max-review",
       "datePublished": "2026-05-16",
@@ -143,7 +143,7 @@ const jsonLd = {
 
 const QP_NOTES = ["The real SPX machine Merrithew actually sells on Amazon", "The genuine Merrithew jumpboard for the SPX platform", "A real, live sitting box, not Merrithew-branded", "Keep a spare set on hand", "Cheap insurance for standing and kneeling work"];
 
-const ITEM_LIST = productItemList("Merrithew At Home SPX Review (2026): Worth $3,349?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Merrithew At Home SPX Review (2027): Worth $3,349?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function MerrithewSPXMaxReviewPage() {
   return (
@@ -161,7 +161,7 @@ export default function MerrithewSPXMaxReviewPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Merrithew</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Merrithew At Home SPX Review (2026):<br /><span style={{ color: "#a98a5f" }}>The Real Amazon-Sold SPX, Honestly Assessed</span>
+              Merrithew At Home SPX Review (2027):<br /><span style={{ color: "#a98a5f" }}>The Real Amazon-Sold SPX, Honestly Assessed</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -330,7 +330,7 @@ export default function MerrithewSPXMaxReviewPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Merrithew Rehab V2 Max Plus Review (2026)"
+                  title="Merrithew Rehab V2 Max Plus Review (2027)"
                   excerpt="Merrithew's real clinical-grade Amazon listing: an honest deep review."
                   href="/blog/merrithew-v2-max-review"
                   category="Equipment Review"
@@ -339,7 +339,7 @@ export default function MerrithewSPXMaxReviewPage() {
                   imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="Best Pilates Reformer with Tower (2026)"
+                  title="Best Pilates Reformer with Tower (2027)"
                   excerpt="How to build a complete home studio with a reformer + tower combination."
                   href="/blog/pilates-reformer-with-tower"
                   category="Equipment Guide"
@@ -347,9 +347,9 @@ export default function MerrithewSPXMaxReviewPage() {
                   date="May 2026"
                   imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"
                 />
-                <ArticleCard title="Balanced Body vs Merrithew (2026): Studio vs At Home SPX" excerpt="Balanced Body's Studio Reformer against Merrithew's At Home SPX Reformer Package, the two commercial-brand…" href="/blog/balanced-body-allegro-2-vs-merrithew-spx-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
-                <ArticleCard title="Merrithew SPX Max vs V2 Max (2026): Which STOTT Reformer?" excerpt="Merrithew SPX Max vs V2 Max: carriage width (22\\" href="/blog/merrithew-spx-max-vs-v2-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
-                <ArticleCard title="Balanced Body vs Merrithew (2026): Real Prices, Verdict" excerpt="Balanced Body vs Merrithew: spring systems, frame quality, and accessory ecosystem compared, using real Amazon…" href="/blog/balanced-body-vs-merrithew" category="Guide" readTime="13 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Balanced Body vs Merrithew (2027): Studio vs At Home SPX" excerpt="Balanced Body's Studio Reformer against Merrithew's At Home SPX Reformer Package, the two commercial-brand…" href="/blog/balanced-body-allegro-2-vs-merrithew-spx-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
+                <ArticleCard title="Merrithew SPX Max vs V2 Max (2027): Which STOTT Reformer?" excerpt="Merrithew SPX Max vs V2 Max: carriage width (22\\" href="/blog/merrithew-spx-max-vs-v2-max" category="Guide" readTime="11 min read" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
+                <ArticleCard title="Balanced Body vs Merrithew (2027): Real Prices, Verdict" excerpt="Balanced Body vs Merrithew: spring systems, frame quality, and accessory ecosystem compared, using real Amazon…" href="/blog/balanced-body-vs-merrithew" category="Guide" readTime="13 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
               </div>
             </div>
 

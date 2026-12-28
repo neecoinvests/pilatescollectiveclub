@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Moisture-Wicking Tops for Pilates & Spin (2026)",
+  title: "Best Moisture-Wicking Tops for Pilates & Spin (2027)",
   description: "The best moisture-wicking tops for Pilates, Lagree and spin, for women and men, compared on breathability, fit and durability so you stay dry all class.",
   keywords: [
     "best moisture wicking top pilates",
@@ -19,12 +19,12 @@ export const metadata: Metadata = {
     "moisture wicking shirt lagree",
     "best athletic top women pilates",
     "sweat wicking top indoor cycling",
-    "best pilates shirt 2026",
+    "best pilates shirt 2027",
     "spin class top womens",
     "lagree workout clothing",
   ],
   openGraph: {
-    title: "Best Moisture-Wicking Tops for Pilates & Spin (2026)",
+    title: "Best Moisture-Wicking Tops for Pilates & Spin (2027)",
     description: "Stay dry through Lagree and spin sessions. Top-rated moisture-wicking shirts for breathability, fit, and durability.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-moisture-wicking-top-for-pilates-and-spin",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Moisture-Wicking Tops for Pilates & Spin (2026)",
+    title: "Best Moisture-Wicking Tops for Pilates & Spin (2027)",
     description: "Stay dry through Lagree and spin sessions. Top-rated moisture-wicking shirts for breathability, fit, and durability.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
@@ -128,7 +128,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Moisture-Wicking Tops for Pilates & Spin (2026)",
+      headline: "Best Moisture-Wicking Tops for Pilates & Spin (2027)",
       description:
         "Stay dry and comfortable through the hardest Lagree and spin sessions. We compared the best moisture-wicking tops across breathability, fit, and durability.",
       url: "https://pilatescollectiveclub.com/blog/best-moisture-wicking-top-for-pilates-and-spin",
@@ -239,7 +239,7 @@ export default function BestMoistureWickingTopPage() {
             <h1 className="r-d r-h1"
               style={{ color: "#1a1714", marginBottom: "24px" }}
             >
-              Best Moisture-Wicking Tops for Pilates &amp; Spin (2026)
+              Best Moisture-Wicking Tops for Pilates &amp; Spin (2027)
             </h1>
             <TopPick name={PRODUCTS[1].name} price={PRODUCTS[1].price} note={QP_NOTES[1]} url={PRODUCTS[1].affiliateUrl} />
 
@@ -361,9 +361,9 @@ export default function BestMoistureWickingTopPage() {
                   readTime="9 min"
                   imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"
                 />
-                <ArticleCard title="Best Pilates Tops (2026): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Tank Tops (2026)" excerpt="The best tank tops for Pilates, racerbacks, strappy styles, and seamless options compared on breathability…" href="/blog/best-pilates-tank-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Tops (2027): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Tank Tops (2027)" excerpt="The best tank tops for Pilates, racerbacks, strappy styles, and seamless options compared on breathability…" href="/blog/best-pilates-tank-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
               </div>
             </div>
           </div>

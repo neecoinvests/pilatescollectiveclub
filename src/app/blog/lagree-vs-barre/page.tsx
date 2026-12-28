@@ -6,7 +6,7 @@ const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-round-mirror.png";
 const CHECKED = "December 23, 2026";
 const CHECKED_ISO = "2026-12-23";
-const TITLE = "Lagree vs Barre: Differences, Difficulty and Which to Choose (2026)";
+const TITLE = "Lagree vs Barre: Differences, Difficulty and Which to Choose (2027)";
 const DESCRIPTION = "Lagree vs barre compared: equipment, tempo, class format, difficulty and what each needs at home, so you can choose the class that fits how you like to train.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
@@ -68,7 +68,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Lagree",
   eyebrowAccent: "Compared",
   h1: "Lagree vs Barre",
-  h1Accent: "Differences, Difficulty and Which to Choose (2026)",
+  h1Accent: "Differences, Difficulty and Which to Choose (2027)",
   readTime: "10 min read",
   updatedLabel: `Updated ${CHECKED}`,
   datePublished: CHECKED_ISO,

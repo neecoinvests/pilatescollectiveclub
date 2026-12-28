@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Shoulder Pain (2026): Rotator Cuff Exercises",
+  title: "Pilates for Shoulder Pain (2027): Rotator Cuff Exercises",
   description: "Pilates for shoulder pain: scapular stability work that resolves impingement, rotator cuff programming, and the loaded positions to avoid during a flare.",
-  keywords: ["pilates for shoulder pain", "pilates rotator cuff", "pilates shoulder impingement", "pilates scapular stability", "pilates frozen shoulder", "shoulder exercises pilates", "pilates serratus anterior", "pilates thoracic mobility shoulder", "pilates shoulder rehab", "shoulder pain pilates 2026"],
+  keywords: ["pilates for shoulder pain", "pilates rotator cuff", "pilates shoulder impingement", "pilates scapular stability", "pilates frozen shoulder", "shoulder exercises pilates", "pilates serratus anterior", "pilates thoracic mobility shoulder", "pilates shoulder rehab", "shoulder pain pilates 2027"],
   openGraph: {
-    title: "Pilates for Shoulder Pain (2026): The Scapular Work That Fixes It",
+    title: "Pilates for Shoulder Pain (2027): The Scapular Work That Fixes It",
     description: "Why most shoulder pain is a scapular control problem, and the Pilates programming that addresses it.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-for-shoulder-pain",
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates for Shoulder Pain (2026): Exercises for Rotator Cuff & Impingement",
+      "headline": "Pilates for Shoulder Pain (2027): Exercises for Rotator Cuff & Impingement",
       "description": "Guide to Pilates for shoulder pain: scapular stability, rotator cuff programming, thoracic mobility, and exercise modifications by condition.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-for-shoulder-pain",
       "datePublished": "2026-09-09",
@@ -76,7 +76,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Graded light resistance for rotator cuff work", "Lets the shoulders fall into extension", "Pectoral and posterior cuff release against a wall", "Reduce load on the shoulder in quadruped work", "A dense, non-slip mat for scapular drills"];
 
-const ITEM_LIST = productItemList("Pilates for Shoulder Pain (2026): Rotator Cuff Exercises", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Shoulder Pain (2027): Rotator Cuff Exercises", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesForShoulderPainPage() {
   return (
@@ -239,9 +239,9 @@ export default function PilatesForShoulderPainPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates for Neck Pain" excerpt="The thoracic and scapular work that resolves most desk-related neck tension." href="/blog/pilates-for-neck-pain" category="Health" readTime="11 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
                 <ArticleCard title="Pilates for Office Workers" excerpt="A desk-worker's routine for thoracic stiffness, hip flexor tightness, and postural fatigue." href="/blog/pilates-for-office-workers" category="Health" readTime="10 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Pilates for Posture (2026): Best Exercises for Alignment" excerpt="Pilates for posture improvement, the best reformer and mat exercises to correct forward head posture, rounded…" href="/blog/pilates-for-posture" category="Guide" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Pilates for Back Pain (2026): What the Research Shows" excerpt="Pilates for back pain: the best reformer and mat exercises for lumbar support, disc issues, and SI joint pain.…" href="/blog/pilates-for-back-pain" category="Health" readTime="8 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Pilates for Osteoporosis (2026): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Pilates for Posture (2027): Best Exercises for Alignment" excerpt="Pilates for posture improvement, the best reformer and mat exercises to correct forward head posture, rounded…" href="/blog/pilates-for-posture" category="Guide" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Pilates for Back Pain (2027): What the Research Shows" excerpt="Pilates for back pain: the best reformer and mat exercises for lumbar support, disc issues, and SI joint pain.…" href="/blog/pilates-for-back-pain" category="Health" readTime="8 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Pilates for Osteoporosis (2027): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
               </div>
             </div>
           </div>

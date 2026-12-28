@@ -41,7 +41,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Lagree",
   eyebrowAccent: "Calories",
   h1: "How Many Calories Does Lagree Burn?",
-  h1Accent: "The Honest Numbers (2026)",
+  h1Accent: "The Honest Numbers (2027)",
   readTime: "9 min read",
   updatedLabel: `Updated ${CHECKED}`,
   datePublished: "2026-12-04",

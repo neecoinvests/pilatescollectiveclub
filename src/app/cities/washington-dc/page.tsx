@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Washington DC (2026)",
+  title: "Best Pilates Studios in Washington DC (2027)",
   description: "The best Pilates studios in Washington DC, from Georgetown reformer boutiques to classical practices in Dupont Circle and Bethesda. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates washington dc", "reformer pilates washington dc", "best pilates studios dc", "pilates studio dc", "pilates classes washington dc", "georgetown pilates dc", "dupont circle pilates", "pilates bethesda md", "best reformer pilates dc", "pilates arlington va"],
   openGraph: {
-    title: "Best Pilates Studios in Washington DC (2026)",
+    title: "Best Pilates Studios in Washington DC (2027)",
     description: "Six curated Pilates studios in DC: Georgetown, Dupont Circle, and Bethesda reformer picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/washington-dc",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Washington DC (2026)",
+    title: "Best Pilates Studios in Washington DC (2027)",
     description: "Six curated Pilates studios in Washington DC: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1574365379583-54937ea00cb8?w=1200&q=80"],
   },
@@ -226,7 +226,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      "headline": "The Best Pilates Studios in Washington DC (2026)",
+      "headline": "The Best Pilates Studios in Washington DC (2027)",
       "description": "A curated guide to the six best Pilates studios across Washington DC, Arlington, and Bethesda: verified June 2026.",
       "url": "https://pilatescollectiveclub.com/cities/washington-dc",
       "dateModified": "2026-06-01",

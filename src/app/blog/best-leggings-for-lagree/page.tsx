@@ -12,11 +12,11 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Leggings for Lagree (2026): 5 Pairs by Use",
+  title: "Best Leggings for Lagree (2027): 5 Pairs by Use",
   description: "The best leggings for Lagree: what matters on a moving Megaformer carriage, plus five verified pairs from budget to premium, including a men's option.",
-  keywords: ["leggings for lagree", "best leggings for lagree", "lagree leggings", "squat proof leggings lagree", "what leggings for megaformer", "lagree outfit leggings", "megaformer leggings", "lululemon wunder train lagree", "mens leggings lagree", "lagree leggings 2026"],
+  keywords: ["leggings for lagree", "best leggings for lagree", "lagree leggings", "squat proof leggings lagree", "what leggings for megaformer", "lagree outfit leggings", "megaformer leggings", "lululemon wunder train lagree", "mens leggings lagree", "lagree leggings 2027"],
   openGraph: {
-    title: "Best Leggings for Lagree (2026): 5 Pairs by Use",
+    title: "Best Leggings for Lagree (2027): 5 Pairs by Use",
     description: "What a legging needs to do on a Megaformer, and five verified pairs from budget to premium, plus a men's option.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-leggings-for-lagree",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Leggings for Lagree (2026)",
+    title: "Best Leggings for Lagree (2027)",
     description: "What a legging needs to do on a moving carriage, and five verified pairs worth wearing to class.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png"],
   },
@@ -98,7 +98,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Leggings for Lagree (2026): 5 Pairs by Use",
+      "headline": "Best Leggings for Lagree (2027): 5 Pairs by Use",
       "description": "Leggings for Lagree and Megaformer classes: what matters on a moving carriage (fit, waistband, opacity, sweat, length) and five verified pairs from budget to premium, including a men's option.",
       "url": "https://pilatescollectiveclub.com/blog/best-leggings-for-lagree",
       "datePublished": "2026-09-12",
@@ -110,7 +110,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Leggings for Lagree (2026)",
+      "name": "Best Leggings for Lagree (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -154,7 +154,7 @@ export default function BestLeggingsForLagreePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Leggings<br /><span style={{ color: "#a98a5f" }}>for Lagree (2026)</span>
+              Best Leggings<br /><span style={{ color: "#a98a5f" }}>for Lagree (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

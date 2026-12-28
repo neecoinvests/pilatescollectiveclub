@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Milan (2026)",
+  title: "Best Pilates Studios in Milan (2027)",
   description: "The best Pilates studios in Milan: reformer and full-apparatus studios in Brera, Porta Romana, Magenta and the center. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates milan", "pilates milano", "reformer pilates milan", "best pilates studios milan", "pilates studio milano", "pilates brera", "pilates navigli", "pilates italy", "best reformer pilates milan", "pilates classes milan"],
   openGraph: {
-    title: "Best Pilates Studios in Milan (2026)",
+    title: "Best Pilates Studios in Milan (2027)",
     description:
       "Six curated Pilates studios in Milan: Brera, Porta Romana and central picks. Verified October 2026.",
     type: "article",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Milan (2026)",
+    title: "Best Pilates Studios in Milan (2027)",
     description:
-      "Find the best Pilates studios in Milan: six curated picks with booking tips for 2026.",
+      "Find the best Pilates studios in Milan: six curated picks with booking tips for 2027.",
     images: ["https://images.unsplash.com/photo-1513581166391-887a96ddeafd?w=1200&q=80"],
   },
   alternates: {
@@ -248,7 +248,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Milan (2026)",
+      "headline": "Best Pilates Studios in Milan (2027)",
       "description": "The best Pilates studios in Milan: reformer and full-apparatus studios in Brera, Porta Romana, Magenta and the center. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/milan",
       "datePublished": "2026-06-28",

@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Amsterdam (2026)",
+  title: "Best Pilates Studios in Amsterdam (2027)",
   description: "The best Pilates studios in Amsterdam: reformer studios in De Pijp, Oud-Zuid, Oud-West and Oost, classical BASI training and Lagree. Six picks, checked 2026.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates amsterdam", "reformer pilates amsterdam", "best pilates studios amsterdam", "pilates de pijp", "pilates oud-zuid", "lagree amsterdam", "basi pilates amsterdam", "pilates oost amsterdam", "pilates classes amsterdam"],
   openGraph: {
-    title: "Best Pilates Studios in Amsterdam (2026)",
+    title: "Best Pilates Studios in Amsterdam (2027)",
     description: "Six curated Pilates studios in Amsterdam: De Pijp, Oud-Zuid, Oud-West, Oost and the center. Checked October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/amsterdam",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Amsterdam (2026)",
+    title: "Best Pilates Studios in Amsterdam (2027)",
     description: "Six curated Pilates studios in Amsterdam: De Pijp, Oud-Zuid, Oud-West, Oost and the center. Checked October 2026.",
     images: ["https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=1400&q=80"],
   },
@@ -114,7 +114,7 @@ const GEAR = [{"name": "Pilates Grip Socks", "note": "Our pick: toesox Low Rise 
 
 const RELATED_CITIES = [{"city": "Berlin", "country": "Germany", "href": "/cities/berlin", "studioCount": 6}, {"city": "Paris", "country": "France", "href": "/cities/paris", "studioCount": 6}, {"city": "London", "country": "United Kingdom", "href": "/cities/london", "studioCount": 6}, {"city": "Barcelona", "country": "Spain", "href": "/cities/barcelona", "studioCount": 6}];
 
-const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Megaformer Machine (2026)", "excerpt": "The machines behind Lagree classes, and what a home Megaformer setup really costs.", "href": "/blog/best-megaformer-machine", "category": "Lagree", "readTime": "12 min read"}, {"title": "Best Pilates Grip Socks (2026)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}];
+const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Megaformer Machine (2027)", "excerpt": "The machines behind Lagree classes, and what a home Megaformer setup really costs.", "href": "/blog/best-megaformer-machine", "category": "Lagree", "readTime": "12 min read"}, {"title": "Best Pilates Grip Socks (2027)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}];
 
 const CITY_FAQS = [{"q": "What are the best Pilates studios in Amsterdam?", "a": "Our 6 picks are PILAT3S De Pijp (De Pijp), Studio 191 (De Pijp · West · Oost), BASI Pilates Academy Amsterdam (Oud-West), Pilates 13 (Oud-Zuid), Studio 9 Pilates (Oost (Watergraafsmeer)) and CORE40 (Centrum (Weteringschans) · Zuid · Noord). Each listing above covers what the studio is best for, its signature class and a booking tip."}, {"q": "Which Amsterdam neighborhoods are best for Pilates?", "a": "This guide covers De Pijp, Oud-Zuid, Oud-West and Oost & Centrum. Large, design-led reformer studios around Ceintuurbaan and Lutmastraat, close to the Albert Cuyp market."}, {"q": "What should I know about booking Pilates classes in Amsterdam?", "a": "Book through ClassPass, Urban Sports Club or OneFit. Book before-work and evening classes early. Check which location you booked."}, {"q": "What should I bring to a Pilates class in Amsterdam?", "a": "Grip socks are required at most reformer studios. Our gear list for Amsterdam covers grip socks, a Pilates mat, a magic circle, resistance bands, a foam roller and a home reformer."}, {"q": "Is there Lagree in Amsterdam?", "a": "Yes. CORE40 teaches the Lagree method on the Megaformer, with studios on Weteringschans, Stadionweg and in Noord."}];
 
@@ -125,7 +125,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Amsterdam (2026)",
+      "headline": "Best Pilates Studios in Amsterdam (2027)",
       "description": "The best Pilates studios in Amsterdam: reformer studios in De Pijp, Oud-Zuid, Oud-West and Oost, classical BASI training and Lagree. Six picks, checked 2026.",
       "url": "https://pilatescollectiveclub.com/cities/amsterdam",
       "datePublished": "2026-06-28",

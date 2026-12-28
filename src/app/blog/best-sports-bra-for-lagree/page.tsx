@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Sports Bra for Lagree (2026): 6 Picks by Support",
+  title: "Best Sports Bra for Lagree (2027): 6 Picks by Support",
   description: "The best sports bra for Lagree, matched to support level: high-impact picks for jumps and lunges, smooth backs for supine carriage work, and longline options.",
   keywords: ["sports bra for lagree", "best sports bra for lagree", "lagree sports bra", "high support bra megaformer", "megaformer sports bra", "high impact sports bra lagree", "longline sports bra lagree", "lagree outfit", "what to wear to lagree", "sports bra for reformer"],
   openGraph: {
-    title: "Best Sports Bra for Lagree (2026): 6 Picks by Support",
+    title: "Best Sports Bra for Lagree (2027): 6 Picks by Support",
     description: "Six sports bras for Lagree, from high-impact support to a light matching-set bralette, with Amazon prices verified October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-sports-bra-for-lagree",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Sports Bra for Lagree (2026)",
+    title: "Best Sports Bra for Lagree (2027)",
     description: "High, mid and light support picks for Megaformer classes, and what to check on the back before you buy.",
     images: ["https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg"],
   },
@@ -109,7 +109,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Sports Bra for Lagree (2026): 6 Picks by Support",
+      "headline": "Best Sports Bra for Lagree (2027): 6 Picks by Support",
       "description": "Sports bras for Lagree and Megaformer classes, chosen by support level and by what sits on your back during supine carriage work.",
       "url": "https://pilatescollectiveclub.com/blog/best-sports-bra-for-lagree",
       "datePublished": "2026-09-12",
@@ -121,7 +121,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Sports Bras for Lagree (2026)",
+      "name": "Best Sports Bras for Lagree (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -165,7 +165,7 @@ export default function BestSportsBraForLagreePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Sports Bras<br /><span style={{ color: "#a98a5f" }}>for Lagree (2026)</span>
+              Best Sports Bras<br /><span style={{ color: "#a98a5f" }}>for Lagree (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

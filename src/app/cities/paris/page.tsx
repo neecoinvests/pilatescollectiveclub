@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Paris (2026)",
+  title: "Best Pilates Studios in Paris (2027)",
   description: "The best Pilates studios in Paris: reformer boutiques in the Marais, Saint-Germain, and the 16th arrondissement. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates paris", "studio pilates paris", "reformer pilates paris", "best pilates studios paris", "pilates paris 16", "pilates marais paris", "pilates saint-germain", "pilates france", "cours pilates paris", "best reformer pilates paris"],
   openGraph: {
-    title: "Best Pilates Studios in Paris (2026)",
+    title: "Best Pilates Studios in Paris (2027)",
     description: "Six curated Pilates studios in Paris: Marais, Saint-Germain, and 16th arrondissement reformer picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/paris",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Paris (2026)",
+    title: "Best Pilates Studios in Paris (2027)",
     description: "Our curated guide to the best Pilates studios in Paris: six verified picks with booking tips.",
     images: ["https://images.unsplash.com/photo-1431274172761-fca41d930114?w=1200&q=80"],
   },
@@ -239,7 +239,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Paris (2026)",
+      "headline": "Best Pilates Studios in Paris (2027)",
       "description": "The best Pilates studios in Paris: reformer boutiques in the Marais, Saint-Germain, and the 16th arrondissement. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/paris",
       "datePublished": "2026-06-28",

@@ -11,7 +11,7 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Athletes (2026): Cross-Training That Works",
+  title: "Pilates for Athletes (2027): Cross-Training That Works",
   description: "Pilates for athletes: reformer and mat exercises that build stability, correct imbalances, and improve performance for runners, cyclists, and team sports.",
   openGraph: {
     title: "Pilates for Athletes: Strength, Longevity, and the Competitive Edge",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description: "How elite sports professionals use Pilates to build functional strength and prevent injury.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg"],
   },
-  keywords: ["pilates for athletes", "pilates cross training", "pilates for runners", "pilates for cyclists", "pilates injury prevention", "pilates sports performance", "pilates for swimmers", "pilates athlete training", "sports pilates program", "pilates for athletes 2026"],
+  keywords: ["pilates for athletes", "pilates cross training", "pilates for runners", "pilates for cyclists", "pilates injury prevention", "pilates sports performance", "pilates for swimmers", "pilates athlete training", "sports pilates program", "pilates for athletes 2027"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/pilates-for-athletes",
   },
@@ -115,7 +115,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Recovery and release tool for athletes", "Sport-specific hip, shoulder and cuff work", "A high-density mat for intense practice", "Adds load to adductor and glute work", "Spinal extension and hip flexor lengthening"];
 
-const ITEM_LIST = productItemList("Pilates for Athletes (2026): Cross-Training That Works", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Athletes (2027): Cross-Training That Works", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
@@ -233,9 +233,9 @@ export default function PilatesForAthletesPage() {
             { title: "Pilates for Back Pain", href: "/blog/pilates-for-back-pain", readTime: "9 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
             { title: "How to Choose a Pilates Instructor", href: "/blog/how-to-choose-a-pilates-instructor", readTime: "6 min read", imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" },
             { title: "The Beginner's Guide to Reformer Pilates", href: "/blog/beginners-guide-to-reformer-pilates", readTime: "8 min read", imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
-            { title: "Pilates for Runners (2026): Work That Prevents Injury", href: "/blog/pilates-for-runners", readTime: "11 min read", imageUrl: "/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" },
-            { title: "Does Pilates Build Muscle? What the Science Says (2026)", href: "/blog/does-pilates-build-muscle", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" },
-            { title: "Pilates for Cyclists (2026): Power, Posture & Recovery", href: "/blog/pilates-for-cyclists", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" },
+            { title: "Pilates for Runners (2027): Work That Prevents Injury", href: "/blog/pilates-for-runners", readTime: "11 min read", imageUrl: "/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" },
+            { title: "Does Pilates Build Muscle? What the Science Says (2027)", href: "/blog/does-pilates-build-muscle", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" },
+            { title: "Pilates for Cyclists (2027): Power, Posture & Recovery", href: "/blog/pilates-for-cyclists", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" },
           ]} />
         </div>
       </main>

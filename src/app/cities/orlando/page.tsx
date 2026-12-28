@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Orlando, FL (2026)",
+  title: "Best Pilates Studios in Orlando, FL (2027)",
   description: "The best Pilates studios in Orlando: reformer boutiques in Winter Park, College Park, and Dr. Phillips. Six verified picks for every level, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates orlando", "reformer pilates orlando", "best pilates studios orlando fl", "pilates studio orlando", "pilates classes orlando", "winter park pilates fl", "pilates dr phillips", "pilates florida", "best reformer pilates orlando"],
   openGraph: {
-    title: "Best Pilates Studios in Orlando, FL (2026)",
+    title: "Best Pilates Studios in Orlando, FL (2027)",
     description:
       "Six curated Pilates studios in Orlando: Winter Park and College Park reformer boutiques. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Orlando (2026)",
+    title: "Best Pilates Studios in Orlando (2027)",
     description:
       "The 6 best Pilates studios in Orlando: curated, verified, and reviewed for 2026.",
     images: [
@@ -282,7 +282,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Orlando, FL (2026)",
+      headline: "Best Pilates Studios in Orlando, FL (2027)",
       url: "https://pilatescollectiveclub.com/cities/orlando",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -315,7 +315,7 @@ export default function OrlandoPage() {
               warmth, active outdoor culture, and diverse population have produced a Pilates market that
               is more sophisticated than its tourism reputation suggests. From the timeless elegance of
               Winter Park to the urban energy of South Downtown, these six studios represent the best
-              of what Orlando's Pilates scene offers in 2026.
+              of what Orlando's Pilates scene offers in 2027.
             </p>
           </div>
         </section>

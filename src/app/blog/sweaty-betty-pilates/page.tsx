@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Sweaty Betty for Pilates (2026): Best Leggings & Tops",
+  title: "Sweaty Betty for Pilates (2027): Best Leggings & Tops",
   description: "Sweaty Betty for Pilates: Power Legging, Zero Gravity tight, and bra tops reviewed for reformer compression, opacity, and UK sizing fit.",
-  keywords: ["sweaty betty pilates", "sweaty betty pilates leggings review 2026", "sweaty betty power legging pilates", "sweaty betty vs lululemon pilates", "best sweaty betty for reformer pilates", "sweaty betty activewear pilates uk"],
+  keywords: ["sweaty betty pilates", "sweaty betty pilates leggings review 2027", "sweaty betty power legging pilates", "sweaty betty vs lululemon pilates", "best sweaty betty for reformer pilates", "sweaty betty activewear pilates uk"],
   openGraph: {
-    title: "Sweaty Betty for Pilates (2026): Best Pieces & Honest Review",
+    title: "Sweaty Betty for Pilates (2027): Best Pieces & Honest Review",
     description: "The complete guide to Sweaty Betty activewear for Pilates: the best leggings, bras, and layers for studio and reformer classes.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/sweaty-betty-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sweaty Betty for Pilates (2026): Best Pieces & Honest Review",
+    title: "Sweaty Betty for Pilates (2027): Best Pieces & Honest Review",
     description: "The complete guide to Sweaty Betty activewear for Pilates: honestly reviewed for the studio practitioner.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
@@ -91,7 +91,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Sweaty Betty for Pilates (2026): Best Pieces & Honest Review",
+      "headline": "Sweaty Betty for Pilates (2027): Best Pieces & Honest Review",
       "description": "The complete guide to Sweaty Betty activewear for Pilates: the best leggings, bras, and layers for studio and reformer classes.",
       "url": "https://pilatescollectiveclub.com/blog/sweaty-betty-pilates",
       "datePublished": "2026-05-14",
@@ -123,7 +123,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Overall Legging", "Best for Mat Work", "Best Bra", "Best Lightweight", "Best Tank"];
 
-const ITEM_LIST = productItemList("Sweaty Betty for Pilates (2026): Best Leggings & Tops", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Sweaty Betty for Pilates (2027): Best Leggings & Tops", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function SweatyBettyPilatesPage() {
   return (
@@ -140,7 +140,7 @@ export default function SweatyBettyPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Sweaty Betty</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Sweaty Betty for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
+              Sweaty Betty for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -246,11 +246,11 @@ export default function SweatyBettyPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Varley for Pilates (2026)" excerpt="The LA brand with cult status in UK and European Pilates studios: the best pieces, honestly reviewed." href="/blog/varley-pilates-activewear" category="Brand Guide" readTime="9 min read" date="May 2026" imageUrl="/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg" />
-                <ArticleCard title="Lululemon for Pilates (2026)" excerpt="The best Lululemon pieces for Pilates: chosen for reformer, mat, and barre classes." href="/blog/lululemon-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Luxury Pilates Leggings (2026)" excerpt="The finest pilates leggings money can buy on Amazon, Wolford, Splits59, Varley, Sweaty Betty, Year of Ours and…" href="/blog/best-luxury-pilates-leggings" category="Activewear" readTime="10 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Athleta for Pilates (2026): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Varley for Pilates (2027)" excerpt="The LA brand with cult status in UK and European Pilates studios: the best pieces, honestly reviewed." href="/blog/varley-pilates-activewear" category="Brand Guide" readTime="9 min read" date="May 2026" imageUrl="/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg" />
+                <ArticleCard title="Lululemon for Pilates (2027)" excerpt="The best Lululemon pieces for Pilates: chosen for reformer, mat, and barre classes." href="/blog/lululemon-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Luxury Pilates Leggings (2027)" excerpt="The finest pilates leggings money can buy on Amazon, Wolford, Splits59, Varley, Sweaty Betty, Year of Ours and…" href="/blog/best-luxury-pilates-leggings" category="Activewear" readTime="10 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
+                <ArticleCard title="Athleta for Pilates (2027): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>
           </div>

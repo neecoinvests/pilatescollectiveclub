@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Massage Balls for Pilates (2026): 6 Picks Compared",
+  title: "Best Massage Balls for Pilates (2027): 6 Picks Compared",
   description: "Six massage balls for Pilates recovery: TriggerPoint GRID Ball, MobiPoint and MBX, Kieba lacrosse balls and Coniflor, compared with live Amazon prices.",
   keywords: ["best massage ball pilates", "triggerpoint grid ball", "triggerpoint mobipoint", "kieba lacrosse balls", "trigger point ball pilates", "pilates myofascial release ball"],
   openGraph: {
-    title: "Best Massage Balls for Pilates (2026): 6 Real Options Compared",
+    title: "Best Massage Balls for Pilates (2027): 6 Real Options Compared",
     description: "Five real, in-stock Amazon massage ball listings compared for Pilates recovery work.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-massage-balls-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Massage Balls for Pilates (2026)",
+    title: "Best Massage Balls for Pilates (2027)",
     description: "Real, in-stock Amazon listings, compared.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Massage Balls for Pilates (2026): 6 Real Options Compared",
+      "headline": "Best Massage Balls for Pilates (2027): 6 Real Options Compared",
       "description": "The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage Ball, all verified as live Amazon listings, compared for Pilates recovery work.",
       "url": "https://pilatescollectiveclub.com/blog/best-massage-balls-for-pilates",
       "datePublished": "2026-06-28",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Massage Balls for Pilates (2026)",
+      "name": "Best Massage Balls for Pilates (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -160,7 +160,7 @@ export default function BestMassageBallsForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Massage Balls<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 6 Real Options Compared</span>
+              Best Massage Balls<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): 6 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -240,11 +240,11 @@ export default function BestMassageBallsForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Foam Roller for Pilates (2026)" excerpt="The one foam roller we could verify as a genuine, currently-sold Amazon listing." href="/blog/best-pilates-foam-roller" category="Recovery & Props" readTime="7 min read" date="September 2026" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ring (2026)" excerpt="Honestly verified: the closest real, currently-sold Amazon option for the ring category." href="/blog/best-pilates-ring" category="Props" readTime="8 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
-                <ArticleCard title="Best Massage Gun for Pilates Recovery (2026): Ranked" excerpt="The best massage guns for Pilates recovery, TOLOCO, AERLANG, Therabody TheraGun Relief, RENPHO Active Thermacool…" href="/blog/best-massage-gun-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Compression Sleeves for Pilates (2026): Calf Picks" excerpt="The best calf compression sleeves for Pilates, BLITZU, Rymora, PhysFlex, Cambivo, and TheraCopper compared for…" href="/blog/best-compression-sleeves-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
-                <ArticleCard title="Best Red Light Therapy Device for Pilates Recovery (2026)" excerpt="The best handheld red light therapy devices for Pilates recovery, compared for muscle recovery, inflammation, and…" href="/blog/best-red-light-therapy-device-for-pilates" category="Guide" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Foam Roller for Pilates (2027)" excerpt="The one foam roller we could verify as a genuine, currently-sold Amazon listing." href="/blog/best-pilates-foam-roller" category="Recovery & Props" readTime="7 min read" date="September 2026" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ring (2027)" excerpt="Honestly verified: the closest real, currently-sold Amazon option for the ring category." href="/blog/best-pilates-ring" category="Props" readTime="8 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
+                <ArticleCard title="Best Massage Gun for Pilates Recovery (2027): Ranked" excerpt="The best massage guns for Pilates recovery, TOLOCO, AERLANG, Therabody TheraGun Relief, RENPHO Active Thermacool…" href="/blog/best-massage-gun-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Compression Sleeves for Pilates (2027): Calf Picks" excerpt="The best calf compression sleeves for Pilates, BLITZU, Rymora, PhysFlex, Cambivo, and TheraCopper compared for…" href="/blog/best-compression-sleeves-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Red Light Therapy Device for Pilates Recovery (2027)" excerpt="The best handheld red light therapy devices for Pilates recovery, compared for muscle recovery, inflammation, and…" href="/blog/best-red-light-therapy-device-for-pilates" category="Guide" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
               </div>
             </div>
           </div>

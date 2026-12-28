@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Lagree & Megaformer Replacement Springs (2026)",
+  title: "Best Lagree & Megaformer Replacement Springs (2027)",
   description: "The best replacement springs for Megaformer and Lagree-style machines, compared for tension range and durability. Universal springs, not official parts.",
-  keywords: ["lagree resistance springs", "megaformer replacement springs 2026", "pilates reformer springs replacement", "lagree spring tension guide", "megaformer spring resistance", "best reformer springs"],
+  keywords: ["lagree resistance springs", "megaformer replacement springs 2027", "pilates reformer springs replacement", "lagree spring tension guide", "megaformer spring resistance", "best reformer springs"],
   openGraph: {
-    title: "Best Lagree & Megaformer Replacement Springs (2026)",
+    title: "Best Lagree & Megaformer Replacement Springs (2027)",
     description: "Third-party replacement springs compared for tension range, durability, and machine compatibility.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-lagree-resistance-springs-cables",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg", width: 1200, height: 630, alt: "Best Lagree Resistance Springs and Cables 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg", width: 1200, height: 630, alt: "Best Lagree Resistance Springs and Cables 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Lagree & Megaformer Replacement Springs (2026)",
+    title: "Best Lagree & Megaformer Replacement Springs (2027)",
     description: "Third-party replacement springs compared for Lagree and Megaformer-style reformers.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Lagree & Megaformer Replacement Springs (2026)",
+      "headline": "Best Lagree & Megaformer Replacement Springs (2027)",
       "description": "Third-party replacement springs compared for tension range, durability, and machine compatibility.",
       "url": "https://pilatescollectiveclub.com/blog/best-lagree-resistance-springs-cables",
       "datePublished": "2026-06-30",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Lagree Resistance Springs & Cables (2026)",
+      "name": "Best Lagree Resistance Springs & Cables (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,7 +149,7 @@ export default function BestLagreeResistanceSpringsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree Method</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Lagree Resistance<br /><span style={{ color: "#a98a5f" }}>Springs & Cables (2026)</span>
+              Best Lagree Resistance<br /><span style={{ color: "#a98a5f" }}>Springs & Cables (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -163,7 +163,7 @@ export default function BestLagreeResistanceSpringsPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" alt="Best Lagree resistance springs and cables 2026" fill className="object-cover" />
+              <Image src="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" alt="Best Lagree resistance springs and cables 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -208,11 +208,11 @@ export default function BestLagreeResistanceSpringsPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Megaformer Machine (2026)" excerpt="Lagree M3S, The Micro, M3X, and more compared for home and studio Lagree training." href="/blog/best-megaformer-machine" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Megaformer Machine (2027)" excerpt="Lagree M3S, The Micro, M3X, and more compared for home and studio Lagree training." href="/blog/best-megaformer-machine" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Lagree vs Pilates: What's the Difference?" excerpt="A complete breakdown of method, equipment, tempo, and goals: what separates Lagree from classical Pilates." href="/blog/lagree-vs-pilates" category="Method Guide" readTime="10 min read" date="March 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Resistance Bands (2026): 5 Picks Compared" excerpt="Five real, currently-sold resistance band sets for Pilates, Fit Simplify, Synergee, Perform Better, WIKDAY, and…" href="/blog/best-pilates-resistance-bands" category="Guide" readTime="6 min read" imageUrl="/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Best Mini Resistance Loops for Pilates (2027): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Resistance Bands (2027): 5 Picks Compared" excerpt="Five real, currently-sold resistance band sets for Pilates, Fit Simplify, Synergee, Perform Better, WIKDAY, and…" href="/blog/best-pilates-resistance-bands" category="Guide" readTime="6 min read" imageUrl="/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>
           </div>

@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Portable Pilates Reformer (2026): 6 Real Picks",
-  description: "The best portable and foldable Pilates reformers in 2026: six live Amazon listings, from a $289.99 folding machine to professional coil-spring models.",
-  keywords: ["best portable pilates reformer", "foldable pilates reformer", "portable pilates reformer 2026", "compact pilates reformer home", "pilates reformer amazon", "travel pilates reformer", "best home pilates reformer portable", "lightweight pilates reformer", "pilates reformer small space", "aeropilates reformer", "budget folding reformer"],
+  title: "Best Portable Pilates Reformer (2027): 6 Real Picks",
+  description: "The best portable and foldable Pilates reformers in 2027: six live Amazon listings, from a $289.99 folding machine to professional coil-spring models.",
+  keywords: ["best portable pilates reformer", "foldable pilates reformer", "portable pilates reformer 2027", "compact pilates reformer home", "pilates reformer amazon", "travel pilates reformer", "best home pilates reformer portable", "lightweight pilates reformer", "pilates reformer small space", "aeropilates reformer", "budget folding reformer"],
   openGraph: {
-    title: "Best Portable Pilates Reformer (2026): 6 Real Picks",
-    description: "Compact, foldable, and lightweight Pilates reformers worth buying in 2026: reviewed honestly with real Amazon listings.",
+    title: "Best Portable Pilates Reformer (2027): 6 Real Picks",
+    description: "Compact, foldable, and lightweight Pilates reformers worth buying in 2027: reviewed honestly with real Amazon listings.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-portable-pilates-reformer",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-reformer-morning-light.png", width: 1200, height: 630, alt: "Best Portable Pilates Reformer: Pilates Collective Club" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Portable Pilates Reformer (2026)",
+    title: "Best Portable Pilates Reformer (2027)",
     description: "Six real, verified portable and foldable Pilates reformers: reviewed honestly.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-morning-light.png"],
   },
@@ -105,7 +105,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Portable Pilates Reformer (2026): 6 Real Picks",
+      "headline": "Best Portable Pilates Reformer (2027): 6 Real Picks",
       "description": "Reviewed: six real, verified portable and foldable Pilates reformers in 2026, from a $289.99 budget generic-brand folding tier through professional-grade coil-spring machines.",
       "url": "https://pilatescollectiveclub.com/blog/best-portable-pilates-reformer",
       "datePublished": "2026-06-01",
@@ -125,7 +125,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Portable Pilates Reformers (2026)",
+      "name": "Best Portable Pilates Reformers (2027)",
       "numberOfItems": REFORMERS.length,
       "itemListElement": REFORMERS.map((r) => ({
         "@type": "ListItem",
@@ -171,16 +171,16 @@ export default function BestPortablePilatesReformerPage() {
             <div className="flex items-center gap-3 mb-6">
               <span className="text-[12.5px] font-bold" style={{ color: "#0a0a0a" }}>Equipment</span>
               <span style={{ color: "#9a9490" }}>·</span>
-              <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>2026 Guide</span>
+              <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>2027 Guide</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Portable<br />Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>2026 Reviews</span>
+              Best Portable<br />Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>2027 Reviews</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              The home reformer market has matured significantly since 2020. Where early consumer-grade reformers were crude approximations of the studio experience, today&apos;s best portable reformers deliver genuine Pilates exercise capability, including most of the classical repertoire through intermediate level, in a format that stores in a closet and sets up in two minutes. Genuine, portable spring reformers also go further down the price range than many shoppers expect: the live Amazon catalog has budget generic-brand models that fold and ship for under $300. Here is what is worth buying in 2026, honestly labeled by brand tier.
+              The home reformer market has matured significantly since 2020. Where early consumer-grade reformers were crude approximations of the studio experience, today&apos;s best portable reformers deliver genuine Pilates exercise capability, including most of the classical repertoire through intermediate level, in a format that stores in a closet and sets up in two minutes. Genuine, portable spring reformers also go further down the price range than many shoppers expect: the live Amazon catalog has budget generic-brand models that fold and ship for under $300. Here is what is worth buying in 2027, honestly labeled by brand tier.
             </p>
           </div>
         </section>
@@ -188,7 +188,7 @@ export default function BestPortablePilatesReformerPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="w-full rounded-2xl overflow-hidden relative" style={{ height: "420px" }}>
-              <Image src="/pictures/stitch-reformer-morning-light.png" alt="Best portable Pilates reformer 2026: compact home reformer in morning light studio setting" fill className="object-cover" />
+              <Image src="/pictures/stitch-reformer-morning-light.png" alt="Best portable Pilates reformer 2027: compact home reformer in morning light studio setting" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -278,9 +278,9 @@ export default function BestPortablePilatesReformerPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Home Pilates Reformer" excerpt="Full comparison of home reformers across all price ranges, including the premium studio-grade options." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/stitch-white-reformer-plaster.png" />
                 <ArticleCard title="Reformer vs Mat Pilates" excerpt="The honest comparison between reformer and mat: what each does better and which to prioritize." href="/blog/pilates-reformer-vs-mat" category="Comparison" readTime="8 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Reformer Pilates Essentials (2026): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Reformer Pilates Essentials (2027): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
               </div>
             </div>
           </div>

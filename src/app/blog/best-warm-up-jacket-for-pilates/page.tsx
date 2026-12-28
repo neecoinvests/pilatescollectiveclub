@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Warm-Up Jacket for Pilates (2026): Studio Layers Ranked",
+  title: "Best Warm-Up Jacket for Pilates (2027): Studio Layers Ranked",
   description: "The best warm-up jackets for Pilates: Alo Accolade, Lululemon Define, Beyond Yoga and more, compared for the trip to the studio and after class.",
-  keywords: ["best warm up jacket pilates", "pilates warm up jacket 2026", "alo yoga define jacket pilates", "lululemon define jacket pilates", "beyond yoga jacket pilates", "studio layer jacket pilates", "pilates cover up jacket", "reformer pilates warm up layer"],
+  keywords: ["best warm up jacket pilates", "pilates warm up jacket 2027", "alo yoga define jacket pilates", "lululemon define jacket pilates", "beyond yoga jacket pilates", "studio layer jacket pilates", "pilates cover up jacket", "reformer pilates warm up layer"],
   openGraph: {
-    title: "Best Warm-Up Jacket for Pilates (2026)",
+    title: "Best Warm-Up Jacket for Pilates (2027)",
     description: "Studio layers for Pilates: worn on the reformer, between classes, and in transit. Compared and ranked.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-warm-up-jacket-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Warm-Up Jacket for Pilates (2026)",
+    title: "Best Warm-Up Jacket for Pilates (2027)",
     description: "Studio layers for Pilates warm-up and transit: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Warm-Up Jacket for Pilates (2026): Studio Layers Ranked",
+      "headline": "Best Warm-Up Jacket for Pilates (2027): Studio Layers Ranked",
       "description": "Studio layers for Pilates warm-up, transit, and cool-down: the jackets that work on and off the reformer.",
       "url": "https://pilatescollectiveclub.com/blog/best-warm-up-jacket-for-pilates",
       "datePublished": "2026-06-28",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Warm-Up Jackets for Pilates (2026)",
+      "name": "Best Warm-Up Jackets for Pilates (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,7 +159,7 @@ export default function BestWarmUpJacketForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Clothing</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Warm-Up Jacket<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
+              Best Warm-Up Jacket<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -218,10 +218,10 @@ export default function BestWarmUpJacketForPilatesPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="What to Wear to Pilates" excerpt="The complete guide to Pilates clothing: what instructors see, what restricts movement, and what the studio expects." href="/blog/what-to-wear-to-pilates" category="Style Guide" readTime="8 min read" date="March 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026)" excerpt="The leggings that make sense on a reformer: grip, compression, and coverage compared across every brand." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="April 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Lagree Jacket (2026): The Define Jacket & 6 Fitted Layers" excerpt="What to layer for Lagree: the Define Jacket, fitted alternatives from $20, and the warm cover-up for after class.…" href="/blog/best-lagree-jacket" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-studio-entryway.png" />
+                <ArticleCard title="Best Pilates Leggings (2027)" excerpt="The leggings that make sense on a reformer: grip, compression, and coverage compared across every brand." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="April 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Lagree Jacket (2027): The Define Jacket & 6 Fitted Layers" excerpt="What to layer for Lagree: the Define Jacket, fitted alternatives from $20, and the warm cover-up for after class.…" href="/blog/best-lagree-jacket" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-studio-entryway.png" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Athleta for Pilates (2026): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Athleta for Pilates (2027): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>
           </div>

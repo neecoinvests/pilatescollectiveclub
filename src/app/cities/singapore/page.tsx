@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Singapore (2026)",
+  title: "Best Pilates Studios in Singapore (2027)",
   description: "The best Pilates studios in Singapore: reformer and physio-led studios on Orchard Road, in the CBD, Holland Village and beyond. Six picks, verified 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates singapore", "reformer pilates singapore", "best pilates studios singapore", "pilates studio singapore", "pilates classes singapore", "pilates orchard singapore", "pilates dempsey", "pilates tiong bahru", "best reformer pilates singapore", "pilates cbd singapore"],
   openGraph: {
-    title: "Best Pilates Studios in Singapore (2026)",
+    title: "Best Pilates Studios in Singapore (2027)",
     description: "Six curated Pilates studios in Singapore: Orchard, CBD and Holland Village picks. Verified October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/singapore",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Singapore (2026)",
+    title: "Best Pilates Studios in Singapore (2027)",
     description: "Our curated guide to Singapore's finest Pilates studios: six verified picks with booking tips.",
     images: ["https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=1200&q=80"],
   },
@@ -237,7 +237,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Singapore (2026)",
+      "headline": "Best Pilates Studios in Singapore (2027)",
       "description": "The best Pilates studios in Singapore: reformer and physio-led studios on Orchard Road, in the CBD, Holland Village and beyond. Six picks, verified 2026.",
       "url": "https://pilatescollectiveclub.com/cities/singapore",
       "datePublished": "2026-06-28",

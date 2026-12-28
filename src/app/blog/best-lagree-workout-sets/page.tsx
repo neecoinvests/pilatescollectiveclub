@@ -6,7 +6,7 @@ const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-retail-activewear.png";
 const CHECKED = "December 14, 2026";
 const CHECKED_ISO = "2026-12-14";
-const TITLE = "Best Lagree Workout Sets (2026): 5 Matching Outfits";
+const TITLE = "Best Lagree Workout Sets (2027): 5 Matching Outfits";
 const DESCRIPTION = "Matching legging and bra sets for Lagree: Beyond Yoga, Varley, Sweaty Betty, CRZ YOGA and SUUKSESS, with set prices from $39.95 to $148.40 on Amazon.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
@@ -78,7 +78,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Lagree",
   eyebrowAccent: "What to Wear",
   h1: "The Best Lagree Workout Sets",
-  h1Accent: "5 Matching Outfits for Class (2026)",
+  h1Accent: "5 Matching Outfits for Class (2027)",
   readTime: "8 min read",
   updatedLabel: `Prices checked ${CHECKED}`,
   datePublished: "2026-12-04",
@@ -178,7 +178,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   keywords: ["best lagree workout sets", "lagree outfit", "lagree matching set", "what to wear to lagree", "matching workout set for lagree", "beyond yoga spacedye set", "varley freesoft set", "sweaty betty power set", "lagree class outfit ideas"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "Activewear in a studio boutique" }] },
-  twitter: { card: "summary_large_image", title: "Best Lagree Workout Sets (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "Best Lagree Workout Sets (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };

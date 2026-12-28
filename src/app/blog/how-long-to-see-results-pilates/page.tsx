@@ -12,11 +12,11 @@ import UpsellCTA from "@/components/UpsellCTA";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "How Long to See Pilates Results? (2026 Timeline)",
+  title: "How Long to See Pilates Results? (2027 Timeline)",
   description: "Realistic Pilates results timelines: when you'll feel the difference, see physical changes, and build lasting transformation, per research and instructors.",
   keywords: ["how long to see results from pilates", "pilates results timeline", "pilates before and after", "how long does pilates take to work", "pilates body changes timeline", "pilates results weeks", "pilates transformation", "pilates 30 days results", "pilates 3 months results", "when does pilates work"],
   openGraph: {
-    title: "How Long to See Results from Pilates? Realistic Timelines for 2026",
+    title: "How Long to See Results from Pilates? Realistic Timelines for 2027",
     description: "When you will actually feel the difference, see physical changes, and build lasting results from Pilates: what the evidence says.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/how-long-to-see-results-pilates",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "How Long to See Results from Pilates? Realistic 2026 Timelines",
+    title: "How Long to See Results from Pilates? Realistic 2027 Timelines",
     description: "When Pilates actually produces results: honest timelines backed by research.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-teaser-pose-back.png"],
   },
@@ -37,7 +37,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "How Long to See Results from Pilates? (2026): Realistic Timelines",
+      "headline": "How Long to See Results from Pilates? (2027): Realistic Timelines",
       "description": "Honest, research-backed timelines for Pilates results, when you will feel the difference, see physical changes, and build lasting transformation.",
       "url": "https://pilatescollectiveclub.com/blog/how-long-to-see-results-pilates",
       "datePublished": "2026-06-01",

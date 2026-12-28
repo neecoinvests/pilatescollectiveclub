@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Postnatal Pilates (2026): When to Start & How to Progress",
+  title: "Postnatal Pilates (2027): When to Start & How to Progress",
   description: "A complete guide to postnatal Pilates, when you can safely return, which exercises to start with, how to progress, and what equipment supports recovery after birth.",
   keywords: ["postnatal pilates", "pilates after birth", "postpartum pilates guide", "when to start pilates after baby", "postnatal pilates exercises", "pilates after c-section", "postpartum core pilates", "returning to pilates after pregnancy"],
   openGraph: {
@@ -120,7 +120,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best resistance bands for postnatal rehab", "Best mat for postnatal practice", "Best recovery tool for tight postpartum muscles", "Best practical accessory for nursing mothers", "Best postnatal exercise reference"];
 
-const ITEM_LIST = productItemList("Postnatal Pilates (2026): When to Start & How to Progress", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Postnatal Pilates (2027): When to Start & How to Progress", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PostnatalPilatesPage() {
   return (
@@ -243,9 +243,9 @@ export default function PostnatalPilatesPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates and Pregnancy" excerpt="Safe Pilates practice through all trimesters: what changes, what stays, what to avoid." href="/blog/pilates-and-pregnancy" category="Health" readTime="8 min read" date="March 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Pilates for Diastasis Recti" excerpt="Which exercises help, which to avoid, and how to progress through abdominal separation recovery." href="/blog/pilates-for-diastasis-recti" category="Health" readTime="9 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Pilates for Pelvic Floor (2026): Exercises & Guidance" excerpt="Pilates for pelvic floor health, the best reformer and mat exercises for pelvic floor strengthening, the…" href="/blog/pilates-for-pelvic-floor" category="Health" readTime="10 min read" imageUrl="/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" />
-                <ArticleCard title="Pilates for Back Pain (2026): What the Research Shows" excerpt="Pilates for back pain: the best reformer and mat exercises for lumbar support, disc issues, and SI joint pain.…" href="/blog/pilates-for-back-pain" category="Health" readTime="8 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Pilates for Osteoporosis (2026): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Pilates for Pelvic Floor (2027): Exercises & Guidance" excerpt="Pilates for pelvic floor health, the best reformer and mat exercises for pelvic floor strengthening, the…" href="/blog/pilates-for-pelvic-floor" category="Health" readTime="10 min read" imageUrl="/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" />
+                <ArticleCard title="Pilates for Back Pain (2027): What the Research Shows" excerpt="Pilates for back pain: the best reformer and mat exercises for lumbar support, disc issues, and SI joint pain.…" href="/blog/pilates-for-back-pain" category="Health" readTime="8 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Pilates for Osteoporosis (2027): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
               </div>
             </div>
           </div>

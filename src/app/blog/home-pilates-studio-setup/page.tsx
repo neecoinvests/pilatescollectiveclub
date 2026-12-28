@@ -10,17 +10,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "How to Set Up a Home Pilates Studio (2026): Complete Guide",
-  description: "How to set up a home Pilates studio: space planning, reformer selection, flooring, lighting, and essential accessories covered in a complete 2026 guide.",
-  keywords: ["home pilates studio setup", "home pilates studio guide 2026", "how to set up pilates room", "home reformer pilates room", "pilates studio at home", "best home pilates equipment", "pilates studio room design", "home pilates space setup"],
+  title: "How to Set Up a Home Pilates Studio (2027): Complete Guide",
+  description: "How to set up a home Pilates studio: space planning, reformer selection, flooring, lighting, and essential accessories covered in a complete 2027 guide.",
+  keywords: ["home pilates studio setup", "home pilates studio guide 2027", "how to set up pilates room", "home reformer pilates room", "pilates studio at home", "best home pilates equipment", "pilates studio room design", "home pilates space setup"],
   openGraph: {
-    title: "How to Set Up a Home Pilates Studio (2026)",
+    title: "How to Set Up a Home Pilates Studio (2027)",
     description: "What equipment to buy, in what order, for what budget: the complete home Pilates studio guide.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/home-pilates-studio-setup",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg", width: 1200, height: 630, alt: "Home Pilates studio setup guide: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "How to Set Up a Home Pilates Studio (2026)", description: "The complete equipment guide: what to buy, in what order, for what budget.", images: ["https://pilatescollectiveclub.com/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "How to Set Up a Home Pilates Studio (2027)", description: "The complete equipment guide: what to buy, in what order, for what budget.", images: ["https://pilatescollectiveclub.com/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/home-pilates-studio-setup" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -30,7 +30,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "How to Set Up a Home Pilates Studio (2026): The Complete Equipment Guide",
+      "headline": "How to Set Up a Home Pilates Studio (2027): The Complete Equipment Guide",
       "description": "The complete guide to setting up a home Pilates studio: what equipment to buy, in what order, for what budget, and how much space you actually need.",
       "url": "https://pilatescollectiveclub.com/blog/home-pilates-studio-setup",
       "datePublished": "2026-05-16",
@@ -195,7 +195,7 @@ const QUICK_PICKS = [
   { name: "RitFit Pilates Kit (Ring, Ball, Bands & Strap)", price: "$28.99", url: "https://www.amazon.com/dp/B0GWZFR9B3?tag=pilatescollective-20", note: "Small props in one kit" },
 ];
 
-const ITEM_LIST = productItemList("Quick picks: How to Set Up a Home Pilates Studio (2026): Complete Guide", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: How to Set Up a Home Pilates Studio (2027): Complete Guide", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function HomePilatesStudioSetupPage() {
   return (
@@ -227,7 +227,7 @@ export default function HomePilatesStudioSetupPage() {
             <h1
               className="mb-6 r-d r-h1"
             >
-              How to Set Up a Home Pilates Studio (2026):<br />
+              How to Set Up a Home Pilates Studio (2027):<br />
               <span style={{ color: "#a98a5f" }}>The Complete Equipment Guide</span>
             </h1>
 
@@ -663,7 +663,7 @@ export default function HomePilatesStudioSetupPage() {
               </h2>
               <div>
                 <ArticleCard
-                  title="Best Home Pilates Reformer (2026)"
+                  title="Best Home Pilates Reformer (2027)"
                   excerpt="The best home reformers at every price point, from entry-level to studio-grade."
                   href="/blog/best-home-pilates-reformer"
                   category="Equipment Guide"
@@ -672,7 +672,7 @@ export default function HomePilatesStudioSetupPage() {
                   imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="Best Pilates Starter Kit (2026)"
+                  title="Best Pilates Starter Kit (2027)"
                   excerpt="Everything a beginner needs: mat, grip socks, bands, and ring, in the right order."
                   href="/blog/best-pilates-starter-kit"
                   category="Beginners"
@@ -680,9 +680,9 @@ export default function HomePilatesStudioSetupPage() {
                   date="May 2026"
                   imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg"
                 />
-                <ArticleCard title="Best Flooring for a Home Pilates Studio (2026)" excerpt="Home Pilates studio flooring compared, interlocking EVA foam tiles ranked by price, coverage and durability…" href="/blog/best-flooring-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
-                <ArticleCard title="Best Mirrors for a Home Pilates Studio (2026)" excerpt="Home Pilates studio mirrors compared, leaning, frameless wall panels, shatterproof acrylic and rolling gym…" href="/blog/best-mirror-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-luxury-studio-wide.png" />
-                <ArticleCard title="Best Pilates Equipment Storage (2026): Racks, Carts & Bins" excerpt="Pilates equipment storage ranked, mat racks, rolling prop carts, wall rails, storage benches and bins that keep a…" href="/blog/best-pilates-equipment-storage" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-studio-bench-towels.png" />
+                <ArticleCard title="Best Flooring for a Home Pilates Studio (2027)" excerpt="Home Pilates studio flooring compared, interlocking EVA foam tiles ranked by price, coverage and durability…" href="/blog/best-flooring-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
+                <ArticleCard title="Best Mirrors for a Home Pilates Studio (2027)" excerpt="Home Pilates studio mirrors compared, leaning, frameless wall panels, shatterproof acrylic and rolling gym…" href="/blog/best-mirror-for-home-pilates-studio" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-luxury-studio-wide.png" />
+                <ArticleCard title="Best Pilates Equipment Storage (2027): Racks, Carts & Bins" excerpt="Pilates equipment storage ranked, mat racks, rolling prop carts, wall rails, storage benches and bins that keep a…" href="/blog/best-pilates-equipment-storage" category="Guide" readTime="8 min read" imageUrl="/pictures/stitch-studio-bench-towels.png" />
               </div>
             </div>
 

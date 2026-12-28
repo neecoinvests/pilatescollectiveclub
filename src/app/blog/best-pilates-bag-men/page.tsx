@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Bags for Men (2026): Duffels & Backpacks",
-  description: "The best bags for men attending Pilates: reviewed for capacity, studio organization, and commute versatility in 2026.",
-  keywords: ["best pilates bag men", "pilates gym bag men 2026", "mens pilates bag", "best duffel bag pilates men", "pilates backpack men", "mens studio bag pilates", "best gym bag reformer pilates", "lululemon pilates bag men"],
+  title: "Best Pilates Bags for Men (2027): Duffels & Backpacks",
+  description: "The best bags for men attending Pilates: reviewed for capacity, studio organization, and commute versatility in 2027.",
+  keywords: ["best pilates bag men", "pilates gym bag men 2027", "mens pilates bag", "best duffel bag pilates men", "pilates backpack men", "mens studio bag pilates", "best gym bag reformer pilates", "lululemon pilates bag men"],
   openGraph: {
-    title: "Best Pilates Bags for Men (2026)",
+    title: "Best Pilates Bags for Men (2027)",
     description: "The best bags for men attending Pilates: reviewed for capacity, studio organization, and commute versatility.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-bag-men",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Bags for Men (2026)",
+    title: "Best Pilates Bags for Men (2027)",
     description: "The best bags for men attending Pilates: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Bags for Men (2026)",
+      "headline": "Best Pilates Bags for Men (2027)",
       "description": "The best bags for men attending Pilates: reviewed for capacity, studio organization, and commute versatility.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-bag-men",
       "datePublished": "2026-06-01",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Bags for Men (2026)",
+      "name": "Best Pilates Bags for Men (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,7 +159,7 @@ export default function BestPilatesBagMenPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Bags<br /><span style={{ color: "#a98a5f" }}>for Men (2026)</span>
+              Best Pilates Bags<br /><span style={{ color: "#a98a5f" }}>for Men (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -218,11 +218,11 @@ export default function BestPilatesBagMenPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Bags (2026)" excerpt="Studio totes, duffels, and mat carriers: the complete guide for every type of practitioner." href="/blog/best-pilates-bag" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Bags (2027)" excerpt="Studio totes, duffels, and mat carriers: the complete guide for every type of practitioner." href="/blog/best-pilates-bag" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks" excerpt="The essential studio accessory: five options across every price point." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Clothes for Men (2026): What to Wear" excerpt="The best Pilates clothes for men, fitted shorts, tops and compression tights from Rhone, Lululemon, Vuori, Under…" href="/blog/best-pilates-clothes-for-men" category="Guide" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Equipment for Men (2026): Reformers & Gear" excerpt="The best Pilates equipment for men, reformers, mats, resistance bands, and accessories reviewed for male…" href="/blog/best-pilates-equipment-for-men" category="Guide" readTime="10 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Lagree for Men (2026): What to Wear & What to Expect" excerpt="A man's guide to Lagree: what the class is really like, the clothing that works on a Megaformer, and two complete…" href="/blog/lagree-for-men" category="Lagree" readTime="9 min read" imageUrl="/pictures/stitch-reformer-row-studio.png" />
+                <ArticleCard title="Best Pilates Clothes for Men (2027): What to Wear" excerpt="The best Pilates clothes for men, fitted shorts, tops and compression tights from Rhone, Lululemon, Vuori, Under…" href="/blog/best-pilates-clothes-for-men" category="Guide" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Equipment for Men (2027): Reformers & Gear" excerpt="The best Pilates equipment for men, reformers, mats, resistance bands, and accessories reviewed for male…" href="/blog/best-pilates-equipment-for-men" category="Guide" readTime="10 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Lagree for Men (2027): What to Wear & What to Expect" excerpt="A man's guide to Lagree: what the class is really like, the clothing that works on a Megaformer, and two complete…" href="/blog/lagree-for-men" category="Lagree" readTime="9 min read" imageUrl="/pictures/stitch-reformer-row-studio.png" />
               </div>
             </div>
           </div>

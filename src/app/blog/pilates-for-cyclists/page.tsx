@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Cyclists (2026): Power, Posture & Recovery",
+  title: "Pilates for Cyclists (2027): Power, Posture & Recovery",
   description: "How Pilates helps cyclists: core stability on the bike, hip flexor and IT band relief, spinal extension for aggressive positions and the best exercises.",
   keywords: ["pilates for cyclists", "pilates cycling benefits", "pilates for road cycling", "pilates for mountain biking", "pilates hip flexor cyclists", "pilates core stability cycling", "cycling pilates exercises", "pilates for bike fit"],
   openGraph: {
@@ -120,7 +120,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best recovery tool for cyclists", "Best for glute activation before rides", "Best for hip flexor and hamstring release", "Best mat for post-ride Pilates", "Best for targeted soft tissue release"];
 
-const ITEM_LIST = productItemList("Pilates for Cyclists (2026): Power, Posture & Recovery", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Cyclists (2027): Power, Posture & Recovery", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesForCyclistsPage() {
   return (
@@ -243,9 +243,9 @@ export default function PilatesForCyclistsPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates for Runners" excerpt="Why runners benefit from Pilates: the specific muscles it targets and how to program it alongside training." href="/blog/pilates-for-runners" category="Health" readTime="8 min read" date="March 2026" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
                 <ArticleCard title="Pilates Before or After Cardio?" excerpt="The evidence-based answer on sequencing Pilates with your cardio training." href="/blog/pilates-before-or-after-cardio" category="Guide" readTime="6 min read" date="June 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
-                <ArticleCard title="Pilates for Athletes (2026): Cross-Training That Works" excerpt="Pilates for athletes: reformer and mat exercises that build stability, correct imbalances, and improve performance…" href="/blog/pilates-for-athletes" category="Guide" readTime="7 min read" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2026)" excerpt="The best indoor spin bikes for building a home cycling studio, Peloton, Schwinn IC4, NordicTrack, and budget picks…" href="/blog/best-indoor-spin-bike-for-home-studio" category="Spin" readTime="11 min read" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Pilates for Back Pain (2026): What the Research Shows" excerpt="Pilates for back pain: the best reformer and mat exercises for lumbar support, disc issues, and SI joint pain.…" href="/blog/pilates-for-back-pain" category="Health" readTime="8 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Pilates for Athletes (2027): Cross-Training That Works" excerpt="Pilates for athletes: reformer and mat exercises that build stability, correct imbalances, and improve performance…" href="/blog/pilates-for-athletes" category="Guide" readTime="7 min read" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2027)" excerpt="The best indoor spin bikes for building a home cycling studio, Peloton, Schwinn IC4, NordicTrack, and budget picks…" href="/blog/best-indoor-spin-bike-for-home-studio" category="Spin" readTime="11 min read" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Pilates for Back Pain (2027): What the Research Shows" excerpt="Pilates for back pain: the best reformer and mat exercises for lumbar support, disc issues, and SI joint pain.…" href="/blog/pilates-for-back-pain" category="Health" readTime="8 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
           </div>

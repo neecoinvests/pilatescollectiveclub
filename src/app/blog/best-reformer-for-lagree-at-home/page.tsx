@@ -8,7 +8,7 @@ const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-hands-on-carriage.png";
 const CHECKED = "December 14, 2026";
 const CHECKED_ISO = "2026-12-14";
-const TITLE = "Best Reformer for Lagree at Home (2026): 9 Machines Compared";
+const TITLE = "Best Reformer for Lagree at Home (2027): 9 Machines Compared";
 const DESCRIPTION = "The best machines for Lagree-style workouts at home, from the $990 Lagree Micro to reformers from $289.99 to $3,349, compared on length, springs and capacity.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
@@ -49,7 +49,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Lagree at Home",
   eyebrowAccent: "Buying Guide",
   h1: "The Best Reformer for Lagree",
-  h1Accent: "Workouts at Home (2026)",
+  h1Accent: "Workouts at Home (2027)",
   readTime: "12 min read",
   updatedLabel: `Prices checked ${CHECKED}`,
   datePublished: "2026-12-04",
@@ -177,9 +177,9 @@ const GUIDE: EquipmentGuideProps = {
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  keywords: ["best reformer for lagree at home", "lagree reformer at home", "lagree machine for home", "can you do lagree on a pilates reformer", "lagree micro", "megaformer at home", "best home megaformer alternative", "lagree style workout at home", "home lagree machine 2026"],
+  keywords: ["best reformer for lagree at home", "lagree reformer at home", "lagree machine for home", "can you do lagree on a pilates reformer", "lagree micro", "megaformer at home", "best home megaformer alternative", "lagree style workout at home", "home lagree machine 2027"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "Hands on a reformer carriage" }] },
-  twitter: { card: "summary_large_image", title: "Best Reformer for Lagree at Home (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "Best Reformer for Lagree at Home (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };

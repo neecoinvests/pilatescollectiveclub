@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Club Pilates Review (2026): Is the Franchise Worth It?",
+  title: "Club Pilates Review (2027): Is the Franchise Worth It?",
   description: "Club Pilates reviewed in 2026: class formats, instructor quality, equipment, pricing, and membership value across 800+ US studios. Is it worth it?",
-  keywords: ["club pilates review", "club pilates worth it", "club pilates franchise", "club pilates membership cost", "club pilates class quality", "club pilates instructor training", "club pilates vs boutique studio", "club pilates reformer", "is club pilates good", "club pilates 2026 review"],
+  keywords: ["club pilates review", "club pilates worth it", "club pilates franchise", "club pilates membership cost", "club pilates class quality", "club pilates instructor training", "club pilates vs boutique studio", "club pilates reformer", "is club pilates good", "club pilates 2027 review"],
   openGraph: {
-    title: "Club Pilates Review (2026): Is It Worth It? An Honest Assessment",
+    title: "Club Pilates Review (2027): Is It Worth It? An Honest Assessment",
     description: "An honest review of Club Pilates: class quality, instructor training, equipment, and how it compares to boutique studios.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/club-pilates-review",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Club Pilates Review (2026): Is It Worth It?",
+    title: "Club Pilates Review (2027): Is It Worth It?",
     description: "An honest review of Club Pilates: class quality, equipment, and how it compares to boutique studios.",
     images: ["https://pilatescollectiveclub.com/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg"],
   },
@@ -38,7 +38,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Club Pilates Review (2026): Is It Worth It? An Honest Assessment",
+      "headline": "Club Pilates Review (2027): Is It Worth It? An Honest Assessment",
       "description": "An honest Club Pilates review: class quality, instructor training, equipment, membership pricing, and comparison to boutique studios.",
       "url": "https://pilatescollectiveclub.com/blog/club-pilates-review",
       "datePublished": "2026-05-14",
@@ -117,7 +117,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Required for every Club Pilates reformer class", "Home mat for practice between studio sessions", "Carries socks, mat, water and a change of clothes", "Repeat class resistance work at home", "Home reinforcement of class adductor and arm work"];
 
-const ITEM_LIST = productItemList("Club Pilates Review (2026): Is the Franchise Worth It?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Club Pilates Review (2027): Is the Franchise Worth It?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function ClubPilatesReviewPage() {
   return (
@@ -134,7 +134,7 @@ export default function ClubPilatesReviewPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Club Pilates</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Club Pilates Review (2026):<br /><span style={{ color: "#a98a5f" }}>Is It Worth It?</span>
+              Club Pilates Review (2027):<br /><span style={{ color: "#a98a5f" }}>Is It Worth It?</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -266,9 +266,9 @@ export default function ClubPilatesReviewPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="How to Find a Great Pilates Studio" excerpt="The specific questions, green flags, and red flags that separate excellent studios from mediocre ones." href="/blog/how-to-find-a-good-pilates-studio" category="Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Reformer Brands" excerpt="Gratz vs Balanced Body vs Merrithew vs Align: an honest comparison for home and studio use." href="/blog/best-pilates-reformer-brands" category="Equipment" readTime="12 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
-                <ArticleCard title="Beginner's Guide to Reformer Pilates (2026): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
+                <ArticleCard title="Beginner's Guide to Reformer Pilates (2027): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>
           </div>

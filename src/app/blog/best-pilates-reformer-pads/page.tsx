@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer Pads (2026): 7 Real Amazon Accessories",
+  title: "Best Pilates Reformer Pads (2027): 7 Real Amazon Accessories",
   description: "The best Pilates reformer pads: carriage grip pads and shoulder-block covers from Eccentfit, Lconvicely, Plantzia and COSHNIBI, all live on Amazon.",
   keywords: [
     "best pilates reformer pads",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "reformer pad replacement",
   ],
   openGraph: {
-    title: "Best Pilates Reformer Pads (2026): Grip Pads & Shoulder Block Covers",
+    title: "Best Pilates Reformer Pads (2027): Grip Pads & Shoulder Block Covers",
     description: "Real, verified reformer grip pads and shoulder block covers from Eccentfit, Lconvicely, Plantzia and COSHNIBI: two distinct product categories, covered honestly.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-pads",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Reformer Pads (2026): Grip Pads & Shoulder Block Covers",
+    title: "Best Pilates Reformer Pads (2027): Grip Pads & Shoulder Block Covers",
     description: "Real, verified reformer grip pads and shoulder block covers: two distinct product categories, covered honestly.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-spring-detail.png"],
   },
@@ -115,7 +115,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Pilates Reformer Pads (2026): Grip Pads & Shoulder Block Covers Compared",
+      headline: "Best Pilates Reformer Pads (2027): Grip Pads & Shoulder Block Covers Compared",
       description: "\"Reformer pads\" covers at least two distinct product types: carriage/standing grip pads and shoulder-block covers. We checked for OEM shoulder rest, headrest and carriage pad listings from Balanced Body, Merrithew, AeroPilates and Align Pilates and none turned up as real, live Amazon listings, but real grip pads and shoulder block covers do exist: here's what we verified in both categories.",
       url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-pads",
       datePublished: "2026-06-28",
@@ -127,7 +127,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      name: "Best Pilates Reformer Pads 2026",
+      name: "Best Pilates Reformer Pads 2027",
       numberOfItems: PRODUCTS.length,
       itemListElement: PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -191,7 +191,7 @@ export default function BestPilatesReformerPadsPage() {
               <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold tracking-wide" style={{ backgroundColor: "#f0ebe8", color: "#5c4a3d" }}>Reformer Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1" style={{ color: "#2d1f17" }}>
-              Best Pilates Reformer Pads (2026): Grip Pads &amp; Shoulder Block Covers
+              Best Pilates Reformer Pads (2027): Grip Pads &amp; Shoulder Block Covers
             </h1>
             <p className="text-sm mb-6" style={{ color: "#9e8a7e" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -254,7 +254,7 @@ export default function BestPilatesReformerPadsPage() {
               <h2 className="mb-6 r-d r-h2" style={{ color: "#2d1f17" }}>Further Reading</h2>
               <div className="grid md:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Best Pilates Reformer Accessories (2026): Springs, Boxes & More"
+                  title="Best Pilates Reformer Accessories (2027): Springs, Boxes & More"
                   excerpt="The accessories that expand what your home reformer can do, from jump boards to tower attachments."
                   href="/blog/best-pilates-reformer-accessories"
                   category="Equipment"
@@ -263,7 +263,7 @@ export default function BestPilatesReformerPadsPage() {
                   imageUrl="/pictures/stitch-reformer-loops-hooks.png"
                 />
                 <ArticleCard
-                  title="Best Pilates Reformer Short Box (2026): Accessories Compared"
+                  title="Best Pilates Reformer Short Box (2027): Accessories Compared"
                   excerpt="Balanced Body, Merrithew, Align: the short boxes that unlock the rollback and tree series for home reformer owners."
                   href="/blog/best-pilates-reformer-short-box"
                   category="Equipment"
@@ -271,9 +271,9 @@ export default function BestPilatesReformerPadsPage() {
                   date="2026-06-28"
                   imageUrl="/pictures/stitch-reformer-sunlit-minimal.png"
                 />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
           </div>

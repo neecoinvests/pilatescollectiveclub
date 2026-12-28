@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Rome (2026)",
+  title: "Best Pilates Studios in Rome (2027)",
   description: "The best Pilates studios in Rome: classical and reformer studios in Trastevere, Parioli, Porta Pia and Prati. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates rome", "pilates roma", "reformer pilates rome", "best pilates studios rome", "pilates studio roma", "pilates prati rome", "pilates parioli", "pilates italy", "best reformer pilates rome", "pilates classes rome"],
   openGraph: {
-    title: "Best Pilates Studios in Rome (2026)",
+    title: "Best Pilates Studios in Rome (2027)",
     description:
       "Six curated Pilates studios in Rome: Prati, Parioli, and Trastevere reformer picks. Verified October 2026.",
     type: "article",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Rome (2026)",
+    title: "Best Pilates Studios in Rome (2027)",
     description:
-      "Discover the best Pilates studios in Rome: six curated picks with booking tips for 2026.",
+      "Discover the best Pilates studios in Rome: six curated picks with booking tips for 2027.",
     images: ["https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=1200&q=80"],
   },
   alternates: {
@@ -248,7 +248,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Rome (2026)",
+      "headline": "Best Pilates Studios in Rome (2027)",
       "description": "The best Pilates studios in Rome: classical and reformer studios in Trastevere, Parioli, Porta Pia and Prati. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/rome",
       "datePublished": "2026-06-28",

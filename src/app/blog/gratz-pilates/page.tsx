@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Gratz Pilates Equipment Review (2026): Classical Standard",
+  title: "Gratz Pilates Equipment Review (2027): Classical Standard",
   description: "Gratz Pilates equipment reviewed: the classical Universal Reformer, Cadillac and accessories, judged on build quality, springs and classical method fidelity.",
-  keywords: ["gratz pilates review", "gratz universal reformer review 2026", "gratz vs balanced body", "gratz pilates equipment", "classical pilates reformer gratz", "gratz pilates buy", "best classical pilates reformer", "gratz pilates price"],
+  keywords: ["gratz pilates review", "gratz universal reformer review 2027", "gratz vs balanced body", "gratz pilates equipment", "classical pilates reformer gratz", "gratz pilates buy", "best classical pilates reformer", "gratz pilates price"],
   openGraph: {
-    title: "Gratz Pilates (2026): Classical Apparatus Honestly Reviewed",
+    title: "Gratz Pilates (2027): Classical Apparatus Honestly Reviewed",
     description: "Gratz makes classical apparatus to Joseph Pilates' original specs. Is the premium worth it?",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/gratz-pilates",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg", width: 1200, height: 630, alt: "Gratz Pilates classical apparatus: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Gratz Pilates (2026): Classical Apparatus Review", description: "Gratz makes apparatus to Joseph Pilates' original specs. An honest guide to their equipment and pricing.", images: ["https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Gratz Pilates (2027): Classical Apparatus Review", description: "Gratz makes apparatus to Joseph Pilates' original specs. An honest guide to their equipment and pricing.", images: ["https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/gratz-pilates" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -84,7 +84,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Gratz Pilates (2026): The Classical Apparatus Standard, Reviewed",
+      "headline": "Gratz Pilates (2027): The Classical Apparatus Standard, Reviewed",
       "description": "Gratz Pilates makes classical apparatus to Joseph Pilates' original specifications. An honest guide to their reformer, cadillac, chair, and whether the price premium is justified.",
       "url": "https://pilatescollectiveclub.com/blog/gratz-pilates",
       "datePublished": "2026-05-16",
@@ -144,7 +144,7 @@ const jsonLd = {
 
 const QP_NOTES = ["A real, currently-sold rope alternative, not Gratz leather straps", "A real aftermarket spring set, not Gratz's original classical springs", "The classical reformer benchmark", "Best classical chair for advanced work", "Best classical barrel accessory"];
 
-const ITEM_LIST = productItemList("Gratz Pilates Equipment Review (2026): Classical Standard", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Gratz Pilates Equipment Review (2027): Classical Standard", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function GratzPilatesPage() {
   return (
@@ -162,7 +162,7 @@ export default function GratzPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Gratz Pilates</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Gratz Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>The Classical Apparatus Standard, Reviewed</span>
+              Gratz Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>The Classical Apparatus Standard, Reviewed</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 11 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -293,7 +293,7 @@ export default function GratzPilatesPage() {
                   imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="Balanced Body vs Merrithew (2026)"
+                  title="Balanced Body vs Merrithew (2027)"
                   excerpt="Head-to-head of the two dominant contemporary reformer brands."
                   href="/blog/balanced-body-vs-merrithew"
                   category="Comparison"
@@ -301,9 +301,9 @@ export default function GratzPilatesPage() {
                   date="May 2026"
                   imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"
                 />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
 

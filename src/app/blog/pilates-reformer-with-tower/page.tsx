@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates Reformer with Tower (2026): What's Really on Amazon",
+  title: "Pilates Reformer with Tower (2027): What's Really on Amazon",
   description: "No standalone tower attachment is confirmed on Amazon. Here's the real tower-compatible reformer, the vertical-frame option, and the Cadillac alternative.",
-  keywords: ["best pilates reformer with tower", "pilates reformer tower combo 2026", "reformer with tower buy", "pilates tower attachment review", "merrithew reformer tower", "balanced body reformer tower", "pilates cadillac tower combo", "pilates reformer tower exercises"],
+  keywords: ["best pilates reformer with tower", "pilates reformer tower combo 2027", "reformer with tower buy", "pilates tower attachment review", "merrithew reformer tower", "balanced body reformer tower", "pilates cadillac tower combo", "pilates reformer tower exercises"],
   openGraph: {
-    title: "Pilates Reformer with Tower (2026): What's Really on Amazon",
+    title: "Pilates Reformer with Tower (2027): What's Really on Amazon",
     description: "We could not verify a standalone tower attachment as a live Amazon listing. Here is what we could confirm, honestly.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-reformer-with-tower",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg", width: 1200, height: 630, alt: "Pilates reformer with tower: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Pilates Reformer with Tower (2026)", description: "An honest look at what's actually sold on Amazon in this category: no fabricated bundles.", images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Pilates Reformer with Tower (2027)", description: "An honest look at what's actually sold on Amazon in this category: no fabricated bundles.", images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/pilates-reformer-with-tower" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -61,7 +61,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates Reformer with Tower (2026): What's Really Sold on Amazon, Honestly Assessed",
+      "headline": "Pilates Reformer with Tower (2027): What's Really Sold on Amazon, Honestly Assessed",
       "description": "We could not verify a standalone Pilates tower attachment as a live Amazon listing from any brand. What we could confirm: a Merrithew machine with a built-in vertical frame, a tower-compatible Balanced Body reformer, and the real standalone Cadillac alternative.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-reformer-with-tower",
       "datePublished": "2026-05-16",
@@ -93,7 +93,7 @@ const jsonLd = {
 
 const QP_NOTES = ["The one machine we can confirm ships with a built-in vertical frame", "Full tower compatibility confirmed, the tower itself is a separate, unconfirmed purchase", "The real, standalone full-apparatus alternative to a tower"];
 
-const ITEM_LIST = productItemList("Pilates Reformer with Tower (2026): What's Really on Amazon", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates Reformer with Tower (2027): What's Really on Amazon", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesReformerWithTowerPage() {
   return (
@@ -111,7 +111,7 @@ export default function PilatesReformerWithTowerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Home Studio</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Pilates Reformer with Tower (2026):<br /><span style={{ color: "#a98a5f" }}>What&apos;s Really Sold on Amazon</span>
+              Pilates Reformer with Tower (2027):<br /><span style={{ color: "#a98a5f" }}>What&apos;s Really Sold on Amazon</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -273,11 +273,11 @@ export default function PilatesReformerWithTowerPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="The best home reformers at every price point, from entry-level to studio-grade." href="/blog/best-home-pilates-reformer" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Balanced Body vs Merrithew (2026)" excerpt="The two dominant Pilates equipment brands compared honestly." href="/blog/balanced-body-vs-merrithew" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Reformer Pilates Essentials (2026): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
+                <ArticleCard title="Best Home Pilates Reformer (2027)" excerpt="The best home reformers at every price point, from entry-level to studio-grade." href="/blog/best-home-pilates-reformer" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Balanced Body vs Merrithew (2027)" excerpt="The two dominant Pilates equipment brands compared honestly." href="/blog/balanced-body-vs-merrithew" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Reformer Pilates Essentials (2027): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
               </div>
             </div>
           </div>

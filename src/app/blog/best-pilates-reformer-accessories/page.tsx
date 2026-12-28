@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer Accessories (2026): Must-Have Add-Ons",
+  title: "Best Pilates Reformer Accessories (2027): Must-Have Add-Ons",
   description: "The best Pilates reformer accessories: box sets, jump boards, sticky pads, and headrests reviewed for compatibility, durability, and value.",
-  keywords: ["best pilates reformer accessories", "pilates reformer add-ons 2026", "reformer box pilates", "pilates reformer sticky pad", "best accessories for home reformer", "pilates reformer headrest", "reformer pilates accessories buy"],
+  keywords: ["best pilates reformer accessories", "pilates reformer add-ons 2027", "reformer box pilates", "pilates reformer sticky pad", "best accessories for home reformer", "pilates reformer headrest", "reformer pilates accessories buy"],
   openGraph: {
-    title: "Best Pilates Reformer Accessories (2026): Upgrade Your Machine",
+    title: "Best Pilates Reformer Accessories (2027): Upgrade Your Machine",
     description: "The best accessories to upgrade your Pilates reformer: compared and ranked.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-accessories",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Reformer Accessories (2026)",
+    title: "Best Pilates Reformer Accessories (2027)",
     description: "The best accessories to upgrade your Pilates reformer.",
     images: ["https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg"],
   },
@@ -131,7 +131,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Reformer Accessories (2026): Upgrade Your Machine",
+      "headline": "Best Pilates Reformer Accessories (2027): Upgrade Your Machine",
       "description": "The best accessories for your Pilates reformer: chosen to genuinely improve your home or studio reformer sessions.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-reformer-accessories",
       "datePublished": "2026-05-12",
@@ -163,7 +163,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best low-cost upgrade for immediate impact", "The real Balanced Body jump board, genuinely sold on Amazon", "The real substitute for a Merrithew-branded box", "Best real maintenance upgrade", "A real, durable recovery accessory", "A cheap replacement for worn handles", "Padded replacement loops", "Towel-style cover for the carriage", "Cork mat cut to fit the carriage"];
 
-const ITEM_LIST = productItemList("Best Pilates Reformer Accessories (2026): Must-Have Add-Ons", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Pilates Reformer Accessories (2027): Must-Have Add-Ons", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestReformerAccessoriesPage() {
   return (
@@ -180,7 +180,7 @@ export default function BestReformerAccessoriesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Reformer</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>Accessories (2026)</span>
+              Best Pilates Reformer<br /><span style={{ color: "#a98a5f" }}>Accessories (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -285,9 +285,9 @@ export default function BestReformerAccessoriesPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Home Pilates Reformer" excerpt="Every price tier reviewed, from budget entry-level to professional studio quality." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Equipment for Home Practice" excerpt="Mats, resistance bands, rings, and reformer alternatives for your home setup." href="/blog/best-pilates-equipment-for-home-practice" category="Equipment" readTime="10 min read" date="May 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Reformer Pilates Essentials (2026): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Reformer Pilates Essentials (2027): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
               </div>
             </div>
           </div>

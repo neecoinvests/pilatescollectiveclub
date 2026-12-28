@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in London (2026)",
+  title: "Best Pilates Studios in London (2027)",
   description: "The best Pilates studios in London: reformer and classical studios in Chelsea, Notting Hill, Marylebone, Fitzrovia and Islington. Six picks, verified 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates london", "reformer pilates london", "best pilates studios london", "pilates studio london", "pilates classes london", "chelsea pilates", "notting hill pilates", "pilates marylebone", "pilates shoreditch", "best reformer pilates london"],
   openGraph: {
-    title: "Best Pilates Studios in London (2026)",
+    title: "Best Pilates Studios in London (2027)",
     description: "Six curated Pilates studios in London: Chelsea, Marylebone, Notting Hill and Islington picks. Verified October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/london",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in London (2026)",
+    title: "Best Pilates Studios in London (2027)",
     description: "Our curated guide to London's finest Pilates studios: six verified picks with booking tips.",
     images: ["https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1200&q=80"],
   },
@@ -239,7 +239,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in London (2026)",
+      "headline": "Best Pilates Studios in London (2027)",
       "description": "The best Pilates studios in London: reformer and classical studios in Chelsea, Notting Hill, Marylebone, Fitzrovia and Islington. Six picks, verified 2026.",
       "url": "https://pilatescollectiveclub.com/cities/london",
       "datePublished": "2026-06-28",

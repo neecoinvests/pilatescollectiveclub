@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Wall Pilates Guide (2026): Does It Work & What to Buy",
+  title: "Wall Pilates Guide (2027): Does It Work & What to Buy",
   description: "Wall Pilates explained: what the exercises actually are, whether they produce real results, and the resistance bands and mats worth buying on Amazon.",
-  keywords: ["wall pilates", "wall pilates exercises", "wall pilates guide 2026", "does wall pilates work", "wall pilates beginner", "wall pilates results", "pilates without equipment", "wall pilates workout", "wall pilates for beginners", "wall pilates benefits"],
+  keywords: ["wall pilates", "wall pilates exercises", "wall pilates guide 2027", "does wall pilates work", "wall pilates beginner", "wall pilates results", "pilates without equipment", "wall pilates workout", "wall pilates for beginners", "wall pilates benefits"],
   openGraph: {
-    title: "Wall Pilates Complete Guide (2026): What It Is and Whether It Works",
+    title: "Wall Pilates Complete Guide (2027): What It Is and Whether It Works",
     description: "The honest guide to wall Pilates: what the exercises are, the science behind them, and what equipment actually helps.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/wall-pilates-guide",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wall Pilates: Complete Guide (2026)",
+    title: "Wall Pilates: Complete Guide (2027)",
     description: "What wall Pilates actually is, whether the results are real, and the equipment worth buying.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-wall-art-line-drawing.png"],
   },
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Wall Pilates: Complete Guide (2026), What It Is, Does It Work & Best Equipment",
+      "headline": "Wall Pilates: Complete Guide (2027), What It Is, Does It Work & Best Equipment",
       "description": "Everything you need to know about wall Pilates: the exercises, the results, and the equipment that makes the practice more effective.",
       "url": "https://pilatescollectiveclub.com/blog/wall-pilates-guide",
       "datePublished": "2026-06-01",
@@ -112,7 +112,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Mat for wall-supported floor work", "Bands that add spring-style resistance", "Adductor work between the knees or feet", "Support for modified standing exercises", "Grip so your feet stay planted on the wall", "Wall-mounted springs for a full studio feel"];
 
-const ITEM_LIST = productItemList("Wall Pilates Guide (2026): Does It Work & What to Buy", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Wall Pilates Guide (2027): Does It Work & What to Buy", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function WallPilatesGuidePage() {
   return (
@@ -129,7 +129,7 @@ export default function WallPilatesGuidePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Beginners</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Wall Pilates:<br /><span style={{ color: "#a98a5f" }}>The Complete 2026 Guide</span>
+              Wall Pilates:<br /><span style={{ color: "#a98a5f" }}>The Complete 2027 Guide</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -289,10 +289,10 @@ export default function WallPilatesGuidePage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates Exercises for Beginners" excerpt="Fifteen foundational moves to start Pilates without prior experience, and what to expect in your first month." href="/blog/pilates-exercises-for-beginners" category="Beginners" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-mat-setup-beige.png" />
-                <ArticleCard title="Best Pilates Mat (2026)" excerpt="The mats that perform best for home practice: grip, cushioning, and durability compared." href="/blog/best-pilates-mat" category="Equipment" readTime="8 min read" date="June 2026" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
-                <ArticleCard title="Pilates Morning Routine (2026): 10, 20 & 30-Minute Options" excerpt="The best Pilates morning routines for 2026, 10, 20, and 30-minute options for before work, with equipment…" href="/blog/pilates-morning-routine" category="Guide" readTime="10 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
-                <ArticleCard title="Beginner's Guide to Reformer Pilates (2026): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
-                <ArticleCard title="How Often Should You Do Pilates? (2026 Expert Guide)" excerpt="How often to do Pilates for results, frequency recommendations for beginners, intermediates, and advanced…" href="/blog/how-often-should-you-do-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Mat (2027)" excerpt="The mats that perform best for home practice: grip, cushioning, and durability compared." href="/blog/best-pilates-mat" category="Equipment" readTime="8 min read" date="June 2026" imageUrl="/pictures/stitch-mats-corner-sunlit.png" />
+                <ArticleCard title="Pilates Morning Routine (2027): 10, 20 & 30-Minute Options" excerpt="The best Pilates morning routines for 2027, 10, 20, and 30-minute options for before work, with equipment…" href="/blog/pilates-morning-routine" category="Guide" readTime="10 min read" imageUrl="/pictures/stitch-reformer-morning-light.png" />
+                <ArticleCard title="Beginner's Guide to Reformer Pilates (2027): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
+                <ArticleCard title="How Often Should You Do Pilates? (2027 Expert Guide)" excerpt="How often to do Pilates for results, frequency recommendations for beginners, intermediates, and advanced…" href="/blog/how-often-should-you-do-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
               </div>
             </div>
           </div>

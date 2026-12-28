@@ -12,11 +12,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates Reformer Dimensions & Space Requirements (2026)",
+  title: "Pilates Reformer Dimensions & Space Requirements (2027)",
   description: "Reformer footprints by class, the clearance you need at each end, ceiling height for tower work, and how to measure your room before you order.",
   keywords: ["pilates reformer dimensions", "pilates reformer space requirements", "how much space for a pilates reformer", "reformer footprint", "pilates reformer ceiling height", "reformer size", "will a reformer fit in my room", "pilates reformer storage space"],
   openGraph: {
-    title: "Pilates Reformer Dimensions & Space Requirements (2026)",
+    title: "Pilates Reformer Dimensions & Space Requirements (2027)",
     description: "Footprints by class, clearance at each end, ceiling height, and how to measure before ordering.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-reformer-dimensions-and-space-requirements",
@@ -37,7 +37,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates Reformer Dimensions & Space Requirements (2026)",
+      "headline": "Pilates Reformer Dimensions & Space Requirements (2027)",
       "description": "Reformer footprints by machine class, clearance requirements at each end and along the working side, ceiling height for tower and standing work, and how to measure a room before ordering.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-reformer-dimensions-and-space-requirements",
       "datePublished": "2026-09-16",
@@ -115,7 +115,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Protects a reformer kept in a living space", "Move a heavy reformer without damaging floors", "Measure doorways and room size before you order", "Spreads the reformer's weight over the floor", "Extra grip for working in a tight space"];
 
-const ITEM_LIST = productItemList("Quick picks: Pilates Reformer Dimensions & Space Requirements (2026)", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Pilates Reformer Dimensions & Space Requirements (2027)", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function PilatesReformerDimensionsPage() {
   return (

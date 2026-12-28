@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Peak Pilates Equipment Review (2026): MVe & Fit Reformers",
+  title: "Peak Pilates Equipment Review (2027): MVe & Fit Reformers",
   description: "Peak Pilates MVe and Fit reformers reviewed: spring resistance, carriage construction, and how Peak Pilates compares to Merrithew and Balanced Body.",
-  keywords: ["peak pilates review", "peak pilates reformer 2026", "peak pilates mve review", "peak pilates fit reformer", "peak pilates vs merrithew", "peak pilates equipment buy", "peak pilates cadillac review"],
+  keywords: ["peak pilates review", "peak pilates reformer 2027", "peak pilates mve review", "peak pilates fit reformer", "peak pilates vs merrithew", "peak pilates equipment buy", "peak pilates cadillac review"],
   openGraph: {
-    title: "Peak Pilates (2026): Equipment Review & Best Models Ranked",
+    title: "Peak Pilates (2027): Equipment Review & Best Models Ranked",
     description: "Peak Pilates reviewed: classical wood reformers compared on home studios and serious practitioners.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/peak-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Peak Pilates (2026): Equipment Review",
+    title: "Peak Pilates (2027): Equipment Review",
     description: "Peak Pilates reformers and apparatus: honest review for classical practitioners.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Peak Pilates (2026): Equipment Review & Best Models Ranked",
+      "headline": "Peak Pilates (2027): Equipment Review & Best Models Ranked",
       "description": "Peak Pilates equipment reviewed: the MVe, casa, fit, and PilateSystem Deluxe reformers and Wunda Chair compared on classical and contemporary practitioners.",
       "url": "https://pilatescollectiveclub.com/blog/peak-pilates",
       "datePublished": "2026-05-21",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Peak Pilates Equipment (2026)",
+      "name": "Peak Pilates Equipment (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -152,7 +152,7 @@ export default function PeakPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Equipment</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Peak Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): Equipment Reviewed</span>
+              Peak Pilates<br /><span style={{ color: "#a98a5f" }}>(2027): Equipment Reviewed</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated May 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

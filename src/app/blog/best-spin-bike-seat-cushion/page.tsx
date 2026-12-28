@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Spin Bike Seat Cushions (2026): Compared & Ranked",
+  title: "Best Spin Bike Seat Cushions (2027): Compared & Ranked",
   description: "Spin bike seat cushions and replacement saddles ranked, plus the honest fix order, because a thick gel cover often makes saddle pain worse, not better.",
-  keywords: ["best spin bike seat cushion", "spin bike seat cushion", "peloton seat cushion", "gel bike seat cover", "indoor cycling saddle pain", "bikeroo saddle", "replacement saddle spin bike", "bike seat cushion for women", "spin bike saddle comfort", "seat cushion 2026"],
+  keywords: ["best spin bike seat cushion", "spin bike seat cushion", "peloton seat cushion", "gel bike seat cover", "indoor cycling saddle pain", "bikeroo saddle", "replacement saddle spin bike", "bike seat cushion for women", "spin bike saddle comfort", "seat cushion 2027"],
   openGraph: {
-    title: "Best Spin Bike Seat Cushions (2026): Compared & Ranked",
+    title: "Best Spin Bike Seat Cushions (2027): Compared & Ranked",
     description: "Cushions and replacement saddles ranked, and why a thick gel cover often makes saddle pain worse.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-spin-bike-seat-cushion",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Spin Bike Seat Cushions (2026)",
+    title: "Best Spin Bike Seat Cushions (2027)",
     description: "Cushions, covers and replacement saddles ranked for indoor cycling.",
     images: ["https://pilatescollectiveclub.com/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Spin Bike Seat Cushions (2026): Compared & Ranked",
+      "headline": "Best Spin Bike Seat Cushions (2027): Compared & Ranked",
       "description": "Seat cushions, gel covers and replacement saddles compared for indoor cycling, plus the fit checks that solve saddle pain before any purchase.",
       "url": "https://pilatescollectiveclub.com/blog/best-spin-bike-seat-cushion",
       "datePublished": "2026-09-14",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Spin Bike Seat Cushions (2026)",
+      "name": "Best Spin Bike Seat Cushions (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -160,7 +160,7 @@ export default function BestSpinBikeSeatCushionPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Spinning</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Spin Bike<br /><span style={{ color: "#a98a5f" }}>Seat Cushions (2026)</span>
+              Best Spin Bike<br /><span style={{ color: "#a98a5f" }}>Seat Cushions (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -240,9 +240,9 @@ export default function BestSpinBikeSeatCushionPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Padded Cycling Shorts for Spin" excerpt="A proper chamois does more for saddle comfort than any cushion: the pairs worth owning." href="/blog/best-padded-cycling-shorts-for-spin" category="Spinning" readTime="8 min read" date="June 2026" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
                 <ArticleCard title="Best Indoor Spin Bike for Home Studios" excerpt="Peloton, Schwinn, NordicTrack and the budget machines worth considering." href="/blog/best-indoor-spin-bike-for-home-studio" category="Spinning" readTime="12 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2026): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Floor Mat for Spin Bike (2026): Top Picks Compared" excerpt="The best floor mats for spin bikes and indoor cycling, compared for thickness, sweat absorption, bike stability…" href="/blog/best-floor-mat-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Best Spin Bikes Under $500 (2026): Compared & Ranked" excerpt="Indoor cycling bikes under $500 ranked on flywheel weight, drive type and resistance, plus why magnetic beats…" href="/blog/best-spin-bike-under-500" category="Spin" readTime="10 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2027): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Floor Mat for Spin Bike (2027): Top Picks Compared" excerpt="The best floor mats for spin bikes and indoor cycling, compared for thickness, sweat absorption, bike stability…" href="/blog/best-floor-mat-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Spin Bikes Under $500 (2027): Compared & Ranked" excerpt="Indoor cycling bikes under $500 ranked on flywheel weight, drive type and resistance, plus why magnetic beats…" href="/blog/best-spin-bike-under-500" category="Spin" readTime="10 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
               </div>
             </div>
           </div>

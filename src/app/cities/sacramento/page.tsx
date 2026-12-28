@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Sacramento, CA (2026)",
+  title: "Best Pilates Studios in Sacramento, CA (2027)",
   description: "The best Pilates studios in Sacramento: reformer and hot Pilates in Midtown, East Sacramento, Arden-Arcade and Land Park. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates sacramento", "reformer pilates sacramento", "best pilates studios sacramento ca", "pilates studio sacramento", "pilates classes sacramento", "midtown pilates sacramento", "east sacramento pilates", "pilates california", "best reformer pilates sacramento", "pilates roseville ca"],
   openGraph: {
-    title: "Best Pilates Studios in Sacramento, CA (2026)",
+    title: "Best Pilates Studios in Sacramento, CA (2027)",
     description:
       "Six curated Pilates studios in Sacramento: Midtown and East Sacramento reformer boutiques. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Sacramento (2026)",
+    title: "Best Pilates Studios in Sacramento (2027)",
     description:
       "The 6 best Pilates studios in Sacramento: curated, verified, and reviewed for 2026.",
     images: [
@@ -282,7 +282,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Sacramento, CA (2026)",
+      headline: "Best Pilates Studios in Sacramento, CA (2027)",
       url: "https://pilatescollectiveclub.com/cities/sacramento",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -313,7 +313,7 @@ export default function SacramentoPage() {
               farm-to-fork culture, flat grid that's built for cycling, and a professional class drawn from
               state government, healthcare, and a growing tech sector have created a Pilates market that punches
               well above its profile. From Midtown's walkable independent studios to the suburban franchise
-              options serving Natomas and Fair Oaks, Sacramento's Pilates scene in 2026 is thoughtful, diverse,
+              options serving Natomas and Fair Oaks, Sacramento's Pilates scene in 2027 is thoughtful, diverse,
               and increasingly sophisticated. Here are the six studios worth your time.
             </p>
           </div>

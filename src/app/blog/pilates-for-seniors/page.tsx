@@ -10,7 +10,7 @@ import BlogSidebar from "@/components/BlogSidebar";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Seniors (2026): Safe Exercises & Beginner Guide",
+  title: "Pilates for Seniors (2027): Safe Exercises & Beginner Guide",
   description: "Pilates for seniors: the safest reformer and mat exercises for older adults, modifications for joint concerns, and guidance for practitioners over 60.",
   openGraph: {
     title: "Pilates for Seniors: Safe, Effective & Evidence-Based",
@@ -21,11 +21,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates for Seniors (2026)",
+    title: "Pilates for Seniors (2027)",
     description: "The evidence-based guide to Pilates for over-60s: fall prevention, bone density, and how to start.",
     images: ["https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg"],
   },
-  keywords: ["pilates for seniors", "pilates older adults 2026", "pilates for 60 year olds", "reformer pilates seniors", "gentle pilates for seniors", "pilates for over 65", "senior pilates class", "pilates mobility elderly", "pilates arthritis seniors"],
+  keywords: ["pilates for seniors", "pilates older adults 2027", "pilates for 60 year olds", "reformer pilates seniors", "gentle pilates for seniors", "pilates for over 65", "senior pilates class", "pilates mobility elderly", "pilates arthritis seniors"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/pilates-for-seniors",
   },
@@ -38,7 +38,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/pilates-for-seniors/#article",
-      "headline": "Pilates for Seniors (2026): Safe, Effective & Backed by Evidence",
+      "headline": "Pilates for Seniors (2027): Safe, Effective & Backed by Evidence",
       "description": "Why Pilates is one of the most effective exercises for over-60s: bone density, balance, fall prevention, and joint health.",
       "image": {
         "@type": "ImageObject",
@@ -109,7 +109,7 @@ const QUICK_PICKS = [
   { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.19", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Non-slip socks for safer footing" },
 ];
 
-const ITEM_LIST = productItemList("Quick picks: Pilates for Seniors (2026): Safe Exercises & Beginner Guide", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Pilates for Seniors (2027): Safe Exercises & Beginner Guide", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function PilatesForSeniorsPage() {
   return (
@@ -231,7 +231,7 @@ export default function PilatesForSeniorsPage() {
                 <h2 className="mb-8 r-d r-h2">Further reading</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   <ArticleCard title="Pilates for Back Pain" excerpt="Clinical research meets practical guidance on using Pilates to address chronic lower back pain." href="/blog/pilates-for-back-pain" category="Health" readTime="10 min read" date="May 2026" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                  <ArticleCard title="Best Pilates Mat (2026)" excerpt="Five mats ranked for spinal cushioning, grip, and durability." href="/blog/best-pilates-mat" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                  <ArticleCard title="Best Pilates Mat (2027)" excerpt="Five mats ranked for spinal cushioning, grip, and durability." href="/blog/best-pilates-mat" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
                 </div>
               </div>
             </section>
@@ -239,11 +239,11 @@ export default function PilatesForSeniorsPage() {
 
           <BlogSidebar related={[
             { title: "Pilates for Back Pain", href: "/blog/pilates-for-back-pain", readTime: "10 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
-            { title: "Best Pilates Mat (2026)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
+            { title: "Best Pilates Mat (2027)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
             { title: "How Often Should You Do Pilates?", href: "/blog/how-often-should-you-do-pilates", readTime: "7 min read", imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" },
-            { title: "Pilates for Osteoporosis (2026): Safe Exercise Guide", href: "/blog/pilates-for-osteoporosis", readTime: "12 min read", imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" },
-            { title: "Pilates for Arthritis (2026): Safe Exercises & What to Avoid", href: "/blog/pilates-for-arthritis", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
-            { title: "Pilates for Posture (2026): Best Exercises for Alignment", href: "/blog/pilates-for-posture", readTime: "9 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
+            { title: "Pilates for Osteoporosis (2027): Safe Exercise Guide", href: "/blog/pilates-for-osteoporosis", readTime: "12 min read", imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" },
+            { title: "Pilates for Arthritis (2027): Safe Exercises & What to Avoid", href: "/blog/pilates-for-arthritis", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
+            { title: "Pilates for Posture (2027): Best Exercises for Alignment", href: "/blog/pilates-for-posture", readTime: "9 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
           ]} />
         </div>
       </main>

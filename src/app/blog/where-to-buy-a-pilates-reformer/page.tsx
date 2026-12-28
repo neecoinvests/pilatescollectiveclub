@@ -12,11 +12,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Where to Buy a Pilates Reformer (2026): Direct vs Dealer",
+  title: "Where to Buy a Pilates Reformer (2027): Direct vs Dealer",
   description: "Buying direct, through a specialist dealer or on a marketplace: what each channel costs, what it protects, and the delivered-total traps on a heavy machine.",
   keywords: ["where to buy a pilates reformer", "buy pilates reformer online", "pilates reformer dealer", "buy reformer direct from manufacturer", "pilates reformer amazon", "pilates reformer shipping cost", "authorized pilates dealer", "pilates reformer warranty dealer"],
   openGraph: {
-    title: "Where to Buy a Pilates Reformer (2026)",
+    title: "Where to Buy a Pilates Reformer (2027)",
     description: "Direct, dealer or marketplace. What each channel costs and what it protects.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/where-to-buy-a-pilates-reformer",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Where to Buy a Pilates Reformer (2026)",
+    title: "Where to Buy a Pilates Reformer (2027)",
     description: "Direct, dealer or marketplace, and the delivered-total traps.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-entryway.png"],
   },
@@ -37,7 +37,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Where to Buy a Pilates Reformer (2026): Direct vs Dealer",
+      "headline": "Where to Buy a Pilates Reformer (2027): Direct vs Dealer",
       "description": "A comparison of the channels for buying a Pilates reformer: manufacturer direct, specialist dealers, general marketplaces and the used market, covering price, warranty, delivery and recourse.",
       "url": "https://pilatescollectiveclub.com/blog/where-to-buy-a-pilates-reformer",
       "datePublished": "2026-09-16",
@@ -109,7 +109,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Know replacement spring prices before you buy", "Replacement ropes, the other wear item", "Move a crated reformer safely at kerbside", "Measure doorways and stairs before you order", "Protects floors under the reformer's feet", "First clean for any previously owned machine"];
 
-const ITEM_LIST = productItemList("Quick picks: Where to Buy a Pilates Reformer (2026): Direct vs Dealer", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Where to Buy a Pilates Reformer (2027): Direct vs Dealer", (PRODUCTS.map((pr, i) => ({ name: pr.name, price: pr.price, url: pr.affiliateUrl, note: QP_NOTES[i] }))).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function WhereToBuyAPilatesReformerPage() {
   return (

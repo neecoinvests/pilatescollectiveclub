@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Clothes for Men (2026): What to Wear",
+  title: "Best Pilates Clothes for Men (2027): What to Wear",
   description: "The best Pilates clothes for men: fitted shorts, tops and compression tights from Rhone, Lululemon, Vuori, Under Armour and CRZ YOGA, chosen for the reformer.",
-  keywords: ["best pilates clothes for men", "men pilates outfit 2026", "what to wear pilates men", "men reformer pilates outfit", "best mens activewear pilates", "men pilates shorts", "men pilates leggings", "lululemon pilates men", "vuori pilates men", "rhone pilates men", "under armour compression leggings pilates"],
+  keywords: ["best pilates clothes for men", "men pilates outfit 2027", "what to wear pilates men", "men reformer pilates outfit", "best mens activewear pilates", "men pilates shorts", "men pilates leggings", "lululemon pilates men", "vuori pilates men", "rhone pilates men", "under armour compression leggings pilates"],
   openGraph: {
-    title: "Best Pilates Clothes for Men (2026): Shorts, Tights & Tops",
+    title: "Best Pilates Clothes for Men (2027): Shorts, Tights & Tops",
     description: "What men should actually wear to Pilates: seven picks across every budget.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-clothes-for-men",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Clothes for Men (2026)",
+    title: "Best Pilates Clothes for Men (2027)",
     description: "Rhone, Lululemon, Vuori, Under Armour, CRZ YOGA: the best men's Pilates clothing.",
     images: ["https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg"],
   },
@@ -111,7 +111,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Clothes for Men (2026): Shorts, Tights and Tops",
+      "headline": "Best Pilates Clothes for Men (2027): Shorts, Tights and Tops",
       "description": "The best Pilates clothes for men: shorts, compression tights, and tops from Rhone, Lululemon, Vuori, Under Armour, and CRZ YOGA.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-clothes-for-men",
       "datePublished": "2026-05-21",
@@ -123,7 +123,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Clothes for Men 2026",
+      "name": "Best Pilates Clothes for Men 2027",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-clothes-for-men",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({ "@type": "ListItem", "position": i + 1, "name": p.name, "url": p.affiliateUrl })),
@@ -145,7 +145,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best overall men's Pilates short", "Best men's Pilates top", "Best mid-price men's short", "Best men's compression tights for reformer", "Best budget men's Pilates short", "Best brand-direct men's studio short", "Best brand-direct premium alternative"];
 
-const ITEM_LIST = productItemList("Best Pilates Clothes for Men (2026): What to Wear", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Pilates Clothes for Men (2027): What to Wear", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestPilatesClothesForMenPage() {
   return (
@@ -162,7 +162,7 @@ export default function BestPilatesClothesForMenPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Men</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Clothes<br /><span style={{ color: "#a98a5f" }}>for Men (2026)</span>
+              Best Pilates Clothes<br /><span style={{ color: "#a98a5f" }}>for Men (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

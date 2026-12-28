@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Dublin (2026)",
-  description: "The best Pilates studios in Dublin: reformer studios on South William Street, Camden, Fitzwilliam Square, Rathmines and Rathfarnham. Six picks for 2026.",
+  title: "Best Pilates Studios in Dublin (2027)",
+  description: "The best Pilates studios in Dublin: reformer studios on South William Street, Camden, Fitzwilliam Square, Rathmines and Rathfarnham. Six picks for 2027.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates dublin", "reformer pilates dublin", "best pilates studios dublin", "pilates rathmines", "pilates dublin 2", "reformer pilates ireland", "pilates classes dublin", "pilates rathfarnham", "barre dublin"],
   openGraph: {
-    title: "Best Pilates Studios in Dublin (2026)",
+    title: "Best Pilates Studios in Dublin (2027)",
     description: "Six curated Pilates studios in Dublin: city center, Rathmines and Rathfarnham reformer picks. Checked October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/dublin",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Dublin (2026)",
+    title: "Best Pilates Studios in Dublin (2027)",
     description: "Six curated Pilates studios in Dublin: city center, Rathmines and Rathfarnham reformer picks. Checked October 2026.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-studio-arched-windows.png"],
   },
@@ -117,7 +117,7 @@ const GEAR = [{"name": "Pilates Grip Socks", "note": "Our pick: toesox Low Rise 
 
 const RELATED_CITIES = [{"city": "London", "country": "United Kingdom", "href": "/cities/london", "studioCount": 6}, {"city": "Amsterdam", "country": "Netherlands", "href": "/cities/amsterdam", "studioCount": 6}, {"city": "Paris", "country": "France", "href": "/cities/paris", "studioCount": 6}, {"city": "Copenhagen", "country": "Denmark", "href": "/cities/copenhagen", "studioCount": 6}];
 
-const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2026)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Equipment for Home Practice", "excerpt": "Everything you need between studio sessions, from a quality mat to resistance bands.", "href": "/blog/best-pilates-equipment-for-home-practice", "category": "Equipment", "readTime": "10 min read"}];
+const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Pilates Grip Socks (2027)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}, {"title": "Best Pilates Equipment for Home Practice", "excerpt": "Everything you need between studio sessions, from a quality mat to resistance bands.", "href": "/blog/best-pilates-equipment-for-home-practice", "category": "Equipment", "readTime": "10 min read"}];
 
 const CITY_FAQS = [{"q": "What are the best Pilates studios in Dublin?", "a": "Our 6 picks are SAINT Studios (South William Street, Dublin 2), yogahub (Camden · Smithfield · more city sites), Luuma (Fitzwilliam Square, Dublin 2), Monday Studio (Rathmines, Dublin 6), Wunderform (Rathmines, Dublin 6) and Pilates Performance Ireland (Rathfarnham, Dublin 16). Each listing above covers what the studio is best for, its signature class and a booking tip."}, {"q": "Which Dublin neighborhoods are best for Pilates?", "a": "This guide covers Dublin 2 city center, Rathmines & Ranelagh, Smithfield & the north inner city and Rathfarnham & the southern suburbs. South William Street, Camden Street and Fitzwilliam Square cover the full range, from a high-energy training club with rooftop recovery to small Georgian studios. Ideal if you work in the center."}, {"q": "What should I know about booking Pilates classes in Dublin?", "a": "Book reformer classes a few days ahead. Use intro packs to compare studios. ClassPass covers a lot of Dublin."}, {"q": "What should I bring to a Pilates class in Dublin?", "a": "Grip socks are required at most reformer studios. Our gear list for Dublin covers grip socks, a Pilates mat, a magic circle, resistance bands, a foam roller and a home reformer."}, {"q": "Do Dublin studios offer recovery facilities?", "a": "Some do. SAINT Studios has rooftop recovery with saunas and cold plunges, and yogahub's Camden studio has a sauna and ice bath. Smaller neighborhood studios usually focus on classes only."}];
 
@@ -128,8 +128,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Dublin (2026)",
-      "description": "The best Pilates studios in Dublin: reformer studios on South William Street, Camden, Fitzwilliam Square, Rathmines and Rathfarnham. Six picks for 2026.",
+      "headline": "Best Pilates Studios in Dublin (2027)",
+      "description": "The best Pilates studios in Dublin: reformer studios on South William Street, Camden, Fitzwilliam Square, Rathmines and Rathfarnham. Six picks for 2027.",
       "url": "https://pilatescollectiveclub.com/cities/dublin",
       "datePublished": "2026-10-29",
       "dateModified": "2026-10-29",

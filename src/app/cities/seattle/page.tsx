@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Seattle, WA (2026)",
+  title: "Best Pilates Studios in Seattle, WA (2027)",
   description: "The best Pilates studios in Seattle, from Capitol Hill reformer boutiques to classical practices in Queen Anne and Bellevue. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates seattle", "reformer pilates seattle", "best pilates studios seattle wa", "pilates studio seattle", "pilates classes seattle", "capitol hill pilates", "queen anne pilates seattle", "pilates washington state", "best reformer pilates seattle", "pilates bellevue wa"],
   openGraph: {
-    title: "Best Pilates Studios in Seattle, WA (2026)",
+    title: "Best Pilates Studios in Seattle, WA (2027)",
     description: "Six curated Pilates studios in Seattle: Capitol Hill, Queen Anne, and Bellevue reformer picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/seattle",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Seattle (2026)",
+    title: "Best Pilates Studios in Seattle (2027)",
     description: "Six curated Pilates studios in Seattle: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1502175353174-a7a70e73b362?w=1200&q=80"],
   },
@@ -220,7 +220,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      "headline": "The Best Pilates Studios in Seattle, WA (2026)",
+      "headline": "The Best Pilates Studios in Seattle, WA (2027)",
       "description": "A curated guide to the six best Pilates studios in Seattle, Washington: verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/seattle",
       "dateModified": "2026-10-03",

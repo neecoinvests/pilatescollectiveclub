@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Athleta for Pilates (2026): Best Leggings & Tops Reviewed",
+  title: "Athleta for Pilates (2027): Best Leggings & Tops Reviewed",
   description: "Best Athleta pieces for Pilates: Salutation, Elation, and Brooklyn leggings reviewed for reformer class compression, opacity, and waistband hold.",
   keywords: ["athleta pilates", "best athleta leggings for pilates", "athleta salutation tight pilates", "athleta vs lululemon pilates", "athleta reformer pilates", "athleta activewear pilates review", "athleta brooklyn tight pilates"],
   openGraph: {
-    title: "Athleta for Pilates (2026): Best Pieces & Honest Review",
+    title: "Athleta for Pilates (2027): Best Pieces & Honest Review",
     description: "The complete guide to Athleta activewear for Pilates: the best leggings, bras, and layers for studio and reformer classes.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/athleta-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Athleta for Pilates (2026): Best Pieces & Honest Review",
+    title: "Athleta for Pilates (2027): Best Pieces & Honest Review",
     description: "Gap&apos;s premium activewear brand reviewed for Pilates: the Salutation Stash, Transcend, and more.",
     images: ["https://pilatescollectiveclub.com/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg"],
   },
@@ -91,7 +91,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Athleta for Pilates (2026): Best Pieces & Honest Review",
+      "headline": "Athleta for Pilates (2027): Best Pieces & Honest Review",
       "description": "The complete guide to Athleta activewear for Pilates: the best leggings, bras, and layers for studio and reformer classes.",
       "url": "https://pilatescollectiveclub.com/blog/athleta-pilates",
       "datePublished": "2026-05-14",
@@ -137,7 +137,7 @@ export default function AthletaPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Athleta</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Athleta for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
+              Athleta for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated May 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -244,11 +244,11 @@ export default function AthletaPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Lululemon for Pilates (2026)" excerpt="The best Lululemon pieces for Pilates: chosen for reformer, mat, and barre classes." href="/blog/lululemon-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Buyer&apos;s Guide" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Tops (2026): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Lululemon for Pilates (2027)" excerpt="The best Lululemon pieces for Pilates: chosen for reformer, mat, and barre classes." href="/blog/lululemon-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Buyer&apos;s Guide" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Tops (2027): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Grip Socks (2026): 10 Verified Picks" excerpt="9 verified, in-stock Pilates grip socks on Amazon: toesox and TAVI studio favorites, Tucketts toeless, Ozaiic cotton…" href="/blog/best-pilates-grip-socks" category="Activewear" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="What to Wear to Pilates (2026): Complete Studio Outfit Guide" excerpt="What to wear to Pilates class, the best leggings, tops, bras, and socks for reformer and mat studios, with outfit…" href="/blog/what-to-wear-to-pilates" category="Activewear" readTime="6 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="What to Wear to Pilates (2027): Complete Studio Outfit Guide" excerpt="What to wear to Pilates class, the best leggings, tops, bras, and socks for reformer and mat studios, with outfit…" href="/blog/what-to-wear-to-pilates" category="Activewear" readTime="6 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
               </div>
             </div>
           </div>

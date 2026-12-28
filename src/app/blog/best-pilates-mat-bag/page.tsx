@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Mat Bag (2026): Carriers & Totes Reviewed",
+  title: "Best Pilates Mat Bag (2027): Carriers & Totes Reviewed",
   description: "The best mat bags for Pilates: open carriers, zip totes, and backpacks reviewed for size, shoulder strap comfort, and fit for thick Pilates mats.",
-  keywords: ["best pilates mat bag", "pilates mat carrier 2026", "mat bag for pilates", "pilates mat tote review", "best mat bag thick mat", "yoga mat bag pilates", "pilates mat backpack", "carry pilates mat bag"],
+  keywords: ["best pilates mat bag", "pilates mat carrier 2027", "mat bag for pilates", "pilates mat tote review", "best mat bag thick mat", "yoga mat bag pilates", "pilates mat backpack", "carry pilates mat bag"],
   openGraph: {
-    title: "Best Pilates Mat Bags (2026): Carriers & Slings Compared",
+    title: "Best Pilates Mat Bags (2027): Carriers & Slings Compared",
     description: "The best Pilates mat bags and carriers: compared on durability, comfort, and mat fit.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-mat-bag",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Mat Bags (2026)",
+    title: "Best Pilates Mat Bags (2027)",
     description: "The best Pilates mat bags and carriers: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Mat Bags (2026): Carriers & Slings Compared",
+      "headline": "Best Pilates Mat Bags (2027): Carriers & Slings Compared",
       "description": "The best Pilates mat bags and carriers: compared on durability, comfort, and mat compatibility.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-mat-bag",
       "datePublished": "2026-05-21",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Mat Bags (2026)",
+      "name": "Best Pilates Mat Bags (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,7 +159,7 @@ export default function BestPilatesMatBagPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Mat Bags<br /><span style={{ color: "#a98a5f" }}>(2026): Carriers Compared</span>
+              Best Pilates Mat Bags<br /><span style={{ color: "#a98a5f" }}>(2027): Carriers Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -220,9 +220,9 @@ export default function BestPilatesMatBagPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Pilates Mats" excerpt="The best mats for Pilates: five options compared on thickness, grip, and durability." href="/blog/best-pilates-mat" category="Equipment" readTime="8 min read" date="May 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Bags" excerpt="The best studio carry-alls for your full Pilates kit." href="/blog/best-pilates-bag" category="Accessories" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Mat Tote Bags (2026): Carry Your Mat in Style" excerpt="The best mat tote bags for Pilates, reviewed for mat fit, capacity, and durability. Top picks for women who carry…" href="/blog/best-pilates-mat-tote" category="Guide" readTime="6 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
-                <ArticleCard title="Manduka PRO Mat Review (2026): Worth $144 for Pilates?" excerpt="Manduka PRO and eKO mats reviewed for Pilates at $144, thickness, grip, weight, and whether a cheaper mat does the…" href="/blog/manduka-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                <ArticleCard title="Best Luxury Pilates Mats (2026)" excerpt="The finest Pilates mats for serious practitioners, Manduka PRO, Liforme, Hugger Mugger Para Rubber, Manduka…" href="/blog/best-luxury-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/stitch-mat-setup-beige.png" />
+                <ArticleCard title="Best Pilates Mat Tote Bags (2027): Carry Your Mat in Style" excerpt="The best mat tote bags for Pilates, reviewed for mat fit, capacity, and durability. Top picks for women who carry…" href="/blog/best-pilates-mat-tote" category="Guide" readTime="6 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Manduka PRO Mat Review (2027): Worth $144 for Pilates?" excerpt="Manduka PRO and eKO mats reviewed for Pilates at $144, thickness, grip, weight, and whether a cheaper mat does the…" href="/blog/manduka-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Luxury Pilates Mats (2027)" excerpt="The finest Pilates mats for serious practitioners, Manduka PRO, Liforme, Hugger Mugger Para Rubber, Manduka…" href="/blog/best-luxury-pilates-mat" category="Guide" readTime="9 min read" imageUrl="/pictures/stitch-mat-setup-beige.png" />
               </div>
             </div>
           </div>

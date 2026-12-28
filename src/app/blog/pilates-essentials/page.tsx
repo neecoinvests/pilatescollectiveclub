@@ -12,7 +12,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/pilates-essentials";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-pilates-essentials-logbook.png";
-const TITLE = "Pilates Essentials (2026): Every Must-Have in One List";
+const TITLE = "Pilates Essentials (2027): Every Must-Have in One List";
 const DESCRIPTION =
   "Pilates essentials in one list: the best, budget and splurge pick for every category, clothes, grip socks, mat, props, recovery and a home reformer.";
 
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates Essentials (2026): Every Must-Have",
+    title: "Pilates Essentials (2027): Every Must-Have",
     description: "Best, budget and splurge picks for every Pilates category, plus what the full kit costs.",
     images: [HERO_IMAGE],
   },
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     "what do i need for pilates",
     "pilates accessories list",
     "pilates essentials for beginners",
-    "pilates essentials 2026",
+    "pilates essentials 2027",
     "home pilates equipment essentials",
     "best pilates accessories",
     "pilates kit list",
@@ -646,7 +646,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Pilates Essentials (2026)",
+      "name": "Pilates Essentials (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -706,7 +706,7 @@ export default function PilatesEssentialsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Essentials</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Pilates Essentials<br /><span style={{ color: "#a98a5f" }}>(2026): Every Must-Have in One List</span>
+              Pilates Essentials<br /><span style={{ color: "#a98a5f" }}>(2027): Every Must-Have in One List</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

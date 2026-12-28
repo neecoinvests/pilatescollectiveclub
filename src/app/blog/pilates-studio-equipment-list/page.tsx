@@ -8,7 +8,7 @@ import { xmas } from "@/lib/xmasCatalog";
 const SLUG = "pilates-studio-equipment-list";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-reformer-row-studio.png";
-const TITLE = "Pilates Studio Equipment List (2026): Everything You Need to Open";
+const TITLE = "Pilates Studio Equipment List (2027): Everything You Need to Open";
 const DESCRIPTION = "A complete Pilates studio equipment list: reformers, apparatus, mat props, sound, mirrors, front desk, lockers and cleaning supplies, with Amazon prices.";
 
 export const metadata: Metadata = {
@@ -29,7 +29,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Studio owners",
   eyebrowAccent: "Pilates studio",
   h1: "Pilates Studio Equipment List",
-  h1Accent: "(2026): Everything You Need to Open",
+  h1Accent: "(2027): Everything You Need to Open",
   readTime: "16 min read",
   updatedLabel: `Prices checked ${GIFTS_CHECKED}`,
   datePublished: GIFTS_CHECKED_ISO,

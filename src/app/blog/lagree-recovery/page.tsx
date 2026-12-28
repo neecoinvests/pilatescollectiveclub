@@ -13,7 +13,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/lagree-recovery";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-studio-bench-towels.png";
-const TITLE = "Sore After Lagree? Recovery Gear That Helps (2026)";
+const TITLE = "Sore After Lagree? Recovery Gear That Helps (2027)";
 const DESCRIPTION =
   "Why Lagree makes you so sore, how long it lasts, what actually helps, and the recovery gear worth buying, from an $8 massage ball to Normatec boots.";
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sore After Lagree? What Helps (2026)",
+    title: "Sore After Lagree? What Helps (2027)",
     description: "Why Lagree soreness happens, how long it lasts and the recovery gear worth buying.",
     images: [HERO_IMAGE],
   },
@@ -219,7 +219,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Recovery Gear After Lagree (2026)",
+      "name": "Best Recovery Gear After Lagree (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",

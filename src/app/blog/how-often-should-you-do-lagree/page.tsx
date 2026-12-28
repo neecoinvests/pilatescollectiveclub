@@ -6,7 +6,7 @@ const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-studio-bench-towels.png";
 const CHECKED = "December 23, 2026";
 const CHECKED_ISO = "2026-12-23";
-const TITLE = "How Often Should You Do Lagree? A Weekly Schedule by Level (2026)";
+const TITLE = "How Often Should You Do Lagree? A Weekly Schedule by Level (2027)";
 const DESCRIPTION = "How many Lagree classes a week make sense for beginners and regulars, how to space them, sample weekly schedules, and the signs you need another rest day.";
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=pilatescollective-20`;
@@ -60,7 +60,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Lagree",
   eyebrowAccent: "Schedule",
   h1: "How Often Should You Do Lagree?",
-  h1Accent: "A Weekly Schedule by Level (2026)",
+  h1Accent: "A Weekly Schedule by Level (2027)",
   readTime: "9 min read",
   updatedLabel: `Updated ${CHECKED}`,
   datePublished: CHECKED_ISO,

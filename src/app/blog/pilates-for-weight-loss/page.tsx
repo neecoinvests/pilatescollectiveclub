@@ -10,7 +10,7 @@ import BlogSidebar from "@/components/BlogSidebar";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Weight Loss (2026): Honest Expectations",
+  title: "Pilates for Weight Loss (2027): Honest Expectations",
   description: "Pilates for weight loss: what the research shows, how reformer Pilates supports body composition, and realistic expectations for practitioners training 3x per week.",
   openGraph: {
     title: "Pilates for Weight Loss: What the Evidence Says",
@@ -21,11 +21,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates for Weight Loss (2026)",
+    title: "Pilates for Weight Loss (2027)",
     description: "The honest, evidence-based answer to whether Pilates helps you lose weight.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg"],
   },
-  keywords: ["pilates for weight loss", "does pilates help lose weight 2026", "reformer pilates weight loss", "pilates calories burned", "pilates body composition", "can you lose weight doing pilates", "pilates vs gym weight loss", "pilates diet weight loss"],
+  keywords: ["pilates for weight loss", "does pilates help lose weight 2027", "reformer pilates weight loss", "pilates calories burned", "pilates body composition", "can you lose weight doing pilates", "pilates vs gym weight loss", "pilates diet weight loss"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/pilates-for-weight-loss",
   },
@@ -38,7 +38,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/pilates-for-weight-loss/#article",
-      "headline": "Pilates for Weight Loss (2026): What the Evidence Actually Says",
+      "headline": "Pilates for Weight Loss (2027): What the Evidence Actually Says",
       "description": "An honest, evidence-based guide to what Pilates does and doesn't do for body composition.",
       "image": {
         "@type": "ImageObject",
@@ -109,7 +109,7 @@ const QUICK_PICKS = [
   { name: "Etekcity Smart Scale", price: "$23.99", url: "https://www.amazon.com/dp/B095YJW56C?tag=pilatescollective-20", note: "Track weight and body fat at home" },
 ];
 
-const ITEM_LIST = productItemList("Quick picks: Pilates for Weight Loss (2026): Honest Expectations", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Pilates for Weight Loss (2027): Honest Expectations", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function PilatesForWeightLossPage() {
   return (
@@ -231,20 +231,20 @@ export default function PilatesForWeightLossPage() {
               <div>
                 <h2 className="mb-8 r-d r-h2">Further reading</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <ArticleCard title="Best Pilates Mat (2026)" excerpt="The mat is your most important equipment purchase: five options ranked honestly." href="/blog/best-pilates-mat" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                  <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="Every budget from $299 to $3,500+: the complete guide to home reformers." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                  <ArticleCard title="Best Pilates Mat (2027)" excerpt="The mat is your most important equipment purchase: five options ranked honestly." href="/blog/best-pilates-mat" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                  <ArticleCard title="Best Home Pilates Reformer (2027)" excerpt="Every budget from $299 to $3,500+: the complete guide to home reformers." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 </div>
               </div>
             </section>
           </div>
 
           <BlogSidebar related={[
-            { title: "Best Pilates Mat (2026)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
+            { title: "Best Pilates Mat (2027)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
             { title: "Best Home Pilates Reformer", href: "/blog/best-home-pilates-reformer", readTime: "11 min read", imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" },
             { title: "Pilates for a Flat Stomach", href: "/blog/pilates-for-flat-stomach", readTime: "8 min read", imageUrl: "/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" },
-            { title: "Lagree for Weight Loss (2026): What to Really Expect", href: "/blog/lagree-for-weight-loss", readTime: "11 min read", imageUrl: "/pictures/stitch-studio-modern-row.png" },
+            { title: "Lagree for Weight Loss (2027): What to Really Expect", href: "/blog/lagree-for-weight-loss", readTime: "11 min read", imageUrl: "/pictures/stitch-studio-modern-row.png" },
             { title: "How Many Calories Does Pilates Burn? (2026 Data)", href: "/blog/how-many-calories-does-pilates-burn", readTime: "7 min read", imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" },
-            { title: "Pilates for Back Pain (2026): What the Research Shows", href: "/blog/pilates-for-back-pain", readTime: "8 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
+            { title: "Pilates for Back Pain (2027): What the Research Shows", href: "/blog/pilates-for-back-pain", readTime: "8 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
           ]} />
         </div>
       </main>

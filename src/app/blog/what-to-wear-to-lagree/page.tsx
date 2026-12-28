@@ -13,7 +13,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/what-to-wear-to-lagree";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-grip-socks-footbar.png";
-const TITLE = "What to Wear to Lagree (2026): 3 Complete Outfits";
+const TITLE = "What to Wear to Lagree (2027): 3 Complete Outfits";
 const DESCRIPTION =
   "What to wear to Lagree, head to toe: the rules for the Megaformer, three complete outfits (about $63, $122 and $294), what to bring and what to leave at home.";
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "What to Wear to Lagree (2026): 3 Outfits",
+    title: "What to Wear to Lagree (2027): 3 Outfits",
     description: "Three complete Lagree outfits at three budgets, plus what to bring and what to skip.",
     images: [HERO_IMAGE],
   },
@@ -157,7 +157,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "What to Wear to Lagree: Outfit Pieces (2026)",
+      "name": "What to Wear to Lagree: Outfit Pieces (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -237,7 +237,7 @@ export default function WhatToWearToLagreePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Outfit Guide</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              What to Wear to Lagree<br /><span style={{ color: "#a98a5f" }}>(2026): 3 Complete Outfits</span>
+              What to Wear to Lagree<br /><span style={{ color: "#a98a5f" }}>(2027): 3 Complete Outfits</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

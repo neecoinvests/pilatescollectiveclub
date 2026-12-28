@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Dallas, TX (2026)",
+  title: "Best Pilates Studios in Dallas, TX (2027)",
   description: "The best Pilates studios in Dallas, from Uptown reformer boutiques to classical method practices in Highland Park and Plano. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates dallas", "reformer pilates dallas", "best pilates studios dallas tx", "pilates studio dallas", "pilates classes dallas", "uptown dallas pilates", "highland park pilates", "pilates texas", "best reformer pilates dallas", "pilates plano tx"],
   openGraph: {
-    title: "Best Pilates Studios in Dallas, TX (2026)",
+    title: "Best Pilates Studios in Dallas, TX (2027)",
     description: "Six curated Pilates studios in Dallas: Uptown reformer boutiques to Highland Park classical method. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/dallas",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Dallas (2026)",
+    title: "Best Pilates Studios in Dallas (2027)",
     description: "Six curated Pilates studios in Dallas: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1200&q=80"],
   },
@@ -221,7 +221,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      "headline": "The Best Pilates Studios in Dallas, TX (2026)",
+      "headline": "The Best Pilates Studios in Dallas, TX (2027)",
       "description": "A curated guide to the six best Pilates studios in Dallas, Texas: verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/dallas",
       "dateModified": "2026-10-03",

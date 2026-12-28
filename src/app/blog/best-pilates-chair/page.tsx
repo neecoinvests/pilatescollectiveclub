@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Chair (2026): Wunda & High Chairs Reviewed",
-  description: "The best Pilates chairs of 2026: Wunda Chair, High Chair, and Combo Chair compared on pedal resistance, stability, and value for home and studio use.",
-  keywords: ["best pilates chair", "pilates wunda chair review 2026", "pilates high chair review", "pilates combo chair", "balanced body pilates chair", "merrithew pilates chair", "pilates chair buy", "pilates chair exercises"],
+  title: "Best Pilates Chair (2027): Wunda & High Chairs Reviewed",
+  description: "The best Pilates chairs of 2027: Wunda Chair, High Chair, and Combo Chair compared on pedal resistance, stability, and value for home and studio use.",
+  keywords: ["best pilates chair", "pilates wunda chair review 2027", "pilates high chair review", "pilates combo chair", "balanced body pilates chair", "merrithew pilates chair", "pilates chair buy", "pilates chair exercises"],
   openGraph: {
-    title: "Best Pilates Wunda Chair (2026): Balanced Body, Merrithew & Gratz",
+    title: "Best Pilates Wunda Chair (2027): Balanced Body, Merrithew & Gratz",
     description: "The definitive guide to the Pilates Wunda Chair: what it does, who makes the best one, and who should buy it.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-chair",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg", width: 1200, height: 630, alt: "Pilates Wunda Chair guide: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Best Pilates Wunda Chair (2026)", description: "Balanced Body vs Merrithew vs Gratz: the definitive Wunda Chair guide.", images: ["https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Best Pilates Wunda Chair (2027)", description: "Balanced Body vs Merrithew vs Gratz: the definitive Wunda Chair guide.", images: ["https://pilatescollectiveclub.com/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/best-pilates-chair" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -124,7 +124,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Wunda Chair (2026): Balanced Body, Merrithew & Gratz Compared",
+      "headline": "Best Pilates Wunda Chair (2027): Balanced Body, Merrithew & Gratz Compared",
       "description": "The Pilates Wunda Chair guide: Balanced Body vs Merrithew vs Gratz, what the chair does, who it's for, and whether it belongs in your home studio.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-chair",
       "datePublished": "2026-05-16",
@@ -156,7 +156,7 @@ const jsonLd = {
 
 const QP_NOTES = ["The professional-grade single-pedal chair sold on Amazon", "A real, budget-tier split-pedal chair genuinely sold on Amazon", "A real, verified kneeling-comfort option", "A real, verified way to stabilize the floor under the Chair", "Not sold on Amazon, genuine clinical/rehab chair, dealer-direct", "Not sold on Amazon, the classical single-pedal original, dealer-direct", "The split-pedal version of the EXO Chair", "Bands and handles for the EXO Chair", "Oak split-pedal chair with handles"];
 
-const ITEM_LIST = productItemList("Best Pilates Chair (2026): Wunda & High Chairs Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Pilates Chair (2027): Wunda & High Chairs Reviewed", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestPilatesChairPage() {
   return (
@@ -174,7 +174,7 @@ export default function BestPilatesChairPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Pilates Chair</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Wunda Chair (2026):<br /><span style={{ color: "#a98a5f" }}>A Guide to the Original Apparatus</span>
+              Best Pilates Wunda Chair (2027):<br /><span style={{ color: "#a98a5f" }}>A Guide to the Original Apparatus</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -324,7 +324,7 @@ export default function BestPilatesChairPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Balanced Body for Pilates (2026)"
+                  title="Balanced Body for Pilates (2027)"
                   excerpt="The complete guide to Balanced Body equipment: reformers, the Pilates Arc, accessories, and who their equipment is for."
                   href="/blog/balanced-body-pilates"
                   category="Equipment Guide"
@@ -333,7 +333,7 @@ export default function BestPilatesChairPage() {
                   imageUrl="/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="Merrithew for Pilates (2026)"
+                  title="Merrithew for Pilates (2027)"
                   excerpt="STOTT Pilates equipment, certification, and an honest review of their reformers and accessories."
                   href="/blog/merrithew-pilates"
                   category="Equipment Guide"
@@ -341,9 +341,9 @@ export default function BestPilatesChairPage() {
                   date="May 2026"
                   imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"
                 />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
           </div>

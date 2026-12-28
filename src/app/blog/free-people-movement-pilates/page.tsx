@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Free People Movement for Pilates (2026): Best Pieces",
+  title: "Free People Movement for Pilates (2027): Best Pieces",
   description: "Free People Movement for Pilates, Good Karma leggings, bra tops, and sets reviewed for reformer coverage, softness, and how they compare to Alo and Lululemon.",
-  keywords: ["free people movement pilates", "free people pilates leggings review", "free people movement activewear pilates", "good karma legging pilates", "free people vs lululemon pilates", "free people movement pilates outfit 2026"],
+  keywords: ["free people movement pilates", "free people pilates leggings review", "free people movement activewear pilates", "good karma legging pilates", "free people vs lululemon pilates", "free people movement pilates outfit 2027"],
   openGraph: {
-    title: "Free People Movement for Pilates (2026): Best Pieces & Honest Review",
+    title: "Free People Movement for Pilates (2027): Best Pieces & Honest Review",
     description: "The complete guide to Free People Movement activewear for Pilates: the best pieces that combine lifestyle aesthetic with genuine studio performance.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/free-people-movement-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free People Movement for Pilates (2026): Best Pieces & Honest Review",
+    title: "Free People Movement for Pilates (2027): Best Pieces & Honest Review",
     description: "The complete guide to Free People Movement for Pilates: lifestyle aesthetic meets genuine studio performance.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"],
   },
@@ -91,7 +91,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Free People Movement for Pilates (2026): Best Pieces & Honest Review",
+      "headline": "Free People Movement for Pilates (2027): Best Pieces & Honest Review",
       "description": "The complete guide to Free People Movement activewear for Pilates: the best pieces that combine lifestyle aesthetic with genuine studio performance.",
       "url": "https://pilatescollectiveclub.com/blog/free-people-movement-pilates",
       "datePublished": "2026-05-14",
@@ -123,7 +123,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Legging", "Best for Flow/Mat", "Best Light-Support Bra", "Best Short", "Best Post-Class Layer"];
 
-const ITEM_LIST = productItemList("Free People Movement for Pilates (2026): Best Pieces", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Free People Movement for Pilates (2027): Best Pieces", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function FreePeopleMovementPilatesPage() {
   return (
@@ -140,7 +140,7 @@ export default function FreePeopleMovementPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>FP Movement</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Free People Movement<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): Honest Review</span>
+              Free People Movement<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): Honest Review</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -228,11 +228,11 @@ export default function FreePeopleMovementPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Alo Yoga for Pilates (2026)" excerpt="Everything Alo makes that's worth buying for Pilates, and an honest look at what doesn't deliver." href="/blog/alo-yoga-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Alo Yoga for Pilates (2027)" excerpt="Everything Alo makes that's worth buying for Pilates, and an honest look at what doesn't deliver." href="/blog/alo-yoga-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
                 <ArticleCard title="What to Wear to Pilates" excerpt="The definitive guide to dressing for reformer and mat Pilates: what works, what to avoid, and why it matters." href="/blog/what-to-wear-to-pilates" category="Style Guide" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Tops (2026): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Athleta for Pilates (2026): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Tops (2027): Tanks, Bra Tops & Long-Sleeves" excerpt="The best tops for Pilates class, fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage…" href="/blog/best-pilates-workout-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Athleta for Pilates (2027): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>
           </div>

@@ -5,7 +5,7 @@ import { item, PRICES_CHECKED, PRICES_CHECKED_ISO } from "@/lib/reformerCatalog"
 const SLUG = "best-pilates-reformer-under-5000";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-reformer-row-studio.png";
-const TITLE = "Best Pilates Reformer Under $5,000 (2026): Studio Picks";
+const TITLE = "Best Pilates Reformer Under $5,000 (2027): Studio Picks";
 const DESCRIPTION = "The best Pilates reformers under $5,000: Balanced Body Studio, Rialto and Allegro Stretch, Merrithew SPX and Align C8-PRO, compared on specs and live prices.";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   keywords: ["best pilates reformer under 5000", "pilates reformer under $5000", "balanced body studio reformer", "balanced body rialto", "allegro stretch reformer", "merrithew at home spx", "professional pilates reformer for home", "studio grade reformer", "reformer with tower under 5000"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "A row of studio Pilates reformers" }] },
-  twitter: { card: "summary_large_image", title: "Best Pilates Reformer Under $5,000 (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "Best Pilates Reformer Under $5,000 (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -26,7 +26,7 @@ const GUIDE: EquipmentGuideProps = {
   eyebrow: "Buying Guide",
   eyebrowAccent: "Studio Reformers",
   h1: "Best Pilates Reformer Under $5,000",
-  h1Accent: "(2026): Studio Machines Compared",
+  h1Accent: "(2027): Studio Machines Compared",
   readTime: "15 min read",
   updatedLabel: `Prices checked ${PRICES_CHECKED}`,
   datePublished: "2026-10-12",

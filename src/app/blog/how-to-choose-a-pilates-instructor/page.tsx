@@ -11,7 +11,7 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "How to Choose a Pilates Instructor (2026): Red Flags",
+  title: "How to Choose a Pilates Instructor (2027): Red Flags",
   description: "How to choose a Pilates instructor: certifications, teaching styles, class formats, and red flags. A complete guide for beginners and experienced students.",
   openGraph: {
     title: "How to Choose the Right Pilates Instructor",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description: "Credentials, experience, and red flags to look for when selecting a Pilates teacher.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"],
   },
-  keywords: ["how to choose pilates instructor", "pilates instructor credentials", "pilates teacher qualifications", "certified pilates instructor", "pilates instructor red flags", "pma certified pilates", "best pilates instructor qualifications", "pilates teacher training hours", "how to find a good pilates teacher", "pilates instructor guide 2026"],
+  keywords: ["how to choose pilates instructor", "pilates instructor credentials", "pilates teacher qualifications", "certified pilates instructor", "pilates instructor red flags", "pma certified pilates", "best pilates instructor qualifications", "pilates teacher training hours", "how to find a good pilates teacher", "pilates instructor guide 2027"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/how-to-choose-a-pilates-instructor",
   },
@@ -115,7 +115,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Buy before you trial a new instructor", "For the home sessions your instructor suggests", "A reference for judging an instructor's grounding", "For the exercises your instructor prescribes", "Carries socks, mat, water and props"];
 
-const ITEM_LIST = productItemList("How to Choose a Pilates Instructor (2026): Red Flags", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("How to Choose a Pilates Instructor (2027): Red Flags", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
@@ -272,9 +272,9 @@ export default function HowToChoosePilatesInstructorPage() {
             { title: "Classical vs Contemporary Pilates", href: "/blog/classical-vs-contemporary-pilates", readTime: "7 min read", imageUrl: "/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" },
             { title: "The Beginner's Guide to Reformer Pilates", href: "/blog/beginners-guide-to-reformer-pilates", readTime: "8 min read", imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
             { title: "Pilates for Back Pain", href: "/blog/pilates-for-back-pain", readTime: "9 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
-            { title: "How to Find a Good Pilates Studio (2026): Green & Red Flags", href: "/blog/how-to-find-a-good-pilates-studio", readTime: "10 min read", imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" },
-            { title: "How to Become a Pilates Instructor (2026): Cost & Timeline", href: "/blog/how-to-become-a-pilates-instructor", readTime: "13 min read", imageUrl: "/pictures/stitch-studio-modern-row.png" },
-            { title: "Pilates Exercises for Beginners (2026): 15 Moves to Start", href: "/blog/pilates-exercises-for-beginners", readTime: "11 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
+            { title: "How to Find a Good Pilates Studio (2027): Green & Red Flags", href: "/blog/how-to-find-a-good-pilates-studio", readTime: "10 min read", imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" },
+            { title: "How to Become a Pilates Instructor (2027): Cost & Timeline", href: "/blog/how-to-become-a-pilates-instructor", readTime: "13 min read", imageUrl: "/pictures/stitch-studio-modern-row.png" },
+            { title: "Pilates Exercises for Beginners (2027): 15 Moves to Start", href: "/blog/pilates-exercises-for-beginners", readTime: "11 min read", imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" },
           ]} />
         </div>
       </main>

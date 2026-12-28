@@ -6,15 +6,15 @@ import PartnerBrandEntry from "@/components/PartnerBrandEntry";
 const SLUG = "best-pilates-reformer-under-3000";
 const URL = `https://pilatescollectiveclub.com/blog/${SLUG}`;
 const HERO = "/pictures/stitch-reformer-sunlit-minimal.png";
-const TITLE = "Best Pilates Reformer Under $3,000 (2026): 7 Studio Picks";
+const TITLE = "Best Pilates Reformer Under $3,000 (2027): 7 Studio Picks";
 const DESCRIPTION = "The best Pilates reformers under $3,000 from Align-Pilates, Balanced Body and PersonalHour, plus wood reformers with towers. Specs and prices checked live.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  keywords: ["best pilates reformer under 3000", "pilates reformer under $3000", "best home reformer 2026", "align c8 pro", "balanced body metro iq", "personalhour reformer", "wood pilates reformer with tower", "studio quality reformer for home", "mid range pilates reformer"],
+  keywords: ["best pilates reformer under 3000", "pilates reformer under $3000", "best home reformer 2027", "align c8 pro", "balanced body metro iq", "personalhour reformer", "wood pilates reformer with tower", "studio quality reformer for home", "mid range pilates reformer"],
   openGraph: { title: TITLE, description: DESCRIPTION, type: "article", url: URL, images: [{ url: `https://pilatescollectiveclub.com${HERO}`, width: 1200, height: 630, alt: "Home Pilates reformer in a sunlit room" }] },
-  twitter: { card: "summary_large_image", title: "Best Pilates Reformer Under $3,000 (2026)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
+  twitter: { card: "summary_large_image", title: "Best Pilates Reformer Under $3,000 (2027)", description: DESCRIPTION, images: [`https://pilatescollectiveclub.com${HERO}`] },
   alternates: { canonical: URL },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -55,7 +55,7 @@ export const GUIDE: EquipmentGuideProps = {
   eyebrow: "Buying Guide",
   eyebrowAccent: "Reformers",
   h1: "Best Pilates Reformer Under $3,000",
-  h1Accent: "(2026): 7 Studio-Grade Picks",
+  h1Accent: "(2027): 7 Studio-Grade Picks",
   readTime: "14 min read",
   updatedLabel: `Prices checked ${PRICES_CHECKED}`,
   datePublished: "2026-10-12",

@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Geneva (2026)",
+  title: "Best Pilates Studios in Geneva (2027)",
   description: "The best Pilates studios in Geneva: reformer boutiques and classical method in Eaux-Vives, Champel, and Carouge. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates geneve", "pilates geneva", "reformer pilates geneva", "best pilates studios geneva", "pilates studio geneve", "pilates eaux-vives", "pilates carouge", "pilates switzerland", "best pilates suisse", "pilates classes geneva"],
   openGraph: {
-    title: "Best Pilates Studios in Geneva (2026)",
+    title: "Best Pilates Studios in Geneva (2027)",
     description: "Six curated Pilates studios in Geneva: reformer and classical method picks from Eaux-Vives to Carouge. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/geneva",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Geneva (2026)",
+    title: "Best Pilates Studios in Geneva (2027)",
     description: "Our curated guide to the best Pilates studios in Geneva: six verified studios with booking tips.",
     images: ["https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=1200&q=80"],
   },
@@ -239,7 +239,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Geneva (2026)",
+      "headline": "Best Pilates Studios in Geneva (2027)",
       "description": "The best Pilates studios in Geneva: reformer boutiques and classical method in Eaux-Vives, Champel, and Carouge. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/geneva",
       "datePublished": "2026-06-28",

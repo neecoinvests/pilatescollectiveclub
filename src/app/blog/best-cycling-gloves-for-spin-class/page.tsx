@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Cycling Gloves for Spin Class (2026): Padded & Grip",
+  title: "Best Cycling Gloves for Spin Class (2027): Padded & Grip",
   description: "The best padded cycling gloves for indoor spin class: compared for palm cushioning, grip, breathability, and comfort during high-output handlebar-heavy sessions.",
-  keywords: ["best cycling gloves for spin class", "padded cycling gloves 2026", "indoor cycling gloves review", "spin class gloves fingerless", "bike gloves for peloton", "handlebar grip gloves indoor cycling", "cycling gloves women men"],
+  keywords: ["best cycling gloves for spin class", "padded cycling gloves 2027", "indoor cycling gloves review", "spin class gloves fingerless", "bike gloves for peloton", "handlebar grip gloves indoor cycling", "cycling gloves women men"],
   openGraph: {
-    title: "Best Cycling Gloves for Spin Class (2026)",
+    title: "Best Cycling Gloves for Spin Class (2027)",
     description: "Padded cycling gloves compared for grip, palm cushioning, and breathability.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-cycling-gloves-for-spin-class",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg", width: 1200, height: 630, alt: "Best Cycling Gloves for Spin Class 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg", width: 1200, height: 630, alt: "Best Cycling Gloves for Spin Class 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Cycling Gloves for Spin Class (2026)",
+    title: "Best Cycling Gloves for Spin Class (2027)",
     description: "Padded cycling gloves compared for indoor spin class grip and comfort.",
     images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Cycling Gloves for Spin Class (2026)",
+      "headline": "Best Cycling Gloves for Spin Class (2027)",
       "description": "Padded cycling gloves compared for grip, palm cushioning, and breathability.",
       "url": "https://pilatescollectiveclub.com/blog/best-cycling-gloves-for-spin-class",
       "datePublished": "2026-06-30",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Cycling Gloves for Spin Class (2026)",
+      "name": "Best Cycling Gloves for Spin Class (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,13 +149,13 @@ export default function BestCyclingGlovesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Indoor Cycling</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Cycling Gloves<br /><span style={{ color: "#a98a5f" }}>for Spin Class (2026)</span>
+              Best Cycling Gloves<br /><span style={{ color: "#a98a5f" }}>for Spin Class (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              Spin handlebars create sustained palm and nerve pressure during out-of-saddle climbs and sprints that bare hands and sweat can&apos;t comfortably manage over a full class. Padded cycling gloves redistribute that pressure and maintain a secure grip throughout. This guide compares five of the best options for 2026, covering an editor&apos;s pick, a budget favorite, and gloves built for extra grip, breathability, and crossover gym use.
+              Spin handlebars create sustained palm and nerve pressure during out-of-saddle climbs and sprints that bare hands and sweat can&apos;t comfortably manage over a full class. Padded cycling gloves redistribute that pressure and maintain a secure grip throughout. This guide compares five of the best options for 2027, covering an editor&apos;s pick, a budget favorite, and gloves built for extra grip, breathability, and crossover gym use.
             </p>
           </div>
         </section>
@@ -163,7 +163,7 @@ export default function BestCyclingGlovesPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" alt="Best cycling gloves for spin class 2026" fill className="object-cover" />
+              <Image src="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" alt="Best cycling gloves for spin class 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -208,10 +208,10 @@ export default function BestCyclingGlovesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Cycling Shoes for Spin Class (2026)" excerpt="Clip-in and cage-compatible cycling shoes compared for power transfer and comfort." href="/blog/best-cycling-shoes-for-spin-class" category="Equipment" readTime="9 min read" date="June 2026" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Padded Cycling Shorts for Spin Class (2026)" excerpt="Chamois quality and compression fit compared across women's and men's options." href="/blog/best-padded-cycling-shorts-for-spin" category="Equipment" readTime="8 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Bike Computer for Indoor Cycling & Spin (2026)" excerpt="The best GPS bike computers for indoor spin training, touchscreen, ANT+/Bluetooth, and budget units compared for…" href="/blog/best-bike-computer-for-indoor-cycling" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                <ArticleCard title="Best Cadence Sensor for Indoor Cycling & Spin (2026)" excerpt="The best cadence sensors for indoor cycling, CooSpo, CYCPLUS, Magene, GEOID, and iGPSPORT compared for accuracy…" href="/blog/best-cadence-sensor-for-indoor-cycling" category="Spin" readTime="8 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Shoes for Spin Class (2027)" excerpt="Clip-in and cage-compatible cycling shoes compared for power transfer and comfort." href="/blog/best-cycling-shoes-for-spin-class" category="Equipment" readTime="9 min read" date="June 2026" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Padded Cycling Shorts for Spin Class (2027)" excerpt="Chamois quality and compression fit compared across women's and men's options." href="/blog/best-padded-cycling-shorts-for-spin" category="Equipment" readTime="8 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Bike Computer for Indoor Cycling & Spin (2027)" excerpt="The best GPS bike computers for indoor spin training, touchscreen, ANT+/Bluetooth, and budget units compared for…" href="/blog/best-bike-computer-for-indoor-cycling" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Cadence Sensor for Indoor Cycling & Spin (2027)" excerpt="The best cadence sensors for indoor cycling, CooSpo, CYCPLUS, Magene, GEOID, and iGPSPORT compared for accuracy…" href="/blog/best-cadence-sensor-for-indoor-cycling" category="Spin" readTime="8 min read" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Gloves (2026): 5 Verified Grip Gloves" excerpt="5 verified, in-stock Pilates grip gloves on Amazon: TAVI, Gaiam, oasymala and Eurzom for reformer, barre and mat…" href="/blog/best-pilates-gloves" category="Guide" readTime="6 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>

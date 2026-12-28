@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Luxury Pilates Leggings (2026)",
+  title: "Best Luxury Pilates Leggings (2027)",
   description: "The best luxury Pilates leggings on Amazon: Wolford, Splits59, Varley, Sweaty Betty, Year of Ours and Beyond Yoga compared for fabric, fit and durability.",
   keywords: [
     "best luxury pilates leggings",
-    "luxury pilates leggings 2026",
+    "luxury pilates leggings 2027",
     "high end pilates leggings",
     "designer pilates leggings women",
     "wolford pilates leggings",
@@ -24,15 +24,15 @@ export const metadata: Metadata = {
     "premium pilates workout tights",
   ],
   openGraph: {
-    title: "Best Luxury Pilates Leggings (2026)",
+    title: "Best Luxury Pilates Leggings (2027)",
     description: "Wolford, Splits59, Varley, Sweaty Betty and Year of Ours: the investment-grade leggings serious practitioners actually reach for, all available on Amazon.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-luxury-pilates-leggings",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png", width: 1200, height: 630, alt: "Best Luxury Pilates Leggings 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png", width: 1200, height: 630, alt: "Best Luxury Pilates Leggings 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Luxury Pilates Leggings (2026)",
+    title: "Best Luxury Pilates Leggings (2027)",
     description: "Wolford, Splits59, Varley, Sweaty Betty and Year of Ours: the investment-grade leggings for serious practitioners.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png"],
   },
@@ -102,7 +102,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      headline: "Best Luxury Pilates Leggings (2026)",
+      headline: "Best Luxury Pilates Leggings (2027)",
       description: "The best luxury Pilates leggings on Amazon: Wolford, Splits59, Varley, Sweaty Betty, Year of Ours and Beyond Yoga compared for fabric, fit and durability.",
       url: "https://pilatescollectiveclub.com/blog/best-luxury-pilates-leggings",
       datePublished: "2026-07-06",
@@ -139,7 +139,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Most Luxurious", "Best Lightweight Feel", "Best London Luxury", "Best Sculpting Legging", "The Benchmark", "Softest Fabric"];
 
-const ITEM_LIST = productItemList("Best Luxury Pilates Leggings (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Best Luxury Pilates Leggings (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BestLuxuryPilatesLeggingsPage() {
   return (
@@ -154,7 +154,7 @@ export default function BestLuxuryPilatesLeggingsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#0a0a0a" }}>Clothing</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Luxury Pilates Leggings<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
+              Best Luxury Pilates Leggings<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -171,7 +171,7 @@ export default function BestLuxuryPilatesLeggingsPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/stitch-retail-activewear.png" alt="Best Luxury Pilates Leggings 2026" fill className="object-cover" priority />
+              <Image src="/pictures/stitch-retail-activewear.png" alt="Best Luxury Pilates Leggings 2027" fill className="object-cover" priority />
             </div>
           </div>
         </section>
@@ -210,11 +210,11 @@ export default function BestLuxuryPilatesLeggingsPage() {
             <div style={{ marginTop: "64px" }}>
               <h2 style={{ fontSize: "12.5px", fontWeight: 700, color: "#9a9490", marginBottom: "28px" }}>Further Reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best High-Waist Pilates Leggings (2026)" excerpt="The complete high-rise roundup across all price points, from CRZ YOGA to Lululemon Align." href="/blog/best-high-waist-pilates-leggings" category="Clothing" readTime="9 min" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Best High-Waist Pilates Leggings (2027)" excerpt="The complete high-rise roundup across all price points, from CRZ YOGA to Lululemon Align." href="/blog/best-high-waist-pilates-leggings" category="Clothing" readTime="9 min" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
                 <ArticleCard title="Varley Pilates Activewear" excerpt="A deep dive into Varley's collection: the LA luxury brand that redefined studio activewear." href="/blog/varley-pilates-activewear" category="Brand Guide" readTime="7 min" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Leggings for Lagree (2026): 5 Pairs by Use" excerpt="The best leggings for Lagree: what matters on a moving Megaformer carriage, plus five verified pairs from budget…" href="/blog/best-leggings-for-lagree" category="Lagree" readTime="9 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Leggings for Reformer Pilates (2026): Compared & Ranked" excerpt="The best leggings for reformer Pilates in 2026: Lululemon Align, Alo Airbrush, Varley, Vuori, and Gymshark…" href="/blog/best-leggings-for-reformer-pilates" category="Activewear" readTime="8 min read" imageUrl="/pictures/stitch-teaser-pose-back.png" />
+                <ArticleCard title="Best Pilates Leggings (2027): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Leggings for Lagree (2027): 5 Pairs by Use" excerpt="The best leggings for Lagree: what matters on a moving Megaformer carriage, plus five verified pairs from budget…" href="/blog/best-leggings-for-lagree" category="Lagree" readTime="9 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
+                <ArticleCard title="Best Leggings for Reformer Pilates (2027): Compared & Ranked" excerpt="The best leggings for reformer Pilates in 2027: Lululemon Align, Alo Airbrush, Varley, Vuori, and Gymshark…" href="/blog/best-leggings-for-reformer-pilates" category="Activewear" readTime="8 min read" imageUrl="/pictures/stitch-teaser-pose-back.png" />
               </div>
             </div>
           </div>

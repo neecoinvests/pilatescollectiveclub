@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Weighted Vests for Pilates Practitioners (2026)",
+  title: "Best Weighted Vests for Pilates Practitioners (2027)",
   description: "Weighted vests ranked for Pilates practitioners: adjustable, women's-fit and low-profile models for walking and standing work, plus when not to wear one.",
-  keywords: ["best weighted vest for pilates", "weighted vest bone density", "adjustable weighted vest", "womens weighted vest", "weighted vest for walking", "low profile weighted vest", "weighted vest osteoporosis", "rucking vest", "weighted vest standing work", "weighted vest 2026"],
+  keywords: ["best weighted vest for pilates", "weighted vest bone density", "adjustable weighted vest", "womens weighted vest", "weighted vest for walking", "low profile weighted vest", "weighted vest osteoporosis", "rucking vest", "weighted vest standing work", "weighted vest 2027"],
   openGraph: {
-    title: "Best Weighted Vests for Pilates Practitioners (2026)",
+    title: "Best Weighted Vests for Pilates Practitioners (2027)",
     description: "Adjustable, women's-fit and low-profile vests for walking and standing work, and the sessions you should never wear one for.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-weighted-vest-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Weighted Vests for Pilates Practitioners (2026)",
+    title: "Best Weighted Vests for Pilates Practitioners (2027)",
     description: "The vests worth buying for load-bearing work alongside Pilates, and when to leave them off.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Weighted Vests for Pilates Practitioners (2026)",
+      "headline": "Best Weighted Vests for Pilates Practitioners (2027)",
       "description": "Adjustable, women's-fit, light, low-profile and heavy weighted vests compared for load-bearing work alongside Pilates, plus when not to wear one.",
       "url": "https://pilatescollectiveclub.com/blog/best-weighted-vest-for-pilates",
       "datePublished": "2026-09-10",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Weighted Vests for Pilates Practitioners (2026)",
+      "name": "Best Weighted Vests for Pilates Practitioners (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -229,10 +229,10 @@ export default function BestWeightedVestForPilatesPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates for Osteoporosis" excerpt="Which exercises build and protect bone, and the spinal flexion to avoid entirely." href="/blog/pilates-for-osteoporosis" category="Health" readTime="11 min read" date="June 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ankle Weights (2026)" excerpt="Adjustable and fixed ankle weights for the side-lying and standing leg series." href="/blog/best-pilates-ankle-weights" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-pilates-ball-mat.png" />
-                <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Mini Resistance Loops for Pilates (2026): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ball (2026): 7 Picks, Mini to Stability" excerpt="Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ankle Weights (2027)" excerpt="Adjustable and fixed ankle weights for the side-lying and standing leg series." href="/blog/best-pilates-ankle-weights" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-pilates-ball-mat.png" />
+                <ArticleCard title="Best Exercise Sliders for Pilates (2027): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Mini Resistance Loops for Pilates (2027): 5 Picks" excerpt="Five real, currently-sold mini resistance loop band sets for Pilates glute and hip activation, Fit Simplify…" href="/blog/best-mini-resistance-loops-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ball (2027): 7 Picks, Mini to Stability" excerpt="Seven Pilates balls ranked: Balanced Body's 12-inch ball, Bala, ProBody mini and 65cm stability balls, the RitFit…" href="/blog/best-pilates-ball" category="Guide" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
               </div>
             </div>
           </div>

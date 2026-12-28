@@ -13,7 +13,7 @@ import BlogSidebar from "@/components/BlogSidebar";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates vs Barre (2026): Which Workout Is Right for You?",
+  title: "Pilates vs Barre (2027): Which Workout Is Right for You?",
   description: "Pilates vs. barre: muscle focus, equipment, intensity, and results compared. Which class is better for your goals, schedule, and fitness level?",
   keywords: [
     "pilates vs barre",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     "pilates vs barre for back pain",
   ],
   openGraph: {
-    title: "Pilates vs Barre (2026): Which Is Right for You?",
+    title: "Pilates vs Barre (2027): Which Is Right for You?",
     description: "Pilates vs barre: how they differ in core focus, equipment, rehabilitation, cardio, and cost. Everything you need to choose the right discipline.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-vs-barre",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pilates vs Barre (2026): Which Is Right for You?",
+    title: "Pilates vs Barre (2027): Which Is Right for You?",
     description: "Pilates vs barre: how they differ in core focus, equipment, rehabilitation, cardio, and cost. Everything you need to choose.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg"],
   },
@@ -58,7 +58,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates vs Barre (2026): Which Workout Is Right for You?",
+      "headline": "Pilates vs Barre (2027): Which Workout Is Right for You?",
       "url": "https://pilatescollectiveclub.com/blog/pilates-vs-barre",
       "datePublished": "2026-05-16",
       "dateModified": "2026-10-20",
@@ -146,7 +146,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["A mat for floor work in both methods", "Standard studio footwear for Pilates and barre", "Light bands that bridge both disciplines", "A Pilates prop with no barre equivalent", "Thoracic opening, used more in Pilates"];
 
-const ITEM_LIST = productItemList("Pilates vs Barre (2026): Which Workout Is Right for You?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates vs Barre (2027): Which Workout Is Right for You?", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesVsBarrePage() {
   return (

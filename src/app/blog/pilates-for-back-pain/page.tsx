@@ -12,7 +12,7 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Back Pain (2026): What the Research Shows",
+  title: "Pilates for Back Pain (2027): What the Research Shows",
   description: "Pilates for back pain: the best reformer and mat exercises for lumbar support, disc issues, and SI joint pain. Evidence-based guidance from physios.",
   openGraph: {
     title: "Pilates for Back Pain: What the Research Shows",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: "The evidence for Pilates as a treatment for back pain: what it can and can't do.",
     images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"],
   },
-  keywords: ["pilates for back pain", "pilates lower back pain", "pilates chronic back pain", "pilates for lumbar pain", "reformer pilates back pain", "pilates spine health", "pilates for herniated disc", "pilates back pain research", "pilates vs physiotherapy back pain", "pilates back pain 2026"],
+  keywords: ["pilates for back pain", "pilates lower back pain", "pilates chronic back pain", "pilates for lumbar pain", "reformer pilates back pain", "pilates spine health", "pilates for herniated disc", "pilates back pain research", "pilates vs physiotherapy back pain", "pilates back pain 2027"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/pilates-for-back-pain",
   },
@@ -135,7 +135,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["The dense mat used in clinical Pilates settings", "Thoracic mobilization and spinal articulation", "Light resistance for hip and glute activation", "Three resistance levels for back and core work", "Lumbar support for mat work and recovery"];
 
-const ITEM_LIST = productItemList("Pilates for Back Pain (2026): What the Research Shows", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Back Pain (2027): What the Research Shows", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 const FAQS = faqsFromJsonLd(jsonLd);
 

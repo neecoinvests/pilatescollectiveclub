@@ -13,7 +13,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/best-lagree-jacket";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-studio-entryway.png";
-const TITLE = "Lagree Jacket (2026): The Define Jacket & 6 Fitted Layers";
+const TITLE = "Lagree Jacket (2027): The Define Jacket & 6 Fitted Layers";
 const DESCRIPTION =
   "The best jackets for Lagree: the lululemon Define Jacket, a $48 Butterluxe alternative and fitted zip layers with thumbholes for the cold studio and walk home.";
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Jacket (2026): Define Jacket & Alternatives",
+    title: "Lagree Jacket (2027): Define Jacket & Alternatives",
     description: "The Define Jacket, a $48 alternative and fitted zip layers for Lagree class.",
     images: [HERO_IMAGE],
   },
@@ -193,7 +193,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Jackets for Lagree (2026)",
+      "name": "Best Jackets for Lagree (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -265,7 +265,7 @@ export default function LagreeJacketPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Layers</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree Jacket<br /><span style={{ color: "#a98a5f" }}>(2026): The Define Jacket &amp; 6 Fitted Layers</span>
+              Lagree Jacket<br /><span style={{ color: "#a98a5f" }}>(2027): The Define Jacket &amp; 6 Fitted Layers</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

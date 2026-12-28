@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Water Bottles for Pilates (2026): Compared & Ranked",
+  title: "Best Water Bottles for Pilates (2027): Compared & Ranked",
   description: "The best water bottles for Pilates: insulated, leak-proof, and sized right for studio use. Stanley, Hydro Flask, Owala, and more compared on reformer classes.",
-  keywords: ["best water bottle for pilates", "pilates water bottle 2026", "best insulated water bottle pilates", "stanley quencher pilates", "hydro flask pilates", "owala water bottle pilates", "best gym water bottle women", "pilates studio water bottle"],
+  keywords: ["best water bottle for pilates", "pilates water bottle 2027", "best insulated water bottle pilates", "stanley quencher pilates", "hydro flask pilates", "owala water bottle pilates", "best gym water bottle women", "pilates studio water bottle"],
   openGraph: {
-    title: "Best Water Bottles for Pilates (2026)",
+    title: "Best Water Bottles for Pilates (2027)",
     description: "The best water bottles for Pilates: insulated, leak-proof, studio-ready.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-water-bottle",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Water Bottles for Pilates (2026)",
+    title: "Best Water Bottles for Pilates (2027)",
     description: "The best water bottles for Pilates: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Water Bottles for Pilates (2026): Compared & Ranked",
+      "headline": "Best Water Bottles for Pilates (2027): Compared & Ranked",
       "description": "The best water bottles for Pilates: insulated, leak-proof, and sized for studio use.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-water-bottle",
       "datePublished": "2026-06-26",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Water Bottles for Pilates (2026)",
+      "name": "Best Water Bottles for Pilates (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,7 +159,7 @@ export default function BestPilatesWaterBottlePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Water Bottles<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
+              Best Water Bottles<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -217,11 +217,11 @@ export default function BestPilatesWaterBottlePage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Bags (2026)" excerpt="Studio totes, duffels, and mat carriers: the complete guide for every type of practitioner." href="/blog/best-pilates-bag" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Bags (2027)" excerpt="Studio totes, duffels, and mat carriers: the complete guide for every type of practitioner." href="/blog/best-pilates-bag" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Pilates Studio Bag Essentials" excerpt="Everything you actually need in your Pilates bag, and what you can leave at home." href="/blog/pilates-studio-bag-essentials" category="Guide" readTime="6 min read" date="April 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Water Bottle for Lagree (2026): 5 Bottles Ranked" excerpt="The best water bottles for sweaty Lagree classes: LARQ, YETI, Owala and Stanley, compared on one-handed drinking…" href="/blog/best-water-bottle-for-lagree" category="Lagree" readTime="7 min read" imageUrl="/pictures/stitch-water-towel-bench.png" />
-                <ArticleCard title="Best Water Bottle Holders for Spin Bikes (2026)" excerpt="Never lose your water mid-ride. We ranked the best water bottle holders and cages for Peloton, Schwinn…" href="/blog/best-water-bottle-holder-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Pilates Essentials (2026): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
+                <ArticleCard title="Best Water Bottle for Lagree (2027): 5 Bottles Ranked" excerpt="The best water bottles for sweaty Lagree classes: LARQ, YETI, Owala and Stanley, compared on one-handed drinking…" href="/blog/best-water-bottle-for-lagree" category="Lagree" readTime="7 min read" imageUrl="/pictures/stitch-water-towel-bench.png" />
+                <ArticleCard title="Best Water Bottle Holders for Spin Bikes (2027)" excerpt="Never lose your water mid-ride. We ranked the best water bottle holders and cages for Peloton, Schwinn…" href="/blog/best-water-bottle-holder-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Pilates Essentials (2027): Every Must-Have in One List" excerpt="Every Pilates must-have on one page, best, budget and splurge picks, verified in-stock prices, and what the full…" href="/blog/pilates-essentials" category="Guide" readTime="12 min read" imageUrl="/pictures/stitch-pilates-essentials-logbook.png" />
               </div>
             </div>
           </div>

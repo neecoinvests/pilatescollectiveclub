@@ -13,7 +13,7 @@ import PartnerBrandEntry from "@/components/PartnerBrandEntry";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/lagree-fitness";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-reformers-aerial-row.png";
-const TITLE = "Lagree Fitness (2026): The Micro, Megaformer & What to Buy";
+const TITLE = "Lagree Fitness (2027): The Micro, Megaformer & What to Buy";
 const DESCRIPTION =
   "Lagree Fitness explained: the method, the Megaformer, and The Micro ($990) sold on Lagree's own Amazon store, plus every accessory and the full setup cost.";
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Fitness (2026): The Micro & Megaformer",
+    title: "Lagree Fitness (2027): The Micro & Megaformer",
     description: "The Lagree Fitness brand guide: The Micro ($990), its accessories and the full home setup cost.",
     images: [HERO_IMAGE],
   },
@@ -241,7 +241,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Lagree Fitness Machines and Accessories (2026)",
+      "name": "Lagree Fitness Machines and Accessories (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -342,7 +342,7 @@ export default function LagreeFitnessPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree Fitness<br /><span style={{ color: "#a98a5f" }}>(2026): The Micro, Megaformer &amp; What to Buy</span>
+              Lagree Fitness<br /><span style={{ color: "#a98a5f" }}>(2027): The Micro, Megaformer &amp; What to Buy</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 11 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

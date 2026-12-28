@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Floor Mat for Spin Bike (2026): Top Picks Compared",
+  title: "Best Floor Mat for Spin Bike (2027): Top Picks Compared",
   description: "The best floor mats for spin bikes and indoor cycling: compared for thickness, sweat absorption, bike stability, and floor protection on hardwood, tile, and carpet.",
-  keywords: ["best floor mat for spin bike", "exercise bike floor mat 2026", "indoor cycling mat hardwood", "peloton floor mat", "sweat mat spin bike", "bike mat for home gym", "equipment floor protector cycling"],
+  keywords: ["best floor mat for spin bike", "exercise bike floor mat 2027", "indoor cycling mat hardwood", "peloton floor mat", "sweat mat spin bike", "bike mat for home gym", "equipment floor protector cycling"],
   openGraph: {
-    title: "Best Floor Mat for Spin Bike (2026)",
+    title: "Best Floor Mat for Spin Bike (2027)",
     description: "Floor mats compared for sweat absorption, bike stability, and floor protection.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-floor-mat-for-spin-bike",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg", width: 1200, height: 630, alt: "Best Floor Mat for Spin Bike 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg", width: 1200, height: 630, alt: "Best Floor Mat for Spin Bike 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Floor Mat for Spin Bike (2026)",
+    title: "Best Floor Mat for Spin Bike (2027)",
     description: "Floor mats compared for spin bikes and indoor cycling setups.",
     images: ["https://pilatescollectiveclub.com/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Floor Mat for Spin Bike (2026)",
+      "headline": "Best Floor Mat for Spin Bike (2027)",
       "description": "Floor mats compared for sweat absorption, bike stability, and floor protection.",
       "url": "https://pilatescollectiveclub.com/blog/best-floor-mat-for-spin-bike",
       "datePublished": "2026-06-30",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Floor Mats for Spin Bikes (2026)",
+      "name": "Best Floor Mats for Spin Bikes (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,13 +149,13 @@ export default function BestFloorMatSpinBikePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Indoor Cycling</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Floor Mat<br /><span style={{ color: "#a98a5f" }}>for Spin Bike (2026)</span>
+              Best Floor Mat<br /><span style={{ color: "#a98a5f" }}>for Spin Bike (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              A spin bike without a floor mat scratches hardwood, vibrates into surrounding rooms, and leaves sweat pooling directly on the floor. The right mat solves all three problems and costs a fraction of the bike itself. This guide compares the five best-value options for 2026, from budget Peloton-compatible mats to a pick from an established fitness brand.
+              A spin bike without a floor mat scratches hardwood, vibrates into surrounding rooms, and leaves sweat pooling directly on the floor. The right mat solves all three problems and costs a fraction of the bike itself. This guide compares the five best-value options for 2027, from budget Peloton-compatible mats to a pick from an established fitness brand.
             </p>
           </div>
         </section>
@@ -163,7 +163,7 @@ export default function BestFloorMatSpinBikePage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" alt="Best floor mat for spin bike 2026" fill className="object-cover" />
+              <Image src="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" alt="Best floor mat for spin bike 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -208,11 +208,11 @@ export default function BestFloorMatSpinBikePage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2026)" excerpt="Peloton, Schwinn IC4, NordicTrack, and budget bikes compared for resistance, ride feel, and connected apps." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Cycling Gloves for Spin Class (2026)" excerpt="Padded cycling gloves compared for grip, palm cushioning, and ventilation during high-output spin sessions." href="/blog/best-cycling-gloves-for-spin-class" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
-                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2026): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Spin Bike Seat Cushions (2026): Compared & Ranked" excerpt="Spin bike seat cushions and replacement saddles ranked, plus the honest fix order, because a thick gel cover often…" href="/blog/best-spin-bike-seat-cushion" category="Spin" readTime="8 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Spin Bikes Under $500 (2026): Compared & Ranked" excerpt="Indoor cycling bikes under $500 ranked on flywheel weight, drive type and resistance, plus why magnetic beats…" href="/blog/best-spin-bike-under-500" category="Spin" readTime="10 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2027)" excerpt="Peloton, Schwinn IC4, NordicTrack, and budget bikes compared for resistance, ride feel, and connected apps." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Gloves for Spin Class (2027)" excerpt="Padded cycling gloves compared for grip, palm cushioning, and ventilation during high-output spin sessions." href="/blog/best-cycling-gloves-for-spin-class" category="Equipment" readTime="7 min read" date="June 2026" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
+                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2027): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Spin Bike Seat Cushions (2027): Compared & Ranked" excerpt="Spin bike seat cushions and replacement saddles ranked, plus the honest fix order, because a thick gel cover often…" href="/blog/best-spin-bike-seat-cushion" category="Spin" readTime="8 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Spin Bikes Under $500 (2027): Compared & Ranked" excerpt="Indoor cycling bikes under $500 ranked on flywheel weight, drive type and resistance, plus why magnetic beats…" href="/blog/best-spin-bike-under-500" category="Spin" readTime="10 min read" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
               </div>
             </div>
           </div>

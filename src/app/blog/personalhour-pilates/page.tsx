@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "PersonalHour Pilates Reformers Reviewed (2026): Full Range",
+  title: "PersonalHour Pilates Reformers Reviewed (2027): Full Range",
   description: "PersonalHour Pilates' full reformer range reviewed: six real, verified Amazon listings from $1,415 to $2,690, compared for build quality, spring system, and value.",
-  keywords: ["personal hour pilates review", "personalhour reformer review 2026", "personal hour pilates reformer", "is personal hour pilates good", "personal hour vs aeropilates", "personal hour pilates buy", "janet la force plus", "personalhour zous pro", "personalhour nour 2.0"],
+  keywords: ["personal hour pilates review", "personalhour reformer review 2027", "personal hour pilates reformer", "is personal hour pilates good", "personal hour vs aeropilates", "personal hour pilates buy", "janet la force plus", "personalhour zous pro", "personalhour nour 2.0"],
   openGraph: {
-    title: "PersonalHour Pilates (2026): Full Reformer Range, Honestly Reviewed",
+    title: "PersonalHour Pilates (2027): Full Reformer Range, Honestly Reviewed",
     description: "PersonalHour Pilates reviewed: six genuine, live Amazon listings spanning $1,415 to $2,690.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/personalhour-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "PersonalHour Pilates (2026): Full Range Reviewed",
+    title: "PersonalHour Pilates (2027): Full Range Reviewed",
     description: "PersonalHour's wood-frame reformer range, honestly reviewed: six real listings.",
     images: ["https://pilatescollectiveclub.com/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "PersonalHour Pilates (2026): Full Reformer Range, Honestly Reviewed",
+      "headline": "PersonalHour Pilates (2027): Full Reformer Range, Honestly Reviewed",
       "description": "PersonalHour Pilates' full reformer range reviewed: six genuine, live Amazon listings spanning $1,415 to $2,690, from the entry-level Zous Pro to the flagship Janet La Force Plus.",
       "url": "https://pilatescollectiveclub.com/blog/personalhour-pilates",
       "datePublished": "2026-05-21",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "PersonalHour Pilates Equipment (2026)",
+      "name": "PersonalHour Pilates Equipment (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -160,7 +160,7 @@ export default function PersonalHourPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Equipment</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              PersonalHour Pilates<br /><span style={{ color: "#a98a5f" }}>(2026): Equipment Reviewed</span>
+              PersonalHour Pilates<br /><span style={{ color: "#a98a5f" }}>(2027): Equipment Reviewed</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

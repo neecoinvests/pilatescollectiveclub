@@ -13,7 +13,7 @@ import { jsonLdHtml } from "@/lib/schema";
 
 const PAGE_URL = "https://pilatescollectiveclub.com/blog/best-lagree-shirts";
 const HERO_IMAGE = "https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png";
-const TITLE = "Lagree Shirts & Hoodies (2026): Fitted Tees & Fan Merch";
+const TITLE = "Lagree Shirts & Hoodies (2027): Fitted Tees & Fan Merch";
 const DESCRIPTION =
   "The best Lagree shirts: fitted tees that stay put on the Megaformer, plus the 'I Love Lagree' tees and hoodies on Amazon, and which ones are official.";
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Shirts & Hoodies (2026)",
+    title: "Lagree Shirts & Hoodies (2027)",
     description: "Fitted tees for class and Lagree fan tees and hoodies, from $18.75.",
     images: [HERO_IMAGE],
   },
@@ -213,7 +213,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Lagree Shirts & Hoodies (2026)",
+      "name": "Best Lagree Shirts & Hoodies (2027)",
       "numberOfItems": ALL_ITEMS.length,
       "itemListElement": ALL_ITEMS.map((p, i) => ({
         "@type": "ListItem",
@@ -294,7 +294,7 @@ export default function LagreeShirtsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Tees &amp; Hoodies</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree Shirts &amp; Hoodies<br /><span style={{ color: "#a98a5f" }}>(2026): Fitted Tees &amp; Fan Merch</span>
+              Lagree Shirts &amp; Hoodies<br /><span style={{ color: "#a98a5f" }}>(2027): Fitted Tees &amp; Fan Merch</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={QUICK_PICKS[0].name} price={QUICK_PICKS[0].price} note={QUICK_PICKS[0].note} url={QUICK_PICKS[0].url} />

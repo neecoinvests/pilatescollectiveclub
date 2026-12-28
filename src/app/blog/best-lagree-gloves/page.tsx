@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Lagree Gloves (2026): Do You Need Them? Best Picks",
+  title: "Lagree Gloves (2027): Do You Need Them? Best Picks",
   description: "Do you need Lagree gloves? An honest guide to grip gloves, wrist wraps and grip pads for Megaformer handles and straps, with prices verified October 2026.",
   keywords: ["lagree gloves", "gloves for lagree", "megaformer gloves", "grip gloves lagree", "lagree handles gloves", "do you need gloves for lagree", "lagree wrist wraps", "fingerless gloves lagree", "megaformer handle grip", "pilates grip gloves"],
   openGraph: {
-    title: "Lagree Gloves (2026): Do You Need Them? Best Picks",
+    title: "Lagree Gloves (2027): Do You Need Them? Best Picks",
     description: "Gloves are optional in Lagree. Who actually benefits (sweaty hands on handles, calluses, wrists in long planks) and the verified picks for each.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-lagree-gloves",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Gloves (2026): Do You Need Them? Best Picks",
+    title: "Lagree Gloves (2027): Do You Need Them? Best Picks",
     description: "An honest guide to gloves, wrist wraps and grip pads for the Megaformer.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-hands-on-carriage.png"],
   },
@@ -118,7 +118,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Lagree Gloves (2026): Do You Need Them? Best Picks",
+      "headline": "Lagree Gloves (2027): Do You Need Them? Best Picks",
       "description": "Do you need Lagree gloves? An honest guide to grip gloves, wrist wraps and grip pads for Megaformer handles and straps, with prices verified October 2026.",
       "url": "https://pilatescollectiveclub.com/blog/best-lagree-gloves",
       "datePublished": "2026-10-02",
@@ -130,7 +130,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Lagree Gloves (2026)",
+      "name": "Best Lagree Gloves (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -177,7 +177,7 @@ export default function BestLagreeGlovesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree Gloves<br /><span style={{ color: "#a98a5f" }}>Do You Need Them? Best Picks (2026)</span>
+              Lagree Gloves<br /><span style={{ color: "#a98a5f" }}>Do You Need Them? Best Picks (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -295,7 +295,7 @@ export default function BestLagreeGlovesPage() {
                 <ArticleCard title="Lagree Socks: Best Grip Socks for Lagree" excerpt="Full-toe, closed-toe, toeless and men's grip socks for a moving Megaformer carriage." href="/blog/best-lagree-grip-socks" category="Lagree" readTime="9 min read" date="October 2026" />
                 <ArticleCard title="Best Lagree Carriage Handles" excerpt="Megaformer handles, the Micro Handlebars and the grip aids that go with them." href="/blog/best-lagree-carriage-handles" category="Lagree" readTime="8 min read" date="October 2026" />
                 <ArticleCard title="Lagree Essentials" excerpt="Everything to wear, bring and buy for Lagree, on one page." href="/blog/lagree-essentials" category="Lagree" readTime="12 min read" date="October 2026" />
-                <ArticleCard title="Best Pilates Gloves" excerpt="Verified grip gloves for reformer and mat Pilates." href="/blog/best-pilates-gloves" category="Equipment" readTime="8 min read" date="2026" />
+                <ArticleCard title="Best Pilates Gloves" excerpt="Verified grip gloves for reformer and mat Pilates." href="/blog/best-pilates-gloves" category="Equipment" readTime="8 min read" date="2027" />
               </div>
             </div>
           </div>

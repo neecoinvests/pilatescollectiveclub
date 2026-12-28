@@ -1,5 +1,5 @@
 {
- "checkedAt": 1798376196434,
+ "checkedAt": 1798483709999,
  "offers": {
   "B0G4HZCX6G": {
    "price": "$799.99",
@@ -31,6 +31,16 @@
    "soldBy": "Amazon.com",
    "image": "https://m.media-amazon.com/images/I/315+bjBhWHL._SL500_.jpg",
    "deal": "Limited time deal"
+  },
+  "B0DV7JN7ZD": {
+   "price": "$179.99",
+   "amount": 179.99,
+   "was": "$219.99",
+   "wasLabel": "List price",
+   "pct": 18,
+   "inStock": true,
+   "soldBy": "TheraGun",
+   "image": "https://m.media-amazon.com/images/I/318xh5e05-L._SL500_.jpg"
   },
   "B09WF4GPPC": {
    "price": "$16.79",
@@ -67,7 +77,7 @@
   "B009HX5GMI": {
    "price": "$26.72",
    "amount": 26.72,
-   "was": "$36.13",
+   "was": "$36.10",
    "wasLabel": "Was",
    "pct": 26,
    "inStock": true,
@@ -112,6 +122,7 @@
    "wasLabel": "List price",
    "pct": 15,
    "inStock": true,
+   "lowStock": true,
    "soldBy": "Amazon.com",
    "image": "https://m.media-amazon.com/images/I/51kXC4T+vKL._SL500_.jpg"
   },

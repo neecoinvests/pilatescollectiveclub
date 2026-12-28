@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in San Antonio, TX (2026)",
+  title: "Best Pilates Studios in San Antonio, TX (2027)",
   description: "The best Pilates studios in San Antonio: top-rated boutiques on the north side plus Club Pilates from Alamo Heights to the far west. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates san antonio", "reformer pilates san antonio", "best pilates studios san antonio tx", "pilates studio san antonio", "pilates classes san antonio", "alamo heights pilates", "pilates stone oak tx", "pilates texas", "best reformer pilates san antonio"],
   openGraph: {
-    title: "Best Pilates Studios in San Antonio, TX (2026)",
+    title: "Best Pilates Studios in San Antonio, TX (2027)",
     description:
       "Six curated Pilates studios in San Antonio: Alamo Heights and Pearl District reformer boutiques. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in San Antonio (2026)",
+    title: "Best Pilates Studios in San Antonio (2027)",
     description:
       "The 6 best Pilates studios in San Antonio: curated, verified, and reviewed for 2026.",
     images: [
@@ -282,7 +282,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in San Antonio, TX (2026)",
+      headline: "Best Pilates Studios in San Antonio, TX (2027)",
       url: "https://pilatescollectiveclub.com/cities/san-antonio",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -314,7 +314,7 @@ export default function SanAntonioPage() {
               sprawl of Stone Oak and Alamo Ranch, has produced a Pilates scene that reflects its diversity:
               military-adjacent studios built for high-frequency training, affluent north-side boutiques catering
               to discerning professionals, and accessible west-side options serving the city's large family and
-              healthcare communities. We've identified the six San Antonio studios that consistently deliver in 2026.
+              healthcare communities. We've identified the six San Antonio studios that consistently deliver in 2027.
             </p>
           </div>
         </section>

@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates for Hip Pain (2026): Exercises That Actually Help",
+  title: "Pilates for Hip Pain (2027): Exercises That Actually Help",
   description: "Pilates for hip pain: which exercises relieve hip flexor tightness, bursitis, and labral irritation, and which movements to avoid. Evidence-based guide.",
-  keywords: ["pilates for hip pain", "pilates hip flexor pain", "pilates hip bursitis", "pilates tight hips", "pilates hip impingement", "pilates hip arthritis", "pilates hip labrum", "pilates hip strengthening", "pilates hip exercises", "hip pain relief pilates 2026"],
+  keywords: ["pilates for hip pain", "pilates hip flexor pain", "pilates hip bursitis", "pilates tight hips", "pilates hip impingement", "pilates hip arthritis", "pilates hip labrum", "pilates hip strengthening", "pilates hip exercises", "hip pain relief pilates 2027"],
   openGraph: {
-    title: "Pilates for Hip Pain (2026): The Exercises That Help and Those to Avoid",
+    title: "Pilates for Hip Pain (2027): The Exercises That Help and Those to Avoid",
     description: "Evidence-based guide to using Pilates for hip pain: flexor tightness, bursitis, impingement, and arthritis.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-for-hip-pain",
@@ -36,7 +36,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates for Hip Pain (2026): Exercises That Actually Help",
+      "headline": "Pilates for Hip Pain (2027): Exercises That Actually Help",
       "description": "Evidence-based guide to managing hip pain through Pilates, which exercises help, which to avoid, and how to modify for common hip conditions.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-for-hip-pain",
       "datePublished": "2026-06-01",
@@ -76,7 +76,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Stable surface for side-lying and supine hip work", "Hip flexor, glute and IT band release before class", "Mini loops for clamshells and side-lying leg lifts", "Inner-thigh resistance to balance abductor work", "Full-length roller for spinal and thoracic work"];
 
-const ITEM_LIST = productItemList("Pilates for Hip Pain (2026): Exercises That Actually Help", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Pilates for Hip Pain (2027): Exercises That Actually Help", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function PilatesForHipPainPage() {
   return (
@@ -248,9 +248,9 @@ export default function PilatesForHipPainPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Pilates for Back Pain" excerpt="Clinical research meets practical guidance on using Pilates to address chronic lower back pain." href="/blog/pilates-for-back-pain" category="Health" readTime="10 min read" date="June 2026" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
                 <ArticleCard title="Pilates for Runners" excerpt="Hip stability, IT band relief, and cadence work: the specific Pilates that helps runners." href="/blog/pilates-for-runners" category="Performance" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Pilates for Sciatica (2026): Safe Exercises & What to Avoid" excerpt="Pilates for sciatica: which exercises calm nerve pain, which aggravate a disc, and how the approach changes for…" href="/blog/pilates-for-sciatica" category="Health" readTime="12 min read" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
-                <ArticleCard title="Pilates for Knee Pain (2026): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
-                <ArticleCard title="Pilates for Osteoporosis (2026): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
+                <ArticleCard title="Pilates for Sciatica (2027): Safe Exercises & What to Avoid" excerpt="Pilates for sciatica: which exercises calm nerve pain, which aggravate a disc, and how the approach changes for…" href="/blog/pilates-for-sciatica" category="Health" readTime="12 min read" imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" />
+                <ArticleCard title="Pilates for Knee Pain (2027): Exercises & What to Avoid" excerpt="Pilates for knee pain: which exercises strengthen the structures around the knee, which are safe with different…" href="/blog/pilates-for-knee-pain" category="Health" readTime="11 min read" imageUrl="/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" />
+                <ArticleCard title="Pilates for Osteoporosis (2027): Safe Exercise Guide" excerpt="Pilates for osteoporosis and osteopenia: which exercises safely build bone density, which to avoid, and how to…" href="/blog/pilates-for-osteoporosis" category="Health" readTime="12 min read" imageUrl="/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg" />
               </div>
             </div>
           </div>

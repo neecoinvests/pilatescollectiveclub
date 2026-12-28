@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Charlotte, NC (2026)",
+  title: "Best Pilates Studios in Charlotte, NC (2027)",
   description: "The best Pilates studios in Charlotte: reformer and Lagree studios in South End, classical studios in Myers Park, Dilworth and Elizabeth. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates charlotte", "reformer pilates charlotte", "best pilates studios charlotte nc", "pilates studio charlotte", "pilates classes charlotte", "south end pilates charlotte", "myers park pilates", "pilates north carolina", "best reformer pilates charlotte"],
   openGraph: {
-    title: "Best Pilates Studios in Charlotte, NC (2026)",
+    title: "Best Pilates Studios in Charlotte, NC (2027)",
     description:
       "Six curated Pilates studios in Charlotte: South End reformer boutiques to Myers Park classical method. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Charlotte (2026)",
+    title: "Best Pilates Studios in Charlotte (2027)",
     description:
       "The 6 best Pilates studios in Charlotte: curated, verified, and reviewed for 2026.",
     images: [
@@ -302,7 +302,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Charlotte, NC (2026)",
+      headline: "Best Pilates Studios in Charlotte, NC (2027)",
       url: "https://pilatescollectiveclub.com/cities/charlotte",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },

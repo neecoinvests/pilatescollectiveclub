@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in San Diego, CA (2026)",
+  title: "Best Pilates Studios in San Diego, CA (2027)",
   description: "The best Pilates studios in San Diego: reformer studios in Hillcrest, La Jolla, North Park, Carmel Valley, Encinitas and more. Six verified picks for 2026.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates san diego", "reformer pilates san diego", "best pilates studios san diego ca", "pilates studio san diego", "pilates classes san diego", "la jolla pilates", "encinitas pilates", "pilates california", "best reformer pilates san diego", "pilates mission hills san diego"],
   openGraph: {
-    title: "Best Pilates Studios in San Diego, CA (2026)",
+    title: "Best Pilates Studios in San Diego, CA (2027)",
     description: "Six curated Pilates studios in San Diego: La Jolla and Encinitas reformer boutiques. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/san-diego",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in San Diego (2026)",
+    title: "Best Pilates Studios in San Diego (2027)",
     description: "Six curated Pilates studios in San Diego: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1538689621163-f0aa0c3db346?w=1200&q=80"],
   },
@@ -188,7 +188,7 @@ const jsonLd = {
     ]},
     { "@type": "ItemList", "name": "Best Pilates Studios in San Diego, CA", "url": "https://pilatescollectiveclub.com/cities/san-diego", "numberOfItems": 6,
       "itemListElement": STUDIOS.map((s, i) => ({ "@type": "ListItem", "position": i + 1, "item": { "@type": "ExerciseGym", "name": s.name, "description": s.review.slice(0, 200), "address": { "@type": "PostalAddress", "addressLocality": "San Diego", "addressRegion": "CA", "addressCountry": "US" } } })) },
-    { "@type": "Article", "headline": "The Best Pilates Studios in San Diego, CA (2026)", "url": "https://pilatescollectiveclub.com/cities/san-diego", "dateModified": "2026-10-03", "author": { "@type": "Organization", "name": "Pilates Collective Club" }, "publisher": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" } },
+    { "@type": "Article", "headline": "The Best Pilates Studios in San Diego, CA (2027)", "url": "https://pilatescollectiveclub.com/cities/san-diego", "dateModified": "2026-10-03", "author": { "@type": "Organization", "name": "Pilates Collective Club" }, "publisher": { "@type": "Organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" } },
   ],
 };
 

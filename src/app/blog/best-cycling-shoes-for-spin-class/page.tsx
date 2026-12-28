@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Cycling Shoes for Spin Class (2026)",
+  title: "Best Cycling Shoes for Spin Class (2027)",
   description: "The best clip-in cycling shoes for spin class: TIEM, Shimano and budget Peloton and SPD-compatible picks compared for value, compatibility and comfort.",
-  keywords: ["best cycling shoes for spin class", "spin shoes 2026", "peloton cycling shoes", "tiem cycling shoes review", "shimano spin shoes", "spd cycling shoes indoor", "clip in shoes spin class", "best indoor cycling shoes"],
+  keywords: ["best cycling shoes for spin class", "spin shoes 2027", "peloton cycling shoes", "tiem cycling shoes review", "shimano spin shoes", "spd cycling shoes indoor", "clip in shoes spin class", "best indoor cycling shoes"],
   openGraph: {
-    title: "Best Cycling Shoes for Spin Class (2026)",
+    title: "Best Cycling Shoes for Spin Class (2027)",
     description: "Clip-in and cage-compatible cycling shoes compared for power transfer, comfort, and compatibility.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-cycling-shoes-for-spin-class",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg", width: 1200, height: 630, alt: "Best Cycling Shoes for Spin Class 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg", width: 1200, height: 630, alt: "Best Cycling Shoes for Spin Class 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Cycling Shoes for Spin Class (2026)",
+    title: "Best Cycling Shoes for Spin Class (2027)",
     description: "Cycling shoes compared for indoor spin class power transfer and comfort.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Cycling Shoes for Spin Class (2026)",
+      "headline": "Best Cycling Shoes for Spin Class (2027)",
       "description": "Clip-in and cage-compatible cycling shoes compared for power transfer, comfort, and compatibility.",
       "url": "https://pilatescollectiveclub.com/blog/best-cycling-shoes-for-spin-class",
       "datePublished": "2026-06-30",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Cycling Shoes for Spin Class (2026)",
+      "name": "Best Cycling Shoes for Spin Class (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,13 +149,13 @@ export default function BestCyclingShoesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Indoor Cycling</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Cycling Shoes<br /><span style={{ color: "#a98a5f" }}>for Spin Class (2026)</span>
+              Best Cycling Shoes<br /><span style={{ color: "#a98a5f" }}>for Spin Class (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              The right cycling shoe locks your foot to the pedal and turns a generic spin session into genuine power-transfer training, but cleat compatibility, fit, and price vary widely between brands. This guide compares the five shoes most worth considering for home and studio cycling in 2026, from the dedicated-brand TIEM Slipstream to budget-friendly Peloton and SPD compatible picks.
+              The right cycling shoe locks your foot to the pedal and turns a generic spin session into genuine power-transfer training, but cleat compatibility, fit, and price vary widely between brands. This guide compares the five shoes most worth considering for home and studio cycling in 2027, from the dedicated-brand TIEM Slipstream to budget-friendly Peloton and SPD compatible picks.
             </p>
           </div>
         </section>
@@ -163,7 +163,7 @@ export default function BestCyclingShoesPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" alt="Best cycling shoes for spin class 2026" fill className="object-cover" />
+              <Image src="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" alt="Best cycling shoes for spin class 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -208,11 +208,11 @@ export default function BestCyclingShoesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2026)" excerpt="Peloton, Schwinn, NordicTrack, and budget bikes compared for building a home cycling studio." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Padded Cycling Shorts for Spin Class (2026)" excerpt="The most comfortable padded shorts for long indoor cycling sessions, compared by chamois quality and fit." href="/blog/best-padded-cycling-shorts-for-spin" category="Equipment" readTime="8 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Cycling Gloves for Spin Class (2026): Padded & Grip" excerpt="The best padded cycling gloves for indoor spin class, compared for palm cushioning, grip, breathability, and…" href="/blog/best-cycling-gloves-for-spin-class" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
-                <ArticleCard title="Best Moisture-Wicking Tops for Pilates & Spin (2026)" excerpt="Stay dry and comfortable through the hardest Lagree and spin sessions. We compared the best moisture-wicking tops…" href="/blog/best-moisture-wicking-top-for-pilates-and-spin" category="Spin" readTime="9 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Barefoot Shoes for Pilates Practitioners (2026)" excerpt="Barefoot shoes ranked for Pilates practitioners, wide toe boxes and zero drop that support what reformer footwork…" href="/blog/best-barefoot-shoes-for-pilates" category="Guide" readTime="9 min read" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
+                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2027)" excerpt="Peloton, Schwinn, NordicTrack, and budget bikes compared for building a home cycling studio." href="/blog/best-indoor-spin-bike-for-home-studio" category="Equipment" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Best Padded Cycling Shorts for Spin Class (2027)" excerpt="The most comfortable padded shorts for long indoor cycling sessions, compared by chamois quality and fit." href="/blog/best-padded-cycling-shorts-for-spin" category="Equipment" readTime="8 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Gloves for Spin Class (2027): Padded & Grip" excerpt="The best padded cycling gloves for indoor spin class, compared for palm cushioning, grip, breathability, and…" href="/blog/best-cycling-gloves-for-spin-class" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
+                <ArticleCard title="Best Moisture-Wicking Tops for Pilates & Spin (2027)" excerpt="Stay dry and comfortable through the hardest Lagree and spin sessions. We compared the best moisture-wicking tops…" href="/blog/best-moisture-wicking-top-for-pilates-and-spin" category="Spin" readTime="9 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Barefoot Shoes for Pilates Practitioners (2027)" excerpt="Barefoot shoes ranked for Pilates practitioners, wide toe boxes and zero drop that support what reformer footwork…" href="/blog/best-barefoot-shoes-for-pilates" category="Guide" readTime="9 min read" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
               </div>
             </div>
           </div>

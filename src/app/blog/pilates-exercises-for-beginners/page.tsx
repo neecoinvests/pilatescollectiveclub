@@ -10,7 +10,7 @@ import BlogSidebar from "@/components/BlogSidebar";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates Exercises for Beginners (2026): 10 Moves to Start",
+  title: "Pilates Exercises for Beginners (2027): 10 Moves to Start",
   description: "15 foundational Pilates exercises for beginners: reformer and mat moves explained with modifications, spring settings, and progression tips for new practitioners.",
   openGraph: {
     title: "10 Pilates Exercises for Beginners: The Essential Foundation",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: "The 10 foundational Pilates exercises every beginner should master first.",
     images: ["https://pilatescollectiveclub.com/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg"],
   },
-  keywords: ["pilates exercises for beginners", "beginner pilates moves 2026", "easy pilates exercises", "pilates starter exercises", "pilates reformer exercises beginners", "simple pilates mat moves", "foundational pilates exercises", "pilates workout beginners"],
+  keywords: ["pilates exercises for beginners", "beginner pilates moves 2027", "easy pilates exercises", "pilates starter exercises", "pilates reformer exercises beginners", "simple pilates mat moves", "foundational pilates exercises", "pilates workout beginners"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/pilates-exercises-for-beginners",
   },
@@ -192,7 +192,7 @@ const QUICK_PICKS = [
   { name: "Muezna Pilates Grip Socks (6 Pairs)", price: "$7.19", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Grip socks for your first studio class" },
 ];
 
-const ITEM_LIST = productItemList("Quick picks: Pilates Exercises for Beginners (2026): 10 Moves to Start", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Pilates Exercises for Beginners (2027): 10 Moves to Start", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function PilatesExercisesForBeginnersPage() {
   return (
@@ -293,20 +293,20 @@ export default function PilatesExercisesForBeginnersPage() {
               <div>
                 <h2 className="mb-8 r-d r-h2">Further reading</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <ArticleCard title="Best Pilates Mat (2026)" excerpt="Five mats ranked for beginners: firmness, grip, and spinal cushioning." href="/blog/best-pilates-mat" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                  <ArticleCard title="Best Pilates Starter Kit (2026)" excerpt="Everything to buy first (mat, grip socks, bands, ring) in the right order." href="/blog/best-pilates-starter-kit" category="Beginners" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" />
+                  <ArticleCard title="Best Pilates Mat (2027)" excerpt="Five mats ranked for beginners: firmness, grip, and spinal cushioning." href="/blog/best-pilates-mat" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                  <ArticleCard title="Best Pilates Starter Kit (2027)" excerpt="Everything to buy first (mat, grip socks, bands, ring) in the right order." href="/blog/best-pilates-starter-kit" category="Beginners" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" />
                 </div>
               </div>
             </section>
           </div>
 
           <BlogSidebar related={[
-            { title: "Best Pilates Mat (2026)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
+            { title: "Best Pilates Mat (2027)", href: "/blog/best-pilates-mat", readTime: "9 min read", imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" },
             { title: "Best Pilates Starter Kit", href: "/blog/best-pilates-starter-kit", readTime: "9 min read", imageUrl: "/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg" },
             { title: "How Often Should You Do Pilates?", href: "/blog/how-often-should-you-do-pilates", readTime: "7 min read", imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" },
-            { title: "Beginner's Guide to Reformer Pilates (2026): What to Expect", href: "/blog/beginners-guide-to-reformer-pilates", readTime: "7 min read", imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
-            { title: "Pilates Essentials (2026): Every Must-Have in One List", href: "/blog/pilates-essentials", readTime: "12 min read", imageUrl: "/pictures/stitch-pilates-essentials-logbook.png" },
-            { title: "Best Pilates Reformer Brands (2026): Complete Brand Guide", href: "/blog/best-pilates-reformer-brands", readTime: "18 min read", imageUrl: "/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" },
+            { title: "Beginner's Guide to Reformer Pilates (2027): What to Expect", href: "/blog/beginners-guide-to-reformer-pilates", readTime: "7 min read", imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
+            { title: "Pilates Essentials (2027): Every Must-Have in One List", href: "/blog/pilates-essentials", readTime: "12 min read", imageUrl: "/pictures/stitch-pilates-essentials-logbook.png" },
+            { title: "Best Pilates Reformer Brands (2027): Complete Brand Guide", href: "/blog/best-pilates-reformer-brands", readTime: "18 min read", imageUrl: "/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" },
           ]} />
         </div>
       </main>

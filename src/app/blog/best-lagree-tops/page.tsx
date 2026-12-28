@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Lagree Tops (2026): Fitted Tanks That Stay Put",
+  title: "Best Lagree Tops (2027): Fitted Tanks That Stay Put",
   description: "The best Lagree tops: fitted, sweat-wicking tanks that stay put in planks and never catch on springs or handles, plus a relaxed tank and how to wear it.",
   keywords: ["lagree tops", "best tops for lagree", "lagree tank top", "what to wear to lagree top", "workout tank for megaformer", "lagree outfit", "lagree workout top", "megaformer top", "fitted workout tank", "what to wear to lagree"],
   openGraph: {
-    title: "Best Lagree Tops (2026): Fitted Tanks That Stay Put",
+    title: "Best Lagree Tops (2027): Fitted Tanks That Stay Put",
     description: "Five tops for Lagree, chosen for fit, sweat and the Megaformer, with Amazon prices verified October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-lagree-tops",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Lagree Tops (2026)",
+    title: "Best Lagree Tops (2027)",
     description: "Fitted, sweat-wicking tanks that stay put through planks and stay clear of springs and handles.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-retail-activewear.png"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Lagree Tops (2026): Fitted Tanks That Stay Put",
+      "headline": "Best Lagree Tops (2027): Fitted Tanks That Stay Put",
       "description": "Tops for Lagree and Megaformer classes, chosen for a close fit through planks and inversions, sweat management, and staying clear of springs and handles.",
       "url": "https://pilatescollectiveclub.com/blog/best-lagree-tops",
       "datePublished": "2026-10-02",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Lagree Tops (2026)",
+      "name": "Best Lagree Tops (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -155,7 +155,7 @@ export default function BestLagreeTopsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Lagree Tops<br /><span style={{ color: "#a98a5f" }}>(2026)</span>
+              Best Lagree Tops<br /><span style={{ color: "#a98a5f" }}>(2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

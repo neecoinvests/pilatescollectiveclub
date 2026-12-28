@@ -11,7 +11,7 @@ import ArticleCard from "@/components/ArticleCard";
 import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
-const TITLE = "Lagree Handles (2026): Megaformer, Micro & Grip Aids";
+const TITLE = "Lagree Handles (2027): Megaformer, Micro & Grip Aids";
 const DESCRIPTION = "Lagree handles, honestly: Megaformer handles come from Lagree Fitness, the Micro Handlebars are on Amazon, and the rest are grip aids for sweaty hands.";
 
 export const metadata: Metadata = {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description: "Where Megaformer handles really come from, the Lagree Micro Handlebars on Amazon, and the grip aids that help sweaty hands hold on.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-lagree-carriage-handles",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-hands-on-carriage.png", width: 1200, height: 630, alt: "Lagree handles and grip aids 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/stitch-hands-on-carriage.png", width: 1200, height: 630, alt: "Lagree handles and grip aids 2027" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -128,7 +128,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Lagree Handles and Grip Aids on Amazon (2026)",
+      "name": "Lagree Handles and Grip Aids on Amazon (2027)",
       "numberOfItems": AMAZON_PRODUCTS.length,
       "itemListElement": AMAZON_PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -176,7 +176,7 @@ export default function BestLagreeCarriageHandlesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Equipment Guide</span>
             </div>
             <h1 className="mb-6 r-d r-h1" style={h2Style}>
-              Lagree Handles<br /><span style={{ color: "#a98a5f" }}>& Grip Aids (2026)</span>
+              Lagree Handles<br /><span style={{ color: "#a98a5f" }}>& Grip Aids (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -272,7 +272,7 @@ export default function BestLagreeCarriageHandlesPage() {
               <h2 className="mb-8 r-d r-h2" style={h2Style}>Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Lagree Fitness: The Brand Guide" excerpt="The company behind the Megaformer and The Micro, and what you can actually buy." href="/blog/lagree-fitness" category="Brand" readTime="12 min read" date="September 2026" imageUrl="/pictures/stitch-reformers-aerial-row.png" />
-                <ArticleCard title="Lagree Gloves (2026)" excerpt="Do you need gloves for Lagree? Who benefits, and the grip gloves and wraps worth buying." href="/blog/best-lagree-gloves" category="Lagree" readTime="9 min read" date="October 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
+                <ArticleCard title="Lagree Gloves (2027)" excerpt="Do you need gloves for Lagree? Who benefits, and the grip gloves and wraps worth buying." href="/blog/best-lagree-gloves" category="Lagree" readTime="9 min read" date="October 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
                 <ArticleCard title="Best Megaformer Machine" excerpt="Lagree equipment reviewed, plus the studio-grade alternatives worth considering." href="/blog/best-megaformer-machine" category="Lagree" readTime="11 min read" date="September 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="Lagree at Home" excerpt="How to train the Lagree way at home, from the Micro to floor work between classes." href="/blog/lagree-at-home" category="Lagree" readTime="9 min read" date="September 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
               </div>

@@ -10,8 +10,8 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Retreats in Europe (2026): Top Picks by Country",
-  description: "The best Pilates retreats in Europe: reformer and classical method retreats in Portugal, Spain, Italy, and beyond, curated for 2026.",
+  title: "Best Pilates Retreats in Europe (2027): Top Picks by Country",
+  description: "The best Pilates retreats in Europe: reformer and classical method retreats in Portugal, Spain, Italy, and beyond, curated for 2027.",
   openGraph: {
     title: "The Best Pilates Retreats in Europe",
     description: "The finest Pilates immersion experiences across the continent, from Provence lavender fields to the Puglian coast, the retreats worth planning your year around.",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: "From Provence to Puglia: the European Pilates retreats worth planning your year around.",
     images: ["https://pilatescollectiveclub.com/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg"],
   },
-  keywords: ["best pilates retreats europe", "pilates retreat europe 2026", "pilates holiday europe", "reformer pilates retreat", "pilates retreat portugal", "pilates retreat spain", "pilates retreat italy", "pilates wellness retreat europe", "best pilates getaway europe"],
+  keywords: ["best pilates retreats europe", "pilates retreat europe 2027", "pilates holiday europe", "reformer pilates retreat", "pilates retreat portugal", "pilates retreat spain", "pilates retreat italy", "pilates wellness retreat europe", "best pilates getaway europe"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-pilates-retreats-europe",
   },
@@ -39,7 +39,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-pilates-retreats-europe/#article",
-      "headline": "Best Pilates Retreats in Europe (2026)",
+      "headline": "Best Pilates Retreats in Europe (2027)",
       "description": "Immersive studio retreats across Switzerland, France, Italy, and Portugal for serious practitioners.",
       "image": {
         "@type": "ImageObject",
@@ -74,7 +74,7 @@ const jsonLd = {
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://pilatescollectiveclub.com" },
         { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://pilatescollectiveclub.com/blog" },
-        { "@type": "ListItem", "position": 3, "name": "Best Pilates Retreats in Europe (2026)", "item": "https://pilatescollectiveclub.com/blog/best-pilates-retreats-europe" },
+        { "@type": "ListItem", "position": 3, "name": "Best Pilates Retreats in Europe (2027)", "item": "https://pilatescollectiveclub.com/blog/best-pilates-retreats-europe" },
       ],
     },
     {
@@ -113,7 +113,7 @@ const QUICK_PICKS = [
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
-const ITEM_LIST = productItemList("Quick picks: Best Pilates Retreats in Europe (2026): Top Picks by Country", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Best Pilates Retreats in Europe (2027): Top Picks by Country", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function BestPilatesRetreatsEuropePage() {
   return (
@@ -216,9 +216,9 @@ export default function BestPilatesRetreatsEuropePage() {
             { title: "Best Pilates Retreats in Europe", href: "/blog/best-pilates-retreats-europe", readTime: "8 min read", imageUrl: "/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" },
             { title: "How to Choose a Pilates Instructor", href: "/blog/how-to-choose-a-pilates-instructor", readTime: "6 min read", imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg" },
             { title: "Pilates and Pregnancy", href: "/blog/pilates-and-pregnancy", readTime: "8 min read", imageUrl: "/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" },
-            { title: "Best Pilates Mat Bag (2026): Carriers & Totes Reviewed", href: "/blog/best-pilates-mat-bag", readTime: "7 min read", imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg" },
+            { title: "Best Pilates Mat Bag (2027): Carriers & Totes Reviewed", href: "/blog/best-pilates-mat-bag", readTime: "7 min read", imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg" },
             { title: "Best Pilates Grip Socks (2026): 10 Verified Picks", href: "/blog/best-pilates-grip-socks", readTime: "6 min read", imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg" },
-            { title: "What to Wear to Pilates (2026): Complete Studio Outfit Guide", href: "/blog/what-to-wear-to-pilates", readTime: "6 min read", imageUrl: "/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" },
+            { title: "What to Wear to Pilates (2027): Complete Studio Outfit Guide", href: "/blog/what-to-wear-to-pilates", readTime: "6 min read", imageUrl: "/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" },
           ]} />
         </div>
 

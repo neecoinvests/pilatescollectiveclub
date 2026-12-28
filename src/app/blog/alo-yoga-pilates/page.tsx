@@ -10,11 +10,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Alo Yoga for Pilates (2026): What's Worth It, What's Not",
+  title: "Alo Yoga for Pilates (2027): What's Worth It, What's Not",
   description: "Which Alo Yoga pieces actually work for Pilates: Airbrush leggings, the Accolade bra and 7/8 tights judged on reformer opacity, hold and comfort.",
   keywords: ["alo yoga pilates", "alo airbrush pilates", "best alo yoga for pilates", "alo yoga leggings pilates review", "alo yoga vs lululemon pilates", "alo yoga reformer pilates", "alo accolade bra pilates", "alo yoga activewear pilates"],
   openGraph: {
-    title: "Alo Yoga for Pilates (2026): Best Pieces, Alo Moves & Honest Review",
+    title: "Alo Yoga for Pilates (2027): Best Pieces, Alo Moves & Honest Review",
     description: "Everything Alo Yoga makes that's worth buying for Pilates, and an honest look at what doesn't deliver.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/alo-yoga-pilates",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alo Yoga for Pilates (2026): Best Pieces & Honest Review",
+    title: "Alo Yoga for Pilates (2027): Best Pieces & Honest Review",
     description: "Everything Alo Yoga makes that's worth buying for Pilates: an honest review.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg"],
   },
@@ -90,7 +90,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Alo Yoga for Pilates (2026): Best Pieces, Alo Moves & Honest Review",
+      "headline": "Alo Yoga for Pilates (2027): Best Pieces, Alo Moves & Honest Review",
       "description": "Everything Alo Yoga makes that's worth buying for Pilates: the Airbrush legging, Airlift bra, Alo Moves, and what doesn't deliver.",
       "url": "https://pilatescollectiveclub.com/blog/alo-yoga-pilates",
       "datePublished": "2026-05-14",
@@ -134,7 +134,7 @@ export default function AloYogaPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Alo Yoga</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Alo Yoga for Pilates (2026):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
+              Alo Yoga for Pilates (2027):<br /><span style={{ color: "#a98a5f" }}>Best Pieces &amp; Honest Review</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated October 20, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Sold at aloyoga.com, not on Amazon" url={PRODUCTS[0].affiliateUrl} cta="Shop Alo →" />
@@ -240,10 +240,10 @@ export default function AloYogaPilatesPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Lululemon for Pilates" excerpt="The complete guide to the best Lululemon pieces for studio and reformer Pilates, and what to skip." href="/blog/lululemon-pilates" category="Brand Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Varley for Pilates (2026)" excerpt="The boutique studio brand reviewed: Freesoft leggings, layers and what to buy first." href="/blog/varley-pilates-activewear" category="Brand Guide" readTime="9 min read" date="October 2026" imageUrl="/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg" />
-                <ArticleCard title="Best Luxury Pilates Leggings (2026)" excerpt="Premium leggings from Varley, Alo and more, compared on fabric and fit." href="/blog/best-luxury-pilates-leggings" category="Activewear" readTime="10 min read" date="October 2026" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Pilates Grip Socks (2026)" excerpt="Ten verified grip socks for reformer class, from toesox and TAVI to budget packs." href="/blog/best-pilates-grip-socks" category="Accessories" readTime="6 min read" date="October 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Varley for Pilates (2027)" excerpt="The boutique studio brand reviewed: Freesoft leggings, layers and what to buy first." href="/blog/varley-pilates-activewear" category="Brand Guide" readTime="9 min read" date="October 2026" imageUrl="/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg" />
+                <ArticleCard title="Best Luxury Pilates Leggings (2027)" excerpt="Premium leggings from Varley, Alo and more, compared on fabric and fit." href="/blog/best-luxury-pilates-leggings" category="Activewear" readTime="10 min read" date="October 2026" imageUrl="/pictures/stitch-retail-activewear.png" />
+                <ArticleCard title="Best Pilates Grip Socks (2027)" excerpt="Ten verified grip socks for reformer class, from toesox and TAVI to budget packs." href="/blog/best-pilates-grip-socks" category="Accessories" readTime="6 min read" date="October 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
               </div>
             </div>
           </div>

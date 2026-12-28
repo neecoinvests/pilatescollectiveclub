@@ -12,7 +12,7 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "How to Build a Consistent Pilates Practice (2026)",
+  title: "How to Build a Consistent Pilates Practice (2027)",
   description: "How to build a consistent Pilates practice: scheduling, progressive programming, home vs. studio balance, and plateau-busting tips from instructors.",
   openGraph: {
     title: "How to Build a Consistent Pilates Practice",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: "Practical strategies for making Pilates a lasting habit, even with a demanding schedule.",
     images: ["https://pilatescollectiveclub.com/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg"],
   },
-  keywords: ["consistent pilates practice", "how to practice pilates regularly", "pilates habit building", "pilates practice schedule", "how often to do pilates", "pilates routine tips", "starting pilates routine", "pilates motivation tips", "how to stick to pilates", "pilates practice guide 2026"],
+  keywords: ["consistent pilates practice", "how to practice pilates regularly", "pilates habit building", "pilates practice schedule", "how often to do pilates", "pilates routine tips", "starting pilates routine", "pilates motivation tips", "how to stick to pilates", "pilates practice guide 2027"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/how-to-build-a-consistent-pilates-practice",
   },
@@ -135,7 +135,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["A mat that makes home practice easy to start", "Meaningful home sessions in 15 to 20 minutes", "A 10-minute spinal opening any time", "Track sessions to stay consistent", "Compact and quick to pick up at home"];
 
-const ITEM_LIST = productItemList("How to Build a Consistent Pilates Practice (2026)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("How to Build a Consistent Pilates Practice (2027)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
@@ -227,9 +227,9 @@ export default function ConsistentPracticePage() {
             { title: "Best Pilates Equipment for Home Practice", href: "/blog/best-pilates-equipment-for-home-practice", readTime: "10 min read", imageUrl: "/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" },
             { title: "The Beginner's Guide to Reformer Pilates", href: "/blog/beginners-guide-to-reformer-pilates", readTime: "8 min read", imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" },
             { title: "Pilates for Back Pain", href: "/blog/pilates-for-back-pain", readTime: "9 min read", imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" },
-            { title: "How Often Should You Do Pilates? (2026 Expert Guide)", href: "/blog/how-often-should-you-do-pilates", readTime: "7 min read", imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" },
-            { title: "Pilates Morning Routine (2026): 10, 20 & 30-Minute Options", href: "/blog/pilates-morning-routine", readTime: "10 min read", imageUrl: "/pictures/stitch-reformer-morning-light.png" },
-            { title: "How Long to See Pilates Results? (2026 Timeline)", href: "/blog/how-long-to-see-results-pilates", readTime: "10 min read", imageUrl: "/pictures/stitch-teaser-pose-back.png" },
+            { title: "How Often Should You Do Pilates? (2027 Expert Guide)", href: "/blog/how-often-should-you-do-pilates", readTime: "7 min read", imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg" },
+            { title: "Pilates Morning Routine (2027): 10, 20 & 30-Minute Options", href: "/blog/pilates-morning-routine", readTime: "10 min read", imageUrl: "/pictures/stitch-reformer-morning-light.png" },
+            { title: "How Long to See Pilates Results? (2027 Timeline)", href: "/blog/how-long-to-see-results-pilates", readTime: "10 min read", imageUrl: "/pictures/stitch-teaser-pose-back.png" },
           ]} />
         </div>
       </main>

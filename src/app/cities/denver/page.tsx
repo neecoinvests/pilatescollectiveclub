@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Denver, CO (2026)",
+  title: "Best Pilates Studios in Denver, CO (2027)",
   description: "The best Pilates studios in Denver, from Cherry Creek reformer boutiques to RiNo classical practices. Six verified picks for every level, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates denver", "reformer pilates denver", "best pilates studios denver co", "pilates studio denver", "pilates classes denver", "cherry creek pilates", "rino pilates denver", "pilates colorado", "best reformer pilates denver", "pilates boulder co"],
   openGraph: {
-    title: "Best Pilates Studios in Denver, CO (2026)",
+    title: "Best Pilates Studios in Denver, CO (2027)",
     description: "Six curated Pilates studios in Denver: Cherry Creek reformer boutiques to RiNo classical method. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/denver",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Denver (2026)",
+    title: "Best Pilates Studios in Denver (2027)",
     description: "Six curated Pilates studios in Denver: verified picks for every level.",
     images: ["https://images.unsplash.com/photo-1546156929-a4c0ac411f47?w=1200&q=80"],
   },
@@ -220,7 +220,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      "headline": "The Best Pilates Studios in Denver, CO (2026)",
+      "headline": "The Best Pilates Studios in Denver, CO (2027)",
       "description": "A curated guide to the six best Pilates studios in Denver, Colorado: verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/denver",
       "dateModified": "2026-10-03",

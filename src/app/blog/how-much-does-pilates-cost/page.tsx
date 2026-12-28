@@ -11,11 +11,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "How Much Does Pilates Cost? (2026 Price Guide)",
-  description: "What Pilates actually costs in 2026: class, pack and membership pricing by format and city, the fees nobody mentions, and when a home setup pays for itself.",
-  keywords: ["how much does pilates cost", "pilates class prices", "reformer pilates cost", "pilates membership cost", "club pilates pricing", "private pilates lesson cost", "pilates cost per month", "is pilates expensive", "pilates prices 2026", "cheap pilates alternatives"],
+  title: "How Much Does Pilates Cost? (2027 Price Guide)",
+  description: "What Pilates actually costs in 2027: class, pack and membership pricing by format and city, the fees nobody mentions, and when a home setup pays for itself.",
+  keywords: ["how much does pilates cost", "pilates class prices", "reformer pilates cost", "pilates membership cost", "club pilates pricing", "private pilates lesson cost", "pilates cost per month", "is pilates expensive", "pilates prices 2027", "cheap pilates alternatives"],
   openGraph: {
-    title: "How Much Does Pilates Cost? (2026 Price Guide)",
+    title: "How Much Does Pilates Cost? (2027 Price Guide)",
     description: "Real Pilates pricing by format and city, the hidden fees, and the math on when a home setup becomes cheaper than a studio.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/how-much-does-pilates-cost",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "How Much Does Pilates Cost? (2026 Price Guide)",
+    title: "How Much Does Pilates Cost? (2027 Price Guide)",
     description: "Class, pack and membership pricing by format and city, plus when buying a reformer actually pays off.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-row-studio.png"],
   },
@@ -36,8 +36,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "How Much Does Pilates Cost? (2026 Price Guide)",
-      "description": "A breakdown of Pilates pricing in 2026: drop-in classes, packs, memberships, private sessions, city-by-city variation, hidden costs, and the home-setup break-even point.",
+      "headline": "How Much Does Pilates Cost? (2027 Price Guide)",
+      "description": "A breakdown of Pilates pricing in 2027: drop-in classes, packs, memberships, private sessions, city-by-city variation, hidden costs, and the home-setup break-even point.",
       "url": "https://pilatescollectiveclub.com/blog/how-much-does-pilates-cost",
       "datePublished": "2026-09-09",
       "dateModified": "2026-10-20",
@@ -76,7 +76,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["The usual entry point for home reformer practice", "The one purchase that makes home mat practice viable", "Required at most studios; cheaper than front-desk pairs", "Progressive load for home mat work", "The cheapest credible way into home practice"];
 
-const ITEM_LIST = productItemList("How Much Does Pilates Cost? (2026 Price Guide)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("How Much Does Pilates Cost? (2027 Price Guide)", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function HowMuchDoesPilatesCostPage() {
   return (
@@ -93,13 +93,13 @@ export default function HowMuchDoesPilatesCostPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Pricing</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              How Much Does Pilates Cost?<br /><span style={{ color: "#a98a5f" }}>The 2026 Price Guide</span>
+              How Much Does Pilates Cost?<br /><span style={{ color: "#a98a5f" }}>The 2027 Price Guide</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 12 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              Pilates has a reputation as an expensive way to exercise, and at drop-in rates that reputation is earned. But the headline price is the worst price: almost nobody who practices regularly pays it. What follows is what each format actually costs in 2026, how much of that varies by city, the fees studios do not advertise, and the point at which buying equipment becomes cheaper than continuing to pay for classes.
+              Pilates has a reputation as an expensive way to exercise, and at drop-in rates that reputation is earned. But the headline price is the worst price: almost nobody who practices regularly pays it. What follows is what each format actually costs in 2027, how much of that varies by city, the fees studios do not advertise, and the point at which buying equipment becomes cheaper than continuing to pay for classes.
             </p>
           </div>
         </section>
@@ -126,7 +126,7 @@ export default function HowMuchDoesPilatesCostPage() {
               <div className="space-y-4">
                 {[
                   { label: "Group mat class", body: "$18–$35 drop-in. The cheapest way into the method and, for the first few months, a perfectly legitimate one: the mat repertoire is where the fundamentals live. Community centers and gym-included classes sit well below this range; boutique studio mat classes sit at the top of it." },
-                  { label: "Group reformer class", body: "$30–$55 drop-in. The format most people mean by 'Pilates' in 2026. Class sizes usually run six to twelve. This is where memberships and packs make the most difference, often bringing the effective rate down to $22–$35." },
+                  { label: "Group reformer class", body: "$30–$55 drop-in. The format most people mean by 'Pilates' in 2027. Class sizes usually run six to twelve. This is where memberships and packs make the most difference, often bringing the effective rate down to $22–$35." },
                   { label: "Lagree / megaformer class", body: "$35–$70 drop-in. Priced above conventional reformer because the machines cost more and are licensed, and because the format skews toward premium urban markets. Rarely discounted heavily." },
                   { label: "Private one-to-one", body: "$80–$150 per hour, more in top-tier cities. The fastest way to learn correctly and the standard recommendation for anyone with an injury or a specific clinical need. Packages of five or ten typically save around 10 percent." },
                   { label: "Duet (two clients, one instructor)", body: "$50–$95 each per hour. The most underrated value in Pilates: roughly two-thirds of the private rate for most of the individual attention, provided you bring someone of similar ability." },
@@ -258,9 +258,9 @@ export default function HowMuchDoesPilatesCostPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="How Much Does a Pilates Reformer Cost?" excerpt="Home machines from $330 to studio apparatus past $6,000: what the money actually buys." href="/blog/how-much-does-a-pilates-reformer-cost" category="Equipment" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-spring-detail.png" />
                 <ArticleCard title="Is Reformer Pilates Worth It?" excerpt="An honest look at what reformer classes deliver over mat work, and who should pay the premium." href="/blog/is-reformer-pilates-worth-it" category="Guide" readTime="10 min read" date="June 2026" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Pilates Exercises for Beginners (2026): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Beginner's Guide to Reformer Pilates (2026): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Pilates Exercises for Beginners (2027): 15 Moves to Start" excerpt="15 foundational Pilates exercises for beginners, reformer and mat moves explained with modifications, spring…" href="/blog/pilates-exercises-for-beginners" category="Guide" readTime="11 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Beginner's Guide to Reformer Pilates (2027): What to Expect" excerpt="Everything before your first reformer class, what to wear, what to expect, how to choose a studio, and how to…" href="/blog/beginners-guide-to-reformer-pilates" category="Reformers" readTime="7 min read" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
                 <ArticleCard title="Home Reformer vs Studio Membership: The Break-Even" excerpt="Real studio prices, real machine prices and the months to break even." href="/blog/home-reformer-vs-studio-membership-cost" category="Reformers" readTime="9 min read" date="December 2026" imageUrl="/pictures/stitch-studio-reception.png" />
               </div>
             </div>

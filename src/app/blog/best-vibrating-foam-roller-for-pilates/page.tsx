@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Vibrating Foam Roller for Pilates (2026): Ranked",
+  title: "Best Vibrating Foam Roller for Pilates (2027): Ranked",
   description: "The best vibrating foam rollers for Pilates: TriggerPoint, Therabody WaveRoller and more compared for thoracic mobility, hip flexor release and recovery.",
-  keywords: ["best vibrating foam roller pilates", "hyperice vyper 3 pilates", "therabody wave roller pilates", "vibrating foam roller 2026", "pilates foam roller recovery", "electric foam roller pilates", "best vibration roller for back", "pilates thoracic mobility roller"],
+  keywords: ["best vibrating foam roller pilates", "hyperice vyper 3 pilates", "therabody wave roller pilates", "vibrating foam roller 2027", "pilates foam roller recovery", "electric foam roller pilates", "best vibration roller for back", "pilates thoracic mobility roller"],
   openGraph: {
-    title: "Best Vibrating Foam Roller for Pilates (2026)",
+    title: "Best Vibrating Foam Roller for Pilates (2027)",
     description: "Vibration rollers that deliver deeper thoracic release and hip flexor work than standard foam: compared on Pilates use.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-vibrating-foam-roller-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Vibrating Foam Roller for Pilates (2026)",
+    title: "Best Vibrating Foam Roller for Pilates (2027)",
     description: "Vibration rollers for thoracic mobility and Pilates recovery: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Vibrating Foam Roller for Pilates (2026): Ranked",
+      "headline": "Best Vibrating Foam Roller for Pilates (2027): Ranked",
       "description": "Vibration rollers that deliver deeper thoracic release and hip flexor work: compared on Pilates use.",
       "url": "https://pilatescollectiveclub.com/blog/best-vibrating-foam-roller-for-pilates",
       "datePublished": "2026-06-28",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Vibrating Foam Rollers for Pilates (2026)",
+      "name": "Best Vibrating Foam Rollers for Pilates (2027)",
       "numberOfItems": 5,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,7 +149,7 @@ export default function BestVibratingFoamRollerForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Tech & Devices</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Vibrating Foam Roller<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026)</span>
+              Best Vibrating Foam Roller<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -207,11 +207,11 @@ export default function BestVibratingFoamRollerForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Foam Roller (2026)" excerpt="Standard foam rollers for Pilates: the half-round, full-round, and which format your practice actually needs." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="6 min read" date="May 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Massage Gun for Pilates Recovery (2026)" excerpt="TOLOCO, AERLANG, Therabody TheraGun Relief, and the percussion devices worth using after reformer work." href="/blog/best-massage-gun-for-pilates" category="Tech & Devices" readTime="7 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Compression Sleeves for Pilates (2026): Calf Picks" excerpt="The best calf compression sleeves for Pilates, BLITZU, Rymora, PhysFlex, Cambivo, and TheraCopper compared for…" href="/blog/best-compression-sleeves-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
-                <ArticleCard title="Best Massage Balls for Pilates (2026): 6 Picks Compared" excerpt="The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage…" href="/blog/best-massage-balls-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Red Light Therapy Device for Pilates Recovery (2026)" excerpt="The best handheld red light therapy devices for Pilates recovery, compared for muscle recovery, inflammation, and…" href="/blog/best-red-light-therapy-device-for-pilates" category="Guide" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Foam Roller (2027)" excerpt="Standard foam rollers for Pilates: the half-round, full-round, and which format your practice actually needs." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="6 min read" date="May 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Massage Gun for Pilates Recovery (2027)" excerpt="TOLOCO, AERLANG, Therabody TheraGun Relief, and the percussion devices worth using after reformer work." href="/blog/best-massage-gun-for-pilates" category="Tech & Devices" readTime="7 min read" date="June 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Compression Sleeves for Pilates (2027): Calf Picks" excerpt="The best calf compression sleeves for Pilates, BLITZU, Rymora, PhysFlex, Cambivo, and TheraCopper compared for…" href="/blog/best-compression-sleeves-for-pilates" category="Guide" readTime="7 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Massage Balls for Pilates (2027): 6 Picks Compared" excerpt="The TriggerPoint GRID Ball, TriggerPoint MobiPoint, Kieba Lacrosse Balls, TriggerPoint MBX, and Coniflor Massage…" href="/blog/best-massage-balls-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Red Light Therapy Device for Pilates Recovery (2027)" excerpt="The best handheld red light therapy devices for Pilates recovery, compared for muscle recovery, inflammation, and…" href="/blog/best-red-light-therapy-device-for-pilates" category="Guide" readTime="9 min read" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
               </div>
             </div>
           </div>

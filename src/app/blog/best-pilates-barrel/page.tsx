@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Barrel (2026): 6 Barrels, Pro to Budget",
+  title: "Best Pilates Barrel (2027): 6 Barrels, Pro to Budget",
   description: "The best Pilates barrels: Balanced Body's Arc and Ladder Barrel plus budget options from PAETA and GDMSTIH, compared for build, home use and spinal mobility.",
-  keywords: ["best pilates barrel", "pilates spine corrector review 2026", "pilates arc barrel", "ladder barrel pilates", "pilates barrel for home use", "best pilates barrel buy", "budget pilates ladder barrel", "pilates barrel exercises"],
+  keywords: ["best pilates barrel", "pilates spine corrector review 2027", "pilates arc barrel", "ladder barrel pilates", "pilates barrel for home use", "best pilates barrel buy", "budget pilates ladder barrel", "pilates barrel exercises"],
   openGraph: {
-    title: "Best Pilates Barrel (2026): Arc, Spine Corrector & Ladder Barrel",
+    title: "Best Pilates Barrel (2027): Arc, Spine Corrector & Ladder Barrel",
     description: "Pilates barrels at every budget: Balanced Body's professional tier plus real generic-brand ladder barrel alternatives, compared honestly.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-barrel",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg", width: 1200, height: 630, alt: "Best Pilates barrel guide: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Best Pilates Barrel (2026)", description: "Arc vs Spine Corrector vs Ladder Barrel, professional to budget: what each does and which to buy.", images: ["https://pilatescollectiveclub.com/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Best Pilates Barrel (2027)", description: "Arc vs Spine Corrector vs Ladder Barrel, professional to budget: what each does and which to buy.", images: ["https://pilatescollectiveclub.com/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/best-pilates-barrel" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -88,8 +88,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Barrel (2026): Arc, Spine Corrector & Ladder Barrel, Pro to Budget",
-      "description": "The best Pilates barrels in 2026: Arc Barrel, Spine Corrector, and Ladder Barrel compared, from Balanced Body's professional tier to real budget-brand Ladder Barrel alternatives from PAETA and GDMSTIH. What each does, who needs it, and which to buy first.",
+      "headline": "Best Pilates Barrel (2027): Arc, Spine Corrector & Ladder Barrel, Pro to Budget",
+      "description": "The best Pilates barrels in 2027: Arc Barrel, Spine Corrector, and Ladder Barrel compared, from Balanced Body's professional tier to real budget-brand Ladder Barrel alternatives from PAETA and GDMSTIH. What each does, who needs it, and which to buy first.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-barrel",
       "datePublished": "2026-05-16",
       "dateModified": "2026-10-20",
@@ -100,7 +100,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Barrel 2026",
+      "name": "Best Pilates Barrel 2027",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -151,7 +151,7 @@ export default function BestPilatesBarrelPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Barrels</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Barrel (2026):<br /><span style={{ color: "#a98a5f" }}>Arc, Spine Corrector & Ladder Barrel Compared</span>
+              Best Pilates Barrel (2027):<br /><span style={{ color: "#a98a5f" }}>Arc, Spine Corrector & Ladder Barrel Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -317,11 +317,11 @@ export default function BestPilatesBarrelPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Chair (Wunda Chair) 2026" excerpt="The original classical apparatus: what the Wunda Chair does and which brand makes the best one." href="/blog/best-pilates-chair" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
-                <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="The best home reformers at every price point, from entry-level to studio-grade." href="/blog/best-home-pilates-reformer" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
-                <ArticleCard title="Reformer Pilates Essentials (2026): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
+                <ArticleCard title="Best Pilates Chair (Wunda Chair) 2027" excerpt="The original classical apparatus: what the Wunda Chair does and which brand makes the best one." href="/blog/best-pilates-chair" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027)" excerpt="The best home reformers at every price point, from entry-level to studio-grade." href="/blog/best-home-pilates-reformer" category="Equipment Guide" readTime="10 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Reformer Pilates Essentials (2027): What to Bring & Wear" excerpt="Balanced Body's Pilates Arc is a step barrel / spine corrector: a small curved prop used for spinal extension…" href="/blog/reformer-pilates-essentials" category="Reformers" readTime="12 min read" imageUrl="/pictures/stitch-reformer-sunlit-minimal.png" />
               </div>
             </div>
 

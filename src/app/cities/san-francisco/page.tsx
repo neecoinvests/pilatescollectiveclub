@@ -11,8 +11,8 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in San Francisco (2026)",
-  description: "The best Pilates studios in San Francisco, from Laurel Heights reformer and tower classes to classical studios in the Richmond and Castro. Six picks, 2026.",
+  title: "Best Pilates Studios in San Francisco (2027)",
+  description: "The best Pilates studios in San Francisco, from Laurel Heights reformer and tower classes to classical studios in the Richmond and Castro. Six picks, 2027.",
   robots: {
     index: true,
     follow: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates san francisco", "reformer pilates san francisco", "best pilates studios sf", "pilates studio san francisco", "pilates classes sf", "pacific heights pilates", "marina pilates sf", "noe valley pilates", "pilates california", "best reformer pilates san francisco"],
   openGraph: {
-    title: "Best Pilates Studios in San Francisco (2026)",
+    title: "Best Pilates Studios in San Francisco (2027)",
     description:
       "Six curated Pilates studios in San Francisco: Laurel Heights, Mission, Castro, Richmond and West Portal picks. Verified 2026.",
     type: "article",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in San Francisco (2026)",
+    title: "Best Pilates Studios in San Francisco (2027)",
     description:
-      "Discover the best Pilates studios in San Francisco: six curated picks with booking tips for 2026.",
+      "Discover the best Pilates studios in San Francisco: six curated picks with booking tips for 2027.",
     images: ["https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=1200&q=80"],
   },
   alternates: {
@@ -247,8 +247,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in San Francisco (2026)",
-      "description": "The best Pilates studios in San Francisco, from Laurel Heights reformer and tower classes to classical studios in the Richmond and Castro. Six picks, 2026.",
+      "headline": "Best Pilates Studios in San Francisco (2027)",
+      "description": "The best Pilates studios in San Francisco, from Laurel Heights reformer and tower classes to classical studios in the Richmond and Castro. Six picks, 2027.",
       "url": "https://pilatescollectiveclub.com/cities/san-francisco",
       "datePublished": "2026-06-28",
       "dateModified": "2026-10-20",

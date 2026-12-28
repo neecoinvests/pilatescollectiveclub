@@ -11,17 +11,17 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Cadillac (2026): 7 Real Trapeze Tables Compared",
+  title: "Best Pilates Cadillac (2027): 7 Real Trapeze Tables Compared",
   description: "The best Pilates Cadillac and combo tables: Balanced Body's Trapeze Table plus budget reformer, Cadillac and tower combos, all live on Amazon.",
-  keywords: ["best pilates cadillac", "pilates trapeze table review 2026", "pilates cadillac buy", "best pilates trapeze table", "balanced body cadillac review", "budget pilates cadillac", "reformer cadillac combo", "pilates cadillac vs reformer", "pilates cadillac table home"],
+  keywords: ["best pilates cadillac", "pilates trapeze table review 2027", "pilates cadillac buy", "best pilates trapeze table", "balanced body cadillac review", "budget pilates cadillac", "reformer cadillac combo", "pilates cadillac vs reformer", "pilates cadillac table home"],
   openGraph: {
-    title: "Best Pilates Cadillac & Trapeze Table (2026)",
+    title: "Best Pilates Cadillac & Trapeze Table (2027)",
     description: "The Pilates Cadillac: what it does, who needs one, and which real Amazon-sold options exist at every budget, from Balanced Body's professional table to budget reformer/Cadillac combo units.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-cadillac",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg", width: 1200, height: 630, alt: "Pilates Cadillac guide: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Best Pilates Cadillac & Trapeze Table (2026)", description: "What the Cadillac does, who needs one, and the real options at every budget.", images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Best Pilates Cadillac & Trapeze Table (2027)", description: "What the Cadillac does, who needs one, and the real options at every budget.", images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/best-pilates-cadillac" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -104,7 +104,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Cadillac & Trapeze Table (2026): 7 Real Options Compared",
+      "headline": "Best Pilates Cadillac & Trapeze Table (2027): 7 Real Options Compared",
       "description": "The Pilates Cadillac (Trapeze Table) explained: Balanced Body's professional standalone table plus real budget reformer/Cadillac/tower combo units from LeisureKing, Gndigufa and PAETA, with Merrithew, Align-Pilates and Gratz covered as dealer-direct options. What it does, who needs one, and what a full setup costs at every budget.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-cadillac",
       "datePublished": "2026-05-16",
@@ -116,7 +116,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Cadillac & Trapeze Table 2026",
+      "name": "Best Pilates Cadillac & Trapeze Table 2027",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -167,7 +167,7 @@ export default function BestPilatesCadillaPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Cadillac</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Cadillac &amp; Trapeze Table (2026):<br /><span style={{ color: "#a98a5f" }}>The Complete Apparatus Guide</span>
+              Best Pilates Cadillac &amp; Trapeze Table (2027):<br /><span style={{ color: "#a98a5f" }}>The Complete Apparatus Guide</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 10 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -327,7 +327,7 @@ export default function BestPilatesCadillaPage() {
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard
-                  title="Pilates Reformer with Tower (2026)"
+                  title="Pilates Reformer with Tower (2027)"
                   excerpt="The home alternative to a full Cadillac: what a tower adds and which setup is worth it."
                   href="/blog/pilates-reformer-with-tower"
                   category="Equipment Guide"
@@ -336,7 +336,7 @@ export default function BestPilatesCadillaPage() {
                   imageUrl="/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="Balanced Body Studio Reformer Review (2026)"
+                  title="Balanced Body Studio Reformer Review (2027)"
                   excerpt="The gold standard home reformer: an honest deep review."
                   href="/blog/balanced-body-allegro-2-review"
                   category="Equipment Review"
@@ -344,9 +344,9 @@ export default function BestPilatesCadillaPage() {
                   date="May 2026"
                   imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg"
                 />
-                <ArticleCard title="Best Home Pilates Reformer (2026): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer Brands (2026): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Reformer for Small Spaces (2026): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027): $359 to $4,700 Compared" excerpt="Home Pilates reformers from $359 to $4,700 compared on springs, rail length and footprint, plus which budget tier…" href="/blog/best-home-pilates-reformer" category="Reformers" readTime="11 min read" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer Brands (2027): Complete Brand Guide" excerpt="The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring…" href="/blog/best-pilates-reformer-brands" category="Activewear" readTime="18 min read" imageUrl="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Reformer for Small Spaces (2027): 7 Picks" excerpt="The best Pilates reformers for small spaces, seven real, verified Amazon listings, foldable and compact options…" href="/blog/best-pilates-reformer-for-small-spaces" category="Reformers" readTime="9 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
 

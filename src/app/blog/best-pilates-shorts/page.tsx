@@ -11,10 +11,10 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Shorts (2026): High-Waist & Biker Reviewed",
+  title: "Best Pilates Shorts (2027): High-Waist & Biker Reviewed",
   description: "The best shorts for Pilates class: biker shorts, high-waist options, and performance shorts reviewed for reformer coverage, compression, and fit.",
   openGraph: {
-    title: "Best Pilates Shorts (2026): Biker Shorts & Beyond",
+    title: "Best Pilates Shorts (2027): Biker Shorts & Beyond",
     description: "Instructors need to see your knee and hip alignment. Here's what the best-dressed reformer regulars are wearing.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-shorts",
@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Shorts (2026)",
+    title: "Best Pilates Shorts (2027)",
     description: "The best shorts for Pilates: biker shorts and compression options ranked honestly.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg"],
   },
-  keywords: ["best pilates shorts", "pilates shorts 2026", "high waist shorts pilates", "best biker shorts pilates", "lululemon shorts pilates", "alo airlift shorts pilates", "pilates class shorts women", "shorts for reformer pilates"],
+  keywords: ["best pilates shorts", "pilates shorts 2027", "high waist shorts pilates", "best biker shorts pilates", "lululemon shorts pilates", "alo airlift shorts pilates", "pilates class shorts women", "shorts for reformer pilates"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-pilates-shorts",
   },
@@ -107,7 +107,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-pilates-shorts/#article",
-      "headline": "Best Pilates Shorts (2026): For Reformer, Mat & Studio",
+      "headline": "Best Pilates Shorts (2027): For Reformer, Mat & Studio",
       "description": "The best shorts for Pilates: biker shorts, flowy shorts, and compression options compared on reformer coverage, mat grip, and studio comfort.",
       "image": {
         "@type": "ImageObject",
@@ -152,7 +152,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Shorts (2026)",
+      "name": "Best Pilates Shorts (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -192,7 +192,7 @@ export default function BestPilatesShortsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Shorts</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Shorts<br /><span style={{ color: "#a98a5f" }}>(2026): Reformer & Mat</span>
+              Best Pilates Shorts<br /><span style={{ color: "#a98a5f" }}>(2027): Reformer & Mat</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 7 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -277,9 +277,9 @@ export default function BestPilatesShortsPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Sports Bra (2026)" excerpt="Coverage, support, and studio-ready style: the bras compared on reformer and mat practice." href="/blog/best-pilates-sports-bra" category="Apparel" readTime="8 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Sports Bra (2027)" excerpt="Coverage, support, and studio-ready style: the bras compared on reformer and mat practice." href="/blog/best-pilates-sports-bra" category="Apparel" readTime="8 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="What to Wear to Pilates" excerpt="The complete guide to choosing the right clothes for studio and reformer classes." href="/blog/what-to-wear-to-pilates" category="Guide" readTime="6 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Leggings (2026)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Leggings (2027)" excerpt="Five leggings across every price point: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
               </div>
             </div>
 

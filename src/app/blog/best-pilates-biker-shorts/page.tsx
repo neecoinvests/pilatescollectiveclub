@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Biker Shorts (2026): Top Picks",
+  title: "Best Pilates Biker Shorts (2027): Top Picks",
   description: "The best biker shorts for Pilates: Lululemon Align, Alo Airlift, and more compared on compression, waistband stability, and reformer performance.",
-  keywords: ["best pilates biker shorts", "pilates biker shorts 2026", "best shorts for reformer pilates", "lululemon align shorts pilates", "alo airlift shorts pilates", "high waist biker shorts pilates", "pilates bike shorts review", "best activewear shorts pilates"],
+  keywords: ["best pilates biker shorts", "pilates biker shorts 2027", "best shorts for reformer pilates", "lululemon align shorts pilates", "alo airlift shorts pilates", "high waist biker shorts pilates", "pilates bike shorts review", "best activewear shorts pilates"],
   openGraph: {
-    title: "Best Pilates Biker Shorts (2026): Compared & Ranked",
+    title: "Best Pilates Biker Shorts (2027): Compared & Ranked",
     description: "The best biker shorts for Pilates: compared on reformer performance and studio comfort.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-biker-shorts",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Biker Shorts (2026)",
+    title: "Best Pilates Biker Shorts (2027)",
     description: "The best biker shorts for Pilates: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"],
   },
@@ -99,8 +99,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Biker Shorts (2026): Compared & Ranked",
-      "description": "The best biker shorts for Pilates in 2026: compared on reformer performance, compression, and studio comfort.",
+      "headline": "Best Pilates Biker Shorts (2027): Compared & Ranked",
+      "description": "The best biker shorts for Pilates in 2027: compared on reformer performance, compression, and studio comfort.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-biker-shorts",
       "datePublished": "2026-05-21",
       "dateModified": "2026-10-20",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Pilates Biker Shorts (2026)",
+      "name": "Best Pilates Biker Shorts (2027)",
       "numberOfItems": 6,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -159,7 +159,7 @@ export default function BestPilatesBikerShortsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Apparel</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Biker Shorts<br /><span style={{ color: "#a98a5f" }}>(2026): Compared & Ranked</span>
+              Best Pilates Biker Shorts<br /><span style={{ color: "#a98a5f" }}>(2027): Compared & Ranked</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

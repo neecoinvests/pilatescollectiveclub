@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in New York City (2026)",
+  title: "Best Pilates Studios in New York City (2027)",
   description: "The best Pilates studios in New York City, from SoHo reformer boutiques to classical Tribeca studios. Six curated picks across Manhattan, verified for 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates new york", "pilates nyc", "reformer pilates new york", "best pilates studios nyc", "pilates studio manhattan", "pilates classes new york", "soho pilates", "tribeca pilates", "upper east side pilates", "best reformer pilates nyc"],
   openGraph: {
-    title: "Best Pilates Studios in New York City (2026)",
+    title: "Best Pilates Studios in New York City (2027)",
     description: "Six curated Pilates studios in New York: SoHo, Tribeca, and uptown reformer picks. Verified June 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/new-york",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in NYC (2026)",
+    title: "Best Pilates Studios in NYC (2027)",
     description: "Our curated guide to NYC's finest Pilates studios: six verified picks.",
     images: ["https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=1200&q=80"],
   },
@@ -206,7 +206,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in New York City (2026)",
+      "headline": "Best Pilates Studios in New York City (2027)",
       "description": "The best Pilates studios in New York City, from SoHo reformer boutiques to classical Tribeca studios. Six curated picks across Manhattan, verified for 2026.",
       "url": "https://pilatescollectiveclub.com/cities/new-york",
       "datePublished": "2026-06-28",

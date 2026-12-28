@@ -12,11 +12,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Lagree at Home (2026): The Full Setup, Honestly Costed",
+  title: "Lagree at Home (2027): The Full Setup, Honestly Costed",
   description: "What a home Lagree setup really costs: The Micro ($990, sold on Amazon by Lagree Fitness), the direct-only Megaformer, and the kit that makes it work.",
-  keywords: ["lagree at home", "home lagree setup", "megaformer at home", "microformer home", "lagree home workout equipment", "lagree machine for home", "lagree accessories", "home lagree studio", "lagree equipment cost", "lagree at home 2026"],
+  keywords: ["lagree at home", "home lagree setup", "megaformer at home", "microformer home", "lagree home workout equipment", "lagree machine for home", "lagree accessories", "home lagree studio", "lagree equipment cost", "lagree at home 2027"],
   openGraph: {
-    title: "Lagree at Home (2026): The Full Setup, Honestly Costed",
+    title: "Lagree at Home (2027): The Full Setup, Honestly Costed",
     description: "The Micro is on Amazon from Lagree Fitness; the Megaformer comes direct. Everything else that makes a home setup work, ranked.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/lagree-at-home",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree at Home (2026): The Full Setup",
+    title: "Lagree at Home (2027): The Full Setup",
     description: "What a home Lagree setup costs, and which parts you can actually buy on Amazon.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-morning-light.png"],
   },
@@ -100,7 +100,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Lagree at Home (2026): The Full Setup, Honestly Costed",
+      "headline": "Lagree at Home (2027): The Full Setup, Honestly Costed",
       "description": "A practical guide to setting up Lagree at home: The Micro ($990, sold on Amazon by Lagree Fitness), the direct-only Megaformer, and the kit that makes it work.",
       "url": "https://pilatescollectiveclub.com/blog/lagree-at-home",
       "datePublished": "2026-09-14",
@@ -112,7 +112,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Lagree at Home: Essential Kit (2026)",
+      "name": "Lagree at Home: Essential Kit (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",

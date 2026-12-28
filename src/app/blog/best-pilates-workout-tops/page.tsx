@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Tops (2026): Tanks, Bra Tops & Long-Sleeves",
+  title: "Best Pilates Tops (2027): Tanks, Bra Tops & Long-Sleeves",
   description: "The best tops for Pilates class: fitted tanks, bra tops, and long-sleeve options reviewed for reformer coverage, stretch quality, and non-bunching fit.",
-  keywords: ["best pilates tops", "pilates tank top 2026", "best workout top for pilates", "pilates bra top review", "lululemon tank pilates", "alo yoga top pilates", "pilates fitted top", "best top for reformer pilates class"],
+  keywords: ["best pilates tops", "pilates tank top 2027", "best workout top for pilates", "pilates bra top review", "lululemon tank pilates", "alo yoga top pilates", "pilates fitted top", "best top for reformer pilates class"],
   openGraph: {
-    title: "Best Pilates Tops & Sports Bras (2026): Picks for Studio Wear",
+    title: "Best Pilates Tops & Sports Bras (2027): Picks for Studio Wear",
     description: "The best workout tops and sports bras for Pilates: compared on coverage, instructor visibility, and reformer comfort.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-workout-tops",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Tops & Sports Bras (2026)",
+    title: "Best Pilates Tops & Sports Bras (2027)",
     description: "The best workout tops and sports bras for Pilates: compared and ranked.",
     images: ["https://pilatescollectiveclub.com/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg"],
   },
@@ -91,8 +91,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Tops & Sports Bras (2026): Picks for Studio Wear",
-      "description": "The best workout tops and sports bras for Pilates in 2026: compared on coverage, visibility, and reformer comfort.",
+      "headline": "Best Pilates Tops & Sports Bras (2027): Picks for Studio Wear",
+      "description": "The best workout tops and sports bras for Pilates in 2027: compared on coverage, visibility, and reformer comfort.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-workout-tops",
       "datePublished": "2026-05-14",
       "dateModified": "2026-10-20",
@@ -137,7 +137,7 @@ export default function BestPilatesWorkoutTopsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Apparel</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Pilates Tops &amp; Sports Bras<br /><span style={{ color: "#a98a5f" }}>(2026): Ranked</span>
+              Best Pilates Tops &amp; Sports Bras<br /><span style={{ color: "#a98a5f" }}>(2027): Ranked</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated May 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[3].name} price={PRODUCTS[3].price} note={QP_NOTES[3]} url={PRODUCTS[3].affiliateUrl} />
@@ -235,9 +235,9 @@ export default function BestPilatesWorkoutTopsPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="What to Wear to Pilates" excerpt="The complete guide to choosing the right clothes for studio and reformer classes." href="/blog/what-to-wear-to-pilates" category="Guide" readTime="6 min read" date="May 2026" imageUrl="/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg" />
                 <ArticleCard title="Best Pilates Leggings" excerpt="From Lululemon Align to CRZ YOGA: compared on opacity, waistband stability, and reformer performance." href="/blog/best-pilates-leggings" category="Equipment" readTime="9 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Best Lagree Tops (2026): Fitted Tanks That Stay Put" excerpt="The best Lagree tops: fitted, sweat-wicking tanks that stay put in planks and never catch on springs or handles…" href="/blog/best-lagree-tops" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Lagree Workout Sets (2026): 5 Matching Outfits" excerpt="Matching legging and bra sets for Lagree: Beyond Yoga, Varley, Sweaty Betty, CRZ YOGA and SUUKSESS, with set…" href="/blog/best-lagree-workout-sets" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
-                <ArticleCard title="Best Pilates Tank Tops (2026)" excerpt="The best tank tops for Pilates, racerbacks, strappy styles, and seamless options compared on breathability…" href="/blog/best-pilates-tank-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Lagree Tops (2027): Fitted Tanks That Stay Put" excerpt="The best Lagree tops: fitted, sweat-wicking tanks that stay put in planks and never catch on springs or handles…" href="/blog/best-lagree-tops" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
+                <ArticleCard title="Best Lagree Workout Sets (2027): 5 Matching Outfits" excerpt="Matching legging and bra sets for Lagree: Beyond Yoga, Varley, Sweaty Betty, CRZ YOGA and SUUKSESS, with set…" href="/blog/best-lagree-workout-sets" category="Lagree" readTime="8 min read" imageUrl="/pictures/stitch-retail-activewear.png" />
+                <ArticleCard title="Best Pilates Tank Tops (2027)" excerpt="The best tank tops for Pilates, racerbacks, strappy styles, and seamless options compared on breathability…" href="/blog/best-pilates-tank-tops" category="Activewear" readTime="8 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>
           </div>

@@ -12,10 +12,10 @@ import { jsonLdHtml } from "@/lib/schema";
 import PartnerBrandEntry from "@/components/PartnerBrandEntry";
 
 export const metadata: Metadata = {
-  title: "Best Studio Pilates Reformers (2026): Commercial Grade Guide",
+  title: "Best Studio Pilates Reformers (2027): Commercial Grade Guide",
   description: "The best studio-grade Pilates reformers on Amazon: Align-Pilates C8-PRO, Balanced Body Metro IQ and Studio Reformer, and PersonalHour, with specs and prices.",
   openGraph: {
-    title: "Best Studio-Grade Pilates Reformers (2026): Align, Balanced Body & More",
+    title: "Best Studio-Grade Pilates Reformers (2027): Align, Balanced Body & More",
     description: "Five studio-grade reformers, all sold on Amazon, that serious home practitioners and studio owners often overlook, with verified specs and honest trade-offs.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-studio-pilates-reformers",
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Studio-Grade Pilates Reformers (2026)",
+    title: "Best Studio-Grade Pilates Reformers (2027)",
     description: "Align-Pilates C8-PRO, Balanced Body Metro IQ, PersonalHour, BB Studio Reformer and BB Studio Reformer with Tower: the deeper premium guide.",
     images: ["https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg"],
   },
-  keywords: ["best studio pilates reformer", "commercial pilates reformer 2026", "studio grade pilates reformer", "pilates studio equipment buy", "balanced body studio reformer", "merrithew commercial reformer", "align pilates c8 pro", "best reformer for pilates studio"],
+  keywords: ["best studio pilates reformer", "commercial pilates reformer 2027", "studio grade pilates reformer", "pilates studio equipment buy", "balanced body studio reformer", "merrithew commercial reformer", "align pilates c8 pro", "best reformer for pilates studio"],
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/best-studio-pilates-reformers" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -192,7 +192,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-studio-pilates-reformers/#article",
-      "headline": "Best Studio-Grade Pilates Reformers (2026): Align, Balanced Body & More",
+      "headline": "Best Studio-Grade Pilates Reformers (2027): Align, Balanced Body & More",
       "description": "Studio-grade Pilates reformers beyond the usual suspects, all available on Amazon: Align-Pilates C8-PRO, Balanced Body Metro IQ, PersonalHour, Balanced Body Studio Reformer, and Studio Reformer with Tower.",
       "image": { "@type": "ImageObject", "url": "https://pilatescollectiveclub.com/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg", "width": 1200, "height": 630 },
       "author": { "@type": "Organization", "@id": "https://pilatescollectiveclub.com/#organization", "name": "Pilates Collective Club", "url": "https://pilatescollectiveclub.com" },
@@ -222,7 +222,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Studio-Grade Pilates Reformers (2026)",
+      "name": "Best Studio-Grade Pilates Reformers (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -288,7 +288,7 @@ export default function BestStudioReformersContent({ showPartner = false }: { sh
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Studio Reformers</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Studio-Grade Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>(2026): 5 Machines Worth Knowing</span>
+              Best Studio-Grade Pilates Reformers<br /><span style={{ color: "#a98a5f" }}>(2027): 5 Machines Worth Knowing</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 13 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

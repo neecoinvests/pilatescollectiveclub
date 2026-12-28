@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Kansas City, MO (2026)",
+  title: "Best Pilates Studios in Kansas City, MO (2027)",
   description: "The best Pilates studios in Kansas City: reformer boutiques in the Plaza, Westport, and Leawood. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates kansas city", "reformer pilates kansas city", "best pilates studios kansas city", "pilates studio kc", "pilates classes kansas city", "plaza pilates kc", "westport pilates", "pilates missouri", "best reformer pilates kansas city", "pilates leawood ks"],
   openGraph: {
-    title: "Best Pilates Studios in Kansas City, MO (2026)",
+    title: "Best Pilates Studios in Kansas City, MO (2027)",
     description:
       "Curated Pilates studios in Kansas City: Plaza and Westport reformer picks. Verified 2026.",
     type: "article",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Kansas City (2026)",
+    title: "Best Pilates Studios in Kansas City (2027)",
     description:
       "The 6 best Pilates studios in Kansas City: curated, verified, and reviewed for 2026.",
     images: [
@@ -282,7 +282,7 @@ const jsonLd = {
     },
     {
       "@type": "Article",
-      headline: "Best Pilates Studios in Kansas City (2026)",
+      headline: "Best Pilates Studios in Kansas City (2027)",
       url: "https://pilatescollectiveclub.com/cities/kansas-city",
       dateModified: "2026-06-01",
       author: { "@type": "Organization", name: "Pilates Collective Club" },
@@ -313,7 +313,7 @@ export default function KansasCityPage() {
               fitness geographies in the Midwest, from a Romana's Pilates® classical studio to
               STOTT-based small groups in Kansas City, Kansas, Lagree in Prairie Village and BODYBAR
               in south Overland Park. The Country Club Plaza franchise anchors the city core. If you know where to look, Kansas
-              City in 2026 delivers quality reformer instruction at every level and price point.
+              City in 2027 delivers quality reformer instruction at every level and price point.
             </p>
           </div>
         </section>

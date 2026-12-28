@@ -11,19 +11,19 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Bike Computer for Indoor Cycling & Spin (2026)",
+  title: "Best Bike Computer for Indoor Cycling & Spin (2027)",
   description: "The best bike computers for indoor spin training: touchscreen, ANT+/Bluetooth and budget units compared for speed, cadence, heart rate and battery life.",
-  keywords: ["best bike computer indoor cycling", "GPS bike computer touchscreen", "budget bike computer 2026", "bike computer for spin bike", "cycling head unit for home training", "ANT+ Bluetooth bike computer", "indoor cycling display unit"],
+  keywords: ["best bike computer indoor cycling", "GPS bike computer touchscreen", "budget bike computer 2027", "bike computer for spin bike", "cycling head unit for home training", "ANT+ Bluetooth bike computer", "indoor cycling display unit"],
   openGraph: {
-    title: "Best Bike Computer for Indoor Cycling & Spin (2026)",
+    title: "Best Bike Computer for Indoor Cycling & Spin (2027)",
     description: "GPS bike computers compared for speed, cadence, heart rate, and connectivity.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-bike-computer-for-indoor-cycling",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg", width: 1200, height: 630, alt: "Best Bike Computer for Indoor Cycling 2026" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg", width: 1200, height: 630, alt: "Best Bike Computer for Indoor Cycling 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Bike Computer for Indoor Cycling (2026)",
+    title: "Best Bike Computer for Indoor Cycling (2027)",
     description: "GPS bike computers compared for indoor spin training data and connectivity.",
     images: ["https://pilatescollectiveclub.com/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Bike Computer for Indoor Cycling & Spin (2026)",
+      "headline": "Best Bike Computer for Indoor Cycling & Spin (2027)",
       "description": "Bike computers and cycling displays compared for speed, power, heart rate, and app connectivity.",
       "url": "https://pilatescollectiveclub.com/blog/best-bike-computer-for-indoor-cycling",
       "datePublished": "2026-07-02",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Bike Computers for Indoor Cycling (2026)",
+      "name": "Best Bike Computers for Indoor Cycling (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,13 +149,13 @@ export default function BestBikeComputerPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Tech & Devices</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Bike Computer<br /><span style={{ color: "#a98a5f" }}>for Indoor Cycling (2026)</span>
+              Best Bike Computer<br /><span style={{ color: "#a98a5f" }}>for Indoor Cycling (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
             <div className="w-16 h-px mb-8" style={{ backgroundColor: "#ddd6cc" }} />
             <p className="text-lg leading-relaxed" style={{ color: "#3a3530" }}>
-              A dedicated cycling computer turns a non-connected spin bike into a data-rich training environment: displaying live speed, cadence, and heart rate from paired sensors without needing a phone mounted on the handlebar. This guide compares five GPS bike computers in 2026, from a full-featured touchscreen flagship to ultra-light, ultra-budget units.
+              A dedicated cycling computer turns a non-connected spin bike into a data-rich training environment: displaying live speed, cadence, and heart rate from paired sensors without needing a phone mounted on the handlebar. This guide compares five GPS bike computers in 2027, from a full-featured touchscreen flagship to ultra-light, ultra-budget units.
             </p>
           </div>
         </section>
@@ -163,7 +163,7 @@ export default function BestBikeComputerPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" alt="Best bike computer for indoor cycling 2026" fill className="object-cover" />
+              <Image src="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" alt="Best bike computer for indoor cycling 2027" fill className="object-cover" />
             </div>
           </div>
         </section>
@@ -207,11 +207,11 @@ export default function BestBikeComputerPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Cadence Sensor for Indoor Cycling (2026)" excerpt="Garmin, Wahoo, and budget cadence sensors compared for accuracy and app compatibility." href="/blog/best-cadence-sensor-for-indoor-cycling" category="Tech & Devices" readTime="8 min read" date="June 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
-                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2026)" excerpt="Peloton, Schwinn IC4, NordicTrack, and budget bikes compared for resistance and connected apps." href="/blog/best-indoor-spin-bike-for-home-studio" category="Spinning" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
-                <ArticleCard title="Best Cycling Gloves for Spin Class (2026): Padded & Grip" excerpt="The best padded cycling gloves for indoor spin class, compared for palm cushioning, grip, breathability, and…" href="/blog/best-cycling-gloves-for-spin-class" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
-                <ArticleCard title="Best Cycling Shoes for Spin Class (2026)" excerpt="The best clip-in cycling shoes for indoor spin class, TIEM, Shimano, and budget-friendly Peloton and SPD…" href="/blog/best-cycling-shoes-for-spin-class" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Padded Cycling Shorts for Spin Class (2026)" excerpt="The best padded cycling shorts for indoor spin class, chamois quality, compression fit, and breathability compared…" href="/blog/best-padded-cycling-shorts-for-spin" category="Spin" readTime="8 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Cadence Sensor for Indoor Cycling (2027)" excerpt="Garmin, Wahoo, and budget cadence sensors compared for accuracy and app compatibility." href="/blog/best-cadence-sensor-for-indoor-cycling" category="Tech & Devices" readTime="8 min read" date="June 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
+                <ArticleCard title="Best Indoor Spin Bike for Home Studios (2027)" excerpt="Peloton, Schwinn IC4, NordicTrack, and budget bikes compared for resistance and connected apps." href="/blog/best-indoor-spin-bike-for-home-studio" category="Spinning" readTime="11 min read" date="June 2026" imageUrl="/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Gloves for Spin Class (2027): Padded & Grip" excerpt="The best padded cycling gloves for indoor spin class, compared for palm cushioning, grip, breathability, and…" href="/blog/best-cycling-gloves-for-spin-class" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg" />
+                <ArticleCard title="Best Cycling Shoes for Spin Class (2027)" excerpt="The best clip-in cycling shoes for indoor spin class, TIEM, Shimano, and budget-friendly Peloton and SPD…" href="/blog/best-cycling-shoes-for-spin-class" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Padded Cycling Shorts for Spin Class (2027)" excerpt="The best padded cycling shorts for indoor spin class, chamois quality, compression fit, and breathability compared…" href="/blog/best-padded-cycling-shorts-for-spin" category="Spin" readTime="8 min read" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
               </div>
             </div>
           </div>

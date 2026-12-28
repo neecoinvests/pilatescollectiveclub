@@ -10,7 +10,7 @@ import ArticleCard from "@/components/ArticleCard";
 import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
-const TITLE = "Lagree Knee Pads (2026): Best Knee Pads for the Carriage";
+const TITLE = "Lagree Knee Pads (2027): Best Knee Pads for the Carriage";
 const DESCRIPTION =
   "The best Lagree knee pads: why wearable sleeves beat loose cushions on a moving carriage, plus floor cushions for home work. 5 verified Amazon picks.";
 
@@ -134,7 +134,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Knee Pads for Lagree (2026)",
+      "name": "Best Knee Pads for Lagree (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -178,7 +178,7 @@ export default function BestLagreeKneePadsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Lagree Knee Pads<br /><span style={{ color: "#a98a5f" }}>Best Picks for the Carriage (2026)</span>
+              Lagree Knee Pads<br /><span style={{ color: "#a98a5f" }}>Best Picks for the Carriage (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -277,10 +277,10 @@ export default function BestLagreeKneePadsPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Grip Socks for Lagree (2026)" excerpt="Full-toe, toeless and multi-pack grip socks for a sweaty carriage and platforms." href="/blog/best-lagree-grip-socks" category="Lagree" readTime="8 min read" date="October 2026" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
-                <ArticleCard title="Lagree for Beginners (2026): Your First-Class Guide" excerpt="What to expect from your first Megaformer class, from the slow tempo to the kneeling work." href="/blog/lagree-for-beginners" category="Lagree" readTime="10 min read" date="October 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
-                <ArticleCard title="Lagree Essentials (2026): What to Wear, Bring & Buy" excerpt="The complete Lagree kit list: clothing, grip socks, towels, knee padding and what to pack." href="/blog/lagree-essentials" category="Lagree" readTime="10 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
-                <ArticleCard title="Best Lagree Carriage Handles & Megaformer Grips (2026)" excerpt="Handles, grip aids and wrist support for carriage pulls and plank work." href="/blog/best-lagree-carriage-handles" category="Lagree" readTime="7 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-loops-hooks.png" />
+                <ArticleCard title="Best Grip Socks for Lagree (2027)" excerpt="Full-toe, toeless and multi-pack grip socks for a sweaty carriage and platforms." href="/blog/best-lagree-grip-socks" category="Lagree" readTime="8 min read" date="October 2026" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
+                <ArticleCard title="Lagree for Beginners (2027): Your First-Class Guide" excerpt="What to expect from your first Megaformer class, from the slow tempo to the kneeling work." href="/blog/lagree-for-beginners" category="Lagree" readTime="10 min read" date="October 2026" imageUrl="/pictures/stitch-hands-on-carriage.png" />
+                <ArticleCard title="Lagree Essentials (2027): What to Wear, Bring & Buy" excerpt="The complete Lagree kit list: clothing, grip socks, towels, knee padding and what to pack." href="/blog/lagree-essentials" category="Lagree" readTime="10 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-row-studio.png" />
+                <ArticleCard title="Best Lagree Carriage Handles & Megaformer Grips (2027)" excerpt="Handles, grip aids and wrist support for carriage pulls and plank work." href="/blog/best-lagree-carriage-handles" category="Lagree" readTime="7 min read" date="October 2026" imageUrl="/pictures/stitch-reformer-loops-hooks.png" />
               </div>
             </div>
           </div>

@@ -11,17 +11,17 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Pilates Apparatus Guide (2026): Every Machine Explained",
+  title: "Pilates Apparatus Guide (2027): Every Machine Explained",
   description: "The complete Pilates apparatus guide: reformer, Cadillac, Wunda Chair, barrel, and ladder explained. How each piece works and what exercises it enables.",
-  keywords: ["pilates apparatus guide", "pilates equipment explained", "what is pilates cadillac", "pilates reformer explained", "pilates wunda chair", "pilates apparatus list", "pilates equipment types", "classical pilates apparatus", "what does pilates reformer do", "pilates apparatus 2026"],
+  keywords: ["pilates apparatus guide", "pilates equipment explained", "what is pilates cadillac", "pilates reformer explained", "pilates wunda chair", "pilates apparatus list", "pilates equipment types", "classical pilates apparatus", "what does pilates reformer do", "pilates apparatus 2027"],
   openGraph: {
-    title: "Pilates Apparatus Guide (2026): Every Piece of Equipment Explained",
+    title: "Pilates Apparatus Guide (2027): Every Piece of Equipment Explained",
     description: "Reformer, Cadillac, Chair, barrels, mat, every Pilates apparatus explained. What each does and how the full system fits together.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/pilates-apparatus-guide",
     images: [{ url: "https://pilatescollectiveclub.com/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg", width: 1200, height: 630, alt: "Pilates apparatus guide: Pilates Collective Club" }],
   },
-  twitter: { card: "summary_large_image", title: "Pilates Apparatus Guide (2026)", description: "Every Pilates apparatus explained: Reformer, Cadillac, Chair, barrels, and more.", images: ["https://pilatescollectiveclub.com/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg"] },
+  twitter: { card: "summary_large_image", title: "Pilates Apparatus Guide (2027)", description: "Every Pilates apparatus explained: Reformer, Cadillac, Chair, barrels, and more.", images: ["https://pilatescollectiveclub.com/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg"] },
   alternates: { canonical: "https://pilatescollectiveclub.com/blog/pilates-apparatus-guide" },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
 };
@@ -31,7 +31,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Pilates Apparatus Guide (2026): Every Piece of Equipment Explained",
+      "headline": "Pilates Apparatus Guide (2027): Every Piece of Equipment Explained",
       "description": "The complete Pilates apparatus guide: Reformer, Cadillac, Wunda Chair, barrels, mat, and more. What each apparatus does, who it's for, and how the full system fits together.",
       "url": "https://pilatescollectiveclub.com/blog/pilates-apparatus-guide",
       "datePublished": "2026-05-16",
@@ -112,7 +112,7 @@ const apparatusData = [
     classFormat: "Group reformer class, private session",
     whereToFind: "Most Pilates studios; available for home use",
     internalLink: "/blog/best-home-pilates-reformer",
-    internalLinkText: "Best home Pilates reformers (2026)",
+    internalLinkText: "Best home Pilates reformers (2027)",
     content: (
       <>
         <p style={{ color: "#3a3530", fontSize: "16px", lineHeight: 1.55, marginBottom: "16px" }}>
@@ -128,7 +128,7 @@ const apparatusData = [
     classFormat: "Private session",
     whereToFind: "Classical studios, full-service boutique studios, Pilates clinics",
     internalLink: "/blog/best-pilates-cadillac",
-    internalLinkText: "Best Pilates Cadillacs (2026)",
+    internalLinkText: "Best Pilates Cadillacs (2027)",
     content: (
       <>
         <p style={{ color: "#3a3530", fontSize: "16px", lineHeight: 1.55, marginBottom: "16px" }}>
@@ -144,7 +144,7 @@ const apparatusData = [
     classFormat: "Private session, small group",
     whereToFind: "Classical studios, well-equipped boutique studios",
     internalLink: "/blog/best-pilates-chair",
-    internalLinkText: "Best Pilates chairs (2026)",
+    internalLinkText: "Best Pilates chairs (2027)",
     content: (
       <>
         <p style={{ color: "#3a3530", fontSize: "16px", lineHeight: 1.55, marginBottom: "16px" }}>
@@ -176,7 +176,7 @@ const apparatusData = [
     classFormat: "Private session, mat class supplement",
     whereToFind: "Classical studios, physiotherapy-integrated studios",
     internalLink: "/blog/best-pilates-barrel",
-    internalLinkText: "Best Pilates barrels (2026)",
+    internalLinkText: "Best Pilates barrels (2027)",
     content: (
       <>
         <p style={{ color: "#3a3530", fontSize: "16px", lineHeight: 1.55, marginBottom: "16px" }}>
@@ -192,7 +192,7 @@ const apparatusData = [
     classFormat: "Mat class supplement, private session",
     whereToFind: "Contemporary studios; suitable for home use",
     internalLink: "/blog/best-pilates-barrel",
-    internalLinkText: "Best Pilates barrels (2026)",
+    internalLinkText: "Best Pilates barrels (2027)",
     content: (
       <>
         <p style={{ color: "#3a3530", fontSize: "16px", lineHeight: 1.55, marginBottom: "16px" }}>
@@ -236,7 +236,7 @@ const QUICK_PICKS = [
   { name: "Muezna Pilates Grip Socks (6-Pair)", price: "$7.19", url: "https://www.amazon.com/dp/B0DQ53GSP5?tag=pilatescollective-20", note: "Six pairs of grip socks" },
 ];
 
-const ITEM_LIST = productItemList("Quick picks: Pilates Apparatus Guide (2026): Every Machine Explained", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
+const ITEM_LIST = productItemList("Quick picks: Pilates Apparatus Guide (2027): Every Machine Explained", (QUICK_PICKS).filter((p) => !p.url.includes("/s?k=")).map((p) => ({ name: p.name, description: p.note, price: p.price, url: p.url })));
 
 export default function PilatesApparatusGuidePage() {
   return (
@@ -254,7 +254,7 @@ export default function PilatesApparatusGuidePage() {
               <span style={{ fontSize: "12.5px", fontWeight: 600, color: "#0a0a0a" }}>Equipment Guide</span>
             </div>
             <h1 className="r-d r-h1" style={{ marginBottom: "24px" }}>
-              Pilates Apparatus Guide (2026):<br />
+              Pilates Apparatus Guide (2027):<br />
               <span style={{ color: "#a98a5f" }}>Every Piece of Equipment Explained</span>
             </h1>
             <p style={{ fontSize: "15px", marginBottom: "32px", color: "#6f6964" }}>
@@ -511,7 +511,7 @@ export default function PilatesApparatusGuidePage() {
               </h2>
               <div>
                 <ArticleCard
-                  title="Best Home Pilates Reformer (2026)"
+                  title="Best Home Pilates Reformer (2027)"
                   excerpt="The best home reformers at every price point, from entry-level to studio-grade."
                   href="/blog/best-home-pilates-reformer"
                   category="Equipment Guide"
@@ -520,7 +520,7 @@ export default function PilatesApparatusGuidePage() {
                   imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg"
                 />
                 <ArticleCard
-                  title="How to Set Up a Home Pilates Studio (2026)"
+                  title="How to Set Up a Home Pilates Studio (2027)"
                   excerpt="What equipment to buy, in what order, for what budget: the complete home studio guide."
                   href="/blog/home-pilates-studio-setup"
                   category="Home Studio"

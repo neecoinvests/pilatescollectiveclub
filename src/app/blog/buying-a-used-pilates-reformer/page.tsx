@@ -12,11 +12,11 @@ import ProductCard from "@/components/ProductCard";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Buying a Used Pilates Reformer (2026): What to Inspect",
+  title: "Buying a Used Pilates Reformer (2027): What to Inspect",
   description: "What to inspect on a secondhand reformer, which faults are cheap to fix and which end the conversation, and how to price against current new machine prices.",
   keywords: ["used pilates reformer", "buying a used pilates reformer", "secondhand pilates reformer", "refurbished pilates reformer", "used reformer price", "pilates reformer inspection checklist", "used balanced body reformer", "is a used reformer worth it"],
   openGraph: {
-    title: "Buying a Used Pilates Reformer (2026)",
+    title: "Buying a Used Pilates Reformer (2027)",
     description: "What to inspect, what refurbishment costs, and the faults that should end the conversation.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/buying-a-used-pilates-reformer",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Buying a Used Pilates Reformer (2026)",
+    title: "Buying a Used Pilates Reformer (2027)",
     description: "Inspect it properly, price it against new, and know which faults to walk away from.",
     images: ["https://pilatescollectiveclub.com/pictures/stitch-reformer-loops-hooks.png"],
   },
@@ -37,7 +37,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Buying a Used Pilates Reformer (2026): Inspect, Price, Walk Away",
+      "headline": "Buying a Used Pilates Reformer (2027): Inspect, Price, Walk Away",
       "description": "A practical guide to the secondhand reformer market: what to inspect, which faults are consumable and which are structural, what refurbishment costs, and how to price against current new machines.",
       "url": "https://pilatescollectiveclub.com/blog/buying-a-used-pilates-reformer",
       "datePublished": "2026-09-16",
@@ -95,7 +95,7 @@ const PRODUCTS = [
 
 const QP_NOTES = ["Budget for new springs on any used machine", "The cheapest meaningful upgrade to a used reformer", "Clean the track before assuming bearing problems", "First clean for second-hand upholstery", "Grip for upholstery that is slick with age", "Move a privately bought reformer yourself"];
 
-const ITEM_LIST = productItemList("Buying a Used Pilates Reformer (2026): What to Inspect", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("Buying a Used Pilates Reformer (2027): What to Inspect", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 export default function BuyingAUsedPilatesReformerPage() {
   return (

@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Los Angeles (2026)",
+  title: "Best Pilates Studios in Los Angeles (2027)",
   description: "The best Pilates studios in Los Angeles, from West Hollywood reformer boutiques to classical practices in Brentwood and Santa Monica. Six verified picks, 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates los angeles", "reformer pilates los angeles", "best pilates studios la", "pilates studio los angeles", "pilates classes la", "west hollywood pilates", "santa monica pilates", "pilates brentwood la", "best reformer pilates los angeles", "pilates california"],
   openGraph: {
-    title: "Best Pilates Studios in Los Angeles (2026)",
+    title: "Best Pilates Studios in Los Angeles (2027)",
     description: "Six curated Pilates studios in LA: West Hollywood, Santa Monica, and Brentwood reformer picks. Verified 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/los-angeles",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Los Angeles (2026)",
+    title: "Best Pilates Studios in Los Angeles (2027)",
     description: "Our curated guide to LA's finest Pilates studios: six verified picks.",
     images: ["https://images.unsplash.com/photo-1534190760961-74e8c1c5c3da?w=1200&q=80"],
   },
@@ -200,7 +200,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Los Angeles (2026)",
+      "headline": "Best Pilates Studios in Los Angeles (2027)",
       "description": "The best Pilates studios in Los Angeles, from West Hollywood reformer boutiques to classical practices in Brentwood and Santa Monica. Six verified picks, 2026.",
       "url": "https://pilatescollectiveclub.com/cities/los-angeles",
       "datePublished": "2026-06-28",

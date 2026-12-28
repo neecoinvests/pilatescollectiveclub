@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Yoga Blocks for Pilates (2026): 5 Real Options Compared",
+  title: "Best Yoga Blocks for Pilates (2027): 5 Real Options Compared",
   description: "Five real, in-stock Amazon yoga blocks for Pilates (Gaiam, Septo, Fitvids, KEEP, and POUYRBA) compared by price and feel.",
-  keywords: ["best yoga blocks for pilates", "gaiam yoga block", "septo yoga blocks", "pilates yoga block 2026", "foam yoga block pilates", "pilates prop block"],
+  keywords: ["best yoga blocks for pilates", "gaiam yoga block", "septo yoga blocks", "pilates yoga block 2027", "foam yoga block pilates", "pilates prop block"],
   openGraph: {
-    title: "Best Yoga Blocks for Pilates (2026): 5 Real Options Compared",
+    title: "Best Yoga Blocks for Pilates (2027): 5 Real Options Compared",
     description: "Five real, in-stock Amazon yoga block listings compared for Pilates use, across single blocks and two-packs.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-yoga-blocks-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Yoga Blocks for Pilates (2026)",
+    title: "Best Yoga Blocks for Pilates (2027)",
     description: "Real, in-stock Amazon listings, compared.",
     images: ["https://pilatescollectiveclub.com/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Yoga Blocks for Pilates (2026): 5 Real Options Compared",
+      "headline": "Best Yoga Blocks for Pilates (2027): 5 Real Options Compared",
       "description": "The Gaiam Yoga Block, Septo 2-Pack, Fitvids 2-Pack, KEEP Yoga Block 2-Pack, and POUYRBA 2-Pack, all verified as live Amazon listings, compared for Pilates use.",
       "url": "https://pilatescollectiveclub.com/blog/best-yoga-blocks-for-pilates",
       "datePublished": "2026-06-28",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Yoga Blocks for Pilates (2026)",
+      "name": "Best Yoga Blocks for Pilates (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,7 +149,7 @@ export default function BestYogaBlocksForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Yoga Blocks<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 5 Real Options Compared</span>
+              Best Yoga Blocks<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): 5 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 5 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -228,11 +228,11 @@ export default function BestYogaBlocksForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Mat (2026)" excerpt="The mat your practice starts and ends on: thickness, grip, and portability compared across every price point." href="/blog/best-pilates-mat" category="Equipment" readTime="7 min read" date="March 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Foam Roller (2026)" excerpt="Half-round, full-round, standard length: the rollers that belong in every Pilates studio bag." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="6 min read" date="April 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Bolsters for Pilates (2026): Compared & Ranked" excerpt="The best bolsters for Pilates compared, rectangular, round, pranayama and prenatal bolsters ranked for firmness…" href="/blog/best-yoga-bolster-for-pilates" category="Guide" readTime="8 min read" imageUrl="/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" />
-                <ArticleCard title="Best Yoga Mat Towel for Pilates (2026): Compared & Ranked" excerpt="The best yoga mat towels for Pilates, Manduka eQua, Liforme, Gaiam, and more compared for grip, sweat absorption…" href="/blog/best-yoga-mat-towel-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Mat (2027)" excerpt="The mat your practice starts and ends on: thickness, grip, and portability compared across every price point." href="/blog/best-pilates-mat" category="Equipment" readTime="7 min read" date="March 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Foam Roller (2027)" excerpt="Half-round, full-round, standard length: the rollers that belong in every Pilates studio bag." href="/blog/best-pilates-foam-roller" category="Equipment" readTime="6 min read" date="April 2026" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Bolsters for Pilates (2027): Compared & Ranked" excerpt="The best bolsters for Pilates compared, rectangular, round, pranayama and prenatal bolsters ranked for firmness…" href="/blog/best-yoga-bolster-for-pilates" category="Guide" readTime="8 min read" imageUrl="/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg" />
+                <ArticleCard title="Best Yoga Mat Towel for Pilates (2027): Compared & Ranked" excerpt="The best yoga mat towels for Pilates, Manduka eQua, Liforme, Gaiam, and more compared for grip, sweat absorption…" href="/blog/best-yoga-mat-towel-for-pilates" category="Guide" readTime="6 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Exercise Sliders for Pilates (2027): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
               </div>
             </div>
           </div>

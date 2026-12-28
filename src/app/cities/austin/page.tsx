@@ -11,12 +11,12 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Austin, TX (2026)",
-  description: "The best Pilates studios in Austin: classical Romana's Pilates in Rosedale, reformer on West 6th and South Lamar, Lagree in East Austin. Six picks for 2026.",
+  title: "Best Pilates Studios in Austin, TX (2027)",
+  description: "The best Pilates studios in Austin: classical Romana's Pilates in Rosedale, reformer on West 6th and South Lamar, Lagree in East Austin. Six picks for 2027.",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   keywords: ["pilates austin", "reformer pilates austin", "best pilates studios austin", "classical pilates austin", "lagree austin", "megaformer austin", "pilates south lamar", "pilates rosedale", "pilates classes austin"],
   openGraph: {
-    title: "Best Pilates Studios in Austin, TX (2026)",
+    title: "Best Pilates Studios in Austin, TX (2027)",
     description: "Six curated Pilates studios in Austin: Rosedale, West 6th, South Lamar, East Austin and Oak Hill. Checked October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/austin",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Austin, TX (2026)",
+    title: "Best Pilates Studios in Austin, TX (2027)",
     description: "Six curated Pilates studios in Austin: Rosedale, West 6th, South Lamar, East Austin and Oak Hill. Checked October 2026.",
     images: ["https://images.unsplash.com/photo-1531218150217-54595bc2b934?w=1400&q=80"],
   },
@@ -114,7 +114,7 @@ const GEAR = [{"name": "Pilates Grip Socks", "note": "Our pick: toesox Low Rise 
 
 const RELATED_CITIES = [{"city": "Houston", "country": "United States", "href": "/cities/houston", "studioCount": 6}, {"city": "Dallas", "country": "United States", "href": "/cities/dallas", "studioCount": 6}, {"city": "Los Angeles", "country": "United States", "href": "/cities/los-angeles", "studioCount": 6}, {"city": "Miami", "country": "United States", "href": "/cities/miami", "studioCount": 6}];
 
-const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Megaformer Machine (2026)", "excerpt": "The machines behind Lagree classes, and what a home Megaformer setup really costs.", "href": "/blog/best-megaformer-machine", "category": "Lagree", "readTime": "12 min read"}, {"title": "Best Pilates Grip Socks (2026)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}];
+const FURTHER_READING = [{"title": "Beginner's Guide to Reformer Pilates", "excerpt": "What to expect in your first reformer class, how to choose a studio and how to progress.", "href": "/blog/beginners-guide-to-reformer-pilates", "category": "Beginner Guide", "readTime": "8 min read"}, {"title": "Best Megaformer Machine (2027)", "excerpt": "The machines behind Lagree classes, and what a home Megaformer setup really costs.", "href": "/blog/best-megaformer-machine", "category": "Lagree", "readTime": "12 min read"}, {"title": "Best Pilates Grip Socks (2027)", "excerpt": "Ten verified grip socks for reformer classes, from budget packs to studio favorites.", "href": "/blog/best-pilates-grip-socks", "category": "Accessories", "readTime": "6 min read"}, {"title": "What to Wear to Pilates", "excerpt": "A complete studio outfit guide: leggings, tops, bras and what to leave at home.", "href": "/blog/what-to-wear-to-pilates", "category": "Apparel", "readTime": "6 min read"}];
 
 const CITY_FAQS = [{"q": "What are the best Pilates studios in Austin?", "a": "Our 6 picks are ALIGN Pilates Studios (Clarksville / West 6th · East Austin), Sharp Pilates (Rosedale), Pure Pilates Austin (South Lamar · The Domain), Urban Lagree (East Austin · Rosedale · South Congress), Pilates West (Oak Hill (Southwest Austin)) and ATX Pilates (South Lamar). Each listing above covers what the studio is best for, its signature class and a booking tip."}, {"q": "Which Austin neighborhoods are best for Pilates?", "a": "This guide covers South Lamar & Zilker, Clarksville & West 6th, Rosedale & Central Austin and East Austin & Oak Hill. Megaformer and reformer studios along South Lamar, close to Zilker Park."}, {"q": "What should I know about booking Pilates classes in Austin?", "a": "Know Pilates from Megaformer and Lagree. Book early mornings ahead. Check the location."}, {"q": "What should I bring to a Pilates class in Austin?", "a": "Grip socks are required at most reformer studios. Our gear list for Austin covers grip socks, a Pilates mat, a magic circle, resistance bands, a foam roller and a home reformer."}, {"q": "Is there classical Pilates in Austin?", "a": "Yes. Sharp Pilates in Rosedale is a Romana's Pilates studio teaching the classical method through private, semi-private and small-group sessions."}];
 
@@ -125,8 +125,8 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Austin, TX (2026)",
-      "description": "The best Pilates studios in Austin: classical Romana's Pilates in Rosedale, reformer on West 6th and South Lamar, Lagree in East Austin. Six picks for 2026.",
+      "headline": "Best Pilates Studios in Austin, TX (2027)",
+      "description": "The best Pilates studios in Austin: classical Romana's Pilates in Rosedale, reformer on West 6th and South Lamar, Lagree in East Austin. Six picks for 2027.",
       "url": "https://pilatescollectiveclub.com/cities/austin",
       "datePublished": "2026-06-01",
       "dateModified": "2026-10-31",

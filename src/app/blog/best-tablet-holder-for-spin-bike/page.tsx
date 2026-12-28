@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Tablet Holders for Spin Bikes (2026): Compared & Ranked",
+  title: "Best Tablet Holders for Spin Bikes (2027): Compared & Ranked",
   description: "Tablet and phone holders for indoor bikes ranked: clamp mounts, trays and gooseneck arms compared on sweat resistance, sprint stability and screen height.",
-  keywords: ["best tablet holder for spin bike", "spin bike tablet mount", "peloton tablet holder", "ipad holder for exercise bike", "phone mount spin bike", "handlebar tablet mount", "gooseneck tablet holder bike", "indoor bike screen holder", "tablet tray exercise bike", "spin bike phone holder 2026"],
+  keywords: ["best tablet holder for spin bike", "spin bike tablet mount", "peloton tablet holder", "ipad holder for exercise bike", "phone mount spin bike", "handlebar tablet mount", "gooseneck tablet holder bike", "indoor bike screen holder", "tablet tray exercise bike", "spin bike phone holder 2027"],
   openGraph: {
-    title: "Best Tablet Holders for Spin Bikes (2026): Compared & Ranked",
+    title: "Best Tablet Holders for Spin Bikes (2027): Compared & Ranked",
     description: "Clamp mounts, trays and gooseneck arms compared on sweat resistance, sprint stability and screen height.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-tablet-holder-for-spin-bike",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Tablet Holders for Spin Bikes (2026)",
+    title: "Best Tablet Holders for Spin Bikes (2027)",
     description: "The mounts that survive sweat and out-of-saddle sprints.",
     images: ["https://pilatescollectiveclub.com/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg"],
   },
@@ -99,7 +99,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Tablet Holders for Spin Bikes (2026): Compared & Ranked",
+      "headline": "Best Tablet Holders for Spin Bikes (2027): Compared & Ranked",
       "description": "Tablet and phone mounts for indoor cycling compared: clamp mounts, trays, gooseneck arms and strap mounts on stability, sweat resistance and screen height.",
       "url": "https://pilatescollectiveclub.com/blog/best-tablet-holder-for-spin-bike",
       "datePublished": "2026-09-14",
@@ -111,7 +111,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Tablet Holders for Spin Bikes (2026)",
+      "name": "Best Tablet Holders for Spin Bikes (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -160,7 +160,7 @@ export default function BestTabletHolderForSpinBikePage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Spinning</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Tablet Holders<br /><span style={{ color: "#a98a5f" }}>for Spin Bikes (2026)</span>
+              Best Tablet Holders<br /><span style={{ color: "#a98a5f" }}>for Spin Bikes (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 8 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -240,9 +240,9 @@ export default function BestTabletHolderForSpinBikePage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <ArticleCard title="Best Bike Computer for Indoor Cycling" excerpt="Head units and consoles for riders who want real metrics rather than a class screen." href="/blog/best-bike-computer-for-indoor-cycling" category="Spinning" readTime="9 min read" date="June 2026" imageUrl="/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg" />
                 <ArticleCard title="Best Personal Fan for a Home Gym" excerpt="Airflow is the difference between a tolerable indoor ride and a miserable one." href="/blog/best-personal-fan-for-home-gym" category="Spinning" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-studio-open-window.png" />
-                <ArticleCard title="Best Water Bottle Holders for Spin Bikes (2026)" excerpt="Never lose your water mid-ride. We ranked the best water bottle holders and cages for Peloton, Schwinn…" href="/blog/best-water-bottle-holder-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2026): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
-                <ArticleCard title="Best Floor Mat for Spin Bike (2026): Top Picks Compared" excerpt="The best floor mats for spin bikes and indoor cycling, compared for thickness, sweat absorption, bike stability…" href="/blog/best-floor-mat-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
+                <ArticleCard title="Best Water Bottle Holders for Spin Bikes (2027)" excerpt="Never lose your water mid-ride. We ranked the best water bottle holders and cages for Peloton, Schwinn…" href="/blog/best-water-bottle-holder-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Clip-In Pedals for Spin Bikes (2027): SPD vs Delta" excerpt="Clip-in pedals and cleats for indoor bikes ranked, why SPD beats Delta for studio cycling, which pedals fit…" href="/blog/best-clip-in-pedals-for-spin-bike" category="Spin" readTime="9 min read" imageUrl="/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg" />
+                <ArticleCard title="Best Floor Mat for Spin Bike (2027): Top Picks Compared" excerpt="The best floor mats for spin bikes and indoor cycling, compared for thickness, sweat absorption, bike stability…" href="/blog/best-floor-mat-for-spin-bike" category="Spin" readTime="7 min read" imageUrl="/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg" />
               </div>
             </div>
           </div>

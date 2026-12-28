@@ -139,7 +139,7 @@ export default function Footer() {
 
         <div className="r-ft-base">
           <p>
-            © 2026 Pilates Collective Club. All rights reserved. As an Amazon Associate we earn from qualifying purchases.
+            © 2027 Pilates Collective Club. All rights reserved. As an Amazon Associate we earn from qualifying purchases.
           </p>
           <nav className="r-ft-legal" aria-label="Legal">
             <span className="r-ft-label">Legal</span>

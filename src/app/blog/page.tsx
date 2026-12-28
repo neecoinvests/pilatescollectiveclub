@@ -9,7 +9,7 @@ import { jsonLdHtml } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Pilates Journal: Equipment Reviews, Method Guides & Studio Advice",
   description: "In-depth Pilates guides: equipment reviews, beginner advice, method comparisons, studio tips, and brand guides. Everything a serious practitioner needs to know.",
-  keywords: ["pilates blog", "pilates equipment reviews", "pilates for beginners", "reformer pilates guide", "pilates vs yoga", "classical pilates", "best pilates mat", "pilates advice", "pilates method", "pilates tips 2026", "pilates articles"],
+  keywords: ["pilates blog", "pilates equipment reviews", "pilates for beginners", "reformer pilates guide", "pilates vs yoga", "classical pilates", "best pilates mat", "pilates advice", "pilates method", "pilates tips 2027", "pilates articles"],
   openGraph: {
     title: "Pilates Journal: Equipment Reviews, Method Guides & Studio Advice",
     description: "In-depth Pilates guides covering equipment reviews, beginner advice, method comparisons, and studio tips.",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 
 const allPosts: { title: string; excerpt: string; href: string; category: string; readTime: string; imageUrl: string; featured?: boolean }[] = [
   {
-    title: "Pilates Essentials (2026): The Complete List",
+    title: "Pilates Essentials (2027): The Complete List",
     excerpt: "Every Pilates essential on one page: the best, budget and splurge pick for leggings, grip socks, mat, props, recovery and a home reformer.",
     href: "/blog/pilates-essentials",
     category: "Equipment",
@@ -368,7 +368,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-modern-row.png",
   },
   {
-    title: "Reformer Pilates Essentials (2026)",
+    title: "Reformer Pilates Essentials (2027)",
     excerpt: "What to wear, bring and buy for reformer class, from grip socks to the home reformer that pays for itself.",
     href: "/blog/reformer-pilates-essentials",
     category: "Equipment",
@@ -376,7 +376,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png",
   },
   {
-    title: "Pilates Princess Essentials (2026)",
+    title: "Pilates Princess Essentials (2027)",
     excerpt: "The aesthetic edit that actually performs: matching sets, Bala Bangles, grip socks and the at-home upgrades.",
     href: "/blog/pilates-princess-essentials",
     category: "Clothing",
@@ -384,7 +384,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-retail-activewear.png",
   },
   {
-    title: "Lagree Fitness (2026): The Micro, Megaformer & What to Buy",
+    title: "Lagree Fitness (2027): The Micro, Megaformer & What to Buy",
     excerpt: "The brand behind the Megaformer, and the compact Micro home machine it sells on Amazon, with every accessory explained.",
     href: "/blog/lagree-fitness",
     category: "Lagree",
@@ -392,7 +392,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformers-aerial-row.png",
   },
   {
-    title: "Lagree Micro Review (2026): Specs, Springs & Real Cost",
+    title: "Lagree Micro Review (2027): Specs, Springs & Real Cost",
     excerpt: "The Micro by Lagree Fitness from its spec sheet: 72\" x 20\", 60 lb, four springs, users to 6'8\"plus what each add-on unlocks and five setup budgets.",
     href: "/blog/lagree-micro-review",
     category: "Lagree",
@@ -400,7 +400,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-spring-detail.png",
   },
   {
-    title: "Lagree Micro vs Megaformer (2026): Home Machine or Studio?",
+    title: "Lagree Micro vs Megaformer (2027): Home Machine or Studio?",
     excerpt: "The $990 home machine against the studio Megaformer: what carries over, what you give up, and when the Micro pays for itself.",
     href: "/blog/lagree-micro-vs-megaformer",
     category: "Lagree",
@@ -408,7 +408,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformers-aerial-row.png",
   },
   {
-    title: "What to Wear to Lagree (2026): 3 Complete Outfits",
+    title: "What to Wear to Lagree (2027): 3 Complete Outfits",
     excerpt: "The five rules for dressing for the Megaformer, three head-to-toe outfits at three budgets, and what to bring to class.",
     href: "/blog/what-to-wear-to-lagree",
     category: "Lagree",
@@ -416,7 +416,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-grip-socks-footbar.png",
   },
   {
-    title: "Lagree Jacket (2026): The Define Jacket & 6 Fitted Layers",
+    title: "Lagree Jacket (2027): The Define Jacket & 6 Fitted Layers",
     excerpt: "The lululemon Define Jacket, a $48 alternative and fitted zip layers with thumbholes for the cold studio and the walk home.",
     href: "/blog/best-lagree-jacket",
     category: "Lagree",
@@ -424,7 +424,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-entryway.png",
   },
   {
-    title: "Lagree Shirts & Hoodies (2026): Fitted Tees & Fan Merch",
+    title: "Lagree Shirts & Hoodies (2027): Fitted Tees & Fan Merch",
     excerpt: "Fitted tees that stay put on the Megaformer, plus the 'I Love Lagree' fan tees and hoodies, and what's official.",
     href: "/blog/best-lagree-shirts",
     category: "Lagree",
@@ -432,7 +432,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-retail-activewear.png",
   },
   {
-    title: "Lagree for Men (2026): What to Wear & What to Expect",
+    title: "Lagree for Men (2027): What to Wear & What to Expect",
     excerpt: "Why strong guys still shake on the Megaformer, and the lined shorts, fitted tops and men's grip socks that work.",
     href: "/blog/lagree-for-men",
     category: "Lagree",
@@ -440,7 +440,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-row-studio.png",
   },
   {
-    title: "Lagree vs Solidcore (2026): Differences & What to Wear",
+    title: "Lagree vs Solidcore (2027): Differences & What to Wear",
     excerpt: "Two slow-burn workouts that look alike from the doorway. The machines, class format and business model compared, plus one kit for both.",
     href: "/blog/lagree-vs-solidcore",
     category: "Lagree",
@@ -448,7 +448,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-row-studio.png",
   },
   {
-    title: "Lagree Exercises (2026): Signature Moves Explained",
+    title: "Lagree Exercises (2027): Signature Moves Explained",
     excerpt: "Wheelbarrow, Catfish, Bear, Super Lunge and Scrambled Eggs decoded, with a 20-minute Lagree-inspired floor workout for home.",
     href: "/blog/lagree-exercises",
     category: "Lagree",
@@ -456,7 +456,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-hands-on-carriage.png",
   },
   {
-    title: "Best Reformer for Lagree at Home (2026): 9 Machines Compared",
+    title: "Best Reformer for Lagree at Home (2027): 9 Machines Compared",
     excerpt: "The Lagree Micro and home reformers from $295.99 to $3,349, compared on length, springs and weight rating for Lagree-style workouts.",
     href: "/blog/best-reformer-for-lagree-at-home",
     category: "Lagree",
@@ -464,7 +464,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-hands-on-carriage.png",
   },
   {
-    title: "How Much Does Lagree Cost? Classes, Memberships and Home (2026)",
+    title: "How Much Does Lagree Cost? Classes, Memberships and Home (2027)",
     excerpt: "Drop-in, pack and membership prices from two studio menus, the yearly bill, and what a home machine costs.",
     href: "/blog/how-much-does-lagree-cost",
     category: "Lagree",
@@ -512,7 +512,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-morning-light.png",
   },
   {
-    title: "How Often Should You Do Lagree? A Weekly Schedule by Level (2026)",
+    title: "How Often Should You Do Lagree? A Weekly Schedule by Level (2027)",
     excerpt: "How many classes a week by level, sample weekly schedules, and the signs you need another rest day.",
     href: "/blog/how-often-should-you-do-lagree",
     category: "Lagree",
@@ -520,7 +520,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-bench-towels.png",
   },
   {
-    title: "Lagree vs Barre: Differences, Difficulty and Which to Choose (2026)",
+    title: "Lagree vs Barre: Differences, Difficulty and Which to Choose (2027)",
     excerpt: "Machine and springs or barre and bodyweight: equipment, tempo, difficulty and which class to choose.",
     href: "/blog/lagree-vs-barre",
     category: "Lagree",
@@ -536,7 +536,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-pilates-essentials-logbook.png",
   },
   {
-    title: "Best Lagree Workout Sets (2026): 5 Matching Outfits",
+    title: "Best Lagree Workout Sets (2027): 5 Matching Outfits",
     excerpt: "Matching legging and bra sets from Beyond Yoga, Varley, Sweaty Betty and CRZ YOGA, from $39.95 to $183.96.",
     href: "/blog/best-lagree-workout-sets",
     category: "Lagree",
@@ -544,7 +544,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-retail-activewear.png",
   },
   {
-    title: "Best Headband for Lagree (2026): Sweatproof, No-Slip",
+    title: "Best Headband for Lagree (2027): Sweatproof, No-Slip",
     excerpt: "Six headbands compared on sweat control and grip, from Halo's SweatSeal to velvet-lined Sweaty Bands.",
     href: "/blog/best-headband-for-lagree",
     category: "Lagree",
@@ -552,7 +552,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-round-mirror.png",
   },
   {
-    title: "Best Water Bottle for Lagree (2026): Bottles + Electrolytes",
+    title: "Best Water Bottle for Lagree (2027): Bottles + Electrolytes",
     excerpt: "One-handed, leakproof bottles from Owala, LARQ, YETI and Stanley, plus an electrolyte mix for sweaty classes.",
     href: "/blog/best-water-bottle-for-lagree",
     category: "Lagree",
@@ -560,7 +560,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-water-towel-bench.png",
   },
   {
-    title: "Lagree for Weight Loss (2026): What to Really Expect",
+    title: "Lagree for Weight Loss (2027): What to Really Expect",
     excerpt: "What Lagree can and cannot do for fat loss, how often to go, why the scale lies in month one, and how to track real progress.",
     href: "/blog/lagree-for-weight-loss",
     category: "Lagree",
@@ -568,7 +568,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-modern-row.png",
   },
   {
-    title: "Sore After Lagree? Recovery Gear That Helps (2026)",
+    title: "Sore After Lagree? Recovery Gear That Helps (2027)",
     excerpt: "Why Lagree soreness hits so hard, how long it lasts, what actually helps, and the recovery tools worth buying at every budget.",
     href: "/blog/lagree-recovery",
     category: "Lagree",
@@ -584,7 +584,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-shelf-props.png",
   },
   {
-    title: "Lagree Essentials (2026): Everything to Wear & Bring",
+    title: "Lagree Essentials (2027): Everything to Wear & Bring",
     excerpt: "Grip socks, gloves, knee pads, biker shorts and the home upgrade: the complete Lagree kit on one page.",
     href: "/blog/lagree-essentials",
     category: "Lagree",
@@ -592,7 +592,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-row-studio.png",
   },
   {
-    title: "Lagree for Beginners (2026): Your First Class",
+    title: "Lagree for Beginners (2027): Your First Class",
     excerpt: "What a first Lagree class really feels like, the mistakes everyone makes, and the short kit worth buying.",
     href: "/blog/lagree-for-beginners",
     category: "Lagree",
@@ -600,7 +600,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-hands-on-carriage.png",
   },
   {
-    title: "Best Lagree Gloves (2026): Do You Need Them?",
+    title: "Best Lagree Gloves (2027): Do You Need Them?",
     excerpt: "When grip gloves genuinely help on Megaformer handles and straps, and when bare hands are better.",
     href: "/blog/best-lagree-gloves",
     category: "Lagree",
@@ -608,7 +608,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-hands-on-carriage.png",
   },
   {
-    title: "Best Lagree Bag (2026): Wet & Shoe Compartments",
+    title: "Best Lagree Bag (2027): Wet & Shoe Compartments",
     excerpt: "Lagree is sweaty. The gym bags with a separate wet pocket and shoe compartment worth carrying to class.",
     href: "/blog/best-lagree-bag",
     category: "Lagree",
@@ -616,7 +616,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-entryway.png",
   },
   {
-    title: "Best Lagree Tops (2026): Tanks That Stay Put",
+    title: "Best Lagree Tops (2027): Tanks That Stay Put",
     excerpt: "Fitted, sweat-wicking tanks that don't flip over your head in planks or catch on springs.",
     href: "/blog/best-lagree-tops",
     category: "Lagree",
@@ -624,7 +624,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-retail-activewear.png",
   },
   {
-    title: "Allegro 2 vs SPX Max (2026)",
+    title: "Allegro 2 vs SPX Max (2027)",
     excerpt: "The two machines buyers cross-shop most. They fold in different directions, and that decides it before price does.",
     href: "/blog/balanced-body-allegro-2-vs-merrithew-spx-max",
     category: "Comparison",
@@ -632,7 +632,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-morning-light.png",
   },
   {
-    title: "Best Pilates Reformer Under $3,000 (2026): 7 Studio-Grade Picks",
+    title: "Best Pilates Reformer Under $3,000 (2027): 7 Studio-Grade Picks",
     excerpt: "Align C8-PRO, Balanced Body Metro IQ and solid-wood reformers with towers, compared on live Amazon prices.",
     href: "/blog/best-pilates-reformer-under-3000",
     category: "Equipment",
@@ -640,7 +640,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png",
   },
   {
-    title: "Best Pilates Reformer Under $5,000 (2026): Studio Machines Compared",
+    title: "Best Pilates Reformer Under $5,000 (2027): Studio Machines Compared",
     excerpt: "Balanced Body Studio Reformer, Rialto, Allegro Stretch and Merrithew SPX, with specs from each listing.",
     href: "/blog/best-pilates-reformer-under-5000",
     category: "Equipment",
@@ -648,7 +648,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-row-studio.png",
   },
   {
-    title: "Merrithew SPX Max vs V2 Max (2026): Which STOTT Reformer?",
+    title: "Merrithew SPX Max vs V2 Max (2027): Which STOTT Reformer?",
     excerpt: "Carriage width, frame height, springs and price: the two Merrithew reformer families compared.",
     href: "/blog/merrithew-spx-max-vs-v2-max",
     category: "Comparison",
@@ -656,7 +656,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-spring-detail.png",
   },
   {
-    title: "Wood vs Aluminum Pilates Reformer (2026): Which Frame Is Better?",
+    title: "Wood vs Aluminum Pilates Reformer (2027): Which Frame Is Better?",
     excerpt: "Weight, feel, storage, care and price, with the best maple, walnut and aluminum reformers.",
     href: "/blog/wood-vs-aluminium-pilates-reformer",
     category: "Equipment",
@@ -664,7 +664,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-white-reformer-plaster.png",
   },
   {
-    title: "Align Pilates vs Balanced Body (2026)",
+    title: "Align Pilates vs Balanced Body (2027)",
     excerpt: "Frame, springs, ecosystem and resale, with pricing rechecked against current dealer listings.",
     href: "/blog/align-pilates-vs-balanced-body",
     category: "Comparison",
@@ -696,7 +696,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-spring-detail.png",
   },
   {
-    title: "Pilates Studio Equipment List (2026): Everything You Need to Open",
+    title: "Pilates Studio Equipment List (2027): Everything You Need to Open",
     excerpt: "Reformers, apparatus, props, sound, mirrors, front desk, lockers and cleaning supplies for a new studio, with Amazon prices.",
     href: "/blog/pilates-studio-equipment-list",
     category: "Guide",
@@ -704,7 +704,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-row-studio.png",
   },
   {
-    title: "Lagree Studio Equipment List (2026): Everything You Need to Open",
+    title: "Lagree Studio Equipment List (2027): Everything You Need to Open",
     excerpt: "How Lagree machines are bought, plus the sound, timers, props, front desk and cleaning kit a new studio needs.",
     href: "/blog/lagree-studio-equipment-list",
     category: "Guide",
@@ -712,7 +712,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-modern-row.png",
   },
   {
-    title: "How to Open a Pilates Studio (2026)",
+    title: "How to Open a Pilates Studio (2027)",
     excerpt: "A studio is a property business with an equipment problem attached. Premises, licensing, insurance and the numbers that decide it.",
     href: "/blog/how-to-open-a-pilates-studio",
     category: "Guide",
@@ -752,7 +752,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-retail-activewear.png",
   },
   {
-    title: "Best Spin Bikes Under $500 (2026)",
+    title: "Best Spin Bikes Under $500 (2027)",
     excerpt: "Flywheel weight and resistance type decide it. The budget bikes worth buying, and what to budget beyond them.",
     href: "/blog/best-spin-bike-under-500",
     category: "Spinning",
@@ -760,7 +760,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg",
   },
   {
-    title: "Best Clip-In Pedals for Spin Bikes (2026)",
+    title: "Best Clip-In Pedals for Spin Bikes (2027)",
     excerpt: "SPD or Delta? Why SPD wins for studio cycling, which pedals fit Peloton, and the cleats to pair with them.",
     href: "/blog/best-clip-in-pedals-for-spin-bike",
     category: "Spinning",
@@ -768,7 +768,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg",
   },
   {
-    title: "Best Spin Bike Seat Cushions (2026)",
+    title: "Best Spin Bike Seat Cushions (2027)",
     excerpt: "A thick gel cushion often makes saddle pain worse. The fix order that solves it, and the products worth buying.",
     href: "/blog/best-spin-bike-seat-cushion",
     category: "Spinning",
@@ -776,7 +776,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg",
   },
   {
-    title: "Best Tablet Holders for Spin Bikes (2026)",
+    title: "Best Tablet Holders for Spin Bikes (2027)",
     excerpt: "Sweat corrodes them and sprints shake them loose. The mounts that survive, ranked, plus screen height and posture.",
     href: "/blog/best-tablet-holder-for-spin-bike",
     category: "Spinning",
@@ -784,7 +784,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg",
   },
   {
-    title: "Lagree at Home (2026): The Full Setup, Costed",
+    title: "Lagree at Home (2027): The Full Setup, Costed",
     excerpt: "The machine is not on Amazon, but everything that makes a home setup work is. What it costs, and what matters.",
     href: "/blog/lagree-at-home",
     category: "Lagree",
@@ -792,7 +792,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-morning-light.png",
   },
   {
-    title: "Lagree Socks (2026): Best Grip Socks for Lagree",
+    title: "Lagree Socks (2027): Best Grip Socks for Lagree",
     excerpt: "Full-sole silicone versus dot grip: why the sock that works on a mat slips on a moving Megaformer carriage.",
     href: "/blog/best-lagree-grip-socks",
     category: "Lagree",
@@ -800,7 +800,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-grip-socks-footbar.png",
   },
   {
-    title: "Best Leggings for Lagree (2026)",
+    title: "Best Leggings for Lagree (2027)",
     excerpt: "Buttery fabrics slide on vinyl. The compressive, matte, squat-proof pairs that actually hold position.",
     href: "/blog/best-leggings-for-lagree",
     category: "Lagree",
@@ -808,7 +808,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-retail-activewear.png",
   },
   {
-    title: "Best Knee Pads for Lagree (2026)",
+    title: "Best Knee Pads for Lagree (2027)",
     excerpt: "A loose cushion slides when the carriage moves. Why wearable padding is the safer answer, ranked.",
     href: "/blog/best-lagree-knee-pads",
     category: "Lagree",
@@ -816,7 +816,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-hands-on-carriage.png",
   },
   {
-    title: "Best Sports Bras for Lagree (2026)",
+    title: "Best Sports Bras for Lagree (2027)",
     excerpt: "Support is half the story: back hardware digs in when you lie on a firm carriage. Six ranked.",
     href: "/blog/best-sports-bra-for-lagree",
     category: "Lagree",
@@ -824,7 +824,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg",
   },
   {
-    title: "Best Shorts for Lagree (2026)",
+    title: "Best Shorts for Lagree (2027)",
     excerpt: "Inseam length is the whole decision: bare skin sticks to a vinyl carriage. Seven inches solves it.",
     href: "/blog/best-lagree-shorts",
     category: "Lagree",
@@ -832,7 +832,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg",
   },
   {
-    title: "Best Bolsters for Pilates (2026)",
+    title: "Best Bolsters for Pilates (2027)",
     excerpt: "Rectangular, round, pranayama and prenatal bolsters, ranked on the one spec that matters: firmness.",
     href: "/blog/best-yoga-bolster-for-pilates",
     category: "Equipment",
@@ -840,7 +840,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg",
   },
   {
-    title: "Best Lighting for a Home Pilates Studio (2026)",
+    title: "Best Lighting for a Home Pilates Studio (2027)",
     excerpt: "Half of Pilates is spent looking at the ceiling. Dimmable, diffused and indirect fixtures ranked accordingly.",
     href: "/blog/best-lighting-for-home-pilates-studio",
     category: "Equipment",
@@ -848,7 +848,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-arched-windows.png",
   },
   {
-    title: "Best Barefoot Shoes for Pilates Practitioners (2026)",
+    title: "Best Barefoot Shoes for Pilates Practitioners (2027)",
     excerpt: "Not for class, for the other twenty-three hours. Wide toe boxes and zero drop, plus how to transition safely.",
     href: "/blog/best-barefoot-shoes-for-pilates",
     category: "Clothing",
@@ -856,7 +856,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-grip-socks-footbar.png",
   },
   {
-    title: "Best Pilates Equipment Storage (2026)",
+    title: "Best Pilates Equipment Storage (2027)",
     excerpt: "Mat racks, rolling prop carts, wall rails and benches, because kit you can see is kit you actually use.",
     href: "/blog/best-pilates-equipment-storage",
     category: "Equipment",
@@ -864,7 +864,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-bench-towels.png",
   },
   {
-    title: "Best Weighted Vests for Pilates Practitioners (2026)",
+    title: "Best Weighted Vests for Pilates Practitioners (2027)",
     excerpt: "For the walking and standing work beside your practice, and why you should never wear one in class.",
     href: "/blog/best-weighted-vest-for-pilates",
     category: "Equipment",
@@ -872,7 +872,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg",
   },
   {
-    title: "Best Pilates Bar Kits (2026)",
+    title: "Best Pilates Bar Kits (2027)",
     excerpt: "Portable bars, telescopic models, heavy-duty band systems and weighted toning bars: ranked for home practice.",
     href: "/blog/best-pilates-bar",
     category: "Equipment",
@@ -880,7 +880,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg",
   },
   {
-    title: "Best Yoga Wheel for Pilates (2026)",
+    title: "Best Yoga Wheel for Pilates (2027)",
     excerpt: "Standard, cork, extra-wide and mini wheels compared for thoracic extension and spinal mobility.",
     href: "/blog/best-yoga-wheel-for-pilates",
     category: "Equipment",
@@ -888,7 +888,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg",
   },
   {
-    title: "Best Flooring for a Home Pilates Studio (2026)",
+    title: "Best Flooring for a Home Pilates Studio (2027)",
     excerpt: "Foam, cork, rubber, vinyl and large mats compared for reformers, noise and subfloor protection.",
     href: "/blog/best-flooring-for-home-pilates-studio",
     category: "Equipment",
@@ -896,7 +896,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-mats-corner-sunlit.png",
   },
   {
-    title: "Best Mirrors for a Home Pilates Studio (2026)",
+    title: "Best Mirrors for a Home Pilates Studio (2027)",
     excerpt: "Leaning, wall-mounted, acrylic and rolling mirrors, plus the mounting height almost everyone gets wrong.",
     href: "/blog/best-mirror-for-home-pilates-studio",
     category: "Equipment",
@@ -904,7 +904,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-luxury-studio-wide.png",
   },
   {
-    title: "Best Pilates Hand Weights (2026)",
+    title: "Best Pilates Hand Weights (2027)",
     excerpt: "Neoprene dumbbells, toning balls and wrist weights ranked for the arm series, and why lighter is right.",
     href: "/blog/best-pilates-hand-weights",
     category: "Equipment",
@@ -912,7 +912,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-props-cork-ring.png",
   },
   {
-    title: "How to Become a Pilates Instructor (2026)",
+    title: "How to Become a Pilates Instructor (2027)",
     excerpt: "Mat versus comprehensive training, what the major schools cost, the hours involved, and what the job pays.",
     href: "/blog/how-to-become-a-pilates-instructor",
     category: "Guide",
@@ -920,7 +920,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-modern-row.png",
   },
   {
-    title: "How Much Does Pilates Cost? (2026 Price Guide)",
+    title: "How Much Does Pilates Cost? (2027 Price Guide)",
     excerpt: "Class, pack and membership pricing by format and city, the fees nobody mentions, and when a home setup pays for itself.",
     href: "/blog/how-much-does-pilates-cost",
     category: "Guide",
@@ -928,7 +928,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-row-studio.png",
   },
   {
-    title: "Pilates for Sciatica (2026): Exercises That Help & What to Avoid",
+    title: "Pilates for Sciatica (2027): Exercises That Help & What to Avoid",
     excerpt: "Which exercises calm sciatic nerve pain, which aggravate a disc, and how the approach changes by cause.",
     href: "/blog/pilates-for-sciatica",
     category: "Health",
@@ -936,7 +936,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg",
   },
   {
-    title: "Pilates for Men (2026): Benefits, First Class & How to Start",
+    title: "Pilates for Men (2027): Benefits, First Class & How to Start",
     excerpt: "What Pilates delivers for lifters and runners, why the first class is harder than expected, and how to program it.",
     href: "/blog/pilates-for-men",
     category: "Guide",
@@ -944,7 +944,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg",
   },
   {
-    title: "Pilates for Shoulder Pain (2026): Rotator Cuff & Impingement",
+    title: "Pilates for Shoulder Pain (2027): Rotator Cuff & Impingement",
     excerpt: "The scapular stability work that resolves most shoulder pain, and the loaded positions to avoid during a flare.",
     href: "/blog/pilates-for-shoulder-pain",
     category: "Health",
@@ -952,7 +952,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg",
   },
   {
-    title: "Pilates Breathing Techniques (2026): Lateral Breathing Explained",
+    title: "Pilates Breathing Techniques (2027): Lateral Breathing Explained",
     excerpt: "Why Pilates breathes into the ribs rather than the belly, the breath pattern for each key exercise, and the faults that stall progress.",
     href: "/blog/pilates-breathing-techniques",
     category: "Method",
@@ -1057,7 +1057,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-grip-socks-footbar.png",
   },
   {
-    title: "Best Luxury Pilates Reformers for Home Studios (2026)",
+    title: "Best Luxury Pilates Reformers for Home Studios (2027)",
     excerpt: "Gratz, Balanced Body Studio, Peak Pilates MVe, and Elina Pilates: investment-grade machines for the serious home studio.",
     href: "/blog/best-luxury-pilates-reformer",
     category: "Equipment",
@@ -1065,7 +1065,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-morning-light.png",
   },
   {
-    title: "Best Luxury Pilates Accessories (2026)",
+    title: "Best Luxury Pilates Accessories (2027)",
     excerpt: "Balanced Body Magic Circle, TriggerPoint GRID, Theraband Professional, and Manduka cork props: premium small equipment for serious practitioners.",
     href: "/blog/best-luxury-pilates-accessories",
     category: "Equipment",
@@ -1073,7 +1073,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-props-cork-ring.png",
   },
   {
-    title: "Best Designer & Luxury Pilates Bags (2026)",
+    title: "Best Designer & Luxury Pilates Bags (2027)",
     excerpt: "Lululemon, Alo Yoga, Sweaty Betty, Stella McCartney, and Varley compared for structure, capacity, and studio-to-life versatility.",
     href: "/blog/best-designer-pilates-bag",
     category: "Studio Essentials",
@@ -1081,7 +1081,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-changing-area.png",
   },
   {
-    title: "Best Luxury Pilates Mats (2026)",
+    title: "Best Luxury Pilates Mats (2027)",
     excerpt: "Manduka PRO, Liforme, Alo Warrior, Lululemon The Mat, and Jade Harmony: the premium mats serious practitioners buy once and keep for years.",
     href: "/blog/best-luxury-pilates-mat",
     category: "Equipment",
@@ -1089,7 +1089,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-mat-setup-beige.png",
   },
   {
-    title: "Best Luxury Pilates Leggings (2026)",
+    title: "Best Luxury Pilates Leggings (2027)",
     excerpt: "Wolford, Splits59, Varley, Alo Airbrush, and Lululemon Nulux: investment-grade leggings at the top tier of the market.",
     href: "/blog/best-luxury-pilates-leggings",
     category: "Clothing",
@@ -1097,7 +1097,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-retail-activewear.png",
   },
   {
-    title: "Best Pilates Hoodies & Warm-Up Jackets (2026)",
+    title: "Best Pilates Hoodies & Warm-Up Jackets (2027)",
     excerpt: "Lululemon Scuba, Alo Muse, Vuori Halo, and budget picks compared for warmth, arm mobility, and studio-ready style.",
     href: "/blog/best-pilates-hoodie",
     category: "Clothing",
@@ -1105,7 +1105,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg",
   },
   {
-    title: "Best Seamless Sports Bras for Pilates (2026)",
+    title: "Best Seamless Sports Bras for Pilates (2027)",
     excerpt: "Lululemon Align, Alo Airlift, Gymshark Vital, and sustainable picks compared on comfort, support, and zero pressure points.",
     href: "/blog/best-pilates-seamless-sports-bra",
     category: "Clothing",
@@ -1113,7 +1113,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg",
   },
   {
-    title: "Best High-Waist Pilates Leggings (2026)",
+    title: "Best High-Waist Pilates Leggings (2027)",
     excerpt: "Lululemon Align, Alo Airbrush, CRZ YOGA, and Beyond Yoga compared for waistband hold, opacity, and reformer performance.",
     href: "/blog/best-high-waist-pilates-leggings",
     category: "Clothing",
@@ -1121,7 +1121,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "Best Pilates Tank Tops (2026)",
+    title: "Best Pilates Tank Tops (2027)",
     excerpt: "Racerbacks, strappy tanks, and studio styles from Lululemon, Alo, Gymshark, and Nike: ranked for breathability and fit.",
     href: "/blog/best-pilates-tank-tops",
     category: "Clothing",
@@ -1129,7 +1129,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Pilates T-Shirts (2026)",
+    title: "Best Pilates T-Shirts (2027)",
     excerpt: "Technical tees from Lululemon Metal Vent, Vuori Strato, Alo Triumph, and Nike compared on breathability and studio style.",
     href: "/blog/best-pilates-tshirts",
     category: "Clothing",
@@ -1137,7 +1137,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-retail-activewear.png",
   },
   {
-    title: "Best Water Bottle Holders for Spin Bikes (2026)",
+    title: "Best Water Bottle Holders for Spin Bikes (2027)",
     excerpt: "Peloton cage, Topeak Modula, Elite Ciussi Evo, and handlebar mounts compared for grip, fit, and stability during sprints.",
     href: "/blog/best-water-bottle-holder-for-spin-bike",
     category: "Spinning",
@@ -1145,7 +1145,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg",
   },
   {
-    title: "Best Moisture-Wicking Tops for Pilates & Spin (2026)",
+    title: "Best Moisture-Wicking Tops for Pilates & Spin (2027)",
     excerpt: "Lululemon Swiftly Tech, Nike Dri-FIT ADV, Alo Amplify, and sustainable picks compared on breathability, fit, and durability.",
     href: "/blog/best-moisture-wicking-top-for-pilates-and-spin",
     category: "Clothing",
@@ -1153,7 +1153,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Personal Fan for Home Gym & Pilates Studio (2026)",
+    title: "Best Personal Fan for Home Gym & Pilates Studio (2027)",
     excerpt: "Dreo, Dyson, Vornado, and budget fans compared for airflow, noise level, and cooling power during indoor training sessions.",
     href: "/blog/best-personal-fan-for-home-gym",
     category: "Studio Essentials",
@@ -1161,7 +1161,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg",
   },
   {
-    title: "Best Bike Computer for Indoor Cycling (2026)",
+    title: "Best Bike Computer for Indoor Cycling (2027)",
     excerpt: "Wahoo ELEMNT BOLT, Garmin Edge 530, and budget options ranked for data display, app connectivity, and ease of use indoors.",
     href: "/blog/best-bike-computer-for-indoor-cycling",
     category: "Spinning",
@@ -1169,7 +1169,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg",
   },
   {
-    title: "Best Lagree Carriage Handles & Grip Accessories (2026)",
+    title: "Best Lagree Carriage Handles & Grip Accessories (2027)",
     excerpt: "The Lagree Fitness Micro handlebars sold on Amazon, plus the grip gloves, pads and wrist wraps that help on Megaformer handles.",
     href: "/blog/best-lagree-carriage-handles",
     category: "Lagree",
@@ -1177,7 +1177,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg",
   },
   {
-    title: "Best Cardio Rebounder for Lagree & Megaformer (2026)",
+    title: "Best Cardio Rebounder for Lagree & Megaformer (2027)",
     excerpt: "bellicon, JumpSport and budget rebounders for Lagree-style cardio intervals at home: honest about what a rebounder can and cannot replace.",
     href: "/blog/best-lagree-cardio-rebounder-attachment",
     category: "Equipment",
@@ -1185,7 +1185,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg",
   },
   {
-    title: "Best Megaformer Platform Extender (2026)",
+    title: "Best Megaformer Platform Extender (2027)",
     excerpt: "Platform extenders, jump boards, and risers compared for taller practitioners and advanced Lagree positions.",
     href: "/blog/best-megaformer-platform-extender",
     category: "Equipment",
@@ -1193,7 +1193,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg",
   },
   {
-    title: "Best Cadence Sensor for Indoor Cycling (2026)",
+    title: "Best Cadence Sensor for Indoor Cycling (2027)",
     excerpt: "Garmin, Wahoo, and budget cadence sensors compared for accuracy, Bluetooth connectivity, and app compatibility.",
     href: "/blog/best-cadence-sensor-for-indoor-cycling",
     category: "Tech & Devices",
@@ -1201,7 +1201,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg",
   },
   {
-    title: "Best Floor Mat for Spin Bike (2026)",
+    title: "Best Floor Mat for Spin Bike (2027)",
     excerpt: "Floor mats compared for sweat absorption, bike stability, and floor protection on hardwood, tile, and concrete.",
     href: "/blog/best-floor-mat-for-spin-bike",
     category: "Equipment",
@@ -1209,7 +1209,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg",
   },
   {
-    title: "Best Cycling Gloves for Spin Class (2026)",
+    title: "Best Cycling Gloves for Spin Class (2027)",
     excerpt: "Padded cycling gloves compared for palm cushioning, grip, and breathability during high-output spin sessions.",
     href: "/blog/best-cycling-gloves-for-spin-class",
     category: "Equipment",
@@ -1217,7 +1217,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg",
   },
   {
-    title: "Best Indoor Spin Bike for Home Studios (2026)",
+    title: "Best Indoor Spin Bike for Home Studios (2027)",
     excerpt: "Peloton, Schwinn IC4, NordicTrack, and budget picks compared for resistance, ride feel, and connected training apps.",
     href: "/blog/best-indoor-spin-bike-for-home-studio",
     category: "Equipment",
@@ -1225,7 +1225,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg",
   },
   {
-    title: "Best Cycling Shoes for Spin Class (2026)",
+    title: "Best Cycling Shoes for Spin Class (2027)",
     excerpt: "Clip-in and cage-compatible cycling shoes compared for power transfer, comfort, and pedal compatibility.",
     href: "/blog/best-cycling-shoes-for-spin-class",
     category: "Equipment",
@@ -1233,7 +1233,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg",
   },
   {
-    title: "Best Padded Cycling Shorts for Spin Class (2026)",
+    title: "Best Padded Cycling Shorts for Spin Class (2027)",
     excerpt: "Chamois quality, compression fit, and breathability compared across women's and men's options for long studio sessions.",
     href: "/blog/best-padded-cycling-shorts-for-spin",
     category: "Equipment",
@@ -1241,7 +1241,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Heart Rate Monitor for Pilates & Spin (2026)",
+    title: "Best Heart Rate Monitor for Pilates & Spin (2027)",
     excerpt: "Chest straps and arm bands compared for accuracy, comfort, and compatibility with Peloton, Zwift, and Apple fitness apps.",
     href: "/blog/best-heart-rate-monitor-for-pilates-and-spin",
     category: "Tech & Devices",
@@ -1249,7 +1249,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg",
   },
   {
-    title: "Best Lagree Reformer Springs & Resistance Cables (2026)",
+    title: "Best Lagree Reformer Springs & Resistance Cables (2027)",
     excerpt: "The best replacement springs and resistance cables for Megaformer and Lagree-style machines, compared for tension range and durability.",
     href: "/blog/best-lagree-resistance-springs-cables",
     category: "Equipment",
@@ -1257,7 +1257,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg",
   },
   {
-    title: "Best Pilates Reformer Pads (2026): Shoulder Rests & Carriage Pads",
+    title: "Best Pilates Reformer Pads (2027): Shoulder Rests & Carriage Pads",
     excerpt: "Balanced Body, Merrithew, AeroPilates, and aftermarket options: the replacement pads that restore comfort and extend the life of your home reformer.",
     href: "/blog/best-pilates-reformer-pads",
     category: "Equipment",
@@ -1265,7 +1265,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-spring-detail.png",
   },
   {
-    title: "Best Pilates Mat Cleaner (2026): Sprays & Wipes for Every Mat",
+    title: "Best Pilates Mat Cleaner (2027): Sprays & Wipes for Every Mat",
     excerpt: "Manduka All Purpose Wash, Gaiam, Branch Basics: what actually cleans without degrading natural rubber, PU leather, or TPE mats.",
     href: "/blog/best-pilates-mat-cleaner",
     category: "Studio Essentials",
@@ -1273,7 +1273,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-mats-corner-sunlit.png",
   },
   {
-    title: "Best Sweat Towel for Lagree & Pilates (2026): Studio Towels Ranked",
+    title: "Best Sweat Towel for Lagree & Pilates (2027): Studio Towels Ranked",
     excerpt: "Manduka Yogitoes, Shandali, Rainleaf and PackTowl: grip towels for the carriage and quick-dry sweat towels for the sweatiest class there is.",
     href: "/blog/best-sweat-towel-for-lagree",
     category: "Studio Essentials",
@@ -1281,7 +1281,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-water-towel-bench.png",
   },
   {
-    title: "Best Interval Timer for Lagree & Pilates (2026): Studio Clocks Ranked",
+    title: "Best Interval Timer for Lagree & Pilates (2027): Studio Clocks Ranked",
     excerpt: "GymNext Flex, BTB Multi-Sport, Rogue Echo: the wall timers with 100dB buzzers and readable LEDs that run every Lagree class on the planet.",
     href: "/blog/best-interval-timer-for-lagree",
     category: "Studio Essentials",
@@ -1289,7 +1289,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-modern-row.png",
   },
   {
-    title: "Best Pilates Reformer Short Box (2026): Accessories Compared",
+    title: "Best Pilates Reformer Short Box (2027): Accessories Compared",
     excerpt: "Balanced Body, Merrithew, Align, AeroPilates: the short boxes that unlock the rollback series, tree, and oblique work for home reformer owners.",
     href: "/blog/best-pilates-reformer-short-box",
     category: "Equipment",
@@ -1297,7 +1297,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-sunlit-minimal.png",
   },
   {
-    title: "Best Pilates Gloves (2026): Grip Gloves for Reformer & Lagree",
+    title: "Best Pilates Gloves (2027): Grip Gloves for Reformer & Lagree",
     excerpt: "Harbinger, Bear Grips, Nike, RIMSports: the gloves that protect palms, add reformer grip, and support wrists without sacrificing Pilates hand sensitivity.",
     href: "/blog/best-pilates-gloves",
     category: "Equipment",
@@ -1305,7 +1305,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg",
   },
   {
-    title: "Best Compression Sleeves for Pilates (2026): Calves, Knees & Arms",
+    title: "Best Compression Sleeves for Pilates (2027): Calves, Knees & Arms",
     excerpt: "CEP Run Calf 3.0, 2XU, Zensah, Bauerfeind GenuTrain: the compression gear that accelerates recovery and supports joints through reformer work.",
     href: "/blog/best-compression-sleeves-for-pilates",
     category: "Clothing",
@@ -1313,7 +1313,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg",
   },
   {
-    title: "Best Warm-Up Jacket for Pilates (2026): Studio-to-Street Picks",
+    title: "Best Warm-Up Jacket for Pilates (2027): Studio-to-Street Picks",
     excerpt: "Alo Accolade Bomber, Lululemon Define, Beyond Yoga Foldover: the warm-up jackets that transition from reformer warm-up to studio lobby without missing a beat.",
     href: "/blog/best-warm-up-jacket-for-pilates",
     category: "Clothing",
@@ -1321,7 +1321,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg",
   },
   {
-    title: "Best Yoga Mat Towel for Pilates (2026): Non-Slip Picks Ranked",
+    title: "Best Yoga Mat Towel for Pilates (2027): Non-Slip Picks Ranked",
     excerpt: "Manduka eQua, Liforme, Gaiam: the mat towels that turn any surface into a non-slip Pilates platform, ranked by grip, drying speed, and value.",
     href: "/blog/best-yoga-mat-towel-for-pilates",
     category: "Equipment",
@@ -1329,7 +1329,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg",
   },
   {
-    title: "Best Mini Resistance Loops for Pilates (2026): Glute Bands Ranked",
+    title: "Best Mini Resistance Loops for Pilates (2027): Glute Bands Ranked",
     excerpt: "Peach Bands, Lululemon Emerge, TheraBand CLX: the mini loops that add targeted glute, hip, and thigh resistance to reformer and mat Pilates.",
     href: "/blog/best-mini-resistance-loops-for-pilates",
     category: "Equipment",
@@ -1337,7 +1337,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "Best Megaformer Machine (2026): Lagree Equipment Reviewed",
+    title: "Best Megaformer Machine (2027): Lagree Equipment Reviewed",
     excerpt: "The Lagree M3S, The Micro, M3X, and the best alternatives: a complete buyer's guide to Megaformer machines for home and studio use.",
     href: "/blog/best-megaformer-machine",
     category: "Equipment",
@@ -1345,7 +1345,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",
   },
   {
-    title: "Best Exercise Sliders for Pilates (2026): Gliding Discs Compared",
+    title: "Best Exercise Sliders for Pilates (2027): Gliding Discs Compared",
     excerpt: "Valslide, SPRI, Synergee: the sliders that replicate reformer carriage movement on any floor, for every price point.",
     href: "/blog/best-exercise-sliders-for-pilates",
     category: "Equipment",
@@ -1353,7 +1353,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg",
   },
   {
-    title: "Best Yoga Blocks for Pilates (2026): Foam, Cork & Bamboo Compared",
+    title: "Best Yoga Blocks for Pilates (2027): Foam, Cork & Bamboo Compared",
     excerpt: "Manduka, Hugger Mugger cork, Lululemon, and more: compared on thoracic support, hip alignment, and Pilates-specific modifications.",
     href: "/blog/best-yoga-blocks-for-pilates",
     category: "Equipment",
@@ -1361,7 +1361,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "Best Stretch Strap for Pilates (2026): Flexibility Straps Ranked",
+    title: "Best Stretch Strap for Pilates (2027): Flexibility Straps Ranked",
     excerpt: "OPTP Stretch Out Strap, TheraBand, Manduka Align: the straps that extend hamstring and hip flexor range for every practitioner.",
     href: "/blog/best-stretch-strap-for-pilates",
     category: "Equipment",
@@ -1369,7 +1369,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Massage Balls for Pilates (2026): Trigger Point Release",
+    title: "Best Massage Balls for Pilates (2027): Trigger Point Release",
     excerpt: "TriggerPoint MB1, Rad Hard Ball, Pso-Rite, and the Chirp Wheel: the tools that reach where foam rollers cannot.",
     href: "/blog/best-massage-balls-for-pilates",
     category: "Equipment",
@@ -1377,7 +1377,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg",
   },
   {
-    title: "Best Smartwatch for Pilates (2026): Apple Watch, Garmin, Whoop & More",
+    title: "Best Smartwatch for Pilates (2027): Apple Watch, Garmin, Whoop & More",
     excerpt: "HRV accuracy, slim reformer-compatible profiles, and recovery metrics: the six wearables that actually work for Pilates practitioners.",
     href: "/blog/best-smartwatch-for-pilates",
     category: "Tech & Devices",
@@ -1385,7 +1385,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg",
   },
   {
-    title: "Best Massage Gun for Pilates Recovery (2026): Theragun, Hypervolt & More",
+    title: "Best Massage Gun for Pilates Recovery (2027): Theragun, Hypervolt & More",
     excerpt: "Percussion devices for post-reformer muscle release, from the clinical-grade Theragun PRO Plus to compression boots that replace a sports massage.",
     href: "/blog/best-massage-gun-for-pilates",
     category: "Tech & Devices",
@@ -1393,7 +1393,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Vibrating Foam Roller for Pilates (2026): Hyperice, Therabody & More",
+    title: "Best Vibrating Foam Roller for Pilates (2027): Hyperice, Therabody & More",
     excerpt: "Thoracic extension, hip flexor release, IT band work: vibration rollers that deliver where standard foam cannot.",
     href: "/blog/best-vibrating-foam-roller-for-pilates",
     category: "Tech & Devices",
@@ -1401,7 +1401,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "Best Smart Ring for Pilates (2026): Oura Ring 4, Samsung Galaxy Ring & More",
+    title: "Best Smart Ring for Pilates (2027): Oura Ring 4, Samsung Galaxy Ring & More",
     excerpt: "No wrist bulk, no reformer interference: the smart rings delivering HRV, recovery scores, and sleep data that outperform most smartwatches.",
     href: "/blog/best-smart-ring-for-pilates",
     category: "Tech & Devices",
@@ -1409,7 +1409,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg",
   },
   {
-    title: "Best Red Light Therapy Device for Pilates Recovery (2026)",
+    title: "Best Red Light Therapy Device for Pilates Recovery (2027)",
     excerpt: "Joovv Solo 3.0, Mito Red MitoPRO 300, and the panels that deliver therapeutic irradiance for post-reformer muscle recovery.",
     href: "/blog/best-red-light-therapy-device-for-pilates",
     category: "Tech & Devices",
@@ -1417,7 +1417,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg",
   },
   {
-    title: "Best Premium Pilates Reformers (2026): $2,000–$5,000+ Reviewed",
+    title: "Best Premium Pilates Reformers (2027): $2,000–$5,000+ Reviewed",
     excerpt: "Balanced Body Allegro 2, Merrithew V2 Max, Gratz, Elina Elite Wood, Peak MVe: verified prices and honest assessments for serious home practitioners.",
     href: "/blog/best-premium-pilates-reformer",
     category: "Equipment",
@@ -1425,7 +1425,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",
   },
   {
-    title: "Best Studio-Grade Pilates Reformers (2026): Align, BASI, Balanced Body & More",
+    title: "Best Studio-Grade Pilates Reformers (2027): Align, BASI, Balanced Body & More",
     excerpt: "Five studio-grade reformers the standard guides miss: Align A8 Pro, Balanced Body Metro IQ, BASI Systems, BB Studio Reformer, and Gratz Maple.",
     href: "/blog/best-studio-pilates-reformers",
     category: "Equipment",
@@ -1433,7 +1433,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg",
   },
   {
-    title: "Merrithew V2 Max Review (2026): Worth the Upgrade?",
+    title: "Merrithew V2 Max Review (2027): Worth the Upgrade?",
     excerpt: "Patented retractable ropes, 24-inch carriage, high-precision springs: a detailed assessment of Merrithew's most advanced reformer vs the SPX Max.",
     href: "/blog/merrithew-v2-max-review",
     category: "Equipment",
@@ -1441,7 +1441,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg",
   },
   {
-    title: "Best Sports Bras for Pilates (2026): Coverage & Studio Style",
+    title: "Best Sports Bras for Pilates (2027): Coverage & Studio Style",
     excerpt: "The bra your instructor is wearing, and the four alternatives worth considering across every price point.",
     href: "/blog/best-pilates-sports-bra",
     category: "Equipment",
@@ -1449,7 +1449,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg",
   },
   {
-    title: "Best Pilates Shorts (2026): Biker Shorts & Beyond",
+    title: "Best Pilates Shorts (2027): Biker Shorts & Beyond",
     excerpt: "Instructors need to see your knee and hip alignment. Here's what the best-dressed reformer regulars are wearing.",
     href: "/blog/best-pilates-shorts",
     category: "Equipment",
@@ -1457,7 +1457,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg",
   },
   {
-    title: "Best Pilates Ankle Weights (2026): Bala Bangles & Alternatives",
+    title: "Best Pilates Ankle Weights (2027): Bala Bangles & Alternatives",
     excerpt: "The accessory that defines the boutique Pilates aesthetic, and the four alternatives that also deliver.",
     href: "/blog/best-pilates-ankle-weights",
     category: "Equipment",
@@ -1465,7 +1465,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Mini Pilates Reformer (2026): Compact Machines Reviewed",
+    title: "Best Mini Pilates Reformer (2027): Compact Machines Reviewed",
     excerpt: "Full reformer experience in a smaller footprint: the compact machines that genuinely work.",
     href: "/blog/best-mini-pilates-reformer",
     category: "Equipment",
@@ -1473,7 +1473,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg",
   },
   {
-    title: "Best Pilates Reformer Under $1,000 (2026)",
+    title: "Best Pilates Reformer Under $1,000 (2027)",
     excerpt: "The honest guide to every reformer under four figures: spring vs cord, what you sacrifice, and our pick.",
     href: "/blog/best-pilates-reformer-under-1000",
     category: "Equipment",
@@ -1481,7 +1481,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",
   },
   {
-    title: "Best Online Pilates Classes (2026): Platforms Compared",
+    title: "Best Online Pilates Classes (2027): Platforms Compared",
     excerpt: "Pilates Anytime, Alo Moves, and more: the platforms worth a subscription for home and travel practice.",
     href: "/blog/best-online-pilates-classes",
     category: "Brand Guide",
@@ -1561,7 +1561,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg",
   },
   {
-    title: "Best Home Pilates Reformer (2026): Every Budget",
+    title: "Best Home Pilates Reformer (2027): Every Budget",
     excerpt: "A quality home reformer changes your practice permanently. We compared every price tier so you know exactly what you get.",
     href: "/blog/best-home-pilates-reformer",
     category: "Equipment",
@@ -1570,7 +1570,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     featured: true,
   },
   {
-    title: "Best Pilates Grip Socks (2026): Compared & Ranked",
+    title: "Best Pilates Grip Socks (2027): Compared & Ranked",
     excerpt: "Required at virtually every reformer studio. Seven options across every price point and preference.",
     href: "/blog/best-pilates-grip-socks",
     category: "Equipment",
@@ -1578,7 +1578,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Pilates Books (2026): Every Level",
+    title: "Best Pilates Books (2027): Every Level",
     excerpt: "From Joseph Pilates' 1945 manifesto to modern biomechanics texts. The books we recommend most frequently.",
     href: "/blog/best-pilates-books",
     category: "Reading",
@@ -1586,7 +1586,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "Best Pilates Ball (2026): Mini & Stability",
+    title: "Best Pilates Ball (2027): Mini & Stability",
     excerpt: "Mini ball or stability ball? We explain the difference and cover the best of both.",
     href: "/blog/best-pilates-ball",
     category: "Equipment",
@@ -1594,7 +1594,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg",
   },
   {
-    title: "What to Wear to Pilates (2026)",
+    title: "What to Wear to Pilates (2027)",
     excerpt: "Instructors need to see your alignment. Here's exactly what works, and what to avoid, for reformer, mat, and barre.",
     href: "/blog/what-to-wear-to-pilates",
     category: "Beginners",
@@ -1682,7 +1682,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg",
   },
   {
-    title: "Best Pilates Retreats in Europe (2026)",
+    title: "Best Pilates Retreats in Europe (2027)",
     excerpt: "Immersive studio retreats across Switzerland, France, Italy, and Portugal for serious practitioners.",
     href: "/blog/best-pilates-retreats-europe",
     category: "Travel",
@@ -1690,7 +1690,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg",
   },
   {
-    title: "Best Pilates Leggings (2026): Compared & Ranked",
+    title: "Best Pilates Leggings (2027): Compared & Ranked",
     excerpt: "From Lululemon Align to CRZ YOGA: the leggings that genuinely serve the method, compared on opacity, waistband stability, and reformer performance.",
     href: "/blog/best-pilates-leggings",
     category: "Equipment",
@@ -1706,7 +1706,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg",
   },
   {
-    title: "Best Pilates Resistance Bands (2026)",
+    title: "Best Pilates Resistance Bands (2027)",
     excerpt: "Long bands, loop bands, and fabric options: the resistance bands that actually perform in a serious Pilates context.",
     href: "/blog/best-pilates-resistance-bands",
     category: "Equipment",
@@ -1714,7 +1714,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg",
   },
   {
-    title: "Best Pilates Starter Kit (2026): What to Buy First",
+    title: "Best Pilates Starter Kit (2027): What to Buy First",
     excerpt: "Mat, grip socks, resistance bands, Pilates ring: exactly what to buy, in what order, when starting your Pilates practice.",
     href: "/blog/best-pilates-starter-kit",
     category: "Beginners",
@@ -1722,7 +1722,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-Zp4APUiwEsM-unsplash.jpg",
   },
   {
-    title: "Best Pilates Reformer Accessories (2026)",
+    title: "Best Pilates Reformer Accessories (2027)",
     excerpt: "Sticky pads, jump boards, long box, leather straps: the five accessories that most meaningfully upgrade your reformer practice.",
     href: "/blog/best-pilates-reformer-accessories",
     category: "Equipment",
@@ -1730,7 +1730,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg",
   },
   {
-    title: "Best Pilates Mat (2026): Firmness, Grip & Durability Compared",
+    title: "Best Pilates Mat (2027): Firmness, Grip & Durability Compared",
     excerpt: "The Pilates mat is your most important equipment purchase. We compared seven across firmness, grip, and spinal feedback, from Manduka PRO to travel options.",
     href: "/blog/best-pilates-mat",
     category: "Equipment",
@@ -1738,7 +1738,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg",
   },
   {
-    title: "Best Foam Roller for Pilates (2026)",
+    title: "Best Foam Roller for Pilates (2027)",
     excerpt: "Spinal mobilization, myofascial release, balance challenge: the foam rollers that actually perform in a serious Pilates context.",
     href: "/blog/best-pilates-foam-roller",
     category: "Equipment",
@@ -1746,7 +1746,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg",
   },
   {
-    title: "Best Pilates Ring / Magic Circle (2026)",
+    title: "Best Pilates Ring / Magic Circle (2027)",
     excerpt: "Joseph Pilates invented it. We compared six versions, from budget rings to Balanced Body, for resistance, pad quality, and durability.",
     href: "/blog/best-pilates-ring",
     category: "Equipment",
@@ -1754,7 +1754,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg",
   },
   {
-    title: "Best Pilates Reformer Brands (2026): Compared Honestly",
+    title: "Best Pilates Reformer Brands (2027): Compared Honestly",
     excerpt: "Gratz vs Balanced Body vs Merrithew vs Align-Pilates: an honest brand comparison for home users, studio owners, and serious practitioners.",
     href: "/blog/best-pilates-reformer-brands",
     category: "Equipment",
@@ -1762,7 +1762,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg",
   },
   {
-    title: "Best Pilates Tops & Sports Bras (2026)",
+    title: "Best Pilates Tops & Sports Bras (2027)",
     excerpt: "Compared on coverage across positions, instructor visibility, and reformer comfort. Lululemon, Alo, Varley, and more ranked honestly.",
     href: "/blog/best-pilates-workout-tops",
     category: "Equipment",
@@ -1810,7 +1810,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg",
   },
   {
-    title: "Alo Yoga for Pilates (2026): Best Pieces & Honest Review",
+    title: "Alo Yoga for Pilates (2027): Best Pieces & Honest Review",
     excerpt: "The Airbrush legging, Airlift bra, Alo Moves app: what works for Pilates, what doesn't, and an honest assessment of the brand that defines the boutique studio aesthetic.",
     href: "/blog/alo-yoga-pilates",
     category: "Brand Guide",
@@ -1818,7 +1818,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg",
   },
   {
-    title: "Lululemon for Pilates (2026): Best Pieces for Studio & Reformer",
+    title: "Lululemon for Pilates (2027): Best Pieces for Studio & Reformer",
     excerpt: "The Align legging, Align bra, Flow Y, Define jacket: the Lululemon pieces that genuinely serve the method, and the ones to skip.",
     href: "/blog/lululemon-pilates",
     category: "Brand Guide",
@@ -1826,7 +1826,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg",
   },
   {
-    title: "Club Pilates Review (2026): Is It Worth It?",
+    title: "Club Pilates Review (2027): Is It Worth It?",
     excerpt: "An honest assessment of the world's largest Pilates franchise: equipment, instructor training, class sizes, membership pricing, and who should look elsewhere.",
     href: "/blog/club-pilates-review",
     category: "Brand Guide",
@@ -1842,7 +1842,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",
   },
   {
-    title: "Varley for Pilates (2026): The Boutique Studio Brand Reviewed",
+    title: "Varley for Pilates (2027): The Boutique Studio Brand Reviewed",
     excerpt: "The Reeves legging, Stratford bra, and Paloma tank: the Varley pieces built for the boutique reformer studio, honestly reviewed.",
     href: "/blog/varley-pilates-activewear",
     category: "Brand Guide",
@@ -1850,7 +1850,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg",
   },
   {
-    title: "Gymshark for Pilates (2026): Best Pieces & Honest Review",
+    title: "Gymshark for Pilates (2027): Best Pieces & Honest Review",
     excerpt: "Gymshark has pivoted hard toward the Pilates market. The Flex legging and Vital Seamless set honestly reviewed for studio and reformer use.",
     href: "/blog/gymshark-pilates",
     category: "Brand Guide",
@@ -1858,7 +1858,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg",
   },
   {
-    title: "Sweaty Betty for Pilates (2026): Best Pieces & Honest Review",
+    title: "Sweaty Betty for Pilates (2027): Best Pieces & Honest Review",
     excerpt: "The original UK boutique fitness brand. Power Workout Legging, Garudasana, and more: honest review for Pilates practitioners in London and beyond.",
     href: "/blog/sweaty-betty-pilates",
     category: "Brand Guide",
@@ -1866,7 +1866,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Splits59 for Pilates (2026): The Brand Built for the Method",
+    title: "Splits59 for Pilates (2027): The Brand Built for the Method",
     excerpt: "Splits59 was designed explicitly for Pilates and barre. The Raquel legging is the method's finest piece of activewear: here is why.",
     href: "/blog/splits59-pilates",
     category: "Brand Guide",
@@ -1874,7 +1874,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg",
   },
   {
-    title: "Athleta for Pilates (2026): Best Pieces & Honest Review",
+    title: "Athleta for Pilates (2027): Best Pieces & Honest Review",
     excerpt: "Gap's B Corp-certified activewear brand offers premium quality at a meaningful discount to Lululemon. The Salutation Stash Tight reviewed for studio use.",
     href: "/blog/athleta-pilates",
     category: "Brand Guide",
@@ -1882,7 +1882,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg",
   },
   {
-    title: "Manduka Pilates Mat (2026): PRO, eKO & PRO Lite Compared",
+    title: "Manduka Pilates Mat (2027): PRO, eKO & PRO Lite Compared",
     excerpt: "The gold standard in Pilates mats. PRO vs eKO vs PRO Lite, which Manduka is right for your practice, home studio, or travel needs.",
     href: "/blog/manduka-pilates-mat",
     category: "Equipment",
@@ -1890,7 +1890,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-t1NEMSm1rgI-unsplash.jpg",
   },
   {
-    title: "Vuori for Pilates (2026): Best Pieces for Men & Women",
+    title: "Vuori for Pilates (2027): Best Pieces for Men & Women",
     excerpt: "The only major brand with genuinely great Pilates-appropriate pieces for men. Women's range excellent too: Performance Jogger and Daily Legging reviewed.",
     href: "/blog/vuori-pilates",
     category: "Brand Guide",
@@ -1898,7 +1898,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg",
   },
   {
-    title: "Free People Movement for Pilates (2026): Best Pieces & Review",
+    title: "Free People Movement for Pilates (2027): Best Pieces & Review",
     excerpt: "The pilates girl aesthetic brand. Good Karma Legging, Barely There Bra, Roll With It Hoodie: lifestyle-forward activewear honestly reviewed for studio performance.",
     href: "/blog/free-people-movement-pilates",
     category: "Brand Guide",
@@ -1906,7 +1906,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg",
   },
   {
-    title: "Girlfriend Collective for Pilates (2026): Sustainable Activewear Reviewed",
+    title: "Girlfriend Collective for Pilates (2027): Sustainable Activewear Reviewed",
     excerpt: "Made from recycled water bottles and fishing nets. Compressive Legging, Float Bra, and Bike Short: the ethical brand that genuinely performs, honestly reviewed.",
     href: "/blog/girlfriend-collective-pilates",
     category: "Brand Guide",
@@ -1914,7 +1914,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg",
   },
   {
-    title: "Lululemon Align vs Alo Airbrush Leggings (2026): The Honest Verdict",
+    title: "Lululemon Align vs Alo Airbrush Leggings (2027): The Honest Verdict",
     excerpt: "The two most-discussed Pilates leggings go head-to-head: fabric feel, compression, opacity, reformer performance, and which one is actually worth your money.",
     href: "/blog/lululemon-align-vs-alo-airbrush",
     category: "Comparison",
@@ -1922,7 +1922,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg",
   },
   {
-    title: "Pilates vs Barre (2026): Which Workout Is Right for You?",
+    title: "Pilates vs Barre (2027): Which Workout Is Right for You?",
     excerpt: "Both are low-impact, studio-based, and devoted to precision. Here's how they actually differ, and which one suits your goals, fitness level, and lifestyle.",
     href: "/blog/pilates-vs-barre",
     category: "Guide",
@@ -1930,7 +1930,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg",
   },
   {
-    title: "AeroPilates Review (2026): Honest Assessment of the Budget Reformer",
+    title: "AeroPilates Review (2027): Honest Assessment of the Budget Reformer",
     excerpt: "Cord vs spring resistance, the rebounder, which model to choose: an honest AeroPilates review.",
     href: "/blog/aeropilates-review",
     category: "Brand Guide",
@@ -1938,7 +1938,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg",
   },
   {
-    title: "Align-Pilates Reformer Review (2026): C2 Pro, C8 Pro & H1 Compared",
+    title: "Align-Pilates Reformer Review (2027): C2 Pro, C8 Pro & H1 Compared",
     excerpt: "Align-Pilates makes studio-grade reformers at mid-tier prices. Here's an honest review of their main machines.",
     href: "/blog/align-pilates-reformer-review",
     category: "Brand Guide",
@@ -1946,7 +1946,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/junseong-lee-G9H5edUL0T8-unsplash.jpg",
   },
   {
-    title: "Balanced Body Studio Reformer Review (2026): The Real Amazon Flagship",
+    title: "Balanced Body Studio Reformer Review (2027): The Real Amazon Flagship",
     excerpt: "Deep review of the real Balanced Body reformer sold on Amazon: carriage, springs, and whether $4,700 is justified.",
     href: "/blog/balanced-body-allegro-2-review",
     category: "Equipment",
@@ -1954,7 +1954,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg",
   },
   {
-    title: "Balanced Body for Pilates (2026): Equipment Review & Guide",
+    title: "Balanced Body for Pilates (2027): Equipment Review & Guide",
     excerpt: "Everything Balanced Body makes: Allegro 2, accessories, and who their equipment is for. An honest practitioner review.",
     href: "/blog/balanced-body-pilates",
     category: "Brand Guide",
@@ -1962,7 +1962,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg",
   },
   {
-    title: "BASI Systems Pilates (2026): Equipment Review & Brand Guide",
+    title: "BASI Systems Pilates (2027): Equipment Review & Brand Guide",
     excerpt: "BASI Systems reviewed: the luxury reformer by Rael Isacowitz with the longest carriage in the industry.",
     href: "/blog/basi-systems-pilates",
     category: "Brand Guide",
@@ -1970,7 +1970,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg",
   },
   {
-    title: "Best Foldable Pilates Reformer (2026): Space-Saving Machines",
+    title: "Best Foldable Pilates Reformer (2027): Space-Saving Machines",
     excerpt: "Full-function Pilates reformers that fold and store: compared across budget, mid-range, and premium tiers.",
     href: "/blog/best-foldable-pilates-reformer",
     category: "Equipment",
@@ -1978,7 +1978,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg",
   },
   {
-    title: "Best Leggings for Reformer Pilates (2026): Ranked",
+    title: "Best Leggings for Reformer Pilates (2027): Ranked",
     excerpt: "The best leggings for reformer Pilates: compared on opacity, seam placement, and performance on the carriage.",
     href: "/blog/best-leggings-for-reformer-pilates",
     category: "Equipment",
@@ -1986,7 +1986,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-teaser-pose-back.png",
   },
   {
-    title: "Best Pilates Bags (2026): Studio Totes & Carry-Alls Ranked",
+    title: "Best Pilates Bags (2027): Studio Totes & Carry-Alls Ranked",
     excerpt: "The best bags for Pilates: compared on studio organization and everyday carry.",
     href: "/blog/best-pilates-bag",
     category: "Equipment",
@@ -1994,7 +1994,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg",
   },
   {
-    title: "Best Pilates Barrel (2026): Arc, Spine Corrector & Ladder Barrel",
+    title: "Best Pilates Barrel (2027): Arc, Spine Corrector & Ladder Barrel",
     excerpt: "Three types of Pilates barrel: what each does, who needs it, and which brands make the best ones.",
     href: "/blog/best-pilates-barrel",
     category: "Equipment",
@@ -2002,7 +2002,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg",
   },
   {
-    title: "Best Pilates Biker Shorts (2026): Compared & Ranked",
+    title: "Best Pilates Biker Shorts (2027): Compared & Ranked",
     excerpt: "The best biker shorts for Pilates: compared on reformer performance and studio comfort.",
     href: "/blog/best-pilates-biker-shorts",
     category: "Equipment",
@@ -2010,7 +2010,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg",
   },
   {
-    title: "Best Pilates Bodysuits (2026): Compared & Ranked",
+    title: "Best Pilates Bodysuits (2027): Compared & Ranked",
     excerpt: "The best bodysuits for Pilates: compared on reformer performance and studio style.",
     href: "/blog/best-pilates-bodysuits",
     category: "Equipment",
@@ -2018,7 +2018,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",
   },
   {
-    title: "Best Pilates Cadillac & Trapeze Table (2026)",
+    title: "Best Pilates Cadillac & Trapeze Table (2027)",
     excerpt: "The Pilates Cadillac: what it does, who needs one, and which brand to buy. Balanced Body vs Merrithew vs Gratz.",
     href: "/blog/best-pilates-cadillac",
     category: "Equipment",
@@ -2026,7 +2026,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Pilates Wunda Chair (2026): Balanced Body, Merrithew & Gratz",
+    title: "Best Pilates Wunda Chair (2027): Balanced Body, Merrithew & Gratz",
     excerpt: "The definitive guide to the Pilates Wunda Chair: what it does, who makes the best one, and who should buy it.",
     href: "/blog/best-pilates-chair",
     category: "Equipment",
@@ -2034,7 +2034,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg",
   },
   {
-    title: "Best Pilates Clothes for Men (2026): Shorts, Tights & Tops Ranked",
+    title: "Best Pilates Clothes for Men (2027): Shorts, Tights & Tops Ranked",
     excerpt: "What men should actually wear to Pilates: six pieces across every budget.",
     href: "/blog/best-pilates-clothes-for-men",
     category: "Equipment",
@@ -2042,7 +2042,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg",
   },
   {
-    title: "Best Pilates Equipment for Men (2026): Compared and Ranked",
+    title: "Best Pilates Equipment for Men (2027): Compared and Ranked",
     excerpt: "Six essential Pilates equipment picks for men: mat, foam roller, magic circle, resistance bands, arc barrel, and home reformer.",
     href: "/blog/best-pilates-equipment-for-men",
     category: "Equipment",
@@ -2050,7 +2050,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg",
   },
   {
-    title: "Best Pilates Tote Bags for Women (2026): Studio Totes Ranked",
+    title: "Best Pilates Tote Bags for Women (2027): Studio Totes Ranked",
     excerpt: "Six tote bags chosen for Pilates studio carry: structured, organized, and built to transition from studio to street.",
     href: "/blog/best-pilates-tote-bag",
     category: "Equipment",
@@ -2058,7 +2058,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",
   },
   {
-    title: "Best Pilates Studio Bags for Women (2026): Duffels & Carry-Alls Ranked",
+    title: "Best Pilates Studio Bags for Women (2027): Duffels & Carry-Alls Ranked",
     excerpt: "The best studio bags for Pilates women: duffels and carry-alls reviewed for capacity, wet compartments, and studio-to-street style.",
     href: "/blog/best-pilates-studio-bag-women",
     category: "Equipment",
@@ -2066,7 +2066,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Pilates Mat Tote Bags (2026): Carry Your Mat in Style",
+    title: "Best Pilates Mat Tote Bags (2027): Carry Your Mat in Style",
     excerpt: "Seven mat tote bags for Pilates, from minimalist carriers to full studio totes with integrated mat straps.",
     href: "/blog/best-pilates-mat-tote",
     category: "Equipment",
@@ -2074,7 +2074,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "Best Pilates Bags for Men (2026): Studio & Gym Bags Ranked",
+    title: "Best Pilates Bags for Men (2027): Studio & Gym Bags Ranked",
     excerpt: "The best bags for men who do Pilates: backpacks, duffels, and totes reviewed for studio commutes and everyday carry.",
     href: "/blog/best-pilates-bag-men",
     category: "Equipment",
@@ -2082,7 +2082,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "Best Water Bottles for Pilates (2026): Compared & Ranked",
+    title: "Best Water Bottles for Pilates (2027): Compared & Ranked",
     excerpt: "Stanley, Hydro Flask, Owala, S'well: the best studio water bottles compared on insulation, lid design, and reformer-side stability.",
     href: "/blog/best-pilates-water-bottle",
     category: "Equipment",
@@ -2090,7 +2090,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-hiHBILFNah4-unsplash.jpg",
   },
   {
-    title: "Best Pilates Headbands (2026): Non-Slip & Studio-Ready",
+    title: "Best Pilates Headbands (2027): Non-Slip & Studio-Ready",
     excerpt: "Lululemon Fly Away Tamer, Alo Ribbed, Nike Dri-FIT: the best non-slip headbands for reformer and mat Pilates, ranked.",
     href: "/blog/best-pilates-headband",
     category: "Equipment",
@@ -2122,7 +2122,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg",
   },
   {
-    title: "Best Pilates Jumpboards (2026): Compared & Ranked",
+    title: "Best Pilates Jumpboards (2027): Compared & Ranked",
     excerpt: "The best jumpboards for Pilates reformers: compared on compatibility and cardio performance.",
     href: "/blog/best-pilates-jumpboard",
     category: "Equipment",
@@ -2130,7 +2130,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/dane-wetton-AkSJQnem75Y-unsplash.jpg",
   },
   {
-    title: "Best Pilates Mat Bags (2026): Carriers & Slings Compared",
+    title: "Best Pilates Mat Bags (2027): Carriers & Slings Compared",
     excerpt: "The best Pilates mat bags and carriers: compared on durability, comfort, and mat fit.",
     href: "/blog/best-pilates-mat-bag",
     category: "Equipment",
@@ -2138,7 +2138,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/jade-stephens-N21356amsyw-unsplash.jpg",
   },
   {
-    title: "Best Pilates Reformer for Beginners (2026): An Honest Guide",
+    title: "Best Pilates Reformer for Beginners (2027): An Honest Guide",
     excerpt: "Which reformer to buy as a beginner, and when you should wait before buying at all. An honest guide.",
     href: "/blog/best-pilates-reformer-for-beginners",
     category: "Beginners",
@@ -2146,7 +2146,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg",
   },
   {
-    title: "Best Pilates Reformer for Small Spaces (2026): Compact Options Ranked",
+    title: "Best Pilates Reformer for Small Spaces (2027): Compact Options Ranked",
     excerpt: "The best compact Pilates reformers for apartments: foldable and short-footprint options ranked.",
     href: "/blog/best-pilates-reformer-for-small-spaces",
     category: "Equipment",
@@ -2154,7 +2154,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg",
   },
   {
-    title: "Best Pilates Reformer for Tall People (2026): Long-Carriage Options",
+    title: "Best Pilates Reformer for Tall People (2027): Long-Carriage Options",
     excerpt: "If you're 6ft+ and struggling to find a reformer that fits, here are the 5 machines with the longest carriages: compared and ranked.",
     href: "/blog/best-pilates-reformer-for-tall-people",
     category: "Equipment",
@@ -2162,7 +2162,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "Best Pilates Reformer Under $2,000 (2026): 2 Real Picks",
+    title: "Best Pilates Reformer Under $2,000 (2027): 2 Real Picks",
     excerpt: "A genuine spring reformer confirmed under $2,000, plus the best cord-based alternative, and what else claims this bracket and doesn't.",
     href: "/blog/best-pilates-reformer-under-2000",
     category: "Equipment",
@@ -2170,7 +2170,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg",
   },
   {
-    title: "Best Pilates Reformers Under $500 (2026): Budget Options Honestly Reviewed",
+    title: "Best Pilates Reformers Under $500 (2027): Budget Options Honestly Reviewed",
     excerpt: "An honest guide to budget Pilates reformers: what you get, what you sacrifice, and which machine is worth buying.",
     href: "/blog/best-pilates-reformer-under-500",
     category: "Equipment",
@@ -2178,7 +2178,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg",
   },
   {
-    title: "Best Pilates Sets (2026): Matching Two-Piece Outfits Ranked",
+    title: "Best Pilates Sets (2027): Matching Two-Piece Outfits Ranked",
     excerpt: "The best matching sets for Pilates: compared on reformer performance and studio style.",
     href: "/blog/best-pilates-sets",
     category: "Equipment",
@@ -2186,15 +2186,15 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg",
   },
   {
-    title: "Best Portable Pilates Reformer (2026): Top Home & Travel Picks",
-    excerpt: "Compact, foldable, and lightweight Pilates reformers worth buying in 2026: reviewed honestly with Amazon links.",
+    title: "Best Portable Pilates Reformer (2027): Top Home & Travel Picks",
+    excerpt: "Compact, foldable, and lightweight Pilates reformers worth buying in 2027: reviewed honestly with Amazon links.",
     href: "/blog/best-portable-pilates-reformer",
     category: "Equipment",
     readTime: "11 min",
     imageUrl: "/pictures/stitch-reformer-morning-light.png",
   },
   {
-    title: "Beyond Yoga for Pilates (2026): Brand Review & Best Pieces",
+    title: "Beyond Yoga for Pilates (2027): Brand Review & Best Pieces",
     excerpt: "Beyond Yoga reviewed for Pilates: Spacedye leggings, bras, and sets compared on studio performance.",
     href: "/blog/beyond-yoga-pilates",
     category: "Brand Guide",
@@ -2202,7 +2202,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/samantha-sheppard-b8Q5fHBsyik-unsplash.jpg",
   },
   {
-    title: "Elina Pilates (2026): Equipment Review of the Elite & HL1 Reformers",
+    title: "Elina Pilates (2027): Equipment Review of the Elite & HL1 Reformers",
     excerpt: "Elina Pilates reviewed: Elite and HL1 reformers compared on studios and serious home practitioners.",
     href: "/blog/elina-pilates",
     category: "Brand Guide",
@@ -2210,7 +2210,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-0fiVrPJg5kU-unsplash.jpg",
   },
   {
-    title: "Gratz Pilates (2026): Classical Apparatus Honestly Reviewed",
+    title: "Gratz Pilates (2027): Classical Apparatus Honestly Reviewed",
     excerpt: "Gratz makes classical apparatus to Joseph Pilates' original specs. Is the premium worth it?",
     href: "/blog/gratz-pilates",
     category: "Brand Guide",
@@ -2218,7 +2218,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "How to Set Up a Home Pilates Studio (2026): Complete Guide",
+    title: "How to Set Up a Home Pilates Studio (2027): Complete Guide",
     excerpt: "What equipment to buy, in what order, for what budget: the complete home Pilates studio guide.",
     href: "/blog/home-pilates-studio-setup",
     category: "Guide",
@@ -2226,7 +2226,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg",
   },
   {
-    title: "How Long to See Results from Pilates (2026): What the Evidence Says",
+    title: "How Long to See Results from Pilates (2027): What the Evidence Says",
     excerpt: "When you will actually feel the difference, see physical changes, and build lasting results from Pilates: what the evidence says.",
     href: "/blog/how-long-to-see-results-pilates",
     category: "Health",
@@ -2234,7 +2234,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-teaser-pose-back.png",
   },
   {
-    title: "How Much Does a Pilates Reformer Cost? (2026): Every Price Tier Explained",
+    title: "How Much Does a Pilates Reformer Cost? (2027): Every Price Tier Explained",
     excerpt: "Every price tier from $299 to $12,000+: what you actually get at each level and the real total cost of ownership.",
     href: "/blog/how-much-does-a-pilates-reformer-cost",
     category: "Guide",
@@ -2250,7 +2250,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg",
   },
   {
-    title: "Lululemon Align Review (2026): Is It Worth It for Pilates?",
+    title: "Lululemon Align Review (2027): Is It Worth It for Pilates?",
     excerpt: "Honest Lululemon Align review for Pilates: compared for reformer, mat, and tower sessions.",
     href: "/blog/lululemon-align-review",
     category: "Brand Guide",
@@ -2258,7 +2258,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg",
   },
   {
-    title: "Merrithew for Pilates (2026): STOTT Equipment & Honest Review",
+    title: "Merrithew for Pilates (2027): STOTT Equipment & Honest Review",
     excerpt: "Everything Merrithew makes, At Home SPX, V2 Max, STOTT certification, and who their equipment suits.",
     href: "/blog/merrithew-pilates",
     category: "Brand Guide",
@@ -2266,7 +2266,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg",
   },
   {
-    title: "Merrithew At Home SPX Review (2026): The Real Amazon Listing",
+    title: "Merrithew At Home SPX Review (2027): The Real Amazon Listing",
     excerpt: "Deep review of the real Merrithew SPX reformer sold on Amazon: spring system, what's included, and the Balanced Body comparison.",
     href: "/blog/merrithew-spx-max-review",
     category: "Equipment",
@@ -2274,7 +2274,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg",
   },
   {
-    title: "Peak Pilates (2026): Equipment Review & Best Models Ranked",
+    title: "Peak Pilates (2027): Equipment Review & Best Models Ranked",
     excerpt: "Peak Pilates reviewed: classical wood reformers compared on home studios and serious practitioners.",
     href: "/blog/peak-pilates",
     category: "Brand Guide",
@@ -2282,7 +2282,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/ahmet-kurt-a1IhqqW8JQE-unsplash.jpg",
   },
   {
-    title: "PersonalHour Pilates (2026): Janet La Force Plus & Zous 2.0 Reviewed",
+    title: "PersonalHour Pilates (2027): Janet La Force Plus & Zous 2.0 Reviewed",
     excerpt: "PersonalHour Pilates reviewed: wood-frame reformers for advanced home practitioners.",
     href: "/blog/personalhour-pilates",
     category: "Brand Guide",
@@ -2290,7 +2290,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/logan-weaver-lgnwvr-u76Gd0hP5w4-unsplash.jpg",
   },
   {
-    title: "Pilates Apparatus Guide (2026): Every Piece of Equipment Explained",
+    title: "Pilates Apparatus Guide (2027): Every Piece of Equipment Explained",
     excerpt: "Reformer, Cadillac, Chair, barrels, mat, every Pilates apparatus explained. What each does and how the full system fits together.",
     href: "/blog/pilates-apparatus-guide",
     category: "Guide",
@@ -2298,7 +2298,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/juls-p-lB6lbkbe1XA-unsplash.jpg",
   },
   {
-    title: "Pilates for Anxiety & Stress (2026): The Science of How It Helps",
+    title: "Pilates for Anxiety & Stress (2027): The Science of How It Helps",
     excerpt: "The neuroscience behind why Pilates reduces anxiety, and which specific practice patterns produce the strongest mental health benefits.",
     href: "/blog/pilates-for-anxiety",
     category: "Health",
@@ -2306,7 +2306,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-open-window.png",
   },
   {
-    title: "Pilates for Hip Pain (2026): Exercises That Actually Help",
+    title: "Pilates for Hip Pain (2027): Exercises That Actually Help",
     excerpt: "Evidence-based guide to using Pilates for hip pain: flexor tightness, bursitis, impingement, and arthritis.",
     href: "/blog/pilates-for-hip-pain",
     category: "Health",
@@ -2314,7 +2314,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/junseong-lee-AX8cf6mkCzw-unsplash.jpg",
   },
   {
-    title: "Pilates for Knee Pain (2026): Exercises That Help & What to Avoid",
+    title: "Pilates for Knee Pain (2027): Exercises That Help & What to Avoid",
     excerpt: "Which Pilates exercises relieve and prevent knee pain, and which to avoid for different knee conditions.",
     href: "/blog/pilates-for-knee-pain",
     category: "Health",
@@ -2322,7 +2322,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg",
   },
   {
-    title: "Pilates for Neck & Shoulder Pain (2026): Exercises That Relieve and Strengthen",
+    title: "Pilates for Neck & Shoulder Pain (2027): Exercises That Relieve and Strengthen",
     excerpt: "Which Pilates exercises relieve neck and shoulder pain, and the ones that commonly make it worse.",
     href: "/blog/pilates-for-neck-pain",
     category: "Health",
@@ -2330,7 +2330,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-hands-on-carriage.png",
   },
   {
-    title: "Pilates for Office Workers & Desk Jobs (2026): Fix Posture, Reduce Pain",
+    title: "Pilates for Office Workers & Desk Jobs (2027): Fix Posture, Reduce Pain",
     excerpt: "How Pilates specifically counters the damage of sitting all day, and the most time-efficient way to get it done.",
     href: "/blog/pilates-for-office-workers",
     category: "Health",
@@ -2338,7 +2338,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-studio-bench-towels.png",
   },
   {
-    title: "Pilates for Osteoporosis (2026): Safe Exercises & What to Avoid",
+    title: "Pilates for Osteoporosis (2027): Safe Exercises & What to Avoid",
     excerpt: "Which Pilates exercises safely support bone density, and which movements pose fracture risk for people with osteoporosis.",
     href: "/blog/pilates-for-osteoporosis",
     category: "Health",
@@ -2346,7 +2346,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/mathilde-langevin-aBJ3A-2LJyU-unsplash.jpg",
   },
   {
-    title: "Pilates Morning Routine (2026): 10, 20 & 30-Minute Options",
+    title: "Pilates Morning Routine (2027): 10, 20 & 30-Minute Options",
     excerpt: "Science-backed morning Pilates routines for every schedule, from a 10-minute pre-work wake-up to a full 30-minute session.",
     href: "/blog/pilates-morning-routine",
     category: "Guide",
@@ -2354,7 +2354,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-reformer-morning-light.png",
   },
   {
-    title: "Best Pilates Reformer with Tower (2026): Complete Home Studio Guide",
+    title: "Best Pilates Reformer with Tower (2027): Complete Home Studio Guide",
     excerpt: "Reformer + tower combos compared: what a tower adds to your practice and which setup is worth the investment.",
     href: "/blog/pilates-reformer-with-tower",
     category: "Equipment",
@@ -2370,7 +2370,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-pilates-essentials-logbook.png",
   },
   {
-    title: "Wall Pilates Complete Guide (2026): What It Is and Whether It Works",
+    title: "Wall Pilates Complete Guide (2027): What It Is and Whether It Works",
     excerpt: "The honest guide to wall Pilates: what the exercises are, the science behind them, and what equipment actually helps.",
     href: "/blog/wall-pilates-guide",
     category: "Guide",
@@ -2378,7 +2378,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/stitch-wall-art-line-drawing.png",
   },
   {
-    title: "Your Reformer Review (2026): The Connected Home Studio",
+    title: "Your Reformer Review (2027): The Connected Home Studio",
     excerpt: "Your Reformer: the premium wood reformer with integrated app reviewed for home studio practitioners.",
     href: "/blog/your-reformer-pilates",
     category: "Brand Guide",
@@ -2386,7 +2386,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/henrique-ferreira-omiTbS-nb_M-unsplash.jpg",
   },
   {
-    title: "Does Pilates Build Muscle? (2026): The Honest Answer",
+    title: "Does Pilates Build Muscle? (2027): The Honest Answer",
     excerpt: "Can you build real muscle with Pilates? The science on hypertrophy, strength, and what Pilates actually does for your body.",
     href: "/blog/does-pilates-build-muscle",
     category: "Health",
@@ -2394,7 +2394,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-2QeonB1SdQk-unsplash.jpg",
   },
   {
-    title: "How Many Calories Does Pilates Burn? (2026): Honest Numbers",
+    title: "How Many Calories Does Pilates Burn? (2027): Honest Numbers",
     excerpt: "Accurate calorie burn data for mat and reformer Pilates, by body weight, intensity, and session type.",
     href: "/blog/how-many-calories-does-pilates-burn",
     category: "Health",
@@ -2410,7 +2410,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-cZ0WYsBFHhs-unsplash.jpg",
   },
   {
-    title: "Pilates for Cyclists (2026): Power, Posture & Recovery",
+    title: "Pilates for Cyclists (2027): Power, Posture & Recovery",
     excerpt: "How Pilates improves cycling performance: core stability, hip flexor release, and spinal extension for aggressive positions.",
     href: "/blog/pilates-for-cyclists",
     category: "Health",
@@ -2418,7 +2418,7 @@ const allPosts: { title: string; excerpt: string; href: string; category: string
     imageUrl: "/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg",
   },
   {
-    title: "Pilates for Fibromyalgia (2026): Gentle Exercises & What the Evidence Says",
+    title: "Pilates for Fibromyalgia (2027): Gentle Exercises & What the Evidence Says",
     excerpt: "How Pilates helps fibromyalgia: pain reduction, fatigue management, pacing principles, and the equipment that makes practice accessible.",
     href: "/blog/pilates-for-fibromyalgia",
     category: "Health",

@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Mini Resistance Loops for Pilates (2026): 5 Picks",
+  title: "Best Mini Resistance Loops for Pilates (2027): 5 Picks",
   description: "Five mini resistance loop sets for Pilates glute and hip work: Fit Simplify, Synergee, Perform Better, WIKDAY and Tribe, from $4.99 to $19.97.",
-  keywords: ["best mini resistance loops pilates", "glute bands pilates 2026", "mini resistance bands pilates", "hip activation bands pilates", "fit simplify mini bands", "synergee mini bands"],
+  keywords: ["best mini resistance loops pilates", "glute bands pilates 2027", "mini resistance bands pilates", "hip activation bands pilates", "fit simplify mini bands", "synergee mini bands"],
   openGraph: {
-    title: "Best Mini Resistance Loops for Pilates (2026): 5 Real Options Compared",
+    title: "Best Mini Resistance Loops for Pilates (2027): 5 Real Options Compared",
     description: "Fit Simplify, Synergee, Perform Better, WIKDAY, and Tribe: five real, well-reviewed mini loop band sets compared for Pilates hip and glute activation.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-mini-resistance-loops-for-pilates",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Mini Resistance Loops for Pilates (2026)",
+    title: "Best Mini Resistance Loops for Pilates (2027)",
     description: "Five real mini loop band sets compared for Pilates use, from $4.99 to $19.97.",
     images: ["https://pilatescollectiveclub.com/pictures/jade-stephens-N21356amsyw-unsplash.jpg"],
   },
@@ -89,7 +89,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Mini Resistance Loops for Pilates (2026): 5 Real Options Compared",
+      "headline": "Best Mini Resistance Loops for Pilates (2027): 5 Real Options Compared",
       "description": "Five real, currently-sold mini resistance loop band sets for Pilates hip and glute activation: Fit Simplify, Synergee, Perform Better, WIKDAY, and Tribe, compared.",
       "url": "https://pilatescollectiveclub.com/blog/best-mini-resistance-loops-for-pilates",
       "datePublished": "2026-06-28",
@@ -101,7 +101,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Mini Resistance Loops for Pilates (2026)",
+      "name": "Best Mini Resistance Loops for Pilates (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -149,7 +149,7 @@ export default function BestMiniResistanceLoopsForPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Accessories</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Mini Resistance Loops<br /><span style={{ color: "#a98a5f" }}>for Pilates (2026): 5 Real Options Compared</span>
+              Best Mini Resistance Loops<br /><span style={{ color: "#a98a5f" }}>for Pilates (2027): 5 Real Options Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -225,11 +225,11 @@ export default function BestMiniResistanceLoopsForPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Resistance Bands (2026)" excerpt="Long loop bands, tube bands, and figure-eight bands: the full resistance band guide for Pilates practitioners." href="/blog/best-pilates-resistance-bands" category="Equipment" readTime="7 min read" date="April 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
-                <ArticleCard title="Best Pilates Ankle Weights (2026)" excerpt="What we could verify, and what we couldn't, in the ankle weight category." href="/blog/best-pilates-ankle-weights" category="Equipment" readTime="5 min read" date="September 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
-                <ArticleCard title="Best Lagree & Megaformer Replacement Springs (2026)" excerpt="The best third-party replacement springs for Megaformer and Lagree-style reformers, compared for tension range and…" href="/blog/best-lagree-resistance-springs-cables" category="Lagree" readTime="9 min read" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Resistance Bands (2027)" excerpt="Long loop bands, tube bands, and figure-eight bands: the full resistance band guide for Pilates practitioners." href="/blog/best-pilates-resistance-bands" category="Equipment" readTime="7 min read" date="April 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Ankle Weights (2027)" excerpt="What we could verify, and what we couldn't, in the ankle weight category." href="/blog/best-pilates-ankle-weights" category="Equipment" readTime="5 min read" date="September 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="Best Lagree & Megaformer Replacement Springs (2027)" excerpt="The best third-party replacement springs for Megaformer and Lagree-style reformers, compared for tension range and…" href="/blog/best-lagree-resistance-springs-cables" category="Lagree" readTime="9 min read" imageUrl="/pictures/roxana-popovici-5JQxj-zc5ng-unsplash.jpg" />
                 <ArticleCard title="Best Mini Pilates Reformer (2026): 6 Real Picks, Verified" excerpt="The best compact Pilates reformers for home use, real, verified Amazon listings and prices only, from budget…" href="/blog/best-mini-pilates-reformer" category="Reformers" readTime="9 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
-                <ArticleCard title="Best Exercise Sliders for Pilates (2026): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
+                <ArticleCard title="Best Exercise Sliders for Pilates (2027): 5 Picks Compared" excerpt="Five real, purpose-built core gliding discs for Pilates, Gaiam, A AZURELIFE, Elite Sportz, Gliding, and ZILLEEN…" href="/blog/best-exercise-sliders-for-pilates" category="Guide" readTime="5 min read" imageUrl="/pictures/elena-kloppenburg-erUC4fTtCuo-unsplash.jpg" />
               </div>
             </div>
           </div>

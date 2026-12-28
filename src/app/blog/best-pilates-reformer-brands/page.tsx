@@ -11,19 +11,19 @@ import PartnerBrandEntry from "@/components/PartnerBrandEntry";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Reformer Brands (2026): Complete Brand Guide",
-  description: "The best Pilates reformer brands of 2026: Balanced Body, Merrithew, Gratz, Align, and more compared on spring quality, carriage feel, and price range.",
-  keywords: ["best pilates reformer brands", "pilates reformer brand comparison 2026", "balanced body vs merrithew vs gratz", "best reformer brand for home", "top pilates equipment brands", "merrithew pilates brand", "gratz pilates brand", "pilates reformer brand guide"],
+  title: "Best Pilates Reformer Brands (2027): Complete Brand Guide",
+  description: "The best Pilates reformer brands of 2027: Balanced Body, Merrithew, Gratz, Align, and more compared on spring quality, carriage feel, and price range.",
+  keywords: ["best pilates reformer brands", "pilates reformer brand comparison 2027", "balanced body vs merrithew vs gratz", "best reformer brand for home", "top pilates equipment brands", "merrithew pilates brand", "gratz pilates brand", "pilates reformer brand guide"],
   openGraph: {
-    title: "Best Reformer Pilates Brands (2026): All 10 Ranked",
+    title: "Best Reformer Pilates Brands (2027): All 10 Ranked",
     description: "Every major reformer Pilates brand compared honestly: for home practitioners, studio owners, and serious athletes.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-pilates-reformer-brands",
-    images: [{ url: "https://pilatescollectiveclub.com/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg", width: 1200, height: 630, alt: "Best Reformer Pilates Brands 2026: Pilates Collective Club" }],
+    images: [{ url: "https://pilatescollectiveclub.com/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg", width: 1200, height: 630, alt: "Best Reformer Pilates Brands 2027: Pilates Collective Club" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Reformer Pilates Brands (2026): All 10 Compared",
+    title: "Best Reformer Pilates Brands (2027): All 10 Compared",
     description: "Balanced Body, Gratz, Merrithew, Peak, Elina, BASI, Align, AeroPilates, Your Reformer, PersonalHour: ranked and compared.",
     images: ["https://pilatescollectiveclub.com/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg"],
   },
@@ -38,7 +38,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Reformer Pilates Brands (2026): All 10 Ranked and Compared",
+      "headline": "Best Reformer Pilates Brands (2027): All 10 Ranked and Compared",
       "description": "The definitive comparison of every major reformer Pilates brand: Balanced Body, Gratz, Merrithew, Peak Pilates, Elina, BASI Systems, Align-Pilates, AeroPilates, Your Reformer, and PersonalHour.",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-reformer-brands",
       "datePublished": "2026-05-21",
@@ -50,7 +50,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Reformer Pilates Brands 2026",
+      "name": "Best Reformer Pilates Brands 2027",
       "url": "https://pilatescollectiveclub.com/blog/best-pilates-reformer-brands",
       "numberOfItems": 10,
       "itemListElement": [
@@ -352,7 +352,7 @@ export default function BestReformerBrandsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>10 Brands Ranked</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Reformer Pilates Brands<br /><span style={{ color: "#a98a5f" }}>(2026): All 10 Ranked</span>
+              Best Reformer Pilates Brands<br /><span style={{ color: "#a98a5f" }}>(2027): All 10 Ranked</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 4, 2026 · 18 min read</p>
             <TopPick label="Top pick for most homes" name={AMAZON_PICKS[2].name} price={AMAZON_PICKS[2].price} note="Professional springs at a home-reformer price; in stock" url={AMAZON_PICKS[2].url} />
@@ -367,7 +367,7 @@ export default function BestReformerBrandsPage() {
         <section className="px-6 mb-8">
           <div className="max-w-5xl mx-auto">
             <div className="pcc-city-hero-image relative r-ah-img">
-              <Image src="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" alt="Best reformer Pilates brands 2026: professional and home machines compared" fill className="object-cover" />
+              <Image src="/pictures/tomi-blasic-tj0sM4gHlns-unsplash.jpg" alt="Best reformer Pilates brands 2027: professional and home machines compared" fill className="object-cover" />
               <div className="absolute inset-0 flex items-end p-8">
                 <p className="text-base font-light" style={{ color: "rgba(255,255,255,0.7)" }}>
                   10 brands · Every price tier · Home and studio

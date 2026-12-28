@@ -11,7 +11,7 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Pilates Studios in Sydney (2026)",
+  title: "Best Pilates Studios in Sydney (2027)",
   description: "The best Pilates studios in Sydney: reformer studios in Surry Hills, the North Shore, Manly and beyond. Six curated picks, verified October 2026.",
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   keywords: ["pilates sydney", "reformer pilates sydney", "best pilates studios sydney", "pilates studio sydney", "pilates classes sydney", "bondi pilates", "surry hills pilates", "pilates sydney cbd", "best reformer pilates sydney", "pilates eastern suburbs sydney"],
   openGraph: {
-    title: "Best Pilates Studios in Sydney (2026)",
+    title: "Best Pilates Studios in Sydney (2027)",
     description: "Six curated Pilates studios in Sydney: Surry Hills, North Shore and Manly picks. Verified October 2026.",
     type: "article",
     url: "https://pilatescollectiveclub.com/cities/sydney",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Pilates Studios in Sydney (2026)",
+    title: "Best Pilates Studios in Sydney (2027)",
     description: "Our curated guide to Sydney's finest Pilates studios: six verified picks with booking tips.",
     images: ["https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=1200&q=80"],
   },
@@ -237,7 +237,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Best Pilates Studios in Sydney (2026)",
+      "headline": "Best Pilates Studios in Sydney (2027)",
       "description": "The best Pilates studios in Sydney: reformer studios in Surry Hills, the North Shore, Manly and beyond. Six curated picks, verified October 2026.",
       "url": "https://pilatescollectiveclub.com/cities/sydney",
       "datePublished": "2026-06-28",

@@ -12,10 +12,10 @@ import FaqSection, { faqsFromJsonLd } from "@/components/FaqSection";
 import { jsonLdHtml, productItemList } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "What to Wear to Pilates (2026): Complete Studio Outfit Guide",
+  title: "What to Wear to Pilates (2027): Complete Studio Outfit Guide",
   description: "What to wear to Pilates class: the best leggings, tops, bras, and socks for reformer and mat studios, with outfit tips for beginners and regulars.",
   openGraph: {
-    title: "What to Wear to Pilates (2026): The Complete Outfit Guide",
+    title: "What to Wear to Pilates (2027): The Complete Outfit Guide",
     description: "Exactly what to wear to Pilates, for reformer, mat, and barre classes. The best leggings, tops, and layers reviewed, with what to avoid and why fit matters more than brand.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/what-to-wear-to-pilates",
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "What to Wear to Pilates (2026): The Complete Outfit Guide",
+    title: "What to Wear to Pilates (2027): The Complete Outfit Guide",
     description: "Exactly what to wear to Pilates: the best leggings, tops, and layers reviewed.",
     images: ["https://pilatescollectiveclub.com/pictures/jessica-streser-5ai6kpW4NOw-unsplash.jpg"],
   },
-  keywords: ["what to wear to pilates", "pilates outfit guide 2026", "what to wear reformer pilates", "pilates class outfit women", "best pilates outfit", "pilates outfit beginner", "pilates studio dress code", "pilates clothes guide", "what do you wear to pilates class"],
+  keywords: ["what to wear to pilates", "pilates outfit guide 2027", "what to wear reformer pilates", "pilates class outfit women", "best pilates outfit", "pilates outfit beginner", "pilates studio dress code", "pilates clothes guide", "what do you wear to pilates class"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/what-to-wear-to-pilates",
   },
@@ -105,7 +105,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/what-to-wear-to-pilates/#article",
-      "headline": "What to Wear to Pilates (2026): The Complete Outfit Guide",
+      "headline": "What to Wear to Pilates (2027): The Complete Outfit Guide",
       "description": "Exactly what to wear to Pilates, for reformer, mat, and barre classes. The best leggings, tops, and layers reviewed.",
       "image": {
         "@type": "ImageObject",
@@ -173,7 +173,7 @@ const jsonLd = {
 
 const QP_NOTES = ["Best Leggings", "Essential Accessory", "Best for Reformer", "Best Warm-Up Layer", "Best Sports Bra"];
 
-const ITEM_LIST = productItemList("What to Wear to Pilates (2026): Complete Studio Outfit Guide", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
+const ITEM_LIST = productItemList("What to Wear to Pilates (2027): Complete Studio Outfit Guide", PRODUCTS.filter((pr) => /amazon\.[a-z.]+\/dp\//.test(pr.affiliateUrl)).map((pr) => ({ name: pr.name, description: pr.description, price: pr.price, url: pr.affiliateUrl })));
 
 const FAQS = faqsFromJsonLd(jsonLd);
 
@@ -192,7 +192,7 @@ export default function WhatToWearToPilatesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Beginners</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              What to Wear<br /><span style={{ color: "#a98a5f" }}>to Pilates (2026)</span>
+              What to Wear<br /><span style={{ color: "#a98a5f" }}>to Pilates (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 6 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />
@@ -310,11 +310,11 @@ export default function WhatToWearToPilatesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Pilates Grip Socks (2026)" excerpt="grip socks ranked, from ToeSox to Tavi Noir and the best budget picks." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
+                <ArticleCard title="Best Pilates Grip Socks (2027)" excerpt="grip socks ranked, from ToeSox to Tavi Noir and the best budget picks." href="/blog/best-pilates-grip-socks" category="Equipment" readTime="7 min read" date="May 2026" imageUrl="/pictures/jade-stephens-N21356amsyw-unsplash.jpg" />
                 <ArticleCard title="Beginner's Guide to Reformer Pilates" excerpt="What to expect from your first reformer class and how to prepare." href="/blog/beginners-guide-to-reformer-pilates" category="Guide" readTime="8 min read" date="May 2026" imageUrl="/pictures/esma-eserghep-NUQi80iMLrI-unsplash.jpg" />
-                <ArticleCard title="What to Wear to Lagree (2026): 3 Complete Outfits" excerpt="Head-to-toe Lagree outfits at three budgets, what to bring to class, and what not to wear on a Megaformer. Prices…" href="/blog/what-to-wear-to-lagree" category="Lagree" readTime="10 min read" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
-                <ArticleCard title="Best Pilates Leggings (2026): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
-                <ArticleCard title="Athleta for Pilates (2026): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
+                <ArticleCard title="What to Wear to Lagree (2027): 3 Complete Outfits" excerpt="Head-to-toe Lagree outfits at three budgets, what to bring to class, and what not to wear on a Megaformer. Prices…" href="/blog/what-to-wear-to-lagree" category="Lagree" readTime="10 min read" imageUrl="/pictures/stitch-grip-socks-footbar.png" />
+                <ArticleCard title="Best Pilates Leggings (2027): 5 Picks for Reformer & Mat" excerpt="The 5 best Pilates leggings on Amazon, from $26 to $107: Lululemon Align, Beyond Yoga, Sweaty Betty, Varley and…" href="/blog/best-pilates-leggings" category="Activewear" readTime="9 min read" imageUrl="/pictures/roxana-popovici-lKe5jm-Sypw-unsplash.jpg" />
+                <ArticleCard title="Athleta for Pilates (2027): Best Leggings & Tops Reviewed" excerpt="Best Athleta pieces for Pilates, Salutation, Elation, and Brooklyn leggings reviewed for reformer class…" href="/blog/athleta-pilates" category="Activewear" readTime="9 min read" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
               </div>
             </div>
           </div>

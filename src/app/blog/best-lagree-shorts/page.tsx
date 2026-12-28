@@ -11,11 +11,11 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Lagree Shorts (2026): 7 Best Biker Shorts for Class",
+  title: "Lagree Shorts (2027): 7 Best Biker Shorts for Class",
   description: "The best Lagree shorts: why inseam length matters on a vinyl carriage, and seven verified biker and men's shorts from $12.99, in 4 to 8 inch inseams.",
-  keywords: ["lagree shorts", "shorts for lagree", "biker shorts lagree", "best shorts for megaformer", "men's shorts lagree", "best lagree shorts", "megaformer shorts", "what to wear to lagree", "lagree outfit", "lagree shorts 2026"],
+  keywords: ["lagree shorts", "shorts for lagree", "biker shorts lagree", "best shorts for megaformer", "men's shorts lagree", "best lagree shorts", "megaformer shorts", "what to wear to lagree", "lagree outfit", "lagree shorts 2027"],
   openGraph: {
-    title: "Lagree Shorts (2026): 7 Best Biker Shorts for Class",
+    title: "Lagree Shorts (2027): 7 Best Biker Shorts for Class",
     description: "Inseam length decides this category. Seven verified biker and men's shorts for the Megaformer, from $12.99.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-lagree-shorts",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lagree Shorts (2026)",
+    title: "Lagree Shorts (2027)",
     description: "Inseam length, fit and carriage contact: seven verified biker and men's shorts for Megaformer classes.",
     images: ["https://pilatescollectiveclub.com/pictures/ahmet-kurt-0xn-8kRWOhE-unsplash.jpg"],
   },
@@ -117,7 +117,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Lagree Shorts (2026): 7 Best Biker Shorts for Class",
+      "headline": "Lagree Shorts (2027): 7 Best Biker Shorts for Class",
       "description": "Shorts for Lagree and Megaformer classes: inseam length and carriage contact, fit, opacity and waistband security, with seven verified biker and men's shorts.",
       "url": "https://pilatescollectiveclub.com/blog/best-lagree-shorts",
       "datePublished": "2026-09-12",
@@ -129,7 +129,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Lagree Shorts (2026)",
+      "name": "Best Lagree Shorts (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -173,7 +173,7 @@ export default function BestLagreeShortsPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Lagree</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Lagree Shorts<br /><span style={{ color: "#a98a5f" }}>for Class (2026)</span>
+              Best Lagree Shorts<br /><span style={{ color: "#a98a5f" }}>for Class (2027)</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Prices checked December 14, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note={QP_NOTES[0]} url={PRODUCTS[0].affiliateUrl} />

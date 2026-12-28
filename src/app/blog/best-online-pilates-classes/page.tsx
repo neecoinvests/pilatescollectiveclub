@@ -12,10 +12,10 @@ import CTASection from "@/components/CTASection";
 import { jsonLdHtml } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Best Online Pilates Classes (2026): Platforms Compared",
-  description: "The best online Pilates class platforms of 2026: Pilates Anytime, Alo Moves, Pilatesology, and more compared on content depth, instructors, and price.",
+  title: "Best Online Pilates Classes (2027): Platforms Compared",
+  description: "The best online Pilates class platforms of 2027: Pilates Anytime, Alo Moves, Pilatesology, and more compared on content depth, instructors, and price.",
   openGraph: {
-    title: "Best Online Pilates Classes (2026): Platforms Compared",
+    title: "Best Online Pilates Classes (2027): Platforms Compared",
     description: "Pilates Anytime, Alo Moves, and more: the platforms worth a subscription for home and travel practice.",
     type: "article",
     url: "https://pilatescollectiveclub.com/blog/best-online-pilates-classes",
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Online Pilates Classes (2026)",
+    title: "Best Online Pilates Classes (2027)",
     description: "The best Pilates streaming platforms compared: Pilates Anytime, Alo Moves, Classical Pilates Online and more.",
     images: ["https://pilatescollectiveclub.com/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg"],
   },
-  keywords: ["best online pilates classes", "best pilates streaming 2026", "online pilates platform review", "pilates anytime review", "alo moves pilates", "move with nicole pilates", "online reformer pilates classes", "best pilates youtube channel", "pilates online subscription"],
+  keywords: ["best online pilates classes", "best pilates streaming 2027", "online pilates platform review", "pilates anytime review", "alo moves pilates", "move with nicole pilates", "online reformer pilates classes", "best pilates youtube channel", "pilates online subscription"],
   alternates: {
     canonical: "https://pilatescollectiveclub.com/blog/best-online-pilates-classes",
   },
@@ -118,7 +118,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id": "https://pilatescollectiveclub.com/blog/best-online-pilates-classes/#article",
-      "headline": "Best Online Pilates Classes (2026): Subscription Platforms Compared",
+      "headline": "Best Online Pilates Classes (2027): Subscription Platforms Compared",
       "description": "The best online Pilates class platforms for home practice, rated for repertoire depth, instructor quality, and price.",
       "image": {
         "@type": "ImageObject",
@@ -163,7 +163,7 @@ const jsonLd = {
     },
     {
       "@type": "ItemList",
-      "name": "Best Online Pilates Class Platforms (2026)",
+      "name": "Best Online Pilates Class Platforms (2027)",
       "numberOfItems": PRODUCTS.length,
       "itemListElement": PRODUCTS.map((p, i) => ({
         "@type": "ListItem",
@@ -201,7 +201,7 @@ export default function BestOnlinePilatesClassesPage() {
               <span className="text-[12.5px] font-bold" style={{ color: "#3a3530" }}>Online Platforms</span>
             </div>
             <h1 className="mb-6 r-d r-h1">
-              Best Online Pilates Classes<br /><span style={{ color: "#a98a5f" }}>(2026): Platforms Compared</span>
+              Best Online Pilates Classes<br /><span style={{ color: "#a98a5f" }}>(2027): Platforms Compared</span>
             </h1>
             <p className="text-base mb-6" style={{ color: "#6f6964" }}>Updated October 20, 2026 · 9 min read</p>
             <TopPick name={PRODUCTS[0].name} price={PRODUCTS[0].price} note="Thousands of classes, including the largest reformer library online" url={PRODUCTS[0].affiliateUrl} cta="Visit Site →" />
@@ -306,7 +306,7 @@ export default function BestOnlinePilatesClassesPage() {
             <div>
               <h2 className="mb-8 r-d r-h2">Further reading</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <ArticleCard title="Best Home Pilates Reformer (2026)" excerpt="The machines worth buying for serious home practice, from budget to professional." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
+                <ArticleCard title="Best Home Pilates Reformer (2027)" excerpt="The machines worth buying for serious home practice, from budget to professional." href="/blog/best-home-pilates-reformer" category="Equipment" readTime="11 min read" date="May 2026" imageUrl="/pictures/roxana-popovici-aY5uOJ2o96g-unsplash.jpg" />
                 <ArticleCard title="10 Pilates Exercises for Beginners" excerpt="The foundational exercises to master before progressing, with technique and mistakes." href="/blog/pilates-exercises-for-beginners" category="Beginners" readTime="11 min read" date="May 2026" imageUrl="/pictures/ginny-rose-stewart-UxkcSzRWM2s-unsplash.jpg" />
                 <ArticleCard title="How Often Should You Do Pilates?" excerpt="Research-backed frequency recommendations for beginners, regulars, and advanced practitioners." href="/blog/how-often-should-you-do-pilates" category="Guide" readTime="7 min read" date="June 2026" imageUrl="/pictures/stitch-studio-modern-row.png" />
               </div>
