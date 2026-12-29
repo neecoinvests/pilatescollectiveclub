@@ -1,5 +1,5 @@
 {
- "checkedAt": 1798483709999,
+ "checkedAt": 1798502915585,
  "offers": {
   "B0G4HZCX6G": {
    "price": "$799.99",
@@ -102,8 +102,7 @@
    "pct": 15,
    "inStock": true,
    "soldBy": "Amazon.com",
-   "image": "https://m.media-amazon.com/images/I/31-1gDQIB+L._SL500_.jpg",
-   "deal": "Limited time deal"
+   "image": "https://m.media-amazon.com/images/I/31-1gDQIB+L._SL500_.jpg"
   },
   "B07WQLDKN2": {
    "price": "$19.97",
