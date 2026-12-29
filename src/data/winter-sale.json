@@ -1,5 +1,5 @@
 {
- "checkedAt": 1798502915585,
+ "checkedAt": 1798524526525,
  "offers": {
   "B0G4HZCX6G": {
    "price": "$799.99",
@@ -95,14 +95,15 @@
    "image": "https://m.media-amazon.com/images/I/41M9vJHW1GL._SL500_.jpg"
   },
   "B0D3443GDS": {
-   "price": "$7.64",
-   "amount": 7.64,
+   "price": "$7.63",
+   "amount": 7.63,
    "was": "$8.99",
    "wasLabel": "List price",
    "pct": 15,
    "inStock": true,
    "soldBy": "Amazon.com",
-   "image": "https://m.media-amazon.com/images/I/31-1gDQIB+L._SL500_.jpg"
+   "image": "https://m.media-amazon.com/images/I/31-1gDQIB+L._SL500_.jpg",
+   "deal": "Limited time deal"
   },
   "B07WQLDKN2": {
    "price": "$19.97",
