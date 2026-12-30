@@ -1,5 +1,5 @@
 {
- "checkedAt": 1798610924243,
+ "checkedAt": 1798632517838,
  "offers": {
   "B0G4HZCX6G": {
    "price": "$799.99",
@@ -47,8 +47,7 @@
    "pct": 48,
    "inStock": true,
    "soldBy": "Amazon.com",
-   "image": "https://m.media-amazon.com/images/I/31t7+XeC9IL._SL500_.jpg",
-   "deal": "Limited time deal"
+   "image": "https://m.media-amazon.com/images/I/31t7+XeC9IL._SL500_.jpg"
   },
   "B07H9PDL2Y": {
    "price": "$17.28",
@@ -58,8 +57,7 @@
    "pct": 31,
    "inStock": true,
    "soldBy": "Amazon.com",
-   "image": "https://m.media-amazon.com/images/I/41PAa6-aKdL._SL500_.jpg",
-   "deal": "Limited time deal"
+   "image": "https://m.media-amazon.com/images/I/41PAa6-aKdL._SL500_.jpg"
   },
   "B072F6QR84": {
    "price": "$14.99",
@@ -140,8 +138,7 @@
    "pct": 34,
    "inStock": true,
    "soldBy": "Amazon.com",
-   "image": "https://m.media-amazon.com/images/I/41QbBx5G-lL._SL500_.jpg",
-   "deal": "Limited time deal"
+   "image": "https://m.media-amazon.com/images/I/41QbBx5G-lL._SL500_.jpg"
   }
  }
 }
