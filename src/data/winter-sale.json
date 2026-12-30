@@ -1,5 +1,5 @@
 {
- "checkedAt": 1798567726007,
+ "checkedAt": 1798589321763,
  "offers": {
   "B0G4HZCX6G": {
    "price": "$799.99",
@@ -14,9 +14,6 @@
   "B0HCP2F7X7": {
    "price": "$1,199.99",
    "amount": 1199.99,
-   "was": "$1,499.99",
-   "wasLabel": "List price",
-   "pct": 20,
    "inStock": true,
    "soldBy": "PAETA US",
    "image": "https://m.media-amazon.com/images/I/41GxmFi9TTL._SL500_.jpg"
@@ -121,8 +118,7 @@
    "was": "$39.99",
    "wasLabel": "List price",
    "pct": 15,
-   "inStock": true,
-   "lowStock": true,
+   "inStock": false,
    "soldBy": "Amazon.com",
    "image": "https://m.media-amazon.com/images/I/51kXC4T+vKL._SL500_.jpg"
   },
