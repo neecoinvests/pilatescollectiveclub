@@ -1,5 +1,5 @@
 {
- "checkedAt": 1798654122450,
+ "checkedAt": 1798675723811,
  "offers": {
   "B0G4HZCX6G": {
    "price": "$799.99",
@@ -60,11 +60,8 @@
    "image": "https://m.media-amazon.com/images/I/41PAa6-aKdL._SL500_.jpg"
   },
   "B072F6QR84": {
-   "price": "$14.99",
-   "amount": 14.99,
-   "was": "$17.99",
-   "wasLabel": "List price",
-   "pct": 17,
+   "price": "$18.99",
+   "amount": 18.99,
    "inStock": true,
    "soldBy": "Tucketts.",
    "image": "https://m.media-amazon.com/images/I/51YRxfFGDsL._SL500_.jpg"
