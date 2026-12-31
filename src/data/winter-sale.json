@@ -1,5 +1,5 @@
 {
- "checkedAt": 1798675723811,
+ "checkedAt": 1798697331474,
  "offers": {
   "B0G4HZCX6G": {
    "price": "$799.99",
@@ -73,6 +73,7 @@
    "wasLabel": "Was",
    "pct": 26,
    "inStock": true,
+   "lowStock": true,
    "soldBy": "Amazon.com",
    "image": "https://m.media-amazon.com/images/I/21SmFZ0YagL._SL500_.jpg"
   },
